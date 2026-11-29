@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-28T11:38:22Z",
+ "generated": "2026-11-29T11:50:16Z",
  "country": "GB",
  "recalls": [
   {
@@ -244,21 +244,6 @@
    "action": "If you have bought the above product and have an allergy or intolerance to wheat or gluten or coeliac disease, do not eat it. Instead, please return it to the store from where you bought it for a full refund. For more information, contact Gilbert’s on 01908 646787 or technical.manager@gilbertskosher.com",
    "source": "Food Standards Agency (FSA)",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-46-2026"
-  },
-  {
-   "id": "gb-fsa-aa-45-2026-update-1",
-   "country": "GB",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Skinny Crunch Light Peanut Butter Bars",
-   "reason": "Undeclared peanuts",
-   "details": "Halo Foods Limited. Skinny Crunch Light Peanut Butter Bars 5 x 20 g. Allergen: Peanuts This product contains Peanuts making it a possible health risk for anyone with an allergy to Peanuts. The affected products have been supplied to selected Sainsburys stores in England and Wales, and selected ASDA stores in England and Scotland",
-   "lots": "6238 (08:30 – 10:30)",
-   "bestBefore": "August 2027",
-   "action": "If you have bought the above product, do not eat it. Instead, return it to where you bought it from for a full refund.",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-45-2026-update-1"
   }
  ]
 }

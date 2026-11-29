@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-28T11:38:22Z",
+ "generated": "2026-11-29T11:50:16Z",
  "country": "FR",
  "recalls": [
   {
@@ -4181,119 +4181,6 @@
     "8006363076203"
    ],
    "group": "gtin-8006363076203"
-  },
-  {
-   "id": "fr-rc-2026-10-0085",
-   "country": "FR",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Escalope de poulet milanaise",
-   "reason": "E.leclerc royan procède à un retrait de la vente et à un rappel des produits suivants suite à la mise en évidence de la présence de salmonelle infantis.¤",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23756/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0098",
-   "country": "FR",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Epinards branche portion 50g iqf sachet x 2.5 kg",
-   "brand": "Krill Essentiel",
-   "reason": "Corps étrangers non inertes (os et plumes)",
-   "details": "Non inertes (insectes larves etc)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23769/interne",
-   "gtins": [
-    "3661366170522"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0103",
-   "country": "FR",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "other",
-   "name": "Lait de croissance nature- 6x1l",
-   "brand": "Bio Village Bebe",
-   "reason": "Mauvaise odeur et d’un goût inhabituel, rappelant le poisson",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23774/interne",
-   "gtins": [
-    "3564707095945",
-    "3564707095952"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0105",
-   "country": "FR",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "label",
-   "name": "Merguez veritable x6 barquette",
-   "brand": "Secrets du Val d'argent",
-   "reason": "La date limite de consommation (dlc) est erronée. la date figurant sur l'étiquette produit est trop longue (+7 jours)",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23776/interne",
-   "gtins": [
-    "3433700008576"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0106",
-   "country": "FR",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "label",
-   "name": "Chipolatas x6 barquette",
-   "brand": "Secrets du Val d'argent",
-   "reason": "La date limite de consommation (dlc) est erronée. la date figurant sur l'étiquette produit est trop longue (+7 jours)",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23777/interne",
-   "gtins": [
-    "3433700008231"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0107",
-   "country": "FR",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "label",
-   "name": "Saucisse blanche a frire 450g",
-   "brand": "Secrets du Val d'argent",
-   "reason": "La date limite de consommation (dlc) est erronée. la date figurant sur l'étiquette produit est trop longue (+9 jours)",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23778/interne",
-   "gtins": [
-    "3433700020172"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0117",
-   "country": "FR",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Tome des bauges aop (vendu au rayon coupe)",
-   "brand": "Nos Regions Ont du Talent",
-   "reason": "Présence de e. coli stec o26:h11.",
-   "details": "Escherichia coli shiga toxinogène (stec)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23788/interne"
   }
  ]
 }

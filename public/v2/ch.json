@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-28T11:38:22Z",
+ "generated": "2026-11-29T11:50:16Z",
  "country": "CH",
  "recalls": [
   {
@@ -414,18 +414,6 @@
    "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Kägi Söhne AG das Produkt «Kägi Butterbiscuits» wegen Fremdkörper (Metallfragmente) zurück.",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1146"
-  },
-  {
-   "id": "ch-recallswiss-1144",
-   "country": "CH",
-   "published": "2026-09-29",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Sweet-Land veganes Fruchtgummi Sorte Sour Fruit Mix",
-   "reason": "Fremdkörper (Metallfragmente)",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Aldi das Produkt «Sweet-Land veganes Fruchtgummi Sorte Sour Fruit Mix» wegen Fremdkörper (Metallfragmente) zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1144"
   }
  ]
 }

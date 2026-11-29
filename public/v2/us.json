@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-28T11:38:22Z",
+ "generated": "2026-11-29T11:50:16Z",
  "country": "US",
  "recalls": [
   {
@@ -870,114 +870,6 @@
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o26h11-and",
    "gtins": [
     "860007132216"
-   ]
-  },
-  {
-   "id": "us-fda-99442",
-   "country": "US",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Sweet Sensi Elevated Edibles Hybrid Gum Drops - Passion Guava Kush 140mg THC",
-   "reason": "Staphylococcus aureus detected in product.",
-   "details": "SWEET SENSI (Austin, TX). FDA Class II. Nationwide",
-   "lots": "1811",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99442&limit=100",
-   "gtins": [
-    "850043378020"
-   ]
-  },
-  {
-   "id": "us-fda-99686",
-   "country": "US",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Donutful Chocolate Dipped Vanilla Cake Donuts - 7.05oz/10ct.Case Configuration 5 count carton, 6 cartons per case",
-   "reason": "Undeclared Milk.",
-   "details": "The Better Bakehouse Snack Company (Las Vegas, NV). FDA Class I. Product was distributed nationwide.",
-   "lots": "26078",
-   "bestBefore": "09/15/2026",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99686&limit=100",
-   "gtins": [
-    "850041392103"
-   ]
-  },
-  {
-   "id": "us-fda-99823",
-   "country": "US",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "other",
-   "name": "Chocolate Chip Cookies packaged in a cardboard box, Croissant, Lemon Blueberry Loaf packaged in a cardboard box",
-   "reason": "Soy was not declared in the Contains statement.",
-   "details": "J K Patisserie & Bakery LLC (Long Island City, NY). FDA Class II. NY and NJ",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99823&limit=100"
-  },
-  {
-   "id": "us-fda-99933",
-   "country": "US",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "QUESO PALMITA",
-   "reason": "Undeclared milk, cheese declared",
-   "details": "QUESO PALMITA GP LLC (Stafford, TX). FDA Class II. Texas",
-   "lots": "PQ-1-0024",
-   "bestBefore": "10/22/2026",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99933&limit=100",
-   "gtins": [
-    "094922980045"
-   ]
-  },
-  {
-   "id": "us-fda-99951",
-   "country": "US",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "LEASA Alfalfa Sprouts, LEASA Living Alfalfa Sprouts",
-   "reason": "Seeds may have been contaminated with E.coli",
-   "details": "LEASA Industries Co., Inc. (Miami, FL). FDA Class I. FL and NH",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99951&limit=100",
-   "gtins": [
-    "075465111110",
-    "075465559127"
-   ]
-  },
-  {
-   "id": "us-fda-99991",
-   "country": "US",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Gatorade Lemon Lime, Gatorade Lemon Lime Zero, Gatorade Orange, and Gatorade Orange Zero",
-   "reason": "Undeclared Yellow No. 6 and/or Yellow No. 5",
-   "details": "Pepsico Inc (Purchase, NY). FDA Class II. AK, AL, AR, AZ, CA, CO, FL, GA, HI, IA, ID, IL, IN, KS, KY, LA, MI, MN, MO, MS, NC, ND, NE, NJ, NM, NV, NY, OH, OK, PA, SC, SD, TN, TX, UT, WA, WI",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99991&limit=100"
-  },
-  {
-   "id": "us-fda-pan-pepin-inc-issues-allergy-alert-para-bien-al-grano-due-undecla-1ganm3z",
-   "country": "US",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Para Bien Al Grano, 24oz box",
-   "reason": "Undeclared sesame",
-   "details": "Pan Pepin Inc.. Pan Pepin Inc. of Bayamón, Puerto Rico is recalling certain lots of Para Bien Al Grano because the product contain sesame.",
-   "lots": "Sell By Oct / 12 3B1 274, Sell By Oct / 14 3B1 277, Sell By Oct / 15 3B1 278, Sell By Oct / 17 3B1 280, Sell By Oct / 18 3B1 281, Sell By Oct / 19 3B1 282, Sell By Oct / 21 3B1 284",
-   "bestBefore": "10-12-26, 10-14-26, 10-15-26, 10-17-26, 10-18-26, 10-19-26, 10-21-26",
-   "action": "The recall involves the following product lots: Consumers with a sesame allergy who have purchased the affected products should not consume them .",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/pan-pepin-inc-issues-allergy-alert-para-bien-al-grano-due-undeclared-sesame",
-   "gtins": [
-    "021425015134"
    ]
   }
  ]

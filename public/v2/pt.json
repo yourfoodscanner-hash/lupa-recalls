@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-28T11:38:22Z",
+ "generated": "2026-11-29T11:50:16Z",
  "country": "PT",
  "recalls": [
   {
@@ -80,18 +80,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883779",
    "group": "rasff-2026-9682"
-  },
-  {
-   "id": "eu-rasff-pt-2026-9651",
-   "country": "PT",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Savoy cabbages (Brassica oleracea var. sabauda)",
-   "reason": "MRL exceedance for prothioconazole in Savoy cabbage from Belgium",
-   "details": "prothioconazole - pesticide residues",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883299"
   }
  ]
 }

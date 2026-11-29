@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-11-28T11:38:22Z",
+ "generated": "2026-11-29T11:50:16Z",
  "recalls": [
   {
    "id": "be-favv-terugroeping-van-biofresh-belgium-7",
@@ -150,6 +150,56 @@
    "action": "Como medida de precaución, se recomienda a aquellas PERSONAS CON ALERGIA A LA MOSTAZA que pudieran tener el producto anteriormente mencionado en sus hogares se abstengan de consumirlo.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
    "url": "https://www.aesan.gob.es/alertas/2026_89"
+  },
+  {
+   "id": "eu-rasff-bg-2026-10593",
+   "country": "BG",
+   "published": "2026-11-27",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pasta tartinabila din fructe 220g/// Fruit Spread 220 g",
+   "reason": "Possible development of noble mold in fruits paste, or. BG /// Posibila dezvoltare de mucegai nobil in pasta din fructe, or. Bulgaria",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889907",
+   "group": "rasff-2026-10593"
+  },
+  {
+   "id": "eu-rasff-it-2026-10590",
+   "country": "IT",
+   "published": "2026-11-27",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Pesto di pistacchio / pistachio pesto",
+   "reason": "Presenza aflatossine in pesto di pistacchio///presence of aflatoxins in pistachio pesto",
+   "details": "aflatoxins - mycotoxins",
+   "action": "Withdrawal from recipient(s), recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889879"
+  },
+  {
+   "id": "eu-rasff-it-2026-10609",
+   "country": "IT",
+   "published": "2026-11-27",
+   "category": "food",
+   "hazard": "other",
+   "name": "Caramelle / candies",
+   "reason": "Colorante E171 non autorizzato nella lista degli ingredienti in etichetta in caramelle, coloranti E102 e E129 privi delle avvertenze obbligatorie/ E171…",
+   "action": "Seizure, recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887146"
+  },
+  {
+   "id": "eu-rasff-ro-2026-10593",
+   "country": "RO",
+   "published": "2026-11-27",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pasta tartinabila din fructe 220g/// Fruit Spread 220 g",
+   "reason": "Possible development of noble mold in fruits paste, or. BG /// Posibila dezvoltare de mucegai nobil in pasta din fructe, or. Bulgaria",
+   "action": "Withdrawal from the market, recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889907",
+   "group": "rasff-2026-10593"
   },
   {
    "id": "fr-rc-2026-11-0198",
@@ -6140,22 +6190,6 @@
    "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/tafeltrauben-kernlos-hell-500g-von-villafrut-srl"
   },
   {
-   "id": "be-favv-terugroeping-van-patel-bv",
-   "country": "BE",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Treat Cozy Cardamon",
-   "brand": "Britannia",
-   "reason": "Te hoge gehaltes aan 3-MCPD en glycidylesters",
-   "details": "Naam van het product: Treat Cozy Cardamon; Merk: Britannia; Uiterste consumptiedatum (TGT): 09/01/2027; Lotnummer: HX2595/10GC02R; Aard van de verpakking: plastic verpakking; Gewicht: 100g",
-   "lots": "HX2595/10GC02R",
-   "bestBefore": "09/01/2027",
-   "action": "PATEL BV vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar de winkel Indianspices Brussels, waar het wordt terugbetaald.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-patel-bv"
-  },
-  {
    "id": "de-lmw-261028-27-he-rice-cracker",
    "country": "DE",
    "published": "2026-10-29",
@@ -6168,42 +6202,6 @@
    "action": "Empfehlung der Firma SSP Konsumgüter Trade & Consult GmbH: Die Ware ist nicht verkehrsfähig. Sie darf nicht weiterverwendet werden.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261028_27_HE_Rice_Cracker/261028_27_HE_Rice_Cracker.html"
-  },
-  {
-   "id": "eu-rasff-it-2026-9623",
-   "country": "IT",
-   "published": "2026-10-29",
-   "category": "supplement",
-   "hazard": "other",
-   "name": "PediaVit Complesso B Sciroppo, flacone da 100 ml///PediaVit B Complex Syrup, 100 ml bottle",
-   "reason": "Possibile contaminazione fungina in integratore alimentare destinato a soggetti in età pediatrica////Possible fungal contamination in a food supplement for…",
-   "action": "Withdrawal from the market, recall from consumer",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/880636"
-  },
-  {
-   "id": "eu-rasff-it-2026-9642",
-   "country": "IT",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Tafeltrauben // table grapes",
-   "reason": "Exceedance of the maximum residue level for acetamiprid in table grapes from Italy",
-   "details": "acetamiprid - pesticide residues; spiroxamine - pesticide residues; pyriofenone - pesticide residues",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883236"
-  },
-  {
-   "id": "eu-rasff-pt-2026-9651",
-   "country": "PT",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Savoy cabbages (Brassica oleracea var. sabauda)",
-   "reason": "MRL exceedance for prothioconazole in Savoy cabbage from Belgium",
-   "details": "prothioconazole - pesticide residues",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883299"
   },
   {
    "id": "fr-rc-2026-10-0254",
@@ -8842,6 +8840,130 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/23799/interne"
   },
   {
+   "id": "fr-rc-2026-10-0134",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Raisins secs sultana 250 g",
+   "brand": "Menzil Pazari",
+   "reason": "Présence d'anhydride sulfureux (sulfites), allergène non déclaré dans la liste des ingrédients des raisins secs sultana menzil pazari, lot l 69026025.",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23805/interne",
+   "gtins": [
+    "8717973295297"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-10-0138",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Produits du stand izakaya st die",
+   "brand": "Izakaya",
+   "reason": "La société hana group a procédé, le 13/10/2026, au retrait de la vente de l’ensemble des produits présents sur le stand izakaya de saint-dié à la suite de la m…",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23810/interne"
+  },
+  {
+   "id": "fr-rc-2026-10-0139",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Jambon à l'ancienne cuit au torchon u saveurs bbc",
+   "brand": "U",
+   "reason": "Par mesure de précaution, le magasin procède à un rappel du produit en raison d'une présence listéria monocytogènes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23811/interne"
+  },
+  {
+   "id": "fr-rc-2026-10-0146",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "food",
+   "hazard": "other",
+   "name": "Terrine de chataigne en 180gr",
+   "brand": "La Drosera Gourmande",
+   "reason": "Test de stabilité insatisfaisant",
+   "details": "Autres contaminants biologiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23818/interne",
+   "gtins": [
+    "3760148070460"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-10-0147",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Mélange tandoori 35g",
+   "brand": "La Vie Claire",
+   "reason": "Détection de salmonelle",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23819/interne",
+   "gtins": [
+    "3266191021690"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-10-0151",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "food",
+   "hazard": "other",
+   "name": "Gummies reelaxx d9",
+   "brand": "Reelaxx",
+   "reason": "Présence de delta-9-tétrahydrocannabinol (?9-thc) à une teneur susceptible de présenter un risque pour le consommateur.",
+   "details": "Autre risque",
+   "action": "Ne plus consommer. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23823/interne"
+  },
+  {
+   "id": "fr-rc-2026-10-0153",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Fromages de chèvres lactiques au lait cru",
+   "brand": "Vente au Détail/sans Étiquette",
+   "reason": "Produit contaminé par echiachicoli",
+   "details": "Escherichia coli shiga toxinogène (stec)",
+   "action": "Ne plus consommer. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23825/interne"
+  },
+  {
+   "id": "fr-rc-2026-10-0154",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "baby",
+   "hazard": "other",
+   "name": "Croissance dha 10 mois à 3 ans u tout petits bio bouteilles 6x1 litre",
+   "brand": "U Tout Petits Bio",
+   "reason": "Défaut organoleptique",
+   "details": "Modifications organoleptiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23826/interne",
+   "gtins": [
+    "3256228439802"
+   ]
+  },
+  {
    "id": "hr-hapih-32473",
    "country": "HR",
    "published": "2026-10-16",
@@ -9055,48 +9177,6 @@
    "action": "Potrošnikom odsvetujemo nakup prehranskega dopolnila Cupidon sexual booster. V primeru, da so prehransko dopolnilo že kupili, svetujemo, da ga ne zaužijejo.",
    "source": "Zdravstveni inšpektorat",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/prehransko-dopolnilo-6/"
-  },
-  {
-   "id": "de-lmw-260105-02-he-babynahrung",
-   "country": "DE",
-   "published": "2026-10-14",
-   "category": "baby",
-   "hazard": "chemical",
-   "name": "BEBA- und ALFAMINO-Produkte (Update zu Kaufland)",
-   "reason": "Gesundheitsschädliche Substanz",
-   "details": "Vorhandensein von Cereulid, das durch den Mikroorganismus Bacillus Cereus produziert wird.",
-   "action": "Empfehlung der Nestlé Deutschland AG: Eltern, die eines oder mehrere der betroffenen Produkte mit den entsprechenden Chargennummern/Mindesthaltbarkeitsdaten gekauft haben, werden gebeten, ihre Kinder hiermit nicht mehr zu füttern, sondern die Produkte dort zurückzugeben, wo diese gekauft wurden. Der Kaufpreis der BEBA-Produkte wird auch ohne Vorlage des Kassenbons erstattet. Wenn Eltern Bedenken hinsichtlich der Gesundheit ihres Kindes haben, raten wir ihnen, mit ihrem Kinderarzt oder einer…",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/01_Januar/260105_02_HE_Babynahrung/260105_02_HE_Babynahrung_Meldung.html"
-  },
-  {
-   "id": "de-lmw-261009-12-sn-wurzener-weisse-bohnen",
-   "country": "DE",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Wurzener Weiße Bohnen, 500 Gramm und 10 Kilogramm",
-   "reason": "Krankheitserreger",
-   "details": "Im Rahmen von Qualitätskontrollen wurden Schimmelspuren an einzelnen Bohnen festgestellt.",
-   "lots": "Chargennummer: L60652B MHD: 06.02.2028 Chargennummer: L60751B MHD: 13.02.2028 Chargennummer: L61123B MHD: 10.03.2028 Chargennummer: L61722B MHD: 21.04.2028 Chargennummer: L61953B MHD: 08.05.2028 Chargennummer: L62121B MHD: 19.05.2028 Chargennummer: L60831B MHD: 18.02.2028 Chargennummer: L61332A…",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 06.02.2028 13.02.2028 10.03.2028 21.04.2028 08.05.2028 19.05.2028 18.02.2028 25.03.2028",
-   "action": "Aus Gründen des vorbeugenden Verbraucherschutzes wird vom Verzehr des betroffenen Produkts abgeraten. Verbraucherinnen und Verbraucher, die die oben genannten Produkte gekauft haben, werden gebeten, dieses nicht zu verzehren und bis zum 15.10.2026 in die jeweilige Verkaufsstelle zurückzubringen oder an Wurzener zurückzusenden. Der Verkaufspreis wird auch ohne Kassenbon erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261009_12_SN_Wurzener_Weisse_Bohnen/261009_12_SN_Wurzener_Weisse_Bohnen.html"
-  },
-  {
-   "id": "ie-fsai-recall-of-centra-inspired-by-supervalu-smoked-salm",
-   "country": "IE",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "SuperValu Signature Tastes Dingle Gin Infused Smoked Salmon, SuperValu Signature Tastes Handcut Smoked Salmon Ribbons, SuperValu Signature Tastes Applewood…",
-   "reason": "Presence of Listeria monocytogenes",
-   "details": "In healthy people, symptoms of Listeria monocytogenes infection can include mild flu-like symptoms, or gastrointestinal symptoms such as nausea, vomiting, and diarrhoea. However, in people who are more vulnerable, the infection can be severe and can lead to serious complications. People who are more vulnerable to Listeria monocytogenes infections include pregnant women, infants, older adults, and people with weakened immune systems. The incubation period, the time between initial infection and first symptoms appearing, is on average 3 weeks but can range between 3 and 70 days.",
-   "bestBefore": "31/10/2026, 04/11/2026",
-   "action": "Consumers are advised not to eat the implicated batches.",
-   "source": "FSAI",
-   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-centra-inspired-by-supervalu-smoked-salm"
   },
   {
    "id": "si-gov-prehransko-dopolnilo-dr-hard",
@@ -9347,21 +9427,6 @@
    "action": "Potrošnikom svetujemo, da izdelka ne zaužijejo, temveč ga vrnejo na mesto nakupa.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/sadni-bonboni-kislo-sadje/"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-parti-0kxyz4u",
-   "country": "PL",
-   "published": "2026-09-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Ćwiartka wędzona z kurczaka",
-   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w jednej partii ćwiartki wędzonej z kurczaka",
-   "details": "W wyniku działań urzędowych Inspekcji Weterynaryjnej wykryto obecność Listeria monocytogenes w 1 z 5 próbek wskazanego poniżej produktu. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
-   "lots": "2679401",
-   "bestBefore": "10/10/2026",
-   "action": "Nie należy spożywać produktu wskazanego w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-cwiartki-wedzonej-z-kurczaka"
   },
   {
    "id": "si-gov-piscancja-stegna-zacinjena",

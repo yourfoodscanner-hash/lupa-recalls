@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-28T11:38:22Z",
+ "generated": "2026-11-29T11:50:16Z",
  "country": "BE",
  "recalls": [
   {
@@ -291,22 +291,6 @@
    "action": "PORC QUALITE ARDENNE vraagt zijn klanten om dit product niet te consumeren en terug te brengen naar het verkooppunt, waar het wordt terugbetaald.",
    "source": "FAVV",
    "url": "https://favv-afsca.be/nl/producten/terugroeping-van-porc-qualite-ardenne-scrl"
-  },
-  {
-   "id": "be-favv-terugroeping-van-patel-bv",
-   "country": "BE",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Treat Cozy Cardamon",
-   "brand": "Britannia",
-   "reason": "Te hoge gehaltes aan 3-MCPD en glycidylesters",
-   "details": "Naam van het product: Treat Cozy Cardamon; Merk: Britannia; Uiterste consumptiedatum (TGT): 09/01/2027; Lotnummer: HX2595/10GC02R; Aard van de verpakking: plastic verpakking; Gewicht: 100g",
-   "lots": "HX2595/10GC02R",
-   "bestBefore": "09/01/2027",
-   "action": "PATEL BV vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar de winkel Indianspices Brussels, waar het wordt terugbetaald.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-patel-bv"
   }
  ]
 }

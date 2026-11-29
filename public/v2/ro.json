@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-11-28T11:38:22Z",
+ "generated": "2026-11-29T11:50:16Z",
  "country": "RO",
  "recalls": [
+  {
+   "id": "eu-rasff-ro-2026-10593",
+   "country": "RO",
+   "published": "2026-11-27",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pasta tartinabila din fructe 220g/// Fruit Spread 220 g",
+   "reason": "Possible development of noble mold in fruits paste, or. BG /// Posibila dezvoltare de mucegai nobil in pasta din fructe, or. Bulgaria",
+   "action": "Withdrawal from the market, recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889907",
+   "group": "rasff-2026-10593"
+  },
   {
    "id": "eu-rasff-ro-2026-10406",
    "country": "RO",

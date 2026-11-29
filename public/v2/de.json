@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-28T11:38:22Z",
+ "generated": "2026-11-29T11:50:16Z",
  "country": "DE",
  "recalls": [
   {
@@ -639,34 +639,6 @@
    "action": "Kundinnen und Kunden, die das betroffene Produkt bereits gekauft haben, werden gebeten, dieses nicht zu verzehren. Vorhandene Gläser können in den Filialen der Fleisch- und Wurstwaren Schmalkalden GmbH Thüringen zurückgegeben werden.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261015_15_TH_Rindergulasch_im_Glas/261015_15_TH_Rindergulasch_im_Glas_Meldung.html"
-  },
-  {
-   "id": "de-lmw-260105-02-he-babynahrung",
-   "country": "DE",
-   "published": "2026-10-14",
-   "category": "baby",
-   "hazard": "chemical",
-   "name": "BEBA- und ALFAMINO-Produkte (Update zu Kaufland)",
-   "reason": "Gesundheitsschädliche Substanz",
-   "details": "Vorhandensein von Cereulid, das durch den Mikroorganismus Bacillus Cereus produziert wird.",
-   "action": "Empfehlung der Nestlé Deutschland AG: Eltern, die eines oder mehrere der betroffenen Produkte mit den entsprechenden Chargennummern/Mindesthaltbarkeitsdaten gekauft haben, werden gebeten, ihre Kinder hiermit nicht mehr zu füttern, sondern die Produkte dort zurückzugeben, wo diese gekauft wurden. Der Kaufpreis der BEBA-Produkte wird auch ohne Vorlage des Kassenbons erstattet. Wenn Eltern Bedenken hinsichtlich der Gesundheit ihres Kindes haben, raten wir ihnen, mit ihrem Kinderarzt oder einer…",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/01_Januar/260105_02_HE_Babynahrung/260105_02_HE_Babynahrung_Meldung.html"
-  },
-  {
-   "id": "de-lmw-261009-12-sn-wurzener-weisse-bohnen",
-   "country": "DE",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Wurzener Weiße Bohnen, 500 Gramm und 10 Kilogramm",
-   "reason": "Krankheitserreger",
-   "details": "Im Rahmen von Qualitätskontrollen wurden Schimmelspuren an einzelnen Bohnen festgestellt.",
-   "lots": "Chargennummer: L60652B MHD: 06.02.2028 Chargennummer: L60751B MHD: 13.02.2028 Chargennummer: L61123B MHD: 10.03.2028 Chargennummer: L61722B MHD: 21.04.2028 Chargennummer: L61953B MHD: 08.05.2028 Chargennummer: L62121B MHD: 19.05.2028 Chargennummer: L60831B MHD: 18.02.2028 Chargennummer: L61332A…",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 06.02.2028 13.02.2028 10.03.2028 21.04.2028 08.05.2028 19.05.2028 18.02.2028 25.03.2028",
-   "action": "Aus Gründen des vorbeugenden Verbraucherschutzes wird vom Verzehr des betroffenen Produkts abgeraten. Verbraucherinnen und Verbraucher, die die oben genannten Produkte gekauft haben, werden gebeten, dieses nicht zu verzehren und bis zum 15.10.2026 in die jeweilige Verkaufsstelle zurückzubringen oder an Wurzener zurückzusenden. Der Verkaufspreis wird auch ohne Kassenbon erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261009_12_SN_Wurzener_Weisse_Bohnen/261009_12_SN_Wurzener_Weisse_Bohnen.html"
   }
  ]
 }

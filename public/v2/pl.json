@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-28T11:38:22Z",
+ "generated": "2026-11-29T11:50:16Z",
  "country": "PL",
  "recalls": [
   {
@@ -165,21 +165,6 @@
    "action": "Nie należy spożywać produktów wskazanych w komunikacie",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-escherichia-coli-produkujacej-toksyne-shiga-stec-w-dwoch-rodzajach-sera-z-surowego-mleka-krowiego"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-parti-0kxyz4u",
-   "country": "PL",
-   "published": "2026-09-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Ćwiartka wędzona z kurczaka",
-   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w jednej partii ćwiartki wędzonej z kurczaka",
-   "details": "W wyniku działań urzędowych Inspekcji Weterynaryjnej wykryto obecność Listeria monocytogenes w 1 z 5 próbek wskazanego poniżej produktu. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
-   "lots": "2679401",
-   "bestBefore": "10/10/2026",
-   "action": "Nie należy spożywać produktu wskazanego w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-cwiartki-wedzonej-z-kurczaka"
   }
  ]
 }

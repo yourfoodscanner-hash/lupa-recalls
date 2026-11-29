@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-28T11:38:22Z",
+ "generated": "2026-11-29T11:50:16Z",
  "country": "IE",
  "recalls": [
   {
@@ -197,20 +197,6 @@
    "action": "This may make the batch unsafe for consumers who are allergic to or intolerant of milk and/or egg and therefore, these consumers should not eat the implicated batch.",
    "source": "FSAI",
    "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/undeclared-milk-and-egg-in-a-batch-carroll-s-of-tu"
-  },
-  {
-   "id": "ie-fsai-recall-of-centra-inspired-by-supervalu-smoked-salm",
-   "country": "IE",
-   "published": "2026-10-14",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "SuperValu Signature Tastes Dingle Gin Infused Smoked Salmon, SuperValu Signature Tastes Handcut Smoked Salmon Ribbons, SuperValu Signature Tastes Applewood…",
-   "reason": "Presence of Listeria monocytogenes",
-   "details": "In healthy people, symptoms of Listeria monocytogenes infection can include mild flu-like symptoms, or gastrointestinal symptoms such as nausea, vomiting, and diarrhoea. However, in people who are more vulnerable, the infection can be severe and can lead to serious complications. People who are more vulnerable to Listeria monocytogenes infections include pregnant women, infants, older adults, and people with weakened immune systems. The incubation period, the time between initial infection and first symptoms appearing, is on average 3 weeks but can range between 3 and 70 days.",
-   "bestBefore": "31/10/2026, 04/11/2026",
-   "action": "Consumers are advised not to eat the implicated batches.",
-   "source": "FSAI",
-   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-centra-inspired-by-supervalu-smoked-salm"
   }
  ]
 }
