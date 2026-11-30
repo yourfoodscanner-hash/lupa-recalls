@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-29T11:50:16Z",
+ "generated": "2026-11-30T13:26:36Z",
  "country": "GB",
  "recalls": [
   {
@@ -230,20 +230,6 @@
    "action": "If you have bought the above product and have an allergy or intolerance to egg or an allergy or intolerance to milk or milk constituents, do not eat it. Instead, return it to where you bought it, for a full refund.",
    "source": "Food Standards Agency (FSA)",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-47-2026"
-  },
-  {
-   "id": "gb-fsa-aa-46-2026",
-   "country": "GB",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Gilbert’s Chopped Liver",
-   "reason": "This product contains wheat (gluten), making it a possible health risk for anyone with an allergy or intolerance to wheat or gluten, or with coeliac disease",
-   "details": "Gilbert’s Kosher Foods Limited. Gilbert’s Chopped Liver 250g; Gilbert’s Chopped Liver 450g. This product contains wheat (gluten), making it a possible health risk for anyone with an allergy or intolerance to wheat or gluten, or with coeliac disease",
-   "bestBefore": "23 October 2026; 28 October 2026; 4 November 2026; 13 November 2026",
-   "action": "If you have bought the above product and have an allergy or intolerance to wheat or gluten or coeliac disease, do not eat it. Instead, please return it to the store from where you bought it for a full refund. For more information, contact Gilbert’s on 01908 646787 or technical.manager@gilbertskosher.com",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-46-2026"
   }
  ]
 }

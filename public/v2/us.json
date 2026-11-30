@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-29T11:50:16Z",
+ "generated": "2026-11-30T13:26:36Z",
  "country": "US",
  "recalls": [
   {
@@ -853,23 +853,6 @@
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/krasnyi-oktyabr-inc-recalls-starfish-seafood-premium-cold-smoked-norwegian-salmon-sliced-227g8oz",
    "gtins": [
     "4751048940099"
-   ]
-  },
-  {
-   "id": "us-fda-family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-d-1bcegqq",
-   "country": "US",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Family Farmstead Raw Mild Cheddar Cheese",
-   "reason": "Potential to be contaminated with Shiga toxin-producing Escherichia coli (E. Coli O26:H11 and O45:H2)",
-   "details": "Family Farmstead Dairy, LLC. “This is an update to the company’s press release, previously issued on 10/15/2026, to correct the distribution pattern and serotype of E. coli”",
-   "bestBefore": "7/22/27",
-   "action": "Consumers who have purchased the affected product should not consume it.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-raw-mild-cheddar-cheese-due-potential-e-coli-o26h11-and",
-   "gtins": [
-    "860007132216"
    ]
   }
  ]

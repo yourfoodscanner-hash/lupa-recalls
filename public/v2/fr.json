@@ -1,8 +1,121 @@
 {
  "version": 2,
- "generated": "2026-11-29T11:50:16Z",
+ "generated": "2026-11-30T13:26:36Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-11-0131",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Perfetto moka nocciola - multipack perfetto moka nocciola",
+   "brand": "Bialetti",
+   "reason": "Teneurs en ochratoxine a supérieures aux limites réglementaires autorisées.",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne",
+   "gtins": [
+    "8006363031677",
+    "8006363032599"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0200",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Soupe courge",
+   "brand": "Idées de Saison",
+   "reason": "Présence d'un corps étranger (fragment métallique)",
+   "details": "Inertes (verre, métal, plastique, papier, textile…)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24194/interne",
+   "gtins": [
+    "3760020050429"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0205",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Cacao en poudre fairtrade bio 125g",
+   "brand": "Iswari",
+   "reason": "Présence d'ochratoxine à un seuil supérieur à la réglementation",
+   "details": "Autres contaminants biologiques",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24200/interne",
+   "gtins": [
+    "5600872803669"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0217",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Araignée de porc marinée",
+   "reason": "Présence de salmonelle",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24212/interne"
+  },
+  {
+   "id": "fr-rc-2026-11-0218",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Snacks fromage prix mini 100g",
+   "brand": "Prix Mini",
+   "reason": "Erreur d’étiquetage : risque d'allergène non déclaré.¤",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24213/interne",
+   "gtins": [
+    "3660992011230"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0219",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "other",
+   "name": "Filet de merlan",
+   "brand": "Coupers",
+   "reason": "Quantité abvt>35mg d'azote/100g de chair de poisson (l'abvt est un indicateur de fraîcheur des filets de certaines espèces).",
+   "details": "Autre risque",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24214/interne"
+  },
+  {
+   "id": "fr-rc-2026-11-0220",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Raviole au fromage de chèvre",
+   "brand": "Itinéraires de Nos Régions",
+   "reason": "Présence de listeria monocytogenes <10 ufc/gr",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne",
+   "gtins": [
+    "3250391631513"
+   ]
+  },
   {
    "id": "fr-rc-2026-11-0198",
    "country": "FR",
@@ -3798,8 +3911,7 @@
    "gtins": [
     "3596710527519",
     "3596710527526"
-   ],
-   "group": "gtin-3596710527519"
+   ]
   },
   {
    "id": "fr-rc-2026-10-0114",
@@ -4085,102 +4197,6 @@
     "3350033877672"
    ],
    "group": "gtin-3350033877665"
-  },
-  {
-   "id": "fr-rc-2026-10-0090",
-   "country": "FR",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Mélange curry cook 35g* coriandre moulue cook 30g* mélange curry madras cook 35g* mélange tandoori cook 35g* coriandre moulue sachet coussin cook 500g*",
-   "brand": "Cook",
-   "reason": "La arcadie procède aujourd’hui au retrait de la vente de certains produits cook suite à la mise en évidence de la présence de salmonelles.",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23761/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0122",
-   "country": "FR",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Tomes des bauges",
-   "brand": "Fruitière du Massif de Semnoz",
-   "reason": "Présence e.colis stec",
-   "details": "Escherichia coli shiga toxinogène (stec)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23793/interne",
-   "gtins": [
-    "3414170004411",
-    "3414170004473",
-    "3414170005135"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0123",
-   "country": "FR",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Camembert fermier au lait cru",
-   "brand": "5 Frères",
-   "reason": "Présence de listeria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23794/interne",
-   "gtins": [
-    "3770008396005"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0124",
-   "country": "FR",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisse de cerf",
-   "brand": "Saveurs Sauvages",
-   "reason": "Salmonelle",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23795/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0125",
-   "country": "FR",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Filet de poulet thym citron",
-   "brand": "Les Volaillers de Keranna",
-   "reason": "Présence de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23796/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0126",
-   "country": "FR",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Perfetto moka caramello",
-   "brand": "Bialetti",
-   "reason": "Teneurs en ochratoxine a supérieures aux limites réglementaires autorisées",
-   "details": "Autres contaminants chimiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23797/interne",
-   "gtins": [
-    "8006363076203"
-   ],
-   "group": "gtin-8006363076203"
   }
  ]
 }

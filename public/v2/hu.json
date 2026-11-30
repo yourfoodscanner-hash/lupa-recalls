@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-29T11:50:16Z",
+ "generated": "2026-11-30T13:26:36Z",
  "country": "HU",
  "recalls": [
   {
@@ -130,19 +130,6 @@
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező termékeket ne fogyasszák el!",
    "source": "Nébih",
    "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2684505101"
-  },
-  {
-   "id": "hu-nebih-2655721620",
-   "country": "HU",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Ásványvíz termékek",
-   "brand": "Primavera",
-   "reason": "Mikrobiológiai nem megfelelőség",
-   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező termékeket ne fogyasszák el!",
-   "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2655721620"
   }
  ]
 }

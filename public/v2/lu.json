@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-29T11:50:16Z",
+ "generated": "2026-11-30T13:26:36Z",
  "country": "LU",
  "recalls": [
   {
@@ -380,26 +380,6 @@
     "3760082430320"
    ],
    "group": "gtin-3760082430320"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-lait-croissance-3-nature-de-la-marque-auchan-baby-bio",
-   "country": "LU",
-   "published": "2026-10-15",
-   "category": "baby",
-   "hazard": "other",
-   "name": "Lait Croissance 3 Nature",
-   "brand": "Auchan Baby bio",
-   "reason": "Défaut organoleptique (goût et odeur)",
-   "details": "Période de vente : 31/08/2026 - 13/10/2026. Vente confirmée au Luxembourg par: Auchan",
-   "lots": "26205PC",
-   "bestBefore": "20/04/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-lait-croissance-3-nature-de-la-marque-auchan-baby-bio.html",
-   "gtins": [
-    "3596710527519",
-    "3596710527526"
-   ],
-   "group": "gtin-3596710527519"
   }
  ]
 }

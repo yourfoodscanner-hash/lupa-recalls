@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-29T11:50:16Z",
+ "generated": "2026-11-30T13:26:36Z",
  "country": "AT",
  "recalls": [
   {
@@ -105,33 +105,6 @@
    "reason": "Salmonellen",
    "source": "AGES",
    "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/produktwarnung-salmonellen-in-tomaten-aus-zwei-regionen-in-sizilien"
-  },
-  {
-   "id": "at-ages-mango-aegypten-offene-ware",
-   "country": "AT",
-   "published": "2026-09-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Mango / Ägypten, offene Ware",
-   "reason": "Rückstände Pflanzenschutzmittel",
-   "details": "In Verkehr gebracht von: Green Global Handels FlexCo",
-   "source": "AGES",
-   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/mango-aegypten-offene-ware"
-  },
-  {
-   "id": "at-ages-sweet-land-veganer-fruchtgummi-sour-fruit-mix-180-g",
-   "country": "AT",
-   "published": "2026-09-30",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "SWEET LAND Veganer Fruchtgummi, Sour Fruit Mix 180 g",
-   "reason": "Metallfragmente",
-   "details": "In Verkehr gebracht von: HOFER. Hersteller: Vidal Deutschland GmbH",
-   "source": "AGES",
-   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/sweet-land-veganer-fruchtgummi-sour-fruit-mix-180-g",
-   "gtins": [
-    "4061459455298"
-   ]
   }
  ]
 }

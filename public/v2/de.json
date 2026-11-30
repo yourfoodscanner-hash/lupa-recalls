@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-29T11:50:16Z",
+ "generated": "2026-11-30T13:26:36Z",
  "country": "DE",
  "recalls": [
   {
@@ -566,8 +566,7 @@
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261023_23_NW_Kaffee_gemahlen/261023_23_NW_Kaffee_gemahlen_Meldung.html",
    "gtins": [
     "8006363076203"
-   ],
-   "group": "gtin-8006363076203"
+   ]
   },
   {
    "id": "de-lmw-261019-19-nw-frischkaeseringe",
@@ -625,20 +624,6 @@
    "action": "Empfehlung Dinkelhof: Kunden, die das entsprechende Produkt gekauft haben, können diese gegen Erstattung des Kaufpreises selbstverständlich auch ohne Vorlage des Kassenbons in den jeweiligen Einkaufsstätten zurückgeben.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261016_18_BY_Dinkel_Nudeln/261016_18_BY_Dinkel_Nudeln.html"
-  },
-  {
-   "id": "de-lmw-261015-15-th-rindergulasch-im-glas",
-   "country": "DE",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "other",
-   "name": "Rindergulasch im Glas, 600 Gramm",
-   "reason": "Sonstige Gründe",
-   "details": "Bei einer Eigenkontrollüberprüfung des Unternehmens wurde festgestellt, dass das Produkt nicht wie vorgesehen erhitzt wurde.",
-   "bestBefore": "06.04.2028",
-   "action": "Kundinnen und Kunden, die das betroffene Produkt bereits gekauft haben, werden gebeten, dieses nicht zu verzehren. Vorhandene Gläser können in den Filialen der Fleisch- und Wurstwaren Schmalkalden GmbH Thüringen zurückgegeben werden.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261015_15_TH_Rindergulasch_im_Glas/261015_15_TH_Rindergulasch_im_Glas_Meldung.html"
   }
  ]
 }

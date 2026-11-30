@@ -1,7 +1,120 @@
 {
  "version": 1,
- "generated": "2026-11-29T11:50:16Z",
+ "generated": "2026-11-30T13:26:36Z",
  "recalls": [
+  {
+   "id": "fr-rc-2026-11-0131",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Perfetto moka nocciola - multipack perfetto moka nocciola",
+   "brand": "Bialetti",
+   "reason": "Teneurs en ochratoxine a supérieures aux limites réglementaires autorisées.",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24122/interne",
+   "gtins": [
+    "8006363031677",
+    "8006363032599"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0200",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Soupe courge",
+   "brand": "Idées de Saison",
+   "reason": "Présence d'un corps étranger (fragment métallique)",
+   "details": "Inertes (verre, métal, plastique, papier, textile…)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24194/interne",
+   "gtins": [
+    "3760020050429"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0205",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Cacao en poudre fairtrade bio 125g",
+   "brand": "Iswari",
+   "reason": "Présence d'ochratoxine à un seuil supérieur à la réglementation",
+   "details": "Autres contaminants biologiques",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24200/interne",
+   "gtins": [
+    "5600872803669"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0217",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Araignée de porc marinée",
+   "reason": "Présence de salmonelle",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24212/interne"
+  },
+  {
+   "id": "fr-rc-2026-11-0218",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Snacks fromage prix mini 100g",
+   "brand": "Prix Mini",
+   "reason": "Erreur d’étiquetage : risque d'allergène non déclaré.¤",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24213/interne",
+   "gtins": [
+    "3660992011230"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0219",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "other",
+   "name": "Filet de merlan",
+   "brand": "Coupers",
+   "reason": "Quantité abvt>35mg d'azote/100g de chair de poisson (l'abvt est un indicateur de fraîcheur des filets de certaines espèces).",
+   "details": "Autre risque",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24214/interne"
+  },
+  {
+   "id": "fr-rc-2026-11-0220",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Raviole au fromage de chèvre",
+   "brand": "Itinéraires de Nos Régions",
+   "reason": "Présence de listeria monocytogenes <10 ufc/gr",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne",
+   "gtins": [
+    "3250391631513"
+   ]
+  },
   {
    "id": "be-favv-terugroeping-van-biofresh-belgium-7",
    "country": "BE",
@@ -5617,68 +5730,6 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/11/avertissement-allergene-raisins-secs-sultana-de-la-marque-anatolia.html"
   },
   {
-   "id": "be-favv-terugroeping-van-biogarten-handels-gmbhde",
-   "country": "BE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Bohnenkraut",
-   "brand": "Natur und Mensch Lebensbaum",
-   "reason": "Te hoog gehalte aan pyrrolizidine alkaloïden",
-   "details": "Productcategorie: kruiden; Naam van het product: Bohnenkraut, gerebelt und getrocknet; Merk: Natur und Mensch Lebensbaum; Lot: 103150 / THT: 31 august 2028; Lot: 104062 / THT: 31 december 2028; Lot: 104731 / THT: 31 maart 2029; Periode van verkoop: vanaf 12/12/2025 tot 30/10/2026; Aard van de verpakking: zakje; Gewicht: 25g",
-   "lots": "103150, 104062, 104731",
-   "action": "Biogarten Handels GmbH/DE vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-biogarten-handels-gmbhde"
-  },
-  {
-   "id": "be-favv-terugroeping-van-carmans-el",
-   "country": "BE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Préparé du chef",
-   "brand": "Carmans",
-   "reason": "Mogelijke aanwezigheid van Listeria monocytogenes",
-   "details": "Naam van het product: Préparé du chef; Merk: Carmans; Uiterste consumptiedatum (TGT) (\"Te gebruiken tot\"): 11/11/2026; Lotnummer: 009826294; Periode van verkoop: vanaf 21/10/2026 tot 28/10/2026; Aard van de verpakking: zwarte plastic pot met transparant deksel; Gewicht: 1 kg & 500 g",
-   "lots": "009826294",
-   "bestBefore": "11/11/2026",
-   "action": "vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt, waar ze een terugbetaling zullen ontvangen.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-carmans-el"
-  },
-  {
-   "id": "be-favv-terugroeping-van-franken-agro",
-   "country": "BE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "other",
-   "name": "Savooikool reepjes",
-   "brand": "Franken Agro",
-   "reason": "Te hoog gehalte aan prothioconazole",
-   "details": "Naam van het product: Savooikool reepjes; Merk: Franken Agro; Uiterste consumptiedatum (TGT) (\"Te gebruiken tot\"): 30/10/2026 tot 04/11/2026; Periode van verkoop: vanaf 19/10/2026 tot 29/10/2026; Aard van de verpakking: flowpack; Gewicht:500 g en 1000 g",
-   "bestBefore": "30/10/2026",
-   "action": "FRANKEN AGRO vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt, waar ze terugbetaald zullen worden.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-franken-agro"
-  },
-  {
-   "id": "be-favv-terugroeping-van-porc-qualite-ardenne-scrl",
-   "country": "BE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "BIO WITTE PENS",
-   "brand": "PORC QUALITE ARDENNE",
-   "reason": "Mogelijke aanwezigheid van Listeria monocytogenes",
-   "details": "Naam van het product: BIO WITTE PENS; Merk: PORC QUALITE ARDENNE; Uiterste consumptiedatum (TGT) : 13/11/2026; Lotnummer: 32629520; Periode van verkoop: vanaf 26/10/2026 tot 30/10/2026; Aard van de verpakking: Skinverpakking",
-   "lots": "32629520",
-   "bestBefore": "13/11/2026",
-   "action": "PORC QUALITE ARDENNE vraagt zijn klanten om dit product niet te consumeren en terug te brengen naar het verkooppunt, waar het wordt terugbetaald.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-porc-qualite-ardenne-scrl"
-  },
-  {
    "id": "cz-pranyr-202280",
    "country": "CZ",
    "published": "2026-10-30",
@@ -5773,125 +5824,6 @@
    "action": "Har du allergi eller overfølsomhed over for æg bør du ikke spise produkterne. Produkterne bør kasseres eller returneres til virksomheden. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
    "source": "Fødevarestyrelsen",
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/udeklareret-aeg-i-ispinde"
-  },
-  {
-   "id": "eu-rasff-bg-2026-9682",
-   "country": "BG",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi rice crackers",
-   "reason": "High content of glycidyl esters in wasabi rice crackers, from the Netherlands",
-   "details": "glycidyl esters - industrial contaminants",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883779",
-   "group": "rasff-2026-9682"
-  },
-  {
-   "id": "eu-rasff-it-2026-9682",
-   "country": "IT",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi rice crackers",
-   "reason": "High content of glycidyl esters in wasabi rice crackers, from the Netherlands",
-   "details": "glycidyl esters - industrial contaminants",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883779",
-   "group": "rasff-2026-9682"
-  },
-  {
-   "id": "eu-rasff-lt-2026-9682",
-   "country": "LT",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi rice crackers",
-   "reason": "High content of glycidyl esters in wasabi rice crackers, from the Netherlands",
-   "details": "glycidyl esters - industrial contaminants",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883779",
-   "group": "rasff-2026-9682"
-  },
-  {
-   "id": "eu-rasff-mt-2026-9682",
-   "country": "MT",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi rice crackers",
-   "reason": "High content of glycidyl esters in wasabi rice crackers, from the Netherlands",
-   "details": "glycidyl esters - industrial contaminants",
-   "action": "Informing recipient(s), public warning - press release",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883779",
-   "group": "rasff-2026-9682"
-  },
-  {
-   "id": "eu-rasff-pt-2026-9682",
-   "country": "PT",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi rice crackers",
-   "reason": "High content of glycidyl esters in wasabi rice crackers, from the Netherlands",
-   "details": "glycidyl esters - industrial contaminants",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883779",
-   "group": "rasff-2026-9682"
-  },
-  {
-   "id": "eu-rasff-ro-2026-9682",
-   "country": "RO",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi rice crackers",
-   "reason": "High content of glycidyl esters in wasabi rice crackers, from the Netherlands",
-   "details": "glycidyl esters - industrial contaminants",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883779",
-   "group": "rasff-2026-9682"
-  },
-  {
-   "id": "eu-rasff-se-2026-9682",
-   "country": "SE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi rice crackers",
-   "reason": "High content of glycidyl esters in wasabi rice crackers, from the Netherlands",
-   "details": "glycidyl esters - industrial contaminants",
-   "action": "Withdrawal from the market",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883779",
-   "group": "rasff-2026-9682"
-  },
-  {
-   "id": "eu-rasff-se-2026-9701",
-   "country": "SE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Goat meat",
-   "reason": "Shiga toxin-producing Escherichia coli (STEC) in frozen goat meat from the Netherlands",
-   "details": "Escherichia coli shigatoxin-producing - pathogenic micro-organisms",
-   "action": "Informing authorities",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883928"
-  },
-  {
-   "id": "eu-rasff-sk-2026-9682",
-   "country": "SK",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi rice crackers",
-   "reason": "High content of glycidyl esters in wasabi rice crackers, from the Netherlands",
-   "details": "glycidyl esters - industrial contaminants",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883779",
-   "group": "rasff-2026-9682"
   },
   {
    "id": "fr-rc-2026-09-0193",
@@ -7190,7 +7122,8 @@
    "gtins": [
     "3350033877665",
     "3350033877672"
-   ]
+   ],
+   "group": "gtin-3350033877665"
   },
   {
    "id": "fr-rc-2026-10-0208",
@@ -8763,8 +8696,7 @@
    "gtins": [
     "3596710527519",
     "3596710527526"
-   ],
-   "group": "gtin-3596710527519"
+   ]
   },
   {
    "id": "fr-rc-2026-10-0114",
@@ -8964,6 +8896,94 @@
    ]
   },
   {
+   "id": "fr-rc-2026-10-0156",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Saucisses lentilles u bte 4/4",
+   "brand": "U",
+   "reason": "Défaut d'étiquetage produit et risque allergène.",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23828/interne",
+   "gtins": [
+    "3256225736126"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-10-0158",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Coppa 100g netto",
+   "brand": "Netto",
+   "reason": "Suspicion de listeria monocytogène",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23830/interne",
+   "gtins": [
+    "3250391184330"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-10-0169",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "baby",
+   "hazard": "other",
+   "name": "Croissance nature my baby bio",
+   "brand": "Carrefour",
+   "reason": "Défaut organoleptique",
+   "details": "Modifications organoleptiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23841/interne",
+   "gtins": [
+    "3560071286262",
+    "3560071286293"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-10-0172",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Coppa 60 tranches 2x250g metro chef",
+   "brand": "Metro Chef",
+   "reason": "Contamination à la listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23844/interne",
+   "gtins": [
+    "3439496301334"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-10-0173",
+   "country": "FR",
+   "published": "2026-10-16",
+   "category": "baby",
+   "hazard": "other",
+   "name": "Croissance nature bio monoprix",
+   "brand": "Monoprix",
+   "reason": "Défaut organoleptique",
+   "details": "Modifications organoleptiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23845/interne",
+   "gtins": [
+    "3350033877665",
+    "3350033877672"
+   ],
+   "group": "gtin-3350033877665"
+  },
+  {
    "id": "hr-hapih-32473",
    "country": "HR",
    "published": "2026-10-16",
@@ -9033,46 +9053,6 @@
    ]
   },
   {
-   "id": "cz-pranyr-202189",
-   "country": "CZ",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Mák",
-   "reason": "V potravině byl překročen maximální limit rezidua pesticidu difenoconazol více než čtyřnásobně",
-   "details": "V potravině byl překročen maximální limit rezidua pesticidu difenoconazol více než čtyřnásobně.",
-   "lots": "22.07.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202189"
-  },
-  {
-   "id": "cz-pranyr-202190",
-   "country": "CZ",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Mák",
-   "reason": "V potravině byl překročen maximální limit rezidua pesticidu difenoconazol více než čtyřnásobně",
-   "details": "V potravině byl překročen maximální limit rezidua pesticidu difenoconazol více než čtyřnásobně.",
-   "lots": "28.07.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202190"
-  },
-  {
-   "id": "de-lmw-261015-15-th-rindergulasch-im-glas",
-   "country": "DE",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "other",
-   "name": "Rindergulasch im Glas, 600 Gramm",
-   "reason": "Sonstige Gründe",
-   "details": "Bei einer Eigenkontrollüberprüfung des Unternehmens wurde festgestellt, dass das Produkt nicht wie vorgesehen erhitzt wurde.",
-   "bestBefore": "06.04.2028",
-   "action": "Kundinnen und Kunden, die das betroffene Produkt bereits gekauft haben, werden gebeten, dieses nicht zu verzehren. Vorhandene Gläser können in den Filialen der Fleisch- und Wurstwaren Schmalkalden GmbH Thüringen zurückgegeben werden.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261015_15_TH_Rindergulasch_im_Glas/261015_15_TH_Rindergulasch_im_Glas_Meldung.html"
-  },
-  {
    "id": "gr-efet-5419",
    "country": "GR",
    "published": "2026-10-15",
@@ -9113,39 +9093,6 @@
    "gtins": [
     "6972007904589"
    ]
-  },
-  {
-   "id": "hu-nebih-2655721620",
-   "country": "HU",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Ásványvíz termékek",
-   "brand": "Primavera",
-   "reason": "Mikrobiológiai nem megfelelőség",
-   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező termékeket ne fogyasszák el!",
-   "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2655721620"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-lait-croissance-3-nature-de-la-marque-auchan-baby-bio",
-   "country": "LU",
-   "published": "2026-10-15",
-   "category": "baby",
-   "hazard": "other",
-   "name": "Lait Croissance 3 Nature",
-   "brand": "Auchan Baby bio",
-   "reason": "Défaut organoleptique (goût et odeur)",
-   "details": "Période de vente : 31/08/2026 - 13/10/2026. Vente confirmée au Luxembourg par: Auchan",
-   "lots": "26205PC",
-   "bestBefore": "20/04/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-lait-croissance-3-nature-de-la-marque-auchan-baby-bio.html",
-   "gtins": [
-    "3596710527519",
-    "3596710527526"
-   ],
-   "group": "gtin-3596710527519"
   },
   {
    "id": "si-gov-chia-semena",
@@ -9388,33 +9335,6 @@
    "action": "Markkinoija neuvoo kuluttajia palauttamaan tuotteen siihen myymälään, josta tuote on ostettu.",
    "source": "Ruokavirasto",
    "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/proteiiniriisipuurossa-mahdollisesti-gluteenijaamia/"
-  },
-  {
-   "id": "at-ages-mango-aegypten-offene-ware",
-   "country": "AT",
-   "published": "2026-09-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Mango / Ägypten, offene Ware",
-   "reason": "Rückstände Pflanzenschutzmittel",
-   "details": "In Verkehr gebracht von: Green Global Handels FlexCo",
-   "source": "AGES",
-   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/mango-aegypten-offene-ware"
-  },
-  {
-   "id": "at-ages-sweet-land-veganer-fruchtgummi-sour-fruit-mix-180-g",
-   "country": "AT",
-   "published": "2026-09-30",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "SWEET LAND Veganer Fruchtgummi, Sour Fruit Mix 180 g",
-   "reason": "Metallfragmente",
-   "details": "In Verkehr gebracht von: HOFER. Hersteller: Vidal Deutschland GmbH",
-   "source": "AGES",
-   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/sweet-land-veganer-fruchtgummi-sour-fruit-mix-180-g",
-   "gtins": [
-    "4061459455298"
-   ]
   },
   {
    "id": "si-gov-sadni-bonboni-kislo-sadje",

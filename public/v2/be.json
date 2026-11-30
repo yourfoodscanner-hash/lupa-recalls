@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-29T11:50:16Z",
+ "generated": "2026-11-30T13:26:36Z",
  "country": "BE",
  "recalls": [
   {
@@ -229,68 +229,6 @@
    "action": "VEGROMIX vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is gekocht, waar ze een terugbetaling zullen ontvangen .",
    "source": "FAVV",
    "url": "https://favv-afsca.be/nl/producten/terugroeping-van-vegromix-bv"
-  },
-  {
-   "id": "be-favv-terugroeping-van-biogarten-handels-gmbhde",
-   "country": "BE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Bohnenkraut",
-   "brand": "Natur und Mensch Lebensbaum",
-   "reason": "Te hoog gehalte aan pyrrolizidine alkaloïden",
-   "details": "Productcategorie: kruiden; Naam van het product: Bohnenkraut, gerebelt und getrocknet; Merk: Natur und Mensch Lebensbaum; Lot: 103150 / THT: 31 august 2028; Lot: 104062 / THT: 31 december 2028; Lot: 104731 / THT: 31 maart 2029; Periode van verkoop: vanaf 12/12/2025 tot 30/10/2026; Aard van de verpakking: zakje; Gewicht: 25g",
-   "lots": "103150, 104062, 104731",
-   "action": "Biogarten Handels GmbH/DE vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-biogarten-handels-gmbhde"
-  },
-  {
-   "id": "be-favv-terugroeping-van-carmans-el",
-   "country": "BE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Préparé du chef",
-   "brand": "Carmans",
-   "reason": "Mogelijke aanwezigheid van Listeria monocytogenes",
-   "details": "Naam van het product: Préparé du chef; Merk: Carmans; Uiterste consumptiedatum (TGT) (\"Te gebruiken tot\"): 11/11/2026; Lotnummer: 009826294; Periode van verkoop: vanaf 21/10/2026 tot 28/10/2026; Aard van de verpakking: zwarte plastic pot met transparant deksel; Gewicht: 1 kg & 500 g",
-   "lots": "009826294",
-   "bestBefore": "11/11/2026",
-   "action": "vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt, waar ze een terugbetaling zullen ontvangen.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-carmans-el"
-  },
-  {
-   "id": "be-favv-terugroeping-van-franken-agro",
-   "country": "BE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "other",
-   "name": "Savooikool reepjes",
-   "brand": "Franken Agro",
-   "reason": "Te hoog gehalte aan prothioconazole",
-   "details": "Naam van het product: Savooikool reepjes; Merk: Franken Agro; Uiterste consumptiedatum (TGT) (\"Te gebruiken tot\"): 30/10/2026 tot 04/11/2026; Periode van verkoop: vanaf 19/10/2026 tot 29/10/2026; Aard van de verpakking: flowpack; Gewicht:500 g en 1000 g",
-   "bestBefore": "30/10/2026",
-   "action": "FRANKEN AGRO vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt, waar ze terugbetaald zullen worden.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-franken-agro"
-  },
-  {
-   "id": "be-favv-terugroeping-van-porc-qualite-ardenne-scrl",
-   "country": "BE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "BIO WITTE PENS",
-   "brand": "PORC QUALITE ARDENNE",
-   "reason": "Mogelijke aanwezigheid van Listeria monocytogenes",
-   "details": "Naam van het product: BIO WITTE PENS; Merk: PORC QUALITE ARDENNE; Uiterste consumptiedatum (TGT) : 13/11/2026; Lotnummer: 32629520; Periode van verkoop: vanaf 26/10/2026 tot 30/10/2026; Aard van de verpakking: Skinverpakking",
-   "lots": "32629520",
-   "bestBefore": "13/11/2026",
-   "action": "PORC QUALITE ARDENNE vraagt zijn klanten om dit product niet te consumeren en terug te brengen naar het verkooppunt, waar het wordt terugbetaald.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-porc-qualite-ardenne-scrl"
   }
  ]
 }

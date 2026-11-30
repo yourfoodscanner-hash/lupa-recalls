@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-29T11:50:16Z",
+ "generated": "2026-11-30T13:26:36Z",
  "country": "SE",
  "recalls": [
   {
@@ -132,33 +132,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/873185",
    "group": "rasff-2026-9716"
-  },
-  {
-   "id": "eu-rasff-se-2026-9682",
-   "country": "SE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi rice crackers",
-   "reason": "High content of glycidyl esters in wasabi rice crackers, from the Netherlands",
-   "details": "glycidyl esters - industrial contaminants",
-   "action": "Withdrawal from the market",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883779",
-   "group": "rasff-2026-9682"
-  },
-  {
-   "id": "eu-rasff-se-2026-9701",
-   "country": "SE",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Goat meat",
-   "reason": "Shiga toxin-producing Escherichia coli (STEC) in frozen goat meat from the Netherlands",
-   "details": "Escherichia coli shigatoxin-producing - pathogenic micro-organisms",
-   "action": "Informing authorities",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883928"
   }
  ]
 }

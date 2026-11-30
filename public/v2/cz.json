@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-29T11:50:16Z",
+ "generated": "2026-11-30T13:26:36Z",
  "country": "CZ",
  "recalls": [
   {
@@ -692,32 +692,6 @@
    "bestBefore": "17.09.2026",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202230"
-  },
-  {
-   "id": "cz-pranyr-202189",
-   "country": "CZ",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Mák",
-   "reason": "V potravině byl překročen maximální limit rezidua pesticidu difenoconazol více než čtyřnásobně",
-   "details": "V potravině byl překročen maximální limit rezidua pesticidu difenoconazol více než čtyřnásobně.",
-   "lots": "22.07.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202189"
-  },
-  {
-   "id": "cz-pranyr-202190",
-   "country": "CZ",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Mák",
-   "reason": "V potravině byl překročen maximální limit rezidua pesticidu difenoconazol více než čtyřnásobně",
-   "details": "V potravině byl překročen maximální limit rezidua pesticidu difenoconazol více než čtyřnásobně.",
-   "lots": "28.07.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202190"
   }
  ]
 }
