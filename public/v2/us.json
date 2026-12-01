@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-kind-voluntarily-recalls-one-variety-granola-potential-undeclared-0y4xah5",
+   "country": "US",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "KIND Oats & Honey with Toasted Coconut Granola, 17 oz yellow and black packaging",
+   "reason": "Potential Undeclared Peanut Allergen",
+   "details": "Mars, inc.. Chicago, November 27, 2026 – KIND is voluntarily recalling its Oats & Honey with Toasted Coconut Granola in the U.S. because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life ‑ threatening allergic reactions if they consume this product.",
+   "lots": "CS26245L7, CS26246L7, CS26247L7",
+   "action": "Consumers with peanut allergies or other concerns with exposure to peanuts should not eat the impacted Granola.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kind-voluntarily-recalls-one-variety-granola-potential-undeclared-peanut-allergen"
+  },
   {
    "id": "us-fda-advanced-nutritional-supplements-llc-issues-nationwide-recall-pre-15qx4sx",
    "country": "US",
@@ -36,6 +50,82 @@
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-due-undeclared-allergen",
    "gtins": [
     "766684006355"
+   ]
+  },
+  {
+   "id": "us-fda-100106",
+   "country": "US",
+   "published": "2026-11-25",
+   "category": "food",
+   "hazard": "other",
+   "name": "Smith Teamaker Wellness Tea Assortment, Smith Teamaker Blend No. 40 Lullaby Organic Wellness Tea, Smith Teamaker Lullaby Blend No. 40, Smith Teamaker Lullaby…",
+   "reason": "Tea products containing Ashwagandha (an unsafe food additive).",
+   "details": "Smith Teamaker, LLC (Portland, OR). FDA Class II. Nationwide and in Canada.",
+   "lots": "25224 26082, 25211 26246 100ct",
+   "bestBefore": "07/07/2027, 08/12/2027, 07/30/2027",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100106&limit=100",
+   "gtins": [
+    "850008925955",
+    "10850008925952",
+    "850008925559",
+    "10850008925365",
+    "850008925580",
+    "850008925504"
+   ]
+  },
+  {
+   "id": "us-fda-100147",
+   "country": "US",
+   "published": "2026-11-25",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Broccoli Seeds Green Sprouting Calabrese, packed in plastic film bags",
+   "reason": "Potential Salmonella contamination.",
+   "details": "BWI Companies, Inc (Nash, TX). FDA Class I. TX only.",
+   "lots": "W4105",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100147&limit=100"
+  },
+  {
+   "id": "us-fda-100180",
+   "country": "US",
+   "published": "2026-11-25",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Ever Fresh Fruit Co",
+   "reason": "undeclared sesame.",
+   "details": "Ever Fresh Fruit Company LLC (Boring, OR). FDA Class I. Distributed in OR.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100180&limit=100"
+  },
+  {
+   "id": "us-fda-100282",
+   "country": "US",
+   "published": "2026-11-25",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Healthy Land",
+   "reason": "Undeclared allergen ingredient (Milk)",
+   "details": "TCM Product, Inc. (El Monte, CA). FDA Class I. Product was manufactured for a single healthcare customer Healthy Land, located in Southern California.",
+   "bestBefore": "01/30/2028",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100282&limit=100"
+  },
+  {
+   "id": "us-fda-100334",
+   "country": "US",
+   "published": "2026-11-25",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Duritos Ruedas (Wheels)",
+   "reason": "Undeclared FD&C Yellow 6",
+   "details": "La Fiesta Food Products, LLC (La Mirada, CA). FDA Class II. Product was distributed nationwide to 56 unique customers.",
+   "lots": "27123",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100334&limit=100",
+   "gtins": [
+    "032327008902"
    ]
   },
   {
@@ -343,6 +433,19 @@
    "gtins": [
     "850054166012"
    ]
+  },
+  {
+   "id": "us-fda-100230",
+   "country": "US",
+   "published": "2026-11-11",
+   "category": "food",
+   "hazard": "other",
+   "name": "Slate Cookies & Cream High Protein Nutrition Shake, 12-pack case of 15 fl oz (443 mL) cans",
+   "reason": "Inaccurate Nutrition Facts label declaration on the outer shrink wrap of the case.",
+   "details": "Slate Craft Goods, Inc. (Westwood, MA). FDA Class II. MA, NJ, FL with further downstream distribution to other states",
+   "lots": "11182721KG",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100230&limit=100"
   },
   {
    "id": "us-fda-98489",
@@ -836,24 +939,6 @@
    "action": "Customers should immediately discard or return the recalled product to their nearest Lidl store for a full refund (a receipt is not required for return).",
    "source": "U.S. Food and Drug Administration (FDA)",
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/lidl-us-recalls-gelatelli-coffee-vanilla-gelato-due-possible-health-risk"
-  },
-  {
-   "id": "us-fda-krasnyi-oktyabr-inc-recalls-starfish-seafood-premium-cold-smoked-0mfphbc",
-   "country": "US",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Starfish Seafood Cold Smoked Salmon",
-   "reason": "Potential to be contaminated with Listeria monocytogenes",
-   "details": "Krasnyi Oktyabr Inc.. Krasnyi Oktyabr Inc. of Brooklyn, New York, is voluntarily recalling STARFISH SEAFOOD PREMIUM COLD SMOKED NORWEGIAN SALMON SLICED (227g/8oz) packages, because the product has the potential to be contaminated with Listeria monocytogenes , an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Although healthy individuals may suffer only short-term symptoms such as high fever, severe headache, stiffness, nausea, abdominal pain, and diarrhea, Listeria infection can cause miscarriages and stillbirths among pregnant women.",
-   "lots": "D080-148",
-   "bestBefore": "27.11.2027",
-   "action": "Consumers who have purchased the recalled STARFISH SEAFOOD PREMIUM COLD SMOKED NORWEGIAN SALMON SLICED are urged not to consume the product and to return it to the place of purchase for a full refund.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/krasnyi-oktyabr-inc-recalls-starfish-seafood-premium-cold-smoked-norwegian-salmon-sliced-227g8oz",
-   "gtins": [
-    "4751048940099"
-   ]
   }
  ]
 }

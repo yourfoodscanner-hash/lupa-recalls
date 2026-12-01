@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "SK",
  "recalls": [
   {
@@ -53,6 +53,19 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885664",
    "group": "rasff-2026-9942"
+  },
+  {
+   "id": "eu-rasff-sk-2026-9864",
+   "country": "SK",
+   "published": "2026-11-06",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Bio-Pinienkerne - organic pine nuts",
+   "reason": "Salmonella Cubana in organic pine nuts from Italy",
+   "details": "Salmonella cubana - pathogenic micro-organisms",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885147",
+   "group": "rasff-2026-9864"
   },
   {
    "id": "eu-rasff-sk-2026-9716",

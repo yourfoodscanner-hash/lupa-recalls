@@ -1,8 +1,97 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-01-0145",
+   "country": "FR",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Jus de pomme 1l",
+   "brand": "Vergers de Griffarin",
+   "reason": "Présence de patuline supérieur à la norme",
+   "details": "Patuline",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24196/interne"
+  },
+  {
+   "id": "fr-rc-2026-11-0001",
+   "country": "FR",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Jus de pomme 1l",
+   "brand": "La Cabane à Jus",
+   "reason": "Présence de patuline",
+   "details": "Autres contaminants biologiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24224/interne",
+   "gtins": [
+    "3770009509008"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0206",
+   "country": "FR",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Steak haché de bœuf à la demande",
+   "brand": "Auchan",
+   "reason": "Suite à la présence de salmonella spp (agent responsable de la salmonellose)",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24201/interne"
+  },
+  {
+   "id": "fr-rc-2026-11-0212",
+   "country": "FR",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Émincés de poulet façon kebab",
+   "reason": "Etiquettes en langue étrangère avec présence d’allergènes mentionnés en langue étrangère",
+   "details": "Anomalie d'étiquetage",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24207/interne"
+  },
+  {
+   "id": "fr-rc-2026-11-0220",
+   "country": "FR",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Raviole au fromage de chèvre aromatisée et aux fines herbes",
+   "brand": "Itinéraires de Nos Régions",
+   "reason": "Présence de listeria monocytogenes <10 ufc/gr",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24225/interne",
+   "gtins": [
+    "3250391631513"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0001",
+   "country": "FR",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pizza maroilles et pizza montagnarde",
+   "brand": "Traiteur Leclerc",
+   "reason": "Utilisation de matières premières à dlc dépassée pouvant entraîner un risque bactériologique",
+   "details": "Bacillus cereus",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24226/interne"
+  },
   {
    "id": "fr-rc-2026-11-0131",
    "country": "FR",
@@ -56,6 +145,20 @@
    ]
   },
   {
+   "id": "fr-rc-2026-11-0213",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Salers aop",
+   "brand": "Filière Qualité Carrefour (fqc)",
+   "reason": "Présence de listéria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24208/interne"
+  },
+  {
    "id": "fr-rc-2026-11-0217",
    "country": "FR",
    "published": "2026-11-30",
@@ -100,21 +203,83 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24214/interne"
   },
   {
-   "id": "fr-rc-2026-11-0220",
+   "id": "fr-rc-2026-11-0223",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Tablette noisettes caramélisées lait 85g",
+   "brand": "Maison Guinguet",
+   "reason": "Corps étrangers d'origine minérale .",
+   "details": "Blessures",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24218/interne"
+  },
+  {
+   "id": "fr-rc-2026-11-0224",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Tablette noisette caramélisées noir 85g",
+   "brand": "Maison Guinguet",
+   "reason": "Présence de corps étranger d'origine minérale",
+   "details": "Blessures",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24219/interne",
+   "gtins": [
+    "3760052697081"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0225",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Plaques à casser noisette caramélisées noir 2.5 kg",
+   "brand": "Maison Guinguet",
+   "reason": "Petit corps étranger d'origine minérale retrouvé dans les éclats de noisettes caramélisées",
+   "details": "Inertes (verre, métal, plastique, papier, textile…). Blessures",
+   "action": "Ne plus consommer. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24220/interne",
+   "gtins": [
+    "3701474900076"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0226",
+   "country": "FR",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Plaque à casser noisette caramélisées lait 2.5 kg",
+   "brand": "Maison Guinguet",
+   "reason": "Présence de corps étrangers d'origine minérale",
+   "details": "Blessures",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24221/interne",
+   "gtins": [
+    "3701474900083"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-11-0228",
    "country": "FR",
    "published": "2026-11-30",
    "category": "food",
    "hazard": "microbe",
-   "name": "Raviole au fromage de chèvre",
-   "brand": "Itinéraires de Nos Régions",
-   "reason": "Présence de listeria monocytogenes <10 ufc/gr",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "name": "Viande de chèvre au goût fumé (goat meat smoked)",
+   "brand": "Efp",
+   "reason": "Présence de escherichia coli productrice de shiga toxine.",
+   "details": "Escherichia coli shiga toxinogène (stec)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit.",
    "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24215/interne",
-   "gtins": [
-    "3250391631513"
-   ]
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24223/interne"
   },
   {
    "id": "fr-rc-2026-11-0198",
@@ -2361,23 +2526,6 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/23947/interne"
   },
   {
-   "id": "fr-rc-2026-11-0001",
-   "country": "FR",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Jus de pomme 1l",
-   "brand": "La Cabane à Jus",
-   "reason": "Présence de patuline",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23980/interne",
-   "gtins": [
-    "3770009509008"
-   ]
-  },
-  {
    "id": "fr-rc-2026-11-0003",
    "country": "FR",
    "published": "2026-11-02",
@@ -2984,8 +3132,7 @@
    "gtins": [
     "3350033877665",
     "3350033877672"
-   ],
-   "group": "gtin-3350033877665"
+   ]
   },
   {
    "id": "fr-rc-2026-10-0208",
@@ -3881,322 +4028,6 @@
    "action": "Ne plus consommer. Détruire le produit.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/23867/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0089",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Méli-mélo de poissons",
-   "reason": "Contamination à l'histamine",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23760/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0112",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "baby",
-   "hazard": "other",
-   "name": "Auchan baby bio croissance 6x1l",
-   "brand": "Auchan",
-   "reason": "Suite à une odeur et/ou d'un goût inhabituel rappelant le poisson",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23808/interne",
-   "gtins": [
-    "3596710527519",
-    "3596710527526"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0114",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Crevette entière cuite réfrigérée 20/30 sauvage penaeus indicus péchée en océan indien ouest fao51",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23785/interne",
-   "gtins": [
-    "33760082430796"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0115",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Crevette entière cuite réfrigérée 30/40 sauvage penaeus monocéros péchées en océan indien ouest (fao51)",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23786/interne",
-   "gtins": [
-    "3760082437190"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0119",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Poulet tex mex",
-   "reason": "E.leclerc cholet ribou procède à un rappel des produits suivants suite à la mise en évidence de la présence de salmonelle.",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23790/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0127",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Og kush indoor delta9 thc 0.11%",
-   "brand": "Cbd'eau",
-   "reason": "Taux delta9 thc supérieur au taux recommandé de l'anses",
-   "details": "Présence de substance interdite",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23798/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0128",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Tangerine dream indoor delta9 thc 0.14%",
-   "brand": "Cbd'eau",
-   "reason": "Taux delta 9 supérieur au taux recommandé par l'anses",
-   "details": "Présence de substance interdite",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23799/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0134",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Raisins secs sultana 250 g",
-   "brand": "Menzil Pazari",
-   "reason": "Présence d'anhydride sulfureux (sulfites), allergène non déclaré dans la liste des ingrédients des raisins secs sultana menzil pazari, lot l 69026025.",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23805/interne",
-   "gtins": [
-    "8717973295297"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0138",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Produits du stand izakaya st die",
-   "brand": "Izakaya",
-   "reason": "La société hana group a procédé, le 13/10/2026, au retrait de la vente de l’ensemble des produits présents sur le stand izakaya de saint-dié à la suite de la m…",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23810/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0139",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Jambon à l'ancienne cuit au torchon u saveurs bbc",
-   "brand": "U",
-   "reason": "Par mesure de précaution, le magasin procède à un rappel du produit en raison d'une présence listéria monocytogènes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23811/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0146",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "other",
-   "name": "Terrine de chataigne en 180gr",
-   "brand": "La Drosera Gourmande",
-   "reason": "Test de stabilité insatisfaisant",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23818/interne",
-   "gtins": [
-    "3760148070460"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0147",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Mélange tandoori 35g",
-   "brand": "La Vie Claire",
-   "reason": "Détection de salmonelle",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23819/interne",
-   "gtins": [
-    "3266191021690"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0151",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "other",
-   "name": "Gummies reelaxx d9",
-   "brand": "Reelaxx",
-   "reason": "Présence de delta-9-tétrahydrocannabinol (?9-thc) à une teneur susceptible de présenter un risque pour le consommateur.",
-   "details": "Autre risque",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23823/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0153",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Fromages de chèvres lactiques au lait cru",
-   "brand": "Vente au Détail/sans Étiquette",
-   "reason": "Produit contaminé par echiachicoli",
-   "details": "Escherichia coli shiga toxinogène (stec)",
-   "action": "Ne plus consommer. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23825/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0154",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "baby",
-   "hazard": "other",
-   "name": "Croissance dha 10 mois à 3 ans u tout petits bio bouteilles 6x1 litre",
-   "brand": "U Tout Petits Bio",
-   "reason": "Défaut organoleptique",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23826/interne",
-   "gtins": [
-    "3256228439802"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0156",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Saucisses lentilles u bte 4/4",
-   "brand": "U",
-   "reason": "Défaut d'étiquetage produit et risque allergène.",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23828/interne",
-   "gtins": [
-    "3256225736126"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0158",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Coppa 100g netto",
-   "brand": "Netto",
-   "reason": "Suspicion de listeria monocytogène",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23830/interne",
-   "gtins": [
-    "3250391184330"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0169",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "baby",
-   "hazard": "other",
-   "name": "Croissance nature my baby bio",
-   "brand": "Carrefour",
-   "reason": "Défaut organoleptique",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23841/interne",
-   "gtins": [
-    "3560071286262",
-    "3560071286293"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0172",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Coppa 60 tranches 2x250g metro chef",
-   "brand": "Metro Chef",
-   "reason": "Contamination à la listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23844/interne",
-   "gtins": [
-    "3439496301334"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0173",
-   "country": "FR",
-   "published": "2026-10-16",
-   "category": "baby",
-   "hazard": "other",
-   "name": "Croissance nature bio monoprix",
-   "brand": "Monoprix",
-   "reason": "Défaut organoleptique",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23845/interne",
-   "gtins": [
-    "3350033877665",
-    "3350033877672"
-   ],
-   "group": "gtin-3350033877665"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "HR",
  "recalls": [
   {
@@ -487,18 +487,6 @@
    "gtins": [
     "9100000830834"
    ]
-  },
-  {
-   "id": "hr-hapih-30781",
-   "country": "HR",
-   "published": "2026-06-03",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Dopunska krmna smjesa za tov svinja UNI SUPER-S 35%, 10kg",
-   "reason": "utvrđene bakterije iz roda Salmonella spp",
-   "details": "Državni inspektorat obavještava potrošače o opozivu proizvoda dopunske krmne smjese za tov svinja UNI SUPER-S 35% 10 kg, LOT broja 11.04.2026., s rokom trajanja od 4 mjeseca od datuma proizvodnje, zbog utvrđene bakterije iz roda Salmonella spp .",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-dopunska-krmna-smjesa-za-tov-svinja-uni-super-s-35-10kg/"
   }
  ]
 }

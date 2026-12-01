@@ -1,8 +1,57 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-11-rappel-bifana-dinde-marinee-de-la-marque-cobolux-emo",
+   "country": "LU",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Bifana dinde marinée x5",
+   "brand": "Cobolux / EMO",
+   "reason": "Présence de Salmonella",
+   "details": "Période de vente : 28/11/2026 - 30/11/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "P0266713",
+   "bestBefore": "05/12/2026",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-bifana-dinde-marinee-de-la-marque-cobolux-emo.html"
+  },
+  {
+   "id": "lu-alva-2026-11-rappel-filet-poulet-de-la-marque-emo-cobolux",
+   "country": "LU",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Filet Poulet x2",
+   "brand": "EMO/COBOLUX",
+   "reason": "Présence de Salmonella",
+   "details": "Période de vente : 28/11/2026 - 30/11/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "P0266651",
+   "bestBefore": "05/12/2026",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-filet-poulet-de-la-marque-emo-cobolux.html"
+  },
+  {
+   "id": "lu-alva-2026-11-rappel-fuze-tea-peche-de-la-marque-fuze-tea",
+   "country": "LU",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Fuze Tea Pêche",
+   "brand": "Fuze Tea",
+   "reason": "Teneur trop élevée en chlorate (Contaminant environnemental)",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "207388 ; 207389",
+   "bestBefore": "31/08/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-fuze-tea-peche-de-la-marque-fuze-tea.html",
+   "gtins": [
+    "5449000232250",
+    "5449000232403"
+   ]
+  },
   {
    "id": "lu-alva-2026-11-avertissement-coca-cola-zero-de-la-marque-coca-cola",
    "country": "LU",

@@ -1,8 +1,26 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "NL",
  "recalls": [
+  {
+   "id": "nl-nvwa-jumbos-gevulde-paprika-mexicaans-jumbos-gevulde-paprika-gegrilde-04gzan9",
+   "country": "NL",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "other",
+   "name": "Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groente puree",
+   "reason": "Op de verpakkingen staat de houdbaarheidsdatum 30-12-2026. De juiste houdbaarheidsdatum is 30-11-2026",
+   "details": "Product: Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groente puree, Streepjescodes: 8726900049414 en 8726900049407, Te gebruiken tot (TGT): 30-12-2026",
+   "bestBefore": "30-12-2026",
+   "action": "Eet de gevulde paprika's niet.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/30/veiligheidswaarschuwing-jumbos-gevulde-paprika-mexicaans-jumbos-gevulde-paprika-gegrilde-groenten-puree",
+   "gtins": [
+    "8726900049414",
+    "8726900049407"
+   ]
+  },
   {
    "id": "nl-nvwa-diverse-salades-van-marqt-keuken",
    "country": "NL",
@@ -317,20 +335,6 @@
    "gtins": [
     "8726900034397"
    ]
-  },
-  {
-   "id": "nl-nvwa-peterselie-krul-40g-van-aldi-allergenen",
-   "country": "NL",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Peterselie krul 40g",
-   "reason": "In de verpakking zit selderij. Dit staat niet vermeld op het etiket",
-   "details": "Product: Peterselie krul 40g, Streepjescode: 2003021095749, Ten minste houdbaar tot (THT): 28-10-2026",
-   "bestBefore": "28-10-2026",
-   "action": "Eet het product niet als u allergisch bent voor selderij.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/16/veiligheidswaarschuwing-peterselie-krul-40g-van-aldi-allergenen"
   }
  ]
 }

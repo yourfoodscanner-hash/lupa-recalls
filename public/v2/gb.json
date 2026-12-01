@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "GB",
  "recalls": [
+  {
+   "id": "gb-fsa-prin-56-2026",
+   "country": "GB",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "other",
+   "name": "Exceptional by ASDA Sea Bream Fillets with a Tomato & Herb Sauce, Exceptional by ASDA Yellowfin Sole Fillets with a Lemon, Parsley & Pepper Butter",
+   "reason": "Inadequate cooking instructions",
+   "details": "ASDA. Exceptional by ASDA Sea Bream Fillets with a Tomato & Herb Sauce 400g; Exceptional by ASDA Yellowfin Sole Fillets with a Lemon, Parsley & Pepper Butter 260g. The products may be undercooked after following the pack’s cooking instructions, which makes the products unsafe to eat",
+   "action": "If you have bought the above products do not eat them. Instead, return them to your nearest ASDA store for a full refund. For further information, please contact ASDA’s customer relations team on 0330 053 0111.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-56-2026"
+  },
   {
    "id": "gb-fsa-aa-55-2026",
    "country": "GB",

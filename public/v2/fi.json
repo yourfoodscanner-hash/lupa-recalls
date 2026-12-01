@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "FI",
  "recalls": [
   {
@@ -107,19 +107,6 @@
    "details": "Lunden Food OÜ ilmoitti tekevänsä takaisinvedon tuotteelle Chef Lundén Kana-caesar patonki 200 g. Osassa yhden tuote-erän pakkauksia on toisen tuotteen takaetiketti, jossa on mm. ainesosaluettelo. Virheen vuoksi etiketti ei kerro kaikkia tuotteen sisältämiä ainesosia, mm. anjovisuute on mainitsematta. Erityisesti kalalle allergisten on syytä huomioida asia.",
    "source": "Ruokavirasto",
    "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/taytetyn-patongin-ainesosaluettelo-virheellinen-allergeenivaara/"
-  },
-  {
-   "id": "fi-ruokavirasto-proteiiniriisipuurossa-mahdollisesti-gluteenijaamia",
-   "country": "FI",
-   "published": "2026-10-01",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Juustoportti Proteiiniriisipuuro 300 g",
-   "reason": "Proteiiniriisipuurossa mahdollisesti gluteenijäämiä",
-   "details": "Juustoportti Oy ilmoitti tiistaina 29.9.2026 tekevänsä takaisinvedon tuotteelle Juustoportti Proteiiniriisipuuro 300 g. Takaisinveto koskee tuotteen erää, jonka viimeinen käyttöpäivä -merkintä on 16.10.2026. Kyseisen päiväyksen erä saattaa sisältää pinaattia sekä gluteenijäämiä, joten tuote saattaa aiheuttaa oireita gluteenille herkille kuluttajille. Markkinoijan mukaan virhe ei koske muita Juustoportin myynnissä olevia eriä tai tuotteita.",
-   "action": "Markkinoija neuvoo kuluttajia palauttamaan tuotteen siihen myymälään, josta tuote on ostettu.",
-   "source": "Ruokavirasto",
-   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/proteiiniriisipuurossa-mahdollisesti-gluteenijaamia/"
   }
  ]
 }

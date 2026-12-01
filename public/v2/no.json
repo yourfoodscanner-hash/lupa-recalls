@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "NO",
  "recalls": [
+  {
+   "id": "no-mattilsynet-tilbakekalling-av-monster-energy-utvides-health-and-sport-1nxuzbj",
+   "country": "NO",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "other",
+   "name": "Monster Energy, Monster Energy Juiced og Monster Energy Ultra, 500 ml bokser med ulike smaksvarianter",
+   "reason": "Boksene inneholder stoffet L-karnitin-L-tartrat , et stoff som ikke er tillatt i energidrikker i Norge",
+   "details": "Health and Sports Nutrition Group AB og Proteinfabrikken AS. Health and Sports Nutrition Group AB og Proteinfabrikken AS kaller tilbake 24 varianter av Monster Energy (500 ml) fra sine nettbutikker i Norge. Årsaken er at boksene inneholder stoffet L-karnitin-L-tartrat , et stoff som ikke er tillatt i energidrikker i Norge.",
+   "action": "Forbrukere som har kjøpt produktet, kan kaste det eller levere det tilbake til utsalgsstedet for refusjon.",
+   "source": "Mattilsynet",
+   "url": "https://www.mattilsynet.no/tilbakekallinger/tilbakekalling-av-monster-energy-utvides-health-and-sports-nutrition-group-ab-og-proteinfabrikken-as-tilbakekaller-24-varianter"
+  },
   {
    "id": "no-mattilsynet-tilbakekalling-av-monster-energy-utvides-normal-tilbakeka-07ylh6e",
    "country": "NO",

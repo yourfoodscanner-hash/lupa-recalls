@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "HU",
  "recalls": [
+  {
+   "id": "hu-nebih-2850348991",
+   "country": "HU",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "NUTREND EXCELENT fehérjeszeletek",
+   "reason": "Nem jelölt allergén (glutén)",
+   "lots": "034088, 034085",
+   "bestBefore": "13.10.2027, 14.10.2027",
+   "action": "A Nébih kéri a gluténre érzékeny vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2850348991"
+  },
   {
    "id": "hu-nebih-2829237189",
    "country": "HU",

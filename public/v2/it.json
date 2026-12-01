@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "IT",
  "recalls": [
+  {
+   "id": "eu-rasff-it-2026-10633",
+   "country": "IT",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Stick di salame//salami sticks",
+   "reason": "Presenza Listeria monocytogenes in Stick di salame/// Presence of Listeria monocytogenes in salami sticks",
+   "details": "Listeria monocytogenes - pathogenic micro-organisms",
+   "action": "Informing authorities, recall from consumer, withdrawal from recipient(s)",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890243"
+  },
   {
    "id": "eu-rasff-it-2026-10590",
    "country": "IT",
@@ -130,20 +143,6 @@
    "details": "Salmonella Agona - pathogenic micro-organisms",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/886785"
-  },
-  {
-   "id": "eu-rasff-it-2026-10125",
-   "country": "IT",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Salmone scozzese affumicato//smoked Scottish salmon",
-   "reason": "Listeria monocytogenes in salmone scozzese affumicato//Listeria monocytogenes in smoked Scottish salmon",
-   "details": "Listeria monocytogenes - pathogenic micro-organisms",
-   "action": "Informing authorities, recall from consumer",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/886879",
-   "group": "rasff-2026-10125"
   },
   {
    "id": "eu-rasff-it-2026-9973",

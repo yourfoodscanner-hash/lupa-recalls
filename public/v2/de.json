@@ -1,8 +1,23 @@
 {
  "version": 2,
- "generated": "2026-11-30T13:26:36Z",
+ "generated": "2026-12-01T20:55:28Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-261126-27-bw-gaensebrust",
+   "country": "DE",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Deluxe Gänsebrust und Entenbrust, 80 Gramm",
+   "reason": "Krankheitserreger",
+   "details": "In dem betroffenen Produkt wurden Salmonellen und Listerien nachgewiesen.",
+   "lots": "unabhängig von der Charge",
+   "bestBefore": "unabhängig vom Mindesthaltbarkeitsdatum",
+   "action": "Das betroffene Produkt kann in allen Lidl-Filialen zurückgegeben werden. Der Kaufpreis wird selbstverständlich erstattet, auch ohne Vorlage des Kassenbons.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261126_27_BW_Gaensebrust/261126_27_BW_Gaensebrust.html"
+  },
   {
    "id": "de-lmw-261127-31-mv-gaensebrust",
    "country": "DE",
@@ -13,7 +28,7 @@
    "reason": "Krankheitserreger",
    "details": "In dem betroffenen Produkt wurden Salmonellen nachgewiesen.",
    "lots": "Chargen: P40946 und P40897",
-   "bestBefore": "Mindesthaltbarkeitsdaten: 09.12.26, 10.12.26, 11.12.26, 12.12.26, 17.12.26",
+   "bestBefore": "Mindesthaltbarkeitsdaten: 09.12.26, 10.12.26, 11.12.26, 12.12.26, 13.12.26, 17.12.26",
    "action": "Wir bitten Sie, das Produkt mit oben genannten Mindesthaltbarkeitsdaten nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die Märkte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_31_MV_Gaensebrust/261126_31_MV_Gaensebrust.html"
@@ -97,21 +112,6 @@
    "gtins": [
     "4311527574933"
    ]
-  },
-  {
-   "id": "de-lmw-261126-27-bw-gaensebrust",
-   "country": "DE",
-   "published": "2026-11-26",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Deluxe Gänsebrust",
-   "reason": "Krankheitserreger",
-   "details": "In dem betroffenen Produkt wurden Salmonellen und Listerien nachgewiesen.",
-   "lots": "Charge 40897",
-   "bestBefore": "Mindesthaltbarkeitsdatum 10.12.26",
-   "action": "Das betroffene Produkt kann in allen Lidl-Filialen zurückgegeben werden. Der Kaufpreis wird selbstverständlich erstattet, auch ohne Vorlage des Kassenbons.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261126_27_BW_Gaensebrust/261126_27_BW_Gaensebrust.html"
   },
   {
    "id": "de-lmw-261126-28-by-maniokmehl",
@@ -398,21 +398,6 @@
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261106_08_HH_Soft_Aprikosen/261106_08_HH_Soft_Aprikosen.html"
   },
   {
-   "id": "de-lmw-261105-01-bw-rohmilchkaese",
-   "country": "DE",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Schnittkaese aus Rohmilch",
-   "reason": "Krankheitserreger",
-   "details": "Die Produkte werden zurückgerufen, da in den Produkten Listeria monocytogenes nachgewiesen wurde und eine Gesundheitsgefahr vorliegt.",
-   "lots": "Chargennummer 209 / 2009 und 259 / 2509",
-   "bestBefore": "Mindesthaltbarkeitsdatum bis einschließlich 17.11.2026",
-   "action": "Verbraucherinnen und Verbraucher, die den Vesperkäs mit den oben genannten Produktdaten gekauft haben, können diese in ihrer Einkaufsstätte zurückgeben. Auch ohne Vorlage des Kassenbons erhalten sie den Kaufpreis erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261105_01_BW_Rohmilchkaese/261105_01_BW_Rohmilchkaese.html"
-  },
-  {
    "id": "de-lmw-261105-02-by-pinienkerne",
    "country": "DE",
    "published": "2026-11-05",
@@ -610,20 +595,6 @@
    "action": "Empfehlung der Firma Alfred-Walter Haag (Badiel): Kunden, die das betroffene Produkt gekauft haben, werden dringend gebeten, den Verzehr einzustellen. Das betroffene Produkt kann in der jeweiligen Einkaufsstätte/Verkaufsstelle zurückgegeben werden. Der Kaufpreis wird auch ohne Vorlage des Kassenbons erstattet.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261020_22_HE_Sumach/261020_22_HE_Sumach_Meldung.html"
-  },
-  {
-   "id": "de-lmw-261016-18-by-dinkel-nudeln",
-   "country": "DE",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Dinkel Sombrelli mit Wildkräutern, 500 Gramm",
-   "reason": "Krankheitserreger",
-   "details": "In einer Charge der im Produkt verwendeten Wildkräuter von einem externen Zulieferer wurden Salmonellen festgestellt.",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 09.06.2028",
-   "action": "Empfehlung Dinkelhof: Kunden, die das entsprechende Produkt gekauft haben, können diese gegen Erstattung des Kaufpreises selbstverständlich auch ohne Vorlage des Kassenbons in den jeweiligen Einkaufsstätten zurückgeben.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261016_18_BY_Dinkel_Nudeln/261016_18_BY_Dinkel_Nudeln.html"
   }
  ]
 }
