@@ -1,8 +1,53 @@
 {
  "version": 2,
- "generated": "2026-12-01T20:55:28Z",
+ "generated": "2026-12-03T02:03:07Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-261127-31-mv-gaensebrust",
+   "country": "DE",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Gänsebrust",
+   "reason": "Krankheitserreger",
+   "details": "In dem betroffenen Produkt wurden Salmonellen nachgewiesen.",
+   "lots": "Chargen unabhängig",
+   "bestBefore": "alle Mindesthaltbarkeitsdaten",
+   "action": "Bitte bringen Sie die Produkte zur jeweiliegn Verkaufsstelle zurück. Der Kaufpreis wird selbstverständlich erstattet. Sollten Ihnen Personen bekannt sein, die Produkte aus Gänse- und Entenbrust der Berschneider GmbH gekauft haben, geben Sie diese Information bitte weiter.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_31_MV_Gaensebrust/261126_31_MV_Gaensebrust.html"
+  },
+  {
+   "id": "de-lmw-261127-32-mv-entenbrust",
+   "country": "DE",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Entenbrust",
+   "reason": "Krankheitserreger",
+   "details": "In dem Produkt wurden Salmonellen nachgewiesen.",
+   "lots": "Chargen unabhängig",
+   "bestBefore": "alle Mindesthaltbarkeitsdaten",
+   "action": "Bitte bringen Sie die Produkte zur jeweiligen Verkaufsstelle zurück. Der Kaufpreis wird selbstverständlich erstattet. Sollten Ihnen Personen bekannt sein, die Produkte aus Gänse- und Entenbrust der Berschneider GmbH gekauft haben, geben Sie diese Information bitte weiter.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_32_MV_Entenbrust/261127_32_MV_Entenbrust.html"
+  },
+  {
+   "id": "de-lmw-261127-34-by-entenbrust-gaensebrust",
+   "country": "DE",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Geräucherte Entenbrust und Gänsebrust 80 Gramm",
+   "reason": "Krankheitserreger",
+   "details": "Entenbrust: Es kann nicht ausgeschlossen werden, dass im oben genannten Artikel Salmonellen auftreten können. Gänsebrust: Es kann nicht ausgeschlossen werden, dass im oben genannten Artikel Salmonellen und Listerien auftreten können.",
+   "lots": "alle Chargen",
+   "bestBefore": "alle Mindesthaltbarkeitsdaten",
+   "action": "Empfehlung der Firma Berschneider GmbH: Wir bitten Sie die Produkte nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die Märkte zurückzubringen Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_34_BY_Entenbrust_Gaensebrust/261127_34_BY_Entenbrust_Gaensebrust.html"
+  },
   {
    "id": "de-lmw-261126-27-bw-gaensebrust",
    "country": "DE",
@@ -17,36 +62,6 @@
    "action": "Das betroffene Produkt kann in allen Lidl-Filialen zurückgegeben werden. Der Kaufpreis wird selbstverständlich erstattet, auch ohne Vorlage des Kassenbons.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261126_27_BW_Gaensebrust/261126_27_BW_Gaensebrust.html"
-  },
-  {
-   "id": "de-lmw-261127-31-mv-gaensebrust",
-   "country": "DE",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Gänsebrust",
-   "reason": "Krankheitserreger",
-   "details": "In dem betroffenen Produkt wurden Salmonellen nachgewiesen.",
-   "lots": "Chargen: P40946 und P40897",
-   "bestBefore": "Mindesthaltbarkeitsdaten: 09.12.26, 10.12.26, 11.12.26, 12.12.26, 13.12.26, 17.12.26",
-   "action": "Wir bitten Sie, das Produkt mit oben genannten Mindesthaltbarkeitsdaten nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die Märkte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_31_MV_Gaensebrust/261126_31_MV_Gaensebrust.html"
-  },
-  {
-   "id": "de-lmw-261127-32-mv-entenbrust",
-   "country": "DE",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Entenbrust",
-   "reason": "Krankheitserreger",
-   "details": "In dem Produkt wurden Salmonellen nachgewiesen.",
-   "lots": "Charge: 119263",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 11.12.26",
-   "action": "Wir bitten Sie, das Produkt mit oben genanntem Mindesthaltbarkeitsdatum nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die Märkte zurückzubringen.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_32_MV_Entenbrust/261127_32_MV_Entenbrust.html"
   },
   {
    "id": "de-lmw-261127-33-by-soba",
@@ -65,21 +80,6 @@
     "837328000029"
    ],
    "group": "gtin-837328000029"
-  },
-  {
-   "id": "de-lmw-261127-34-by-entenbrust-gaensebrust",
-   "country": "DE",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Geräucherte Entenbrust und Gänsebrust 80 Gramm",
-   "reason": "Krankheitserreger",
-   "details": "Es kann nicht ausgeschlossen werden, dass in den oben genannten Artikeln Salmonellen und Listerien auftreten können.",
-   "lots": "Produktionscharge: Entenbrust: 40248 Gänsebrust: 40897 Die Angaben zu der Charge finden Sie auf dem Etikett im Eindrucksfeld für das Mindesthaltbarkeitsdatum.",
-   "bestBefore": "Mindesthaltbarkeitsdatum: Entenbrust: 11.12.26, 12.12.26 Gänsebrust: 10.12.26",
-   "action": "Empfehlung der Firma Berschneider GmbH: Wir bitten Sie die Produkte mit oben genannten Mindesthaltbarkeitsdaten nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die Märkte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_34_BY_Entenbrust_Gaensebrust/261127_34_BY_Entenbrust_Gaensebrust.html"
   },
   {
    "id": "de-lmw-26117-30-nw-blondierspray",

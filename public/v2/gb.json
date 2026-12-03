@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-01T20:55:28Z",
+ "generated": "2026-12-03T02:03:07Z",
  "country": "GB",
  "recalls": [
   {
@@ -229,20 +229,6 @@
    "action": "If you have bought any of the above products, do not eat them. Instead, return them to where you bought them from for a full refund.",
    "source": "Food Standards Agency (FSA)",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-50-2026"
-  },
-  {
-   "id": "gb-fsa-aa-47-2026",
-   "country": "GB",
-   "published": "2026-10-18",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Carroll’s of Tullamore Traditional Lasagne",
-   "reason": "Undeclared allergens",
-   "details": "Carroll’s of Tullamore. Carroll’s of Tullamore Traditional Lasagne 350 g. Allergens: Egg, Milk This product contains Egg and Milk making it a possible health risk for anyone with an allergy or intolerance to egg or with an allergy or intolerance to milk or milk constituents",
-   "bestBefore": "04 November 2026",
-   "action": "If you have bought the above product and have an allergy or intolerance to egg or an allergy or intolerance to milk or milk constituents, do not eat it. Instead, return it to where you bought it, for a full refund.",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-47-2026"
   }
  ]
 }

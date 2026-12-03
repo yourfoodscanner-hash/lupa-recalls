@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-01T20:55:28Z",
+ "generated": "2026-12-03T02:03:07Z",
  "country": "CY",
  "recalls": [
   {
@@ -41,19 +41,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/883576",
    "group": "rasff-2026-9796"
-  },
-  {
-   "id": "eu-rasff-cy-2026-9716",
-   "country": "CY",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Cookies",
-   "reason": "3-Monochloro-1,2-propanediol (3-MCPD) and glycidyl fatty acid esters in cookies",
-   "details": "glycidyl esters - industrial contaminants; 3-monochlor-1,2-propanediol (3-MCPD) - industrial contaminants",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/873185",
-   "group": "rasff-2026-9716"
   }
  ]
 }

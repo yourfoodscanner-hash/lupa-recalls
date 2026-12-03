@@ -1,7 +1,242 @@
 {
  "version": 1,
- "generated": "2026-12-01T20:55:28Z",
+ "generated": "2026-12-03T02:03:07Z",
  "recalls": [
+  {
+   "id": "be-favv-terugroeping-van-tom-co",
+   "country": "BE",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "other",
+   "name": "ALL SEASONS SEEDS MIX",
+   "brand": "GOOD",
+   "reason": "Aanwezigheid van ambrosiazaden",
+   "details": "Naam van het product: ALL SEASONS SEEDS MIX; Merk: GOOD; Minimale houdbaarheidsdata (THT) (\"Ten minste houdbaar tot\"): 31/01/2028 en 03/02/2028; Lotnummer: 260730; Periode van verkoop: vanaf 24/08/2026 tot 25/11/2026; Aard van de verpakking: plastic zak; Gewicht: 3,5 kg",
+   "lots": "260730",
+   "bestBefore": "31/01/2028, 03/02/2028",
+   "action": "Tom & Co vraagt haar klanten om dit product niet te gebruiken en het terug te brengen naar het verkooppunt, waar ze een terugbetaling zullen ontvangen.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-tom-co"
+  },
+  {
+   "id": "cz-pranyr-202434",
+   "country": "CZ",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "other",
+   "name": "Prantl Špekáčkový pikantní točený salám",
+   "reason": "Barva potraviny byla vybledlá, byl zjištěn kyselý zápach po rozkladu",
+   "details": "Barva potraviny byla vybledlá, byl zjištěn kyselý zápach po rozkladu. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení. Potravina měla prošlé datum použitelnosti.",
+   "bestBefore": "19.09.2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202434"
+  },
+  {
+   "id": "cz-pranyr-202435",
+   "country": "CZ",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "other",
+   "name": "Šunka nejvyšší jakosti",
+   "reason": "Barva potraviny byla vybledlá, byl zjištěn kyselý zápach po rozkladu",
+   "details": "Barva potraviny byla vybledlá, byl zjištěn kyselý zápach po rozkladu. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
+   "lots": "L:100955",
+   "bestBefore": "10.11.2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202435"
+  },
+  {
+   "id": "de-lmw-261127-31-mv-gaensebrust",
+   "country": "DE",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Gänsebrust",
+   "reason": "Krankheitserreger",
+   "details": "In dem betroffenen Produkt wurden Salmonellen nachgewiesen.",
+   "lots": "Chargen unabhängig",
+   "bestBefore": "alle Mindesthaltbarkeitsdaten",
+   "action": "Bitte bringen Sie die Produkte zur jeweiliegn Verkaufsstelle zurück. Der Kaufpreis wird selbstverständlich erstattet. Sollten Ihnen Personen bekannt sein, die Produkte aus Gänse- und Entenbrust der Berschneider GmbH gekauft haben, geben Sie diese Information bitte weiter.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_31_MV_Gaensebrust/261126_31_MV_Gaensebrust.html"
+  },
+  {
+   "id": "de-lmw-261127-32-mv-entenbrust",
+   "country": "DE",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Entenbrust",
+   "reason": "Krankheitserreger",
+   "details": "In dem Produkt wurden Salmonellen nachgewiesen.",
+   "lots": "Chargen unabhängig",
+   "bestBefore": "alle Mindesthaltbarkeitsdaten",
+   "action": "Bitte bringen Sie die Produkte zur jeweiligen Verkaufsstelle zurück. Der Kaufpreis wird selbstverständlich erstattet. Sollten Ihnen Personen bekannt sein, die Produkte aus Gänse- und Entenbrust der Berschneider GmbH gekauft haben, geben Sie diese Information bitte weiter.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_32_MV_Entenbrust/261127_32_MV_Entenbrust.html"
+  },
+  {
+   "id": "de-lmw-261127-34-by-entenbrust-gaensebrust",
+   "country": "DE",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Geräucherte Entenbrust und Gänsebrust 80 Gramm",
+   "reason": "Krankheitserreger",
+   "details": "Entenbrust: Es kann nicht ausgeschlossen werden, dass im oben genannten Artikel Salmonellen auftreten können. Gänsebrust: Es kann nicht ausgeschlossen werden, dass im oben genannten Artikel Salmonellen und Listerien auftreten können.",
+   "lots": "alle Chargen",
+   "bestBefore": "alle Mindesthaltbarkeitsdaten",
+   "action": "Empfehlung der Firma Berschneider GmbH: Wir bitten Sie die Produkte nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die Märkte zurückzubringen Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_34_BY_Entenbrust_Gaensebrust/261127_34_BY_Entenbrust_Gaensebrust.html"
+  },
+  {
+   "id": "fr-rc-2026-12-0002",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Soba biologiques 270g",
+   "brand": "Hakubaku",
+   "reason": "Présence de moutarde non signalée sur l'emballage",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24227/interne",
+   "gtins": [
+    "837328000029"
+   ],
+   "group": "gtin-837328000029"
+  },
+  {
+   "id": "fr-rc-2026-12-0004",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Mélange salade la croquante",
+   "brand": "Daco Bello",
+   "reason": "Présence de pesticides à une teneur supérieure à la règlementation en vigueur.",
+   "details": "Dépassement des limites autorisées de pesticides",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24229/interne",
+   "gtins": [
+    "3270720000308"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0011",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Tartinables, lentilles et pois chiches cuisinés",
+   "brand": "La Ferme de Charlin",
+   "reason": "L'appertisation ou la pasteurisation par l'établissement délices de sologne représenté par mr nicolas valleye est non conforment à la réglementation en vigueur.",
+   "details": "Clostridium botulinum (agent responsable du botulisme). Autres contaminants biologiques",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24236/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0014",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Le croustillou reblochon lardon",
+   "brand": "Le Palet de Provence",
+   "reason": "Présence de gluten",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24240/interne",
+   "gtins": [
+    "3760367550132"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0017",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "label",
+   "name": "Filet de saumon",
+   "brand": "Vendu par Supermarches Match Jarny",
+   "reason": "Erreur de dlc (le produit a été étiqueté avec une dlc au 29/12/2026 au lieu du 04/12/202)",
+   "details": "Anomalie d'étiquetage",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24244/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0020",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Tartinables, lentilles et pois chiches cuisinés",
+   "brand": "La Ferme de Charlin",
+   "reason": "L'appertisation ou la pasteurisation par l'établissement délices de sologne représenté par mr nicolas valleye est non conforment à la réglementation en vigueur.",
+   "details": "Clostridium botulinum (agent responsable du botulisme). Autres contaminants biologiques",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24247/interne",
+   "gtins": [
+    "3770017360356",
+    "3770017360370",
+    "3770017360387",
+    "3770017360394"
+   ]
+  },
+  {
+   "id": "ie-fsai-a-presence-of-peanut-in-a-batch-of-healthyfit-vegan",
+   "country": "IE",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Healthy Fit Vegan Protein Bar Hazelnut Nougat",
+   "reason": "Update 1: Presence of peanut",
+   "details": "Further to FSAI food allergen alert 2026.A31 , the above additional batch of Healthy Fit Vegan Protein Bar Hazelnut Nougat contains peanut which is not declared in the list of ingredients on the label",
+   "lots": "4605",
+   "bestBefore": "10/2027",
+   "action": "This may make this batch unsafe for consumers who are allergic to or intolerant of peanut and therefore, these consumers should not eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/presence-of-peanut-in-a-batch-of-healthyfit-vegan"
+  },
+  {
+   "id": "ie-fsai-recall-of-a-batch-of-tesco-finest-6-pork-apple-sau",
+   "country": "IE",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Tesco Finest 6 Pork & Apple Sausages",
+   "reason": "Possible presence of plastic pieces",
+   "lots": "L10 23082",
+   "bestBefore": "06/12/2026",
+   "action": "Consumers are advised not to eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-tesco-finest-6-pork-apple-sau"
+  },
+  {
+   "id": "nl-nvwa-hakubaku-organic-soba-8x270-gram-allergenen",
+   "country": "NL",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Hakubaku Organic Soba Noodles 8 x 270 gram",
+   "reason": "Het product bevat mogelijk een onjuist etiket, waardoor het allergeen mosterd niet wordt vermeld",
+   "details": "Product: Hakubaku Organic Soba Noodles 8 x 270 gram, Streepjescode: 837328000029, Ten minste houdbaar tot (THT): 01-06-2028, Verkooppunten: Diverse supermarkten, Verkoopperiode: Tot voor kort",
+   "bestBefore": "01-06-2028",
+   "action": "Eet het product niet als u allergisch bent voor mosterd.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/02/veiligheidswaarschuwing-hakubaku-organic-soba-8x270-gram-allergenen",
+   "gtins": [
+    "837328000029"
+   ],
+   "group": "gtin-837328000029"
+  },
   {
    "id": "cz-pranyr-202408",
    "country": "CZ",
@@ -99,6 +334,19 @@
    "action": "Har du produktet, bør du kassere det, eller levere det tilbage hvor det er købt.",
    "source": "Fødevarestyrelsen",
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-mykotoksiner-i-frikadellemix"
+  },
+  {
+   "id": "eu-rasff-se-2026-10686",
+   "country": "SE",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Chilled beef used to produce minced beef",
+   "reason": "Salmonella detected in beef",
+   "details": "Salmonella - pathogenic micro-organisms",
+   "action": "Informing consignor, recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890657"
   },
   {
    "id": "fr-rc-2026-01-0145",
@@ -501,36 +749,6 @@
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202381"
   },
   {
-   "id": "de-lmw-261127-31-mv-gaensebrust",
-   "country": "DE",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Gänsebrust",
-   "reason": "Krankheitserreger",
-   "details": "In dem betroffenen Produkt wurden Salmonellen nachgewiesen.",
-   "lots": "Chargen: P40946 und P40897",
-   "bestBefore": "Mindesthaltbarkeitsdaten: 09.12.26, 10.12.26, 11.12.26, 12.12.26, 13.12.26, 17.12.26",
-   "action": "Wir bitten Sie, das Produkt mit oben genannten Mindesthaltbarkeitsdaten nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die Märkte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_31_MV_Gaensebrust/261126_31_MV_Gaensebrust.html"
-  },
-  {
-   "id": "de-lmw-261127-32-mv-entenbrust",
-   "country": "DE",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Entenbrust",
-   "reason": "Krankheitserreger",
-   "details": "In dem Produkt wurden Salmonellen nachgewiesen.",
-   "lots": "Charge: 119263",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 11.12.26",
-   "action": "Wir bitten Sie, das Produkt mit oben genanntem Mindesthaltbarkeitsdatum nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die Märkte zurückzubringen.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_32_MV_Entenbrust/261127_32_MV_Entenbrust.html"
-  },
-  {
    "id": "de-lmw-261127-33-by-soba",
    "country": "DE",
    "published": "2026-11-27",
@@ -547,21 +765,6 @@
     "837328000029"
    ],
    "group": "gtin-837328000029"
-  },
-  {
-   "id": "de-lmw-261127-34-by-entenbrust-gaensebrust",
-   "country": "DE",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Geräucherte Entenbrust und Gänsebrust 80 Gramm",
-   "reason": "Krankheitserreger",
-   "details": "Es kann nicht ausgeschlossen werden, dass in den oben genannten Artikeln Salmonellen und Listerien auftreten können.",
-   "lots": "Produktionscharge: Entenbrust: 40248 Gänsebrust: 40897 Die Angaben zu der Charge finden Sie auf dem Etikett im Eindrucksfeld für das Mindesthaltbarkeitsdatum.",
-   "bestBefore": "Mindesthaltbarkeitsdatum: Entenbrust: 11.12.26, 12.12.26 Gänsebrust: 10.12.26",
-   "action": "Empfehlung der Firma Berschneider GmbH: Wir bitten Sie die Produkte mit oben genannten Mindesthaltbarkeitsdaten nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die Märkte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_34_BY_Entenbrust_Gaensebrust/261127_34_BY_Entenbrust_Gaensebrust.html"
   },
   {
    "id": "de-lmw-26117-30-nw-blondierspray",
@@ -5815,20 +6018,6 @@
    "group": "gtin-8717703617092"
   },
   {
-   "id": "be-favv-terugroeping-van-dv-fresh",
-   "country": "BE",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "other",
-   "name": "groene Kool",
-   "reason": "Te hoog gehalte aan prothioconazole",
-   "details": "Naam van het product: groene Kool (400g); Uiterste consumptiedatum (TGT) (\"Te gebruiken tot\"): 02 – 04- 05 – 06/11/2026; Lotnummers: 326441 – 326442 - 326443; Periode van verkoop: vanaf 27/10/2026 tot 06/11/2026; Aard van de verpakking: plastic zakje; Gewicht: 400g",
-   "lots": "326441, 326442 - 326443",
-   "action": "DV Fresh vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar de winkel waar het is gekocht, waar ze een terugbetaling zullen ontvangen.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-dv-fresh"
-  },
-  {
    "id": "cz-pranyr-202266",
    "country": "CZ",
    "published": "2026-11-02",
@@ -5915,46 +6104,6 @@
    ]
   },
   {
-   "id": "eu-rasff-cy-2026-9716",
-   "country": "CY",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Cookies",
-   "reason": "3-Monochloro-1,2-propanediol (3-MCPD) and glycidyl fatty acid esters in cookies",
-   "details": "glycidyl esters - industrial contaminants; 3-monochlor-1,2-propanediol (3-MCPD) - industrial contaminants",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/873185",
-   "group": "rasff-2026-9716"
-  },
-  {
-   "id": "eu-rasff-se-2026-9716",
-   "country": "SE",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Cookies",
-   "reason": "3-Monochloro-1,2-propanediol (3-MCPD) and glycidyl fatty acid esters in cookies",
-   "details": "glycidyl esters - industrial contaminants; 3-monochlor-1,2-propanediol (3-MCPD) - industrial contaminants",
-   "action": "Informing authorities",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/873185",
-   "group": "rasff-2026-9716"
-  },
-  {
-   "id": "eu-rasff-sk-2026-9716",
-   "country": "SK",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Cookies",
-   "reason": "3-Monochloro-1,2-propanediol (3-MCPD) and glycidyl fatty acid esters in cookies",
-   "details": "glycidyl esters - industrial contaminants; 3-monochlor-1,2-propanediol (3-MCPD) - industrial contaminants",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/873185",
-   "group": "rasff-2026-9716"
-  },
-  {
    "id": "fr-rc-2026-10-0273",
    "country": "FR",
    "published": "2026-11-02",
@@ -6008,21 +6157,6 @@
    "details": "Période de vente : 14/10/2026 - 30/10/2026. Vente confirmée au Luxembourg par: La Grande Epicerie Massen. Une vente par d'autres exploitants ne peut être exclue.",
    "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-chou-vert-frise-vendu-en-vrac.html"
-  },
-  {
-   "id": "be-favv-terugroeping-van-vegromix-bv",
-   "country": "BE",
-   "published": "2026-11-01",
-   "category": "food",
-   "hazard": "other",
-   "name": "Savooikool",
-   "brand": "VEGROMIX",
-   "reason": "Te hoog gehalte aan prothioconazole",
-   "details": "Naam van het product: Savooikool; Merk: VEGROMIX; Uiterste consumptiedata (TGT) (\"Te gebruiken tot\"): 02/11/2026 of 03/11/2026; Lotnummers: beginnend met 300xxxx of 301xxxx; Periode van verkoop: vanaf 27/10/2026; Aard van de verpakking: Flow-wrap zakje; Gewicht:300g, 400g en 1000g",
-   "bestBefore": "02/11/2026",
-   "action": "VEGROMIX vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is gekocht, waar ze een terugbetaling zullen ontvangen .",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-vegromix-bv"
   },
   {
    "id": "lu-alva-2026-11-avertissement-allergene-raisins-secs-sultana-de-la-marqu-0jbozsl",
@@ -8937,20 +9071,6 @@
    ]
   },
   {
-   "id": "ie-fsai-a-undeclared-milk-and-egg-in-a-batch-carroll-s-of-tu",
-   "country": "IE",
-   "published": "2026-10-17",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Carroll’s of Tullamore Traditional Lasagne",
-   "reason": "Undeclared milk and egg",
-   "details": "The above batch of Carroll’s of Tullamore Traditional lasagne contains milk and egg which are not declared in the list of ingredients",
-   "bestBefore": "04/11/2026",
-   "action": "This may make the batch unsafe for consumers who are allergic to or intolerant of milk and/or egg and therefore, these consumers should not eat the implicated batch.",
-   "source": "FSAI",
-   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/undeclared-milk-and-egg-in-a-batch-carroll-s-of-tu"
-  },
-  {
    "id": "at-ages-produktwarnung-salmonellen-in-tomaten-aus-zwei-regionen-in-sizilien",
    "country": "AT",
    "published": "2026-10-16",
@@ -10436,44 +10556,6 @@
    "gtins": [
     "9100000830834"
    ]
-  },
-  {
-   "id": "si-gov-ricet-ciganski-golaz-in-istrska-minestra",
-   "country": "SI",
-   "published": "2026-06-05",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Ričet, ciganski golaž in istrska mineštra",
-   "reason": "Neoznačena prisotnost žveplovega dioksida v proizvodu",
-   "bestBefore": "3.6.2026, 27.6.2026",
-   "action": "Potrošnikom občutljivim na žveplov dioksid svetujemo, da živil ne uporabijo/zaužijejo. Za vračilo izdelka se naj obrnejo na mesto nakupa. Za vse ostale potrošnike so živila varno. V kolikor je navedba alergena na živilu deklarirana, se le to lahko trži.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/ricet-ciganski-golaz-in-istrska-minestra/"
-  },
-  {
-   "id": "si-gov-francoska-solata",
-   "country": "SI",
-   "published": "2026-06-04",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Francoska solata s Thomy majonezo",
-   "reason": "Neoznačena prisotnost žveplovega dioksida v proizvodu",
-   "lots": "200526, 210526, 240526, 250526, 260526, 270526, 280526, 310526, 01062026",
-   "action": "Potrošnikom občutljivim na žveplov dioksid svetujemo, da živil ne uporabijo/zaužijejo. Za vračilo izdelka se naj obrnejo na mesto nakupa. Za vse ostale potrošnike so živila varno. V kolikor je navedba alergena na živilu deklarirana, se le to lahko trži.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/francoska-solata/"
-  },
-  {
-   "id": "si-gov-solata-ohrovt-s-krompirjem-in-francoska-solata",
-   "country": "SI",
-   "published": "2026-06-04",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Solata ohrovt s krompirjem in francoska solata",
-   "reason": "Neoznačena prisotnost žveplovega dioksida v proizvodu",
-   "action": "Potrošnikom občutljivim na žveplov dioksid svetujemo, da živil ne uporabijo/zaužijejo. Za vračilo izdelka se naj obrnejo na mesto nakupa. Za vse ostale potrošnike so živila varno. V kolikor je navedba alergena na živilu deklarirana, se le to lahko trži.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/solata-ohrovt-s-krompirjem-in-francoska-solata/"
   }
  ]
 }

@@ -1,8 +1,37 @@
 {
  "version": 2,
- "generated": "2026-12-01T20:55:28Z",
+ "generated": "2026-12-03T02:03:07Z",
  "country": "IE",
  "recalls": [
+  {
+   "id": "ie-fsai-a-presence-of-peanut-in-a-batch-of-healthyfit-vegan",
+   "country": "IE",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Healthy Fit Vegan Protein Bar Hazelnut Nougat",
+   "reason": "Update 1: Presence of peanut",
+   "details": "Further to FSAI food allergen alert 2026.A31 , the above additional batch of Healthy Fit Vegan Protein Bar Hazelnut Nougat contains peanut which is not declared in the list of ingredients on the label",
+   "lots": "4605",
+   "bestBefore": "10/2027",
+   "action": "This may make this batch unsafe for consumers who are allergic to or intolerant of peanut and therefore, these consumers should not eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/presence-of-peanut-in-a-batch-of-healthyfit-vegan"
+  },
+  {
+   "id": "ie-fsai-recall-of-a-batch-of-tesco-finest-6-pork-apple-sau",
+   "country": "IE",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Tesco Finest 6 Pork & Apple Sausages",
+   "reason": "Possible presence of plastic pieces",
+   "lots": "L10 23082",
+   "bestBefore": "06/12/2026",
+   "action": "Consumers are advised not to eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-tesco-finest-6-pork-apple-sau"
+  },
   {
    "id": "ie-fsai-a-update-1-to-incorrectly-declared-celery-in-some",
    "country": "IE",
@@ -183,20 +212,6 @@
    "action": "Consumers are advised not to eat the implicated batches.",
    "source": "FSAI",
    "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-several-supervalu-and-inspired-by-centra"
-  },
-  {
-   "id": "ie-fsai-a-undeclared-milk-and-egg-in-a-batch-carroll-s-of-tu",
-   "country": "IE",
-   "published": "2026-10-17",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Carroll’s of Tullamore Traditional Lasagne",
-   "reason": "Undeclared milk and egg",
-   "details": "The above batch of Carroll’s of Tullamore Traditional lasagne contains milk and egg which are not declared in the list of ingredients",
-   "bestBefore": "04/11/2026",
-   "action": "This may make the batch unsafe for consumers who are allergic to or intolerant of milk and/or egg and therefore, these consumers should not eat the implicated batch.",
-   "source": "FSAI",
-   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/undeclared-milk-and-egg-in-a-batch-carroll-s-of-tu"
   }
  ]
 }

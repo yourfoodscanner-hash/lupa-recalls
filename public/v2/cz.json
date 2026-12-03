@@ -1,8 +1,35 @@
 {
  "version": 2,
- "generated": "2026-12-01T20:55:28Z",
+ "generated": "2026-12-03T02:03:07Z",
  "country": "CZ",
  "recalls": [
+  {
+   "id": "cz-pranyr-202434",
+   "country": "CZ",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "other",
+   "name": "Prantl Špekáčkový pikantní točený salám",
+   "reason": "Barva potraviny byla vybledlá, byl zjištěn kyselý zápach po rozkladu",
+   "details": "Barva potraviny byla vybledlá, byl zjištěn kyselý zápach po rozkladu. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení. Potravina měla prošlé datum použitelnosti.",
+   "bestBefore": "19.09.2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202434"
+  },
+  {
+   "id": "cz-pranyr-202435",
+   "country": "CZ",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "other",
+   "name": "Šunka nejvyšší jakosti",
+   "reason": "Barva potraviny byla vybledlá, byl zjištěn kyselý zápach po rozkladu",
+   "details": "Barva potraviny byla vybledlá, byl zjištěn kyselý zápach po rozkladu. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
+   "lots": "L:100955",
+   "bestBefore": "10.11.2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202435"
+  },
   {
    "id": "cz-pranyr-202408",
    "country": "CZ",

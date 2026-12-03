@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-01T20:55:28Z",
+ "generated": "2026-12-03T02:03:07Z",
  "country": "SE",
  "recalls": [
+  {
+   "id": "eu-rasff-se-2026-10686",
+   "country": "SE",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Chilled beef used to produce minced beef",
+   "reason": "Salmonella detected in beef",
+   "details": "Salmonella - pathogenic micro-organisms",
+   "action": "Informing consignor, recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890657"
+  },
   {
    "id": "eu-rasff-se-2026-10456",
    "country": "SE",
@@ -118,20 +131,6 @@
    "details": "opium alkaloids - too high content - composition",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/884535"
-  },
-  {
-   "id": "eu-rasff-se-2026-9716",
-   "country": "SE",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Cookies",
-   "reason": "3-Monochloro-1,2-propanediol (3-MCPD) and glycidyl fatty acid esters in cookies",
-   "details": "glycidyl esters - industrial contaminants; 3-monochlor-1,2-propanediol (3-MCPD) - industrial contaminants",
-   "action": "Informing authorities",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/873185",
-   "group": "rasff-2026-9716"
   }
  ]
 }

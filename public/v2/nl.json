@@ -1,8 +1,26 @@
 {
  "version": 2,
- "generated": "2026-12-01T20:55:28Z",
+ "generated": "2026-12-03T02:03:07Z",
  "country": "NL",
  "recalls": [
+  {
+   "id": "nl-nvwa-hakubaku-organic-soba-8x270-gram-allergenen",
+   "country": "NL",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Hakubaku Organic Soba Noodles 8 x 270 gram",
+   "reason": "Het product bevat mogelijk een onjuist etiket, waardoor het allergeen mosterd niet wordt vermeld",
+   "details": "Product: Hakubaku Organic Soba Noodles 8 x 270 gram, Streepjescode: 837328000029, Ten minste houdbaar tot (THT): 01-06-2028, Verkooppunten: Diverse supermarkten, Verkoopperiode: Tot voor kort",
+   "bestBefore": "01-06-2028",
+   "action": "Eet het product niet als u allergisch bent voor mosterd.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/02/veiligheidswaarschuwing-hakubaku-organic-soba-8x270-gram-allergenen",
+   "gtins": [
+    "837328000029"
+   ],
+   "group": "gtin-837328000029"
+  },
   {
    "id": "nl-nvwa-jumbos-gevulde-paprika-mexicaans-jumbos-gevulde-paprika-gegrilde-04gzan9",
    "country": "NL",

@@ -1,8 +1,108 @@
 {
  "version": 2,
- "generated": "2026-12-01T20:55:28Z",
+ "generated": "2026-12-03T02:03:07Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0002",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Soba biologiques 270g",
+   "brand": "Hakubaku",
+   "reason": "Présence de moutarde non signalée sur l'emballage",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24227/interne",
+   "gtins": [
+    "837328000029"
+   ],
+   "group": "gtin-837328000029"
+  },
+  {
+   "id": "fr-rc-2026-12-0004",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Mélange salade la croquante",
+   "brand": "Daco Bello",
+   "reason": "Présence de pesticides à une teneur supérieure à la règlementation en vigueur.",
+   "details": "Dépassement des limites autorisées de pesticides",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24229/interne",
+   "gtins": [
+    "3270720000308"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0011",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Tartinables, lentilles et pois chiches cuisinés",
+   "brand": "La Ferme de Charlin",
+   "reason": "L'appertisation ou la pasteurisation par l'établissement délices de sologne représenté par mr nicolas valleye est non conforment à la réglementation en vigueur.",
+   "details": "Clostridium botulinum (agent responsable du botulisme). Autres contaminants biologiques",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24236/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0014",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Le croustillou reblochon lardon",
+   "brand": "Le Palet de Provence",
+   "reason": "Présence de gluten",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24240/interne",
+   "gtins": [
+    "3760367550132"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0017",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "label",
+   "name": "Filet de saumon",
+   "brand": "Vendu par Supermarches Match Jarny",
+   "reason": "Erreur de dlc (le produit a été étiqueté avec une dlc au 29/12/2026 au lieu du 04/12/202)",
+   "details": "Anomalie d'étiquetage",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24244/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0020",
+   "country": "FR",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Tartinables, lentilles et pois chiches cuisinés",
+   "brand": "La Ferme de Charlin",
+   "reason": "L'appertisation ou la pasteurisation par l'établissement délices de sologne représenté par mr nicolas valleye est non conforment à la réglementation en vigueur.",
+   "details": "Clostridium botulinum (agent responsable du botulisme). Autres contaminants biologiques",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24247/interne",
+   "gtins": [
+    "3770017360356",
+    "3770017360370",
+    "3770017360387",
+    "3770017360394"
+   ]
+  },
   {
    "id": "fr-rc-2026-01-0145",
    "country": "FR",

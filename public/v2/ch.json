@@ -1,8 +1,56 @@
 {
  "version": 2,
- "generated": "2026-12-01T20:55:28Z",
+ "generated": "2026-12-03T02:03:07Z",
  "country": "CH",
  "recalls": [
+  {
+   "id": "ch-recallswiss-1202",
+   "country": "CH",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "GETROCKNETE FEIGEN",
+   "reason": "Überschrittenem Höchstwert von Mykotoxinen",
+   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Lidl Schweiz das Produkt «GETROCKNETE FEIGEN» wegen überschrittenem Höchstwert von Mykotoxinen zurück.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1202"
+  },
+  {
+   "id": "ch-recallswiss-1203",
+   "country": "CH",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "GETROCKNETE FEIGEN",
+   "reason": "Überschrittenem Höchstwert von Mykotoxinen",
+   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Lidl Schweiz das Produkt «GETROCKNETE FEIGEN» wegen überschrittenem Höchstwert von Mykotoxinen zurück.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1203"
+  },
+  {
+   "id": "ch-recallswiss-1204",
+   "country": "CH",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Mozzarella",
+   "reason": "Möglicher Fremdkörper",
+   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft ALDI SUISSE das Produkt «Mozzarella gerieben 250g» wegen möglicher Fremdkörper zurück.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1204"
+  },
+  {
+   "id": "ch-recallswiss-1205",
+   "country": "CH",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Schottisches Räucherlachs-Rückenfilet",
+   "reason": "Des Nachweises von Listerien",
+   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Manor das Produkt «Schottisches Räucherlachs-Rückenfilet» aufgrund des Nachweises von Listerien zurück.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1205"
+  },
   {
    "id": "ch-recallswiss-1199",
    "country": "CH",
@@ -402,18 +450,6 @@
    "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Le Grand’Joie das Produkt «Terrine de jarret de porc (360g), en bocal en verre» wegen Verdacht auf Botulismus zurück.",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1148"
-  },
-  {
-   "id": "ch-recallswiss-1146",
-   "country": "CH",
-   "published": "2026-10-02",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Kägi Butterbiscuits",
-   "reason": "Fremdkörper (Metallfragmente)",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Kägi Söhne AG das Produkt «Kägi Butterbiscuits» wegen Fremdkörper (Metallfragmente) zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1146"
   }
  ]
 }
