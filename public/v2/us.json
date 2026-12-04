@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-03T02:03:07Z",
+ "generated": "2026-12-04T04:09:01Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
+   "country": "US",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "other",
+   "name": "Raw Shrooms Rest Blend Gummies",
+   "reason": "Contain Amanita muscaria",
+   "details": "Raw Shrooms. Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk"
+  },
   {
    "id": "us-fda-kind-voluntarily-recalls-one-variety-granola-potential-undeclared-0y4xah5",
    "country": "US",

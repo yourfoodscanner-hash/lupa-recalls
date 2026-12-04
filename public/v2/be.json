@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-03T02:03:07Z",
+ "generated": "2026-12-04T04:09:01Z",
  "country": "BE",
  "recalls": [
   {
@@ -186,36 +186,6 @@
    "lots": "026090, 026025",
    "source": "FAVV",
    "url": "https://favv-afsca.be/nl/producten/waarschuwing-van-canlar-gida"
-  },
-  {
-   "id": "be-favv-terugroeping-van-carrefour-36",
-   "country": "BE",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Brugse ham",
-   "brand": "Carrefour",
-   "reason": "Mogelijke aanwezigheid van Listeria monocytogenes",
-   "details": "Productnaam: Brugse ham; Merk: Carrefour; EAN-code: 5400101254190; Gewicht: 100g",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-carrefour-36",
-   "gtins": [
-    "5400101254190"
-   ]
-  },
-  {
-   "id": "be-favv-terugroeping-van-grand-frais-16",
-   "country": "BE",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boulgour fin à la libanaise 230g",
-   "reason": "Mogelijke aanwezigheid van Listeria monocytogenes",
-   "details": "Naam van het product: Boulgour fin à la libanaise 230g; Lotnummer: 288; Houdbaarheidsdatum: 05/11/2026; Verkoopperiode: van 17/10/2026 tot 26/10/2026; Soort verpakking: bakje met doorzichtig deksel",
-   "lots": "288",
-   "bestBefore": "05/11/2026",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-grand-frais-16"
   }
  ]
 }

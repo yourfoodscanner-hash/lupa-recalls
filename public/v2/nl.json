@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-03T02:03:07Z",
+ "generated": "2026-12-04T04:09:01Z",
  "country": "NL",
  "recalls": [
   {
@@ -318,40 +318,6 @@
    "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/20/veiligheidswaarschuwing-lavacake-chocoladeletter-van-jamin",
    "gtins": [
     "08716739197561"
-   ]
-  },
-  {
-   "id": "nl-nvwa-esn-designer-protein-bar-dark-chocolate-salted-almond",
-   "country": "NL",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "ESN Designer Protein Bar Dark Chocolate Salted Almond, 45 g",
-   "reason": "De proteïnereep bevat mogelijk kunststof vreemde delen",
-   "details": "Product: ESN Designer Protein Bar Dark Chocolate Salted Almond, 45 g, Streepjescode: 4250519680279, Batch: L3226505-11, Ten minste houdbaar tot (THT): 13 april 2027, Verkocht bij: Jumbo Supermarkten",
-   "lots": "L3226505-11",
-   "action": "Eet het product niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/19/veiligheidswaarschuwing-esn-designer-protein-bar-dark-chocolate-salted-almond",
-   "gtins": [
-    "4250519680279"
-   ]
-  },
-  {
-   "id": "nl-nvwa-jumbo-pulled-chicken",
-   "country": "NL",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "other",
-   "name": "Jumbo pulled chicken",
-   "reason": "De pulled chicken bevat mogelijk rauwe kip, terwijl deze voorgegaard hoort te zijn",
-   "details": "Product: Jumbo pulled chicken, Streepjescode: 8726900034397, Te gebruiken tot (TGT): 02-12-2026",
-   "bestBefore": "02-12-2026",
-   "action": "Eet het product niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/19/veiligheidswaarschuwing-jumbo-pulled-chicken",
-   "gtins": [
-    "8726900034397"
    ]
   }
  ]

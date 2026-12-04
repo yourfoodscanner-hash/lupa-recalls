@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-03T02:03:07Z",
+ "generated": "2026-12-04T04:09:01Z",
  "country": "IE",
  "recalls": [
+  {
+   "id": "ie-fsai-a-update-2-presence-of-peanut-in-all-batches-of-heal",
+   "country": "IE",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Healthy Fit Vegan Protein Bar Hazelnut Nougat",
+   "reason": "Update 2: Presence of peanut",
+   "details": "Further to FSAI food allergen alerts 2026.A31 and 2026.A31 (Update 1) , all batches of Healthy Fit Vegan Protein Bar Hazelnut Nougat contain peanut which is not declared in the list of ingredients on the label",
+   "action": "This may make these batches unsafe for consumers who are allergic to or intolerant of peanut and therefore, these consumers should not eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/update-2-presence-of-peanut-in-all-batches-of-heal"
+  },
   {
    "id": "ie-fsai-a-presence-of-peanut-in-a-batch-of-healthyfit-vegan",
    "country": "IE",

@@ -1,8 +1,23 @@
 {
  "version": 2,
- "generated": "2026-12-03T02:03:07Z",
+ "generated": "2026-12-04T04:09:01Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-261203-01-sh-pfefferbeisser",
+   "country": "DE",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pfefferbeisser 50 und 250 Gramm",
+   "reason": "Krankheitserreger",
+   "details": "Der Rückruf erfolgt aufgrund des Nachweises von Listeria monocytogenes in 25 Gramm Lebensmittel.",
+   "lots": "23043",
+   "bestBefore": "01.12.2026 (50 Gramm REWE) 02.12.2026 (50 Gramm REWE) 03.12.2026 (50 Gramm REWE) 04.12.2026 (250 Gramm CITTI)…",
+   "action": "Verbraucherinnen und Verbraucher werden dringend gebeten, das betroffene Produkt nicht zu verzehren. Das Produkt kann bei der jeweiligen Verkaufsstelle zurückgegeben werden. Der Kaufpreis wird auch ohne Vorlage des Kassenbons erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261203_01_SH_Pfefferbeisser/261203_01_SH_Pfefferbeisser_Meldung.html"
+  },
   {
    "id": "de-lmw-261127-31-mv-gaensebrust",
    "country": "DE",
@@ -250,19 +265,6 @@
    "action": "Sie werden gebeten, dieses Produkt nicht zu verzehren und in die Verkaufsstätte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261111_12_SH_ISO_Getraenk/261111_12_SH_ISO_Getraenk.html"
-  },
-  {
-   "id": "de-lmw-261113-17-sn-knackwurst-kuemmel-und-knackwurst-knoblauch",
-   "country": "DE",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Knackwurst „Kümmel” und Knackwurst „Knoblauch”",
-   "reason": "Krankheitserreger",
-   "details": "Die Eigenkontrolluntersuchungen haben ergeben, dass die Produkte eine mikrobiologische Verunreinigung mit Listeria monocytogenes aufweisen.",
-   "action": "Wir bitten Sie, noch vorhandene Restmengen nicht zu verzehren. Haben Sie an diesem Tag Knackwurst bei uns gekauft, können Sie diese zurückgeben.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261113_17_SN_Knackwurst_Kuemmel_und_Knackwurst_Knoblauch/261113_17_SN_Knackwurst_Kuemmel_und_Knackwurst_Knoblauch.html"
   },
   {
    "id": "de-lmw-261113-18-bw-thunfisch-salat",

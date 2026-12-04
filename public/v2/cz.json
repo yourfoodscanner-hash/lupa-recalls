@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-03T02:03:07Z",
+ "generated": "2026-12-04T04:09:01Z",
  "country": "CZ",
  "recalls": [
   {
@@ -680,114 +680,6 @@
    "bestBefore": "28.04.2026",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202275"
-  },
-  {
-   "id": "cz-pranyr-201981",
-   "country": "CZ",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Pohoda PEPŘ ČERNÝ MLETÝ",
-   "reason": "V potravině byl překročen maximální limit reziduí pesticidu chlorpyrifos čtyřnásobně",
-   "details": "V potravině byl překročen maximální limit reziduí pesticidu chlorpyrifos čtyřnásobně.",
-   "lots": "031926",
-   "bestBefore": "19.03.2028",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=201981"
-  },
-  {
-   "id": "cz-pranyr-202111",
-   "country": "CZ",
-   "published": "2026-10-19",
-   "category": "supplement",
-   "hazard": "other",
-   "name": "Capatrex",
-   "reason": "Ve výrobku byla zjištěna přítomnost látky sildenafil",
-   "details": "Ve výrobku byla zjištěna přítomnost látky sildenafil. Sildenafil je látka, jejíž použití není příslušnou legislativou v potravinářství povoleno a využívá se zejména v léčivech na podporu mužské erekce. Výdej léčiva je vázán pouze na lékařský předpis. Nevědomé požití této látky může způsobit závažné zdravotní komplikace kardiakům a lidem s vysokým krevním tlakem.",
-   "bestBefore": "EXP 01/2028",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202111"
-  },
-  {
-   "id": "cz-pranyr-202144",
-   "country": "CZ",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "other",
-   "name": "HEMP EXTRACT STICK SATIVA - MIXED BERRY, 5 KS",
-   "reason": "V potravině byla prokázána přítomnost psychotropní látky delta 9-THCB",
-   "details": "V potravině byla prokázána přítomnost psychotropní látky delta 9-THCB. Použití omamných nebo psychotropních látek v potravinách je zakázáno.",
-   "bestBefore": "neuvedeno",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202144"
-  },
-  {
-   "id": "cz-pranyr-202168",
-   "country": "CZ",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Longan; Dimocarpus longan; Longan-Frucht; Nhan Long",
-   "reason": "V potravině byl překročen maximální limit reziduí pesticidů azoxystrobin čtyřicetitřínásobně, dimethomorph třicetišestinásobně, hexaconazole více než…",
-   "details": "V potravině byl překročen maximální limit reziduí pesticidů azoxystrobin čtyřicetitřínásobně, dimethomorph třicetišestinásobně, hexaconazole více než sedminásobně, profenofos šestinásobně, tebuconazole více než trojnásobně a tricyclazole třicetiosminásobně.",
-   "lots": "Lot Nr: NC-100826",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202168"
-  },
-  {
-   "id": "cz-pranyr-202169",
-   "country": "CZ",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Betal Leaf; Betelblad / Feuille de bétel; Piper sarmentosum; ใบชะพลู",
-   "reason": "V potravině byl překročen maximální limit reziduí pesticidů chlorfenapyr dvacetijednanásobně, clothianidin více než dvanáctinásobně, fipronil…",
-   "details": "V potravině byl překročen maximální limit reziduí pesticidů chlorfenapyr dvacetijednanásobně, clothianidin více než dvanáctinásobně, fipronil šedesátičtyřnásobně, hexaconazole třicetidvounásobně, oxadixyl více než čtyřnásobně, pirimiphos-methyl více než dvounásobně, profenofos více než desetinásobně, thiametoxam desetinásobně a fenobucarb čtyřicetičtyřnásobně.",
-   "lots": "Lot NO. 2-086-480",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202169"
-  },
-  {
-   "id": "cz-pranyr-202185",
-   "country": "CZ",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Kmotrova vysočina",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní bílé barvy viditelné pouhým okem přes obal potraviny",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní bílé barvy viditelné pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "lots": "L 0308262",
-   "bestBefore": "20.09.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202185"
-  },
-  {
-   "id": "cz-pranyr-202208",
-   "country": "CZ",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "TÁN CUONG TRÁ NÁM SAO GREEN TEA zelený čaj",
-   "reason": "V potravině byl překročen maximální limit reziduí pesticidů acetamiprid čtyřnásobně, dinotefuran více než osminásobně, imidacloprid téměř čtyřnásobně, lambda…",
-   "details": "V potravině byl překročen maximální limit reziduí pesticidů acetamiprid čtyřnásobně, dinotefuran více než osminásobně, imidacloprid téměř čtyřnásobně, lambda cyhalothrin téměř trojnásobně a tolfenpyrad sedmdesátičtyřnásobně.",
-   "lots": "04/04/2027",
-   "bestBefore": "04/04/2027",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202208"
-  },
-  {
-   "id": "cz-pranyr-202230",
-   "country": "CZ",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "other",
-   "name": "KUŘECÍ PRSNÍ ŘÍZEK, BEZ KŮŽE A KOSTI, TRÍDA JAKSOTI A, ČERSTVÉ, CHLAZENÉ",
-   "reason": "U potraviny byla zjištěna netypická, nepříjemná, cizí vůně po zkaženém mase",
-   "details": "U potraviny byla zjištěna netypická, nepříjemná, cizí vůně po zkaženém mase. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "lots": "2624600902",
-   "bestBefore": "17.09.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202230"
   }
  ]
 }

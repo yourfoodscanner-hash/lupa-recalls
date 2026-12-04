@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-03T02:03:07Z",
+ "generated": "2026-12-04T04:09:01Z",
  "country": "LU",
  "recalls": [
   {
@@ -410,25 +410,6 @@
    "lots": "103150- 08/2028* ; 104062 - 12/2028 ; 104731 - 03/2029",
    "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-bohnenkraut-gerebelt-und-getrocknet-de-la-marque-natur-und-mensch-lebensbaum.html"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-crevette-entiere-cuite-refrigere-de-la-marque-auc-0cj8way",
-   "country": "LU",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Crevette entière cuite réfrigérée 10/20, Crevette entière cuite réfrigérée 10/15, Crevette entière cuite réfrigérée U10",
-   "brand": "Auchan le poissonnier",
-   "reason": "Présence possible de Listeria monocytogenes",
-   "details": "Période de vente : 07/10/2063 - 16/10/2026. Vente confirmée au Luxembourg par Auchan. Une vente par d'autres exploitants ne peut être exclue.",
-   "lots": "9262800100, 540766, 9262800157",
-   "bestBefore": "19/10/2026",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-crevette-entiere-cuite-refrigere-de-la-marque-auchan-le-poissonnier-et-vente-en-vrac.html",
-   "gtins": [
-    "3760082430320"
-   ],
-   "group": "gtin-3760082430320"
   }
  ]
 }

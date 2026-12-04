@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-03T02:03:07Z",
+ "generated": "2026-12-04T04:09:01Z",
  "country": "FI",
  "recalls": [
+  {
+   "id": "fi-ruokavirasto-hyvaksymatonta-uuselintarviketta-ravintolisissa",
+   "country": "FI",
+   "published": "2026-12-03",
+   "category": "supplement",
+   "hazard": "other",
+   "name": "THERA Nordic Rezcue, 120 g ja 240 g, THERA Nordic Healia, 200 g ja 600 g",
+   "reason": "Hyväksymätöntä uuselintarviketta ravintolisissä",
+   "details": "THERA Nordic Oy ilmoittaa kahden ravintolisän takaisinvedosta. Takaisinveto tehdään, koska ravintolisät sisältävät hyväksymättömäksi uuselintarvikkeeksi katsottavaa sinkkikarnosiinia. Hyväksymättömän uuselintarvikkeen markkinoille saattaminen ei ole sallittua, sillä sen turvallisuutta elintarvikkeena ei ole arvioitu.",
+   "source": "Ruokavirasto",
+   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/hyvaksymatonta-uuselintarviketta-ravintolisissa/"
+  },
   {
    "id": "fi-ruokavirasto-k-supermarket-tapiolan-kalapihveissa-nitriittisuolaa",
    "country": "FI",

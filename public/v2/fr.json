@@ -1,8 +1,138 @@
 {
  "version": 2,
- "generated": "2026-12-03T02:03:07Z",
+ "generated": "2026-12-04T04:09:01Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0010",
+   "country": "FR",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Roulade pistache fe",
+   "brand": "Leclerc Dainville",
+   "reason": "Aflatoxine b1 sur pistaches - rappel suite alerte rasff relayée par ddpp",
+   "details": "Aflatoxines",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24235/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0013",
+   "country": "FR",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "other",
+   "name": "Fabrication boeuf wagyu",
+   "brand": "Christophe Hay Collection Privé",
+   "reason": "Contacté par les services vétérinaires sur un risque alimentaire sur nos produits",
+   "details": "Autres contaminants biologiques",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24239/interne",
+   "gtins": [
+    "3770027021445",
+    "3770027021469"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0015",
+   "country": "FR",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Plats cuisinés de volaille",
+   "brand": "La Ferme d'aurélie",
+   "reason": "Défaut de maitrise du process par le conserveur",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24242/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0016",
+   "country": "FR",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Plats cuisinés de boeuf",
+   "brand": "La Ferme d'aurélie",
+   "reason": "Défaut de maitrise du process par le conserveur",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24243/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0019",
+   "country": "FR",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Jambon cuit",
+   "brand": "Gaec des Bio Pres",
+   "reason": "Mise en évidence de la présence de listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24246/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0022",
+   "country": "FR",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Rillettes de volaille",
+   "brand": "La Ferme d'aurélie",
+   "reason": "Défaut de maitrise du process par le conserveur",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24249/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0023",
+   "country": "FR",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Terrines et rillettes de limousine",
+   "brand": "La Ferme d'aurélie",
+   "reason": "Défaut de maitrise du process par le conserveur",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24250/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0028",
+   "country": "FR",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Buchette cendre",
+   "brand": "Framages Bach",
+   "reason": "Presence listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24255/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0029",
+   "country": "FR",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Rillette de volailles",
+   "brand": "Gaec le Boel",
+   "reason": "Defaut de maitrise du procédé d'appertisation",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24256/interne"
+  },
   {
    "id": "fr-rc-2026-12-0002",
    "country": "FR",
@@ -2829,20 +2959,6 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/23971/interne"
   },
   {
-   "id": "fr-rc-2026-10-0297",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "cosmetic",
-   "hazard": "microbe",
-   "name": "Préservatifs releaf, have fun, plant a tree",
-   "brand": "Releaf",
-   "reason": "Risque de transmission d’infections sexuellement transmissibles (ist) ou de grossesse non désirée.",
-   "details": "Risque microbiologique",
-   "action": "Ne plus utiliser le produit. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23972/interne"
-  },
-  {
    "id": "fr-rc-2026-10-0299",
    "country": "FR",
    "published": "2026-10-30",
@@ -3832,302 +3948,6 @@
     "3505870000343"
    ],
    "group": "gtin-3505870000343"
-  },
-  {
-   "id": "fr-rc-2026-10-0148",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisses de boeuf x 5",
-   "brand": "Gaec Guinot",
-   "reason": "Presence salmonella",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23820/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0155",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Tomme de vache fermière au lait cru",
-   "brand": "Maison Marie Severac",
-   "reason": "Mise en évidence de la présence d’escherichia coli producteurs de shigatoxines (e. coli stec) dans le produit.",
-   "details": "Escherichia coli shiga toxinogène (stec)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23827/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0159",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "other",
-   "name": "Lewerknepfle - mini quenelles de foie",
-   "brand": "Maison Schneider",
-   "reason": "Dlc indiquée sur le produit erronée: 31/10/2027 au lieu de 31/10/2026",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23831/interne",
-   "gtins": [
-    "3052420401063"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0170",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Poulet marinee thym cetron",
-   "brand": "Filet de Poulet",
-   "reason": "Salmonelle trouvee dans un preparation de poulet marinee thym cetron",
-   "details": "Risque microbiologique",
-   "action": "Ne plus consommer.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23842/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0174",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Lomo espagnol 20 tranches u 100g",
-   "brand": "U",
-   "reason": "Non conformite microbiologique",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23846/interne",
-   "gtins": [
-    "3256228656957"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0175",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Cassoulet u boite 4/4",
-   "brand": "U",
-   "reason": "Motif : defaut etiquetage et risque allergene¤le produit contenu est de la tartiflette et l’étiquetage du cassoulet n’indique pas l’allergène sulfites qui est…",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23847/interne",
-   "gtins": [
-    "3256225733835"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0177",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Crevette entière cuite réfrigérée",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23849/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0178",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Crevette entière cuite réfrigérée penaeus monodon",
-   "brand": "Auchan le Poissonnier",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23850/interne",
-   "gtins": [
-    "3574300034128",
-    "3760082430320"
-   ],
-   "group": "gtin-3760082430320"
-  },
-  {
-   "id": "fr-rc-2026-10-0179",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Tartare brasserie 5% charolais 2x180g",
-   "brand": "Les Ateliers",
-   "reason": "Détection de e. coli o157h7",
-   "details": "Escherichia coli shiga toxinogène (stec)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23851/interne",
-   "gtins": [
-    "3700502708417"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0180",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Salade de cervelas 2kg",
-   "brand": "Sn Maison Vivant",
-   "reason": "Un contrôle microbiologique a mis en evidence, dans ce produit à dlc, la présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23852/interne",
-   "gtins": [
-    "3294070000672"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0182",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisse de volaille brasse, crue",
-   "brand": "Corico",
-   "reason": "Présence de salmonelle",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23854/interne",
-   "gtins": [
-    "3276440002646",
-    "3276440002660"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0183",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisse de volaille brasse, crue, halal",
-   "brand": "Medina",
-   "reason": "Présence de salmonelle",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23855/interne",
-   "gtins": [
-    "3276440002653",
-    "3276440002677"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0190",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Jambon persillé tranché",
-   "brand": "Un Groin de Paradis",
-   "reason": "Présence listeria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23862/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0191",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Viande hachée 20%",
-   "brand": "Les Ateliers",
-   "reason": "Détection e. coli o157h7",
-   "details": "Escherichia coli shiga toxinogène (stec)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23863/interne",
-   "gtins": [
-    "3700502700459",
-    "3700502701074",
-    "3700502701081"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0192",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Steaks hachés 20%",
-   "brand": "Les Ateliers",
-   "reason": "Détection e.coli o157h7",
-   "details": "Escherichia coli shiga toxinogène (stec)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23864/interne",
-   "gtins": [
-    "3700502701968",
-    "3700502710472"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0193",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Steaks hachés 12%",
-   "brand": "Les Ateliers",
-   "reason": "Détection e. coli o157h7",
-   "details": "Escherichia coli shiga toxinogène (stec)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23865/interne",
-   "gtins": [
-    "3700502700244",
-    "3700502700251",
-    "3700502701029"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0194",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Steaks hachés 5%",
-   "brand": "Les Ateliers",
-   "reason": "Détection e.coli o157h7",
-   "details": "Escherichia coli shiga toxinogène (stec)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23866/interne",
-   "gtins": [
-    "3700502700213",
-    "3700502700220"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0195",
-   "country": "FR",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "other",
-   "name": "Gummies et sirop",
-   "reason": "Vente de gummies et de sirop delta conduite à tenir rapporter le produit en point de vente",
-   "details": "Additifs et arômes dépassement des seuils de sécurité. Autre risque",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23867/interne"
   }
  ]
 }

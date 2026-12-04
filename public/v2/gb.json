@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-03T02:03:07Z",
+ "generated": "2026-12-04T04:09:01Z",
  "country": "GB",
  "recalls": [
+  {
+   "id": "gb-fsa-aa-54-2026-update-1",
+   "country": "GB",
+   "published": "2026-12-03",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Healthy Fit Vegan Protein Bar Hazelnut Nougat",
+   "reason": "Undeclared peanuts",
+   "details": "Update 1 - Healthy Fit. Healthy Fit Vegan Protein Bar Hazelnut Nougat 60g. Peanuts This product contains peanuts making it a possible health risk for anyone with an allergy to peanuts",
+   "bestBefore": "Up to and including October 2027",
+   "action": "If you have bought the above product, do not eat it. Instead, return it to where you bought it from for a full refund. Any customers with queries or concerns can contact Lidl Customer Services team (Northern Ireland) on 0289 568 488.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-1"
+  },
   {
    "id": "gb-fsa-prin-56-2026",
    "country": "GB",

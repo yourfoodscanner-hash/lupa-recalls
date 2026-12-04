@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-03T02:03:07Z",
+ "generated": "2026-12-04T04:09:01Z",
  "country": "HR",
  "recalls": [
   {
@@ -470,23 +470,6 @@
    "bestBefore": "06/06/27, 09/06/27",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-ile-de-france-petit-brie-125g-ile-de-france-petit-camembert-125g/"
-  },
-  {
-   "id": "hr-hapih-30815",
-   "country": "HR",
-   "published": "2026-06-06",
-   "category": "food",
-   "hazard": "other",
-   "name": "NATUR PUR BIO SJEMENKE LANA cijele 300g",
-   "reason": "povišenog sadržaja cijanovodične kiseline",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda NATUR PUR BIO SJEMENKE LANA cijele 300 g , EAN kod 9100000830834, rok trajanja 31.12.2026 LOT 25343S0425, zbog povišenog sadržaja cijanovodične kiseline.",
-   "lots": "25343S0425",
-   "bestBefore": "31.12.2026",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-natur-pur-bio-sjemenke-lana-cijele-300g/",
-   "gtins": [
-    "9100000830834"
-   ]
   }
  ]
 }
