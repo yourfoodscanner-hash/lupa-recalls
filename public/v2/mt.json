@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "MT",
  "recalls": [
+  {
+   "id": "eu-rasff-mt-2026-10633",
+   "country": "MT",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Stick di salame//salami sticks",
+   "reason": "Presenza Listeria monocytogenes in Stick di salame/// Presence of Listeria monocytogenes in salami sticks",
+   "details": "Listeria monocytogenes - pathogenic micro-organisms",
+   "action": "Public warning - press release",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890243"
+  },
   {
    "id": "eu-rasff-mt-2026-10406",
    "country": "MT",

@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "IT",
  "recalls": [
+  {
+   "id": "eu-rasff-it-2026-10772",
+   "country": "IT",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Mozzarella gerieben / Grated mozzarella",
+   "reason": "Foreign body (metal fragment) in mozzarella cheese",
+   "details": "fragments metal - foreign bodies / physical danger",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890909"
+  },
   {
    "id": "eu-rasff-it-2026-10633",
    "country": "IT",

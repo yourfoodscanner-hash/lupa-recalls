@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "NL",
  "recalls": [
   {
@@ -301,24 +301,6 @@
    "action": "Eet de ossenworst niet",
    "source": "NVWA",
    "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/22/veiligheidswaarschuwing-ah-ossenworst-van-albert-heijn"
-  },
-  {
-   "id": "nl-nvwa-lavacake-chocoladeletter-van-jamin",
-   "country": "NL",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Lavacake Chocoladeletter van Jamin",
-   "brand": "Jamin",
-   "reason": "In een aantal producten is schimmel aangetroffen. Dit kan een risico vormen voor de gezondheid",
-   "details": "Product: Lavacake Chocoladeletter van Jamin, Streepjescode (EAN): 08716739197561, Batchnummer(s) / THT: 10-01-2027, Producent: Winters – the chocolate company, Verkocht van: 5 oktober 2026 tot en met 19 oktober 2026, Verkocht bij: Fysieke Jamin-winkels en online via Jamin",
-   "bestBefore": "10-01-2027",
-   "action": "Eet het product niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/20/veiligheidswaarschuwing-lavacake-chocoladeletter-van-jamin",
-   "gtins": [
-    "08716739197561"
-   ]
   }
  ]
 }

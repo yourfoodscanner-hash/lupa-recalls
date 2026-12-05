@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "SE",
  "recalls": [
   {
@@ -119,18 +119,6 @@
    "action": "Withdrawal from recipient(s)",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/884565"
-  },
-  {
-   "id": "eu-rasff-se-2026-9818",
-   "country": "SE",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Blue Poppy Seeds",
-   "reason": "Opiums alkaloids in blue poppy seeds fromTürkiye",
-   "details": "opium alkaloids - too high content - composition",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/884535"
   }
  ]
 }

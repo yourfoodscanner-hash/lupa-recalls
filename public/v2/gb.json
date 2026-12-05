@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "GB",
  "recalls": [
+  {
+   "id": "gb-fsa-aa-56-2026",
+   "country": "GB",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Penguin Bites Lightly Salted Flavour Baked Snack Crackers, Penguin Bites Salt & Vinegar Flavour Baked Snack Crackers",
+   "reason": "Undeclared milk",
+   "details": "Pladis. Penguin Bites Lightly Salted Flavour Baked Snack Crackers 125g; Penguin Bites Salt & Vinegar Flavour Baked Snack Crackers 125g. Milk These products contain milk making them a possible health risk for anyone with an allergy or intolerance to milk or milk constituents",
+   "bestBefore": "All best before dates up to and including 15 May 2027",
+   "action": "If you have bought the above products and have an allergy or intolerance to milk or milk constituents do not eat them. Instead, return them to the store where you bought them from for a full refund or contact the Pladis Consumer Care team for support on UK 0800 456 7372 or consumerservices@pladisglobal.com.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026"
+  },
   {
    "id": "gb-fsa-aa-54-2026-update-1",
    "country": "GB",

@@ -1,8 +1,53 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "BE",
  "recalls": [
+  {
+   "id": "be-favv-terugroeping-van-terra-distribution",
+   "country": "BE",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "stick di salame",
+   "brand": "Querceta",
+   "reason": "Aanwezigheid van Listeria monocytogenes",
+   "details": "Naam van het product: stick di salame; Merk: Querceta; Minimale houdbaarheidsdatum (THT) (\"Ten minste houdbaar tot\"): 19/04/2027; Lotnummer(s): 036BA068-07102026; Periode van verkoop: vanaf 26/10/2026 tot 28/10/2026; Aard van de verpakking: Vacuümverpakt in een plastic verpakking.; Gewicht: 200gr",
+   "bestBefore": "19/04/2027",
+   "action": "Terra Distribution vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt Waar het product zal worden terugbetaald.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-terra-distribution"
+  },
+  {
+   "id": "be-favv-terugroeping-van-vadigran",
+   "country": "BE",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "other",
+   "name": "Enjoy Nature Basic",
+   "brand": "Vadigran",
+   "reason": "Aanwezigheid van ambrosiazaden",
+   "details": "Naam van het product: Enjoy Nature Basic; Merk: Vadigran; Lotnummer: 251167; Ten minste houdbaar tot (THT): 28/04/2027; Gewicht: 2,5 kg; Aard van de verpakking: plastic zak",
+   "lots": "251167",
+   "bestBefore": "28/04/2027",
+   "action": "Vadigran vraagt haar klanten om dit product niet te gebruiken en het terug te brengen naar het verkooppunt waar het werd aangekocht.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-vadigran"
+  },
+  {
+   "id": "be-favv-terugroeping-van-vander-zijpen-nv",
+   "country": "BE",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Wokgroenten",
+   "brand": "Le Panier Malin",
+   "reason": "Mogelijke aanwezigheid van Listeria monocytogenes",
+   "details": "Naam van het product: Wokgroenten; Merk: Le Panier Malin; Uiterste consumptiedatum (TGT) (“Te gebruiken tot”): verschillende data (5/12/2026 of 7/12/2026); Periode van verkoop: vanaf 30/11/2026 tot 04/12/2026; Aard van de verpakking: flowpack onder beschermende atmosfeer; Gewicht: 400g",
+   "action": "VANDER ZIJPEN NV vraagt haar klanten om de producten niet te consumeren en ze terug te brengen naar het verkooppunt waar ze een terugbetaling zullen ontvangen.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-vander-zijpen-nv"
+  },
   {
    "id": "be-favv-terugroeping-van-tom-co",
    "country": "BE",
@@ -156,36 +201,6 @@
    "action": "Holland & Barrett vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar een van onze winkels, waar ze een terugbetaling zullen ontvangen.",
    "source": "FAVV",
    "url": "https://favv-afsca.be/nl/producten/terugroeping-van-holland-and-barrett-3"
-  },
-  {
-   "id": "be-favv-terugroeping-van-het-favv-158",
-   "country": "BE",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Gnocchi di Patate",
-   "brand": "Grand’Italia",
-   "reason": "Mogelijke aanwezigheid van stukjes plastic",
-   "details": "Categorie: pasta; Naam van het product: Gnocchi di Patate; Merk: Grand’Italia; Lotnummers : 6218 en 6243; Houdbaarheidsdata (THT): 6-8-2027, 7-8-2027 en 31-8-2027; Periode van verkoop: van 18/09/2026 tot en met 04/11/2026; Aard van de verpakking: plastic; Inhoud: 500 g",
-   "lots": "6218, 6243",
-   "bestBefore": "6-8-2027, 7-8-2027, 31-8-2027",
-   "action": "Het FAVV vraagt om deze producten niet te consumeren en ze terug te brengen naar het verkooppunt.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-158"
-  },
-  {
-   "id": "be-favv-waarschuwing-van-canlar-gida",
-   "country": "BE",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Sultana Rozijnen",
-   "brand": "Anatolia",
-   "reason": "Allergeen niet vermeld op het etiket: sulfieten",
-   "details": "Naam van het product: Sultana Rozijnen; Merk: Anatolia; Lotnummers: 026090 en 026025; Productcode: A0203; Gewicht: 250 g",
-   "lots": "026090, 026025",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/waarschuwing-van-canlar-gida"
   }
  ]
 }

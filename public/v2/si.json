@@ -1,8 +1,64 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "SI",
  "recalls": [
+  {
+   "id": "si-gov-bio-rzena-moka",
+   "country": "SI",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "other",
+   "name": "Bio ržena moka",
+   "reason": "presežena mejna vrednost za pirimetanil, tetrametrin",
+   "bestBefore": "8.10.2027",
+   "action": "Potrošniki lahko živilo vrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/bio-rzena-moka/"
+  },
+  {
+   "id": "si-gov-ekoloska-koruzna-moka",
+   "country": "SI",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Moka rdeče koruze, ekološka",
+   "reason": "presežene mejne vrednosti za fumonizine in toksina T2 in HT2",
+   "bestBefore": "12.5.2027",
+   "action": "Potrošnikom svetujemo, da živila ne uporabijo temveč ga vrnejo na mesto nakupa ali zavržejo.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/ekoloska-koruzna-moka/"
+  },
+  {
+   "id": "si-gov-mazilo-plavcek",
+   "country": "SI",
+   "published": "2026-12-04",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Mazilo Plavček",
+   "reason": "Analiza izdelka je pokazala, da vsebnost metil evgenola presega najvišjo dovoljeno koncentracijo za tovrstne izdelke",
+   "details": "Analiza izdelka je pokazala, da vsebnost metil evgenola presega najvišjo dovoljeno koncentracijo za tovrstne izdelke. Izdelek tudi nima navedenega namena in načina uporabe.",
+   "action": "Izdelka ne uporabljajte, vrnite ga proizvajalcu.",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/mazilo-plavcek/"
+  },
+  {
+   "id": "si-gov-paleta-sencil-wow",
+   "country": "SI",
+   "published": "2026-12-04",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Paleta senčil WOW",
+   "reason": "V izdelku sta bili določeni barvili C.I. 12310 ter C.I. 51319, ki nista dovoljeni za uporabo v kozmetičnih izdelkih",
+   "details": "V izdelku sta bili določeni barvili C.I. 12310 ter C.I. 51319, ki nista dovoljeni za uporabo v kozmetičnih izdelkih. Poleg tega manjkajo navedbe o funkciji izdelka in navodila za uporabo. Izdelek je označen tudi kot igrača, pri čemer opozorila in grafični simbol niso skladni s predpisanimi zahtevami.",
+   "lots": "WOW00098, 202410001",
+   "action": "Izdelka ne uporabljajte, vrnite ga na mesto nakupa. Povezava do obvestila o odpoklicu proizvoda",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/paleta-sencil-wow/",
+   "gtins": [
+    "8435507883245"
+   ]
+  },
   {
    "id": "si-gov-hubaku",
    "country": "SI",

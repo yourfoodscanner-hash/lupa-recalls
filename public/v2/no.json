@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "NO",
  "recalls": [
   {
@@ -244,20 +244,6 @@
    "gtins": [
     "7032069211144"
    ]
-  },
-  {
-   "id": "no-mattilsynet-bama-tilbakekaller-produkter-med-gronnkal-grunnet-funn-av-1648jiu",
-   "country": "NO",
-   "published": "2026-10-05",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Grønn & Frisk Grønnkål 150 g, Grønn & Frisk Grønnkål Mix 300 g, Ferdig Preppa Grønnkål 150 g, Ferdig Preppa Grønnkål Mix 250 g, Ferdig Preppa Nudelsalat…",
-   "reason": "Funn av plantevernmiddel over grenseverdi",
-   "details": "Produktene er solgt hos REMA 1000, NorgesGruppens kjedekonsepter (KIWI, MENY, Spar, Eurospar, Joker og Nærbutikken) samt Bunnpris over hele landet.",
-   "bestBefore": "02.10.2026, 04.10.2026, 06.10.2026, 07.10.2026, 08.10.2026, 11.10.2026, 12.10.2026, 03.10.2026, 10.10.2026, 05.10.2026",
-   "action": "Forbrukere som har produktene, bes om å kaste dem.",
-   "source": "Mattilsynet",
-   "url": "https://www.mattilsynet.no/tilbakekallinger/bama-tilbakekaller-produkter-med-gronnkal-grunnet-funn-av-plantevernmiddel-over-grenseverdi"
   }
  ]
 }

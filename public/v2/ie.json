@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "IE",
  "recalls": [
+  {
+   "id": "ie-fsai-a-potential-presence-of-undeclared-milk-in-specific",
+   "country": "IE",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "McVities Penguin Bites Baked Snack Crackers Lightly Salted",
+   "reason": "Undeclared milk",
+   "details": "The above batches of McVities Penguin Bites Baked Snack Crackers Lightly Salted may have been mispacked with McVities Penguin Bites Baked Snack Crackers Cheese Flavour",
+   "action": "This may make the affected batches unsafe for consumers who are allergic to or intolerant of milk and, therefore, these consumers should not eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/potential-presence-of-undeclared-milk-in-specific"
+  },
   {
    "id": "ie-fsai-a-update-2-presence-of-peanut-in-all-batches-of-heal",
    "country": "IE",
@@ -212,19 +225,6 @@
    "action": "Consumers are advised not to use the implicated batch.",
    "source": "FSAI",
    "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-bialetti-perfetto-moka-carame"
-  },
-  {
-   "id": "ie-fsai-recall-of-several-supervalu-and-inspired-by-centra",
-   "country": "IE",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Supervalu Smoked Salmon, Supervalu BBQ Hot Smoked Salmon, Supervalu Whiskey Infused Smoked Salmon, Supervalu Organic Irish Smoked Salmon, Supervalu Signature…",
-   "reason": "Presence of Listeria monocytogenes",
-   "details": "In healthy people, symptoms of Listeria monocytogenes infection can include mild flu-like symptoms, or gastrointestinal symptoms such as nausea, vomiting, and diarrhoea. However, in people who are more vulnerable, the infection can be severe and can lead to serious complications. People who are more vulnerable to Listeria monocytogenes infections include pregnant women, infants, older adults, and people with weakened immune systems. The incubation period, the time between initial infection and first symptoms appearing, is on average 3 weeks but can range between 3 and 70 days.",
-   "action": "Consumers are advised not to eat the implicated batches.",
-   "source": "FSAI",
-   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-several-supervalu-and-inspired-by-centra"
   }
  ]
 }

@@ -1,8 +1,36 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley",
+   "country": "US",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Augason Farms Dehydrated Vegetable Medley Blend, Net Wt. 32.5 oz (2lb. 0.5oz) 920 g",
+   "reason": "Undeclared wheat allergen",
+   "details": "Blue Chip Group. Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "lots": "26286-BC1_13OCT26",
+   "action": "Consumers that have purchased the affected Augason Farms Vegetable Medley with the above lot code and have wheat allergies, or sensitivities, are urged to not consume the product and discard it.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley"
+  },
+  {
+   "id": "us-fda-novacab-sapi-de-cv-recalls-multiple-cake-products-because-possibl-1sfalr7",
+   "country": "US",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Suspiros Cakes Multiple cake products",
+   "reason": "Potential to be contaminated with Listeria monocytogenes",
+   "details": "Novacab S.A.P.I de C.V.. Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is issuing a recall regarding multiple cake products because the product has the potential to be contaminated with Listeria monocytogenes, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Although healthy individuals may suffer only short-term symptoms such as high fever, severe headache, stiffness, nausea, abdominal pain, and diarrhea, Listeria infection can cause miscarriages and stillbirths among pregnant women.",
+   "lots": "L11186, L11196, L11206, L11216, L11236, and L11246",
+   "action": "Consumers who have purchased any of the affected cakes bearing Lot Codes L11186, L11196, L11206, L11216, L11236, and L11246 should not to consume them.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-recalls-multiple-cake-products-because-possible-health-risk"
+  },
   {
    "id": "us-fda-raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk",
    "country": "US",

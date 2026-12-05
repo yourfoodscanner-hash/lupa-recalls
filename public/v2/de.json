@@ -1,8 +1,37 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-261204-02-ni-natives-olivenol-extra-orto-mio",
+   "country": "DE",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Natives Olivenöl extra Orto Mio",
+   "reason": "Fremdkörper",
+   "details": "Mögliche Glasfremdkörper",
+   "lots": "Chargennummer: LRE05-1 6292",
+   "bestBefore": "Betroffenes Mindesthaltbarkeitsdatum: 19.06.2027 Chargennummer: LRE05-1 6292",
+   "action": "Von einem Verzehr des Produktes wird aus Gründen des vorbeugenden Verbaucherschutzes dringend abgeraten",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261204_02_NI_Natives_Oliven%C3%B6l_extra_Orto_Mio/261204_02_NI_Natives_Oliven%C3%B6l_extra_Orto_Mio.html"
+  },
+  {
+   "id": "de-lmw-261204-03-bw-irischer-cheddar-gerieben-200-gramm",
+   "country": "DE",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Irischer Cheddar gerieben 200 Gramm",
+   "reason": "Fremdkörper",
+   "details": "Es kann nicht ausgeschlossen werden, dass sich in den Packungen des betroffenen Produkts Fremdkörper aus Metall befinden. Metallische Fremdkörper können Verletzungen im Mund- und Rachenraum sowie innere Verletzungen verursachen. Vom Verzehr des betroffenen Produkts wird daher dringend abgeraten.",
+   "bestBefore": "Mindesthaltbarkeitsdatum 21.02.2027",
+   "action": "Kundinnen und Kunden, welche ein betroffenes Produkt bereits gekauft haben, werden gebeten dieses keinesfalls zu verzehren und stattdessen in den Einkaufsmarkt zurückzubringen. Der Kaufpreis wird selbstverständlich erstattet, auch ohne Kassenbeleg.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261204_03_BW_Irischer_Cheddar_gerieben_200_Gramm/261204_03_BW_Irischer_Cheddar_gerieben_200_Gramm.html"
+  },
   {
    "id": "de-lmw-261203-01-sh-pfefferbeisser",
    "country": "DE",
@@ -554,49 +583,6 @@
    "gtins": [
     "8006363076203"
    ]
-  },
-  {
-   "id": "de-lmw-261019-19-nw-frischkaeseringe",
-   "country": "DE",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "other",
-   "name": "Frischkäseringe Ananas & Mandel",
-   "reason": "Sonstige Gründe",
-   "details": "Grund des Rückrufes ist ein möglicher Insektenbefall in der Mandelmischung, die als Dekoration auf dem Frischkäse verwendet wird.",
-   "bestBefore": "Castello Ananas & Mandel Frischkäsering: 16.12.2026 Milsani Ananas-Papaya-Ring: 25.11.2026, 30.11.2026 Viking…",
-   "action": "Die Produkte sollen entsorgt werden oder in die Verkaufsstelle zurückgebracht werden. Der Kaufpreis wird erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261019_19_NW_Frischkaeseringe/261019_19_NW_Frischkaeseringe_Meldung.html"
-  },
-  {
-   "id": "de-lmw-261020-20-by-dinkel-spaghetti",
-   "country": "DE",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Dinkel Spaghetti mit Wildkräutern, 500 Gramm",
-   "reason": "Krankheitserreger",
-   "details": "In einer Charge der im Produkt verwendeten Wildkräuter von einem externen Zulieferer wurden Salmonellen festgestellt.",
-   "bestBefore": "Mindesthaltbarkeitsdatum 07.2028",
-   "action": "Empfehlung der Firma Hennererhof: Kunden, die das entsprechende Produkt gekauft haben, können diese gegen Erstattung des Kaufpreises selbstverständlich auch ohne Vorlage des Kassenbons in unserem Hofladen am Hennererhof zurückgeben oder auf unsere Kosten zurückschicken.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261020_20_BY_Dinkel_Spaghetti/261020_20_BY_Dinkel_Spaghetti.html"
-  },
-  {
-   "id": "de-lmw-261020-22-he-sumach",
-   "country": "DE",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Sumach gemahlen, 200 Gramm",
-   "reason": "Gesundheitsschädliche Substanz",
-   "details": "In dem betroffenen Produkt wurden die nicht zugelassenen Farbstoffe Sudan I und Sudan IV sowie die Farbstoffe E 122 (Azorubin) und E 124 (Cochenillerot A) nachgewiesen.",
-   "lots": "ME2552508",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 01.09.2027",
-   "action": "Empfehlung der Firma Alfred-Walter Haag (Badiel): Kunden, die das betroffene Produkt gekauft haben, werden dringend gebeten, den Verzehr einzustellen. Das betroffene Produkt kann in der jeweiligen Einkaufsstätte/Verkaufsstelle zurückgegeben werden. Der Kaufpreis wird auch ohne Vorlage des Kassenbons erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261020_22_HE_Sumach/261020_22_HE_Sumach_Meldung.html"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "CZ",
  "recalls": [
   {
@@ -576,110 +576,6 @@
    "bestBefore": "2026.06.03",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202269"
-  },
-  {
-   "id": "cz-pranyr-202178",
-   "country": "CZ",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Směs krájené salátové zeleniny",
-   "reason": "V potravině byla zjištěna přítomnost patogenní bakterie Listeria monocytogenes , která způsobuje onemocnění listeriózu",
-   "details": "V potravině byla zjištěna přítomnost patogenní bakterie Listeria monocytogenes , která způsobuje onemocnění listeriózu.",
-   "lots": "L3407",
-   "bestBefore": "30.08.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202178"
-  },
-  {
-   "id": "cz-pranyr-202223",
-   "country": "CZ",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Čerstvé KUŘECÍ MLETÉ MASO STEHENNÍ",
-   "reason": "V potravině byla zjištěna přítomnost patogenní bakterie Salmonella Infantis , která může způsobit onemocnění - salmonelózu",
-   "details": "V potravině byla zjištěna přítomnost patogenní bakterie Salmonella Infantis , která může způsobit onemocnění - salmonelózu.",
-   "lots": "L: 6233",
-   "bestBefore": "29.08.26",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202223"
-  },
-  {
-   "id": "cz-pranyr-202270",
-   "country": "CZ",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "MILSY BÁNOVECKÉ SYROVÉ NITE NEUDENÉ",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní bílé, modro-šedé a hnědo-oranžové barvy viditelné pouhým okem přes obal potraviny",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní bílé, modro-šedé a hnědo-oranžové barvy viditelné pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení. Potravina měla prošlé datum použitelnosti.",
-   "lots": "šarža č.: L 26 123-22",
-   "bestBefore": "07.06.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202270"
-  },
-  {
-   "id": "cz-pranyr-202271",
-   "country": "CZ",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Jádra vlašských ořechů (nebalené)",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt vývojových stádií škůdců a stopy po jejich činnosti (pavučinky)",
-   "details": "Na povrchu potraviny byl zjištěn výskyt vývojových stádií škůdců a stopy po jejich činnosti (pavučinky). Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení. Výskyt škůdců byl zjištěn i na provozně.",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202271"
-  },
-  {
-   "id": "cz-pranyr-202272",
-   "country": "CZ",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Jádra vlašských ořechů (balené)",
-   "reason": "Uvnitř výrobku pod obalem byl zjištěn výskyt vývojových stádií škůdců a stopy po jejich činnosti (pavučinky)",
-   "details": "Uvnitř výrobku pod obalem byl zjištěn výskyt vývojových stádií škůdců a stopy po jejich činnosti (pavučinky). Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení. Výskyt škůdců byl zjištěn i na provozně.",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202272"
-  },
-  {
-   "id": "cz-pranyr-202273",
-   "country": "CZ",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Skořápkové vlašské ořechy (nebalené)",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní viditelných pouhým okem",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní viditelných pouhým okem. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202273"
-  },
-  {
-   "id": "cz-pranyr-202274",
-   "country": "CZ",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Babiččina volba MOUKA HRUBÁ PŠENIČNÁ",
-   "reason": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti (pavučinky)",
-   "details": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti (pavučinky). Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení. Potravina měla prošlé datum minimální trvanlivosti. Výskyt škůdců byl zjištěn i na provozovně.",
-   "bestBefore": "05.12.2025",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202274"
-  },
-  {
-   "id": "cz-pranyr-202275",
-   "country": "CZ",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Babiččina volba MOUKA HRUBÁ PŠENIČNÁ",
-   "reason": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti (pavučinky)",
-   "details": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti (pavučinky). Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení. Potravina měla prošlé datum minimální trvanlivosti. Výskyt škůdců byl zjištěn i na provozovně.",
-   "bestBefore": "28.04.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202275"
   }
  ]
 }

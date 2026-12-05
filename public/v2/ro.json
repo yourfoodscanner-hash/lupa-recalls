@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-04T04:09:01Z",
+ "generated": "2026-12-05T11:49:03Z",
  "country": "RO",
  "recalls": [
   {
@@ -80,18 +80,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885004",
    "group": "rasff-2026-9912"
-  },
-  {
-   "id": "eu-rasff-ro-2026-9808",
-   "country": "RO",
-   "published": "2026-11-04",
-   "category": "baby",
-   "hazard": "microbe",
-   "name": "Chicken breast",
-   "reason": "Salmonella Infantis in chilled corn fed chicken breast filets from Romania",
-   "details": "Salmonella infantis - pathogenic micro-organisms",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/884751"
   }
  ]
 }
