@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-05T11:49:03Z",
+ "generated": "2026-12-06T11:45:18Z",
  "country": "SE",
  "recalls": [
   {
@@ -106,19 +106,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/884597",
    "group": "rasff-2026-9872"
-  },
-  {
-   "id": "eu-rasff-se-2026-9854",
-   "country": "SE",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Dried Jasmine flowers (herbal tea)",
-   "reason": "Pesticide residues (chlorpyrifos) in dried jasmine flowers (herbal tea) from China via Sweden",
-   "details": "cypermethrin - pesticide residues; chlorfenapyr - pesticide residues; dinotefuran - unauthorised substance - pesticide residues; chlorpyrifos - unauthorised substance - pesticide residues; bifenthrin - pesticide residues; paclobutrazol - pesticide residues; triazophos - pesticide residues; thiamethoxam - pesticide residues; pyridaben - pesticide residues; acetamiprid - pesticide residues; lufenuron - pesticide residues; clothianidin - pesticide residues; imidacloprid - pesticide residues; lambda-cyhalothrin - pesticide residues; emamectin - pesticide residues; chlorantraniliprole - pesticide residues",
-   "action": "Withdrawal from recipient(s)",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/884565"
   }
  ]
 }

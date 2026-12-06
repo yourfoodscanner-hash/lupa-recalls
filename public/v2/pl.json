@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-05T11:49:03Z",
+ "generated": "2026-12-06T11:45:18Z",
  "country": "PL",
  "recalls": [
   {
@@ -150,21 +150,6 @@
    "action": "Nie należy spożywać produktu wskazanego w komunikacie",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-boczku-wedzonego"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-escherichia-coli-produkujacej-toksyne-0yc36qn",
-   "country": "PL",
-   "published": "2026-10-06",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Camembert au lait cru",
-   "reason": "Wykrycie obecności bakterii Escherichia coli produkującej toksynę Shiga (STEC) w dwóch rodzajach sera z surowego mleka krowiego",
-   "details": "Główny Inspektorat Sanitarny został poinformowany poprzez System Wczesnego Ostrzegania o Niebezpiecznej Żywności i Paszach o wycofywaniu z obrotu przez francuską firmę Gillot SAS określonej partii serów z surowego mleka krowiego. Spożycie produktu zanieczyszczonego Escherichia coli produkującą toksynę Shiga (STEC) wiąże się z ryzykiem zatrucia pokarmowego.",
-   "lots": "232511",
-   "bestBefore": "17/10/26, 21/10/26",
-   "action": "Nie należy spożywać produktów wskazanych w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-escherichia-coli-produkujacej-toksyne-shiga-stec-w-dwoch-rodzajach-sera-z-surowego-mleka-krowiego"
   }
  ]
 }

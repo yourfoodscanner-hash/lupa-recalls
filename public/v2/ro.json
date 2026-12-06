@@ -1,8 +1,19 @@
 {
  "version": 2,
- "generated": "2026-12-05T11:49:03Z",
+ "generated": "2026-12-06T11:45:18Z",
  "country": "RO",
  "recalls": [
+  {
+   "id": "eu-rasff-ro-2026-10808",
+   "country": "RO",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "other",
+   "name": "Dairy product",
+   "reason": "Sensory deviations (distinct plastic smell and taste) in a dairy product from Romania",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891146"
+  },
   {
    "id": "eu-rasff-ro-2026-10593",
    "country": "RO",

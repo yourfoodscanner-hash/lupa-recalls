@@ -1,21 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-05T11:49:03Z",
+ "generated": "2026-12-06T11:45:18Z",
  "country": "US",
  "recalls": [
   {
-   "id": "us-fda-blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley",
+   "id": "us-fda-blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-far-0d9m9cp",
    "country": "US",
-   "published": "2026-12-04",
+   "published": "2026-12-05",
    "category": "food",
    "hazard": "allergen",
-   "name": "Augason Farms Dehydrated Vegetable Medley Blend, Net Wt. 32.5 oz (2lb. 0.5oz) 920 g",
+   "name": "Augason Farm Dehydrated Vegetable Medley Blend, Net Wt. 32.5 oz (2lb. 0.5oz) 920 g",
    "reason": "Undeclared wheat allergen",
-   "details": "Blue Chip Group. Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "details": "Blue Chip Group AF. Blue Chip Group of Salt Lake City, Utah is recalling 2091 cans of Augason Farms Vegetable Medley, because it may contain undeclared wheat allergen. People who have an allergy or sensitivity to wheat run the risk of serious or life-threatening allergic reaction if they consume these products.",
    "lots": "26286-BC1_13OCT26",
    "action": "Consumers that have purchased the affected Augason Farms Vegetable Medley with the above lot code and have wheat allergies, or sensitivities, are urged to not consume the product and discard it.",
    "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-af-vegetable-medley"
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-farms-vegetable-medley"
   },
   {
    "id": "us-fda-novacab-sapi-de-cv-recalls-multiple-cake-products-because-possibl-1sfalr7",
@@ -920,50 +920,6 @@
    "gtins": [
     "070552006492"
    ]
-  },
-  {
-   "id": "us-fda-100002",
-   "country": "US",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Holsum Spinach Flour Tortillas Large, 8 count (20 oz.)",
-   "reason": "Undeclared colors (FD&C Blue No. 1 and FD&C Yellow No. 5)",
-   "details": "Holsum De Puerto Rico, Inc. (Toa Baja, PR). FDA Class II. PR, US Virgin Islands",
-   "bestBefore": "10/04/26, 10/12/26, 10/27/26, 11/02/26, 11/10/26, 11/25/26, 12/06/26, 12/07/26, 12/17/26",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100002&limit=100",
-   "gtins": [
-    "810023430629"
-   ]
-  },
-  {
-   "id": "us-fda-100096",
-   "country": "US",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Pur Aqua Sparkling Frost Cherry Limeade 17 oz",
-   "reason": "May contain undeclared aspartame.",
-   "details": "Refresco Beverages US Inc (Tampa, FL). FDA Class III. Florida with further downstream distribution to retail stores",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100096&limit=100",
-   "gtins": [
-    "4099100167023"
-   ]
-  },
-  {
-   "id": "us-fda-99992",
-   "country": "US",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "other",
-   "name": "Made From Plants",
-   "reason": "defective packaging; packaging can rupture/explode during cooking.",
-   "details": "DARING FOODS INC (Long Beach, CA). FDA Class II. Product was distributed to a single retail grocery chain customer with multiple locations in Florida and one location in North Carolina. A total of 6 locations received recalled product.",
-   "lots": "2576",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99992&limit=100"
   }
  ]
 }

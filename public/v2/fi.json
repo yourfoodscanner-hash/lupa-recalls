@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-05T11:49:03Z",
+ "generated": "2026-12-06T11:45:18Z",
  "country": "FI",
  "recalls": [
   {
@@ -107,18 +107,6 @@
     "6430017900576",
     "6410405224316"
    ]
-  },
-  {
-   "id": "fi-ruokavirasto-taytetyn-patongin-ainesosaluettelo-virheellinen-allergeenivaara",
-   "country": "FI",
-   "published": "2026-10-06",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Chef Lundén Kana-caesar patonki 200 g",
-   "reason": "Täytetyn patongin ainesosaluettelo virheellinen, allergeenivaara",
-   "details": "Lunden Food OÜ ilmoitti tekevänsä takaisinvedon tuotteelle Chef Lundén Kana-caesar patonki 200 g. Osassa yhden tuote-erän pakkauksia on toisen tuotteen takaetiketti, jossa on mm. ainesosaluettelo. Virheen vuoksi etiketti ei kerro kaikkia tuotteen sisältämiä ainesosia, mm. anjovisuute on mainitsematta. Erityisesti kalalle allergisten on syytä huomioida asia.",
-   "source": "Ruokavirasto",
-   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/taytetyn-patongin-ainesosaluettelo-virheellinen-allergeenivaara/"
   }
  ]
 }

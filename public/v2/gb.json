@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-05T11:49:03Z",
+ "generated": "2026-12-06T11:45:18Z",
  "country": "GB",
  "recalls": [
   {
@@ -231,32 +231,6 @@
    "action": "If you have bought the above products, do not eat them. Instead, return them to where you bought them from for a full refund. For further information, please contact 01133 827009 or hello@arlafoods.com.",
    "source": "Food Standards Agency (FSA)",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-51-2026"
-  },
-  {
-   "id": "gb-fsa-aa-48-2026",
-   "country": "GB",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Bakewell Flapjack (Undeclared allergens: Almonds (nuts), Soya, Wheat (gluten)), Raspberry Yoghurt Flapjack (Undeclared allergens: Soya and Wheat (gluten))…",
-   "reason": "Undeclared allergens",
-   "details": "Full On Flapjacks. Bakewell Flapjack (Undeclared allergens: Almonds (nuts), Soya, Wheat (gluten)) All pack sizes; Raspberry Yoghurt Flapjack (Undeclared allergens: Soya and Wheat (gluten)) All pack sizes; White Chocolate Flapjack (Undeclared allergens: Soya and Wheat (gluten)) All pack sizes; Blueberry Swirl Flapjack (Undeclared allergens: Soya and Wheat (gluten)) All pack sizes; Caramel Flapjack (Undeclared allergens: Soya and Wheat (gluten)) All pack sizes. Almonds (nuts), Soya, Wheat (gluten) These products contain almonds, soya and wheat, making them a possible health risk for anyone with an allergy to almonds (nuts) or soya, and/or an allergy or intolerance to wheat containing gluten, or with coeliac disease",
-   "action": "If you have bought any of the above products and have an allergy to almonds (nuts) or soya, and/or an allergy or intolerance to wheat containing gluten, or with coeliac disease, do not eat them. Instead return them to the store from where they were bought for a full refund.",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-48-2026"
-  },
-  {
-   "id": "gb-fsa-prin-50-2026",
-   "country": "GB",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "SUPERVALU SIGNATURE TASTE APPLEWOOD SMOKED SALMON, SUPERVALU SIGNATURE TASTE PRAWN COCKTAIL, SUPERVALU BBQ SMOKED SALMON, SUPERVALU PRAWN COCKTAIL 180g…",
-   "reason": "Contamination with Listeria monocytogenes",
-   "details": "SUPERVALU SIGNATURE TASTE APPLEWOOD SMOKED SALMON 100g; SUPERVALU SIGNATURE TASTE PRAWN COCKTAIL 180g; SUPERVALU BBQ SMOKED SALMON 100g; SUPERVALU PRAWN COCKTAIL 180g 180g; SUPERVALU SMOKED SALMON 100g 100g; CENTRA BBQ SALMON 100g; CENTRA SMOKED SALMON 100g; INSPIRED BY CENTRA APPLEWOOD SMOKED SALMON 80g; INSPIRED BY CENTRA ATLANTIC PRAWN COCKTAIL 180g. The presence of Listeria monocytogenes in the products listed above. Symptoms caused by Listeria monocytogenes can be similar to flu and include high temperature, muscle ache or pain, chills, feeling or being sick and diarrhoea. However, in rare cases, the infection can be more severe, causing serious complications, such as meningitis. Some people are more vulnerable to listeria infections, including those over 65 years of age, pregnant…",
-   "action": "If you have bought any of the above products, do not eat them. Instead, return them to where you bought them from for a full refund.",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-50-2026"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-05T11:49:03Z",
+ "generated": "2026-12-06T11:45:18Z",
  "country": "HR",
  "recalls": [
   {
@@ -457,19 +457,6 @@
    "bestBefore": "24.02.2027",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-barebells-plocica-soft-protein-bar-coco-choco-55-g/"
-  },
-  {
-   "id": "hr-hapih-30840",
-   "country": "HR",
-   "published": "2026-06-08",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Ile de France Petit Brie 125g, Ile de France Petit Camembert, 125g",
-   "reason": "prisutnosti enterotoksina bakterije Staphylococcus auerus u proizvodu",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da se iz predostrožnosti opozivaju sljedeći proizvodi:",
-   "bestBefore": "06/06/27, 09/06/27",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-ile-de-france-petit-brie-125g-ile-de-france-petit-camembert-125g/"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-05T11:49:03Z",
+ "generated": "2026-12-06T11:45:18Z",
  "country": "FR",
  "recalls": [
   {
@@ -4136,110 +4136,6 @@
    "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/23913/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0113",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Bœuf haché à la demande",
-   "brand": "Auchan (en Vente Assistée)",
-   "reason": "Présence de salmonella spp (agent responsable de la salmonellose)",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23784/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0223",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "other",
-   "name": "Paté de canard 280g",
-   "brand": "Le Cochon du Madres",
-   "reason": "Anomalies de conditionnement",
-   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23895/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0226",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Moules de bouchot stg vendues au rayon traditionnel",
-   "brand": "Filière Qualité Carrefour",
-   "reason": "Analyse non conforme en e. coli",
-   "details": "Escherichia coli",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23898/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0228",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Crousty poulet et riz et sauce blanche, sauce blanche épicée, sauce curry",
-   "reason": "Présence de listéria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23900/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0229",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Tenders strips oumaty (800gr x 7) 5,6kg",
-   "brand": "Oumaty",
-   "reason": "Antibiotique détecté dans dans de la viande de poulet utilisée pour la fabrication du produit",
-   "details": "Résidus de médicaments vétérinaires",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23901/interne",
-   "gtins": [
-    "3701479401073"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0230",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Filet de sardine",
-   "brand": "Sans",
-   "reason": "Présence d'histamine supérieure à la norme autorisée",
-   "details": "Toxines endogènes : histamine",
-   "action": "Ne plus consommer. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23902/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0233",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Sucre roux pure canne",
-   "brand": "Gardel Sa",
-   "reason": "Suspicion de présence de corps étrangers en plastique blanc",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23905/interne",
-   "gtins": [
-    "3337708810011",
-    "3337708820027"
-   ]
   }
  ]
 }

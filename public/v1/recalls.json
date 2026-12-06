@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-05T11:49:03Z",
+ "generated": "2026-12-06T11:45:18Z",
  "recalls": [
   {
    "id": "be-favv-terugroeping-van-terra-distribution",
@@ -87,6 +87,28 @@
    "details": "fragments metal - foreign bodies / physical danger",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890909"
+  },
+  {
+   "id": "eu-rasff-it-2026-10793",
+   "country": "IT",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Extra Virgin Olive Oil",
+   "reason": "Foreign objects (glass fragments) in olive oil from Italy",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891130"
+  },
+  {
+   "id": "eu-rasff-ro-2026-10808",
+   "country": "RO",
+   "published": "2026-12-04",
+   "category": "food",
+   "hazard": "other",
+   "name": "Dairy product",
+   "reason": "Sensory deviations (distinct plastic smell and taste) in a dairy product from Romania",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891146"
   },
   {
    "id": "fr-rc-2026-12-0021",
@@ -6048,35 +6070,6 @@
    "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/dmbio-pinienkerne-60g"
   },
   {
-   "id": "be-favv-terugroeping-van-het-favv-159",
-   "country": "BE",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi crackers",
-   "brand": "Golden Turtle",
-   "reason": "Te hoog gehalte aan glycidyl esters",
-   "details": "Naam van het product: Wasabi crackers; Merk: Golden Turtle; Houdbaarheidsdata (THT): 02-02-27, 24-02-27, 19-03-27, 18-05-27, 05-06-27; Aard van de verpakking: plastic zakje; Inhoud: 125g",
-   "bestBefore": "02-02-27, 24-02-27, 19-03-27, 18-05-27, 05-06-27",
-   "action": "Het FAVV vraagt om het product niet te consumeren en het terug te brengen naar het verkooppunt.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-159"
-  },
-  {
-   "id": "be-favv-terugroeping-van-holland-and-barrett-3",
-   "country": "BE",
-   "published": "2026-11-05",
-   "category": "supplement",
-   "hazard": "chemical",
-   "name": "Shilajit 40% Fulvinezuur",
-   "brand": "Holland & Barrett",
-   "reason": "Te hoog gehalte aan minerale oliën MOAH",
-   "details": "Naam van het product: Shilajit 40% Fulvinezuur; Merk: Holland & Barrett; Minimale houdbaarheidsdata (THT): alle; Lotnummers: alle; Periode van verkoop: alle; Aard van de verpakking: Plastic; Inhoud: 500mg - 60 capsules",
-   "action": "Holland & Barrett vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar een van onze winkels, waar ze een terugbetaling zullen ontvangen.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-holland-and-barrett-3"
-  },
-  {
    "id": "de-lmw-261105-02-by-pinienkerne",
    "country": "DE",
    "published": "2026-11-05",
@@ -6104,19 +6097,6 @@
    "action": "Empfehlung der Alnatura Produktions- und Handels GmbH: Kundinnen und Kunden, die die Alnatura Pinienkerne oder den Alnatura Salatkerne-Mix mit den oben genannten Mindesthaltbarkeitsdaten (MHD) zu Hause haben, sollten diese nicht mehr verzehren. Sie können die Packungen zurückbringen und erhalten selbstverständlich Ersatz.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261105_03_HE_Pinien_Salatkerne/261105_03_HE_Pinien_Salatkerne.html"
-  },
-  {
-   "id": "eu-rasff-se-2026-9854",
-   "country": "SE",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Dried Jasmine flowers (herbal tea)",
-   "reason": "Pesticide residues (chlorpyrifos) in dried jasmine flowers (herbal tea) from China via Sweden",
-   "details": "cypermethrin - pesticide residues; chlorfenapyr - pesticide residues; dinotefuran - unauthorised substance - pesticide residues; chlorpyrifos - unauthorised substance - pesticide residues; bifenthrin - pesticide residues; paclobutrazol - pesticide residues; triazophos - pesticide residues; thiamethoxam - pesticide residues; pyridaben - pesticide residues; acetamiprid - pesticide residues; lufenuron - pesticide residues; clothianidin - pesticide residues; imidacloprid - pesticide residues; lambda-cyhalothrin - pesticide residues; emamectin - pesticide residues; chlorantraniliprole - pesticide residues",
-   "action": "Withdrawal from recipient(s)",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/884565"
   },
   {
    "id": "fr-rc-2026-11-0032",
@@ -8788,110 +8768,6 @@
    ]
   },
   {
-   "id": "fr-rc-2026-10-0113",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Bœuf haché à la demande",
-   "brand": "Auchan (en Vente Assistée)",
-   "reason": "Présence de salmonella spp (agent responsable de la salmonellose)",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23784/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0223",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "other",
-   "name": "Paté de canard 280g",
-   "brand": "Le Cochon du Madres",
-   "reason": "Anomalies de conditionnement",
-   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23895/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0226",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Moules de bouchot stg vendues au rayon traditionnel",
-   "brand": "Filière Qualité Carrefour",
-   "reason": "Analyse non conforme en e. coli",
-   "details": "Escherichia coli",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23898/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0228",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Crousty poulet et riz et sauce blanche, sauce blanche épicée, sauce curry",
-   "reason": "Présence de listéria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23900/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0229",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Tenders strips oumaty (800gr x 7) 5,6kg",
-   "brand": "Oumaty",
-   "reason": "Antibiotique détecté dans dans de la viande de poulet utilisée pour la fabrication du produit",
-   "details": "Résidus de médicaments vétérinaires",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23901/interne",
-   "gtins": [
-    "3701479401073"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0230",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Filet de sardine",
-   "brand": "Sans",
-   "reason": "Présence d'histamine supérieure à la norme autorisée",
-   "details": "Toxines endogènes : histamine",
-   "action": "Ne plus consommer. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23902/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0233",
-   "country": "FR",
-   "published": "2026-10-21",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Sucre roux pure canne",
-   "brand": "Gardel Sa",
-   "reason": "Suspicion de présence de corps étrangers en plastique blanc",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23905/interne",
-   "gtins": [
-    "3337708810011",
-    "3337708820027"
-   ]
-  },
-  {
    "id": "si-gov-mleta-kava",
    "country": "SI",
    "published": "2026-10-20",
@@ -9223,33 +9099,6 @@
    "action": "Nie należy spożywać produktu wskazanego w komunikacie",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-boczku-wedzonego"
-  },
-  {
-   "id": "fi-ruokavirasto-taytetyn-patongin-ainesosaluettelo-virheellinen-allergeenivaara",
-   "country": "FI",
-   "published": "2026-10-06",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Chef Lundén Kana-caesar patonki 200 g",
-   "reason": "Täytetyn patongin ainesosaluettelo virheellinen, allergeenivaara",
-   "details": "Lunden Food OÜ ilmoitti tekevänsä takaisinvedon tuotteelle Chef Lundén Kana-caesar patonki 200 g. Osassa yhden tuote-erän pakkauksia on toisen tuotteen takaetiketti, jossa on mm. ainesosaluettelo. Virheen vuoksi etiketti ei kerro kaikkia tuotteen sisältämiä ainesosia, mm. anjovisuute on mainitsematta. Erityisesti kalalle allergisten on syytä huomioida asia.",
-   "source": "Ruokavirasto",
-   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/taytetyn-patongin-ainesosaluettelo-virheellinen-allergeenivaara/"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-escherichia-coli-produkujacej-toksyne-0yc36qn",
-   "country": "PL",
-   "published": "2026-10-06",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Camembert au lait cru",
-   "reason": "Wykrycie obecności bakterii Escherichia coli produkującej toksynę Shiga (STEC) w dwóch rodzajach sera z surowego mleka krowiego",
-   "details": "Główny Inspektorat Sanitarny został poinformowany poprzez System Wczesnego Ostrzegania o Niebezpiecznej Żywności i Paszach o wycofywaniu z obrotu przez francuską firmę Gillot SAS określonej partii serów z surowego mleka krowiego. Spożycie produktu zanieczyszczonego Escherichia coli produkującą toksynę Shiga (STEC) wiąże się z ryzykiem zatrucia pokarmowego.",
-   "lots": "232511",
-   "bestBefore": "17/10/26, 21/10/26",
-   "action": "Nie należy spożywać produktów wskazanych w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-escherichia-coli-produkujacej-toksyne-shiga-stec-w-dwoch-rodzajach-sera-z-surowego-mleka-krowiego"
   },
   {
    "id": "si-gov-gumijasti-bonboni",
@@ -10410,19 +10259,6 @@
    "bestBefore": "24.02.2027",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-barebells-plocica-soft-protein-bar-coco-choco-55-g/"
-  },
-  {
-   "id": "hr-hapih-30840",
-   "country": "HR",
-   "published": "2026-06-08",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Ile de France Petit Brie 125g, Ile de France Petit Camembert, 125g",
-   "reason": "prisutnosti enterotoksina bakterije Staphylococcus auerus u proizvodu",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da se iz predostrožnosti opozivaju sljedeći proizvodi:",
-   "bestBefore": "06/06/27, 09/06/27",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-ile-de-france-petit-brie-125g-ile-de-france-petit-camembert-125g/"
   }
  ]
 }

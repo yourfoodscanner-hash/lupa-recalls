@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-05T11:49:03Z",
+ "generated": "2026-12-06T11:45:18Z",
  "country": "BE",
  "recalls": [
   {
@@ -172,35 +172,6 @@
    "action": "Het FAVV vraagt om het product niet te consumeren en het terug te brengen naar het verkooppunt.",
    "source": "FAVV",
    "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-160"
-  },
-  {
-   "id": "be-favv-terugroeping-van-het-favv-159",
-   "country": "BE",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi crackers",
-   "brand": "Golden Turtle",
-   "reason": "Te hoog gehalte aan glycidyl esters",
-   "details": "Naam van het product: Wasabi crackers; Merk: Golden Turtle; Houdbaarheidsdata (THT): 02-02-27, 24-02-27, 19-03-27, 18-05-27, 05-06-27; Aard van de verpakking: plastic zakje; Inhoud: 125g",
-   "bestBefore": "02-02-27, 24-02-27, 19-03-27, 18-05-27, 05-06-27",
-   "action": "Het FAVV vraagt om het product niet te consumeren en het terug te brengen naar het verkooppunt.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-159"
-  },
-  {
-   "id": "be-favv-terugroeping-van-holland-and-barrett-3",
-   "country": "BE",
-   "published": "2026-11-05",
-   "category": "supplement",
-   "hazard": "chemical",
-   "name": "Shilajit 40% Fulvinezuur",
-   "brand": "Holland & Barrett",
-   "reason": "Te hoog gehalte aan minerale oliën MOAH",
-   "details": "Naam van het product: Shilajit 40% Fulvinezuur; Merk: Holland & Barrett; Minimale houdbaarheidsdata (THT): alle; Lotnummers: alle; Periode van verkoop: alle; Aard van de verpakking: Plastic; Inhoud: 500mg - 60 capsules",
-   "action": "Holland & Barrett vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar een van onze winkels, waar ze een terugbetaling zullen ontvangen.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-holland-and-barrett-3"
   }
  ]
 }
