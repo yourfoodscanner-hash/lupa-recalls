@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-06T11:45:18Z",
+ "generated": "2026-12-07T13:08:35Z",
  "country": "RO",
  "recalls": [
   {
@@ -66,31 +66,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888019",
    "group": "rasff-2026-10303"
-  },
-  {
-   "id": "eu-rasff-ro-2026-9864",
-   "country": "RO",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Bio-Pinienkerne - organic pine nuts",
-   "reason": "Salmonella Cubana in organic pine nuts from Italy",
-   "details": "Salmonella cubana - pathogenic micro-organisms",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885147",
-   "group": "rasff-2026-9864"
-  },
-  {
-   "id": "eu-rasff-ro-2026-9912",
-   "country": "RO",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "other",
-   "name": "Various meat products including poultry products and non poultry products",
-   "reason": "Insufficient sterilisation levels in tinned food produced in France",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885004",
-   "group": "rasff-2026-9912"
   }
  ]
 }

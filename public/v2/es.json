@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-06T11:45:18Z",
+ "generated": "2026-12-07T13:08:35Z",
  "country": "ES",
  "recalls": [
   {
@@ -196,21 +196,6 @@
    "action": "en clara de huevo pasteurizada de la marca Casa de Castrelo con fecha de caducidad 27/10/2026 Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
    "url": "https://www.aesan.gob.es/alertas/2026_74"
-  },
-  {
-   "id": "es-aesan-es2026-637",
-   "country": "ES",
-   "published": "2026-10-22",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Marvalmar Mejillón de Chile cocido",
-   "reason": "Presencia de Listeria monocytogenes",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por las autoridades sanitarias de la Comunidad de Madrid, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la presencia de Listeria monocytogenes en mejillones cocidos de la marca Marvalmar con fecha de caducidad 20/11/2026. Según la información disponible, la distribución ha sido a las comunidades autónomas de Castilla - La Mancha, Castilla y León y Comunidad de Madrid.",
-   "lots": "387/21096 1809",
-   "bestBefore": "20/11/2026",
-   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_72"
   }
  ]
 }

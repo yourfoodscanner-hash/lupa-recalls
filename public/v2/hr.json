@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-06T11:45:18Z",
+ "generated": "2026-12-07T13:08:35Z",
  "country": "HR",
  "recalls": [
   {
@@ -443,20 +443,6 @@
    "bestBefore": "26.11.26, 01.12.26, 03.12.26",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-grof-lovski-salama-s-mesom-jelena-250-g/"
-  },
-  {
-   "id": "hr-hapih-30854",
-   "country": "HR",
-   "published": "2026-06-09",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "BAREBELLS PLOČICA SOFT PROTEIN BAR COCO CHOCO 55 g",
-   "reason": "neoznačenih alergena kikirikija i proteina soje na proizvodu",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda BAREBELLS PLOČICA, SOFT PROTEIN BAR COCO CHOCO 55 g, LOT broja L 6055-R, najbolje upotrijebiti do 24.02.2027., zbog neoznačenih alergena kikirikija i proteina soje na proizvodu.",
-   "lots": "L 6055-R",
-   "bestBefore": "24.02.2027",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-barebells-plocica-soft-protein-bar-coco-choco-55-g/"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-06T11:45:18Z",
+ "generated": "2026-12-07T13:08:35Z",
  "country": "NL",
  "recalls": [
   {
@@ -286,21 +286,6 @@
    "action": "Eet het product niet.",
    "source": "NVWA",
    "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/23/veiligheidswaarschuwing-melkunie-protein-pudding"
-  },
-  {
-   "id": "nl-nvwa-ah-ossenworst-van-albert-heijn",
-   "country": "NL",
-   "published": "2026-10-22",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "AH Ossenworst van Albert Heijn",
-   "brand": "Albert Heijn",
-   "reason": "De shigatoxine-producerende E. coli-bacterie (STEC) kan aanwezig zijn in het product",
-   "details": "Te gebruiken tot (TGT): 20-10-2026, 21-10-2026, 23-10-2026 en 26-10-2026",
-   "bestBefore": "20-10-2026, 21-10-2026, 23-10-2026, 26-10-2026",
-   "action": "Eet de ossenworst niet",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/22/veiligheidswaarschuwing-ah-ossenworst-van-albert-heijn"
   }
  ]
 }

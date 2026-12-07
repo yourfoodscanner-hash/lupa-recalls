@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-06T11:45:18Z",
+ "generated": "2026-12-07T13:08:35Z",
  "country": "CH",
  "recalls": [
   {
@@ -439,30 +439,6 @@
    "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Action Switzerland das Produkt «Cokoc Fruchtgummi Spiegeleier 80 g» aufgrund von Schimmel zurück",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1150"
-  },
-  {
-   "id": "ch-recallswiss-1147",
-   "country": "CH",
-   "published": "2026-10-07",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "RAP Tartare Manzo 1400g 20x70g Cg",
-   "reason": "Nachweis von Escherichia coli",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Rapelli Orior Food AG das Produkt «RAP Tartare Manzo 1400g 20x70g Cg» wegen Nachweis von Escherichia coli zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1147"
-  },
-  {
-   "id": "ch-recallswiss-1148",
-   "country": "CH",
-   "published": "2026-10-07",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Terrine de jarret de porc (360g.), en bocal en verre",
-   "reason": "Verdacht auf Botulismus",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Le Grand’Joie das Produkt «Terrine de jarret de porc (360g), en bocal en verre» wegen Verdacht auf Botulismus zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1148"
   }
  ]
 }

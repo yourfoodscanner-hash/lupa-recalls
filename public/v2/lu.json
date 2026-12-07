@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-06T11:45:18Z",
+ "generated": "2026-12-07T13:08:35Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-rappel-coques-vendues-en-vrac",
+   "country": "LU",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Coques",
+   "reason": "Présence E.coli",
+   "details": "Période de vente : 28/11/2026 - 30/11/2026. Vente confirmée au Luxembourg par: Auchan. Une vente par d'autres exploitants ne peut être exclue.",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-coques-vendues-en-vrac.html"
+  },
   {
    "id": "lu-alva-2026-11-rappel-bifana-dinde-marinee-de-la-marque-cobolux-emo",
    "country": "LU",
@@ -396,20 +408,6 @@
    "gtins": [
     "5711953221408"
    ]
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-bohnenkraut-gerebelt-und-getrocknet-de-la-marque-07rt4jr",
-   "country": "LU",
-   "published": "2026-10-22",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Bohnenkraut gerebelt und getrocknet",
-   "brand": "Natur und Mensch Lebensbaum",
-   "reason": "Teneur trop élevée en alcaloïdes pyrrolizidiniques",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "103150- 08/2028* ; 104062 - 12/2028 ; 104731 - 03/2029",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-bohnenkraut-gerebelt-und-getrocknet-de-la-marque-natur-und-mensch-lebensbaum.html"
   }
  ]
 }

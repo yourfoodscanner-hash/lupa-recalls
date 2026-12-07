@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-06T11:45:18Z",
+ "generated": "2026-12-07T13:08:35Z",
  "country": "US",
  "recalls": [
   {
@@ -126,6 +126,21 @@
    "lots": "W4105",
    "source": "U.S. Food and Drug Administration (FDA)",
    "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100147&limit=100"
+  },
+  {
+   "id": "us-fda-100167",
+   "country": "US",
+   "published": "2026-11-25",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "ORGANIC MUNG BEANS. 2lb (907g) - packed in a plastic bag",
+   "reason": "Product may contain glass fragments approximately 5 mm in diameter.",
+   "details": "Vitamin Cottage Natural Foods Market, Inc (Lakewood, CO). FDA Class II. Recalled product was distributed in the following states: AR, AZ, CO, IA, ID, KS, LA, MN, MO, MS, MT, ND, NE, NM, NV, OK, OR, SD, TX, UT, WA, WI, and WY.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100167&limit=100",
+   "gtins": [
+    "000080112600"
+   ]
   },
   {
    "id": "us-fda-100180",
@@ -887,38 +902,6 @@
    "gtins": [
     "868592000002",
     "868592000040"
-   ]
-  },
-  {
-   "id": "us-fda-natural-grocers-recalls-natural-grocers-brand-organic-2-pound-mun-19852rr",
-   "country": "US",
-   "published": "2026-10-22",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Natural Grocers 2 pound Mung Beans",
-   "reason": "Possible foreign material contamination with glass",
-   "details": "Vitamin Cottage Natural Food Markets, Inc.. 10/22/2026 , Vitamin Cottage Natural Food Markets, Inc., Lakewood, Colorado, is recalling Natural Grocers Brand Organic 2-Pound Mung Beans due to the potential presence of glass.",
-   "action": "Consumers who purchased this product should discontinue use immediately and either discard it or return it for a full refund or credit.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/natural-grocers-recalls-natural-grocers-brand-organic-2-pound-mung-beans-due-potential-presence",
-   "gtins": [
-    "000080112600"
-   ]
-  },
-  {
-   "id": "us-fda-winco-foods-llc-issues-allergy-alert-undeclared-sesame-hoagie-rolls",
-   "country": "US",
-   "published": "2026-10-22",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "WinCo Foods Hoagie Rolls",
-   "reason": "Undeclared sesame",
-   "details": "WinCo Foods LLC. October 22, 2026 - WinCo Foods of Boise, ID is recalling the following WinCo Foods Brand Hoagie Rolls due to undeclared sesame.",
-   "action": "Consumers are advised not to consume the hoagie rolls if they have a sensitivity or allergy to sesame, and to return them to their nearest WinCo Foods location for a refund.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/winco-foods-llc-issues-allergy-alert-undeclared-sesame-hoagie-rolls",
-   "gtins": [
-    "070552006492"
    ]
   }
  ]
