@@ -1,8 +1,33 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "IT",
  "recalls": [
+  {
+   "id": "eu-rasff-it-2026-10818",
+   "country": "IT",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Frozen gutted headless sardine",
+   "reason": "Histamine in frozen sardines from Croatia",
+   "details": "histamine - biological contaminants",
+   "action": "Withdrawal from recipient(s)",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891520"
+  },
+  {
+   "id": "eu-rasff-it-2026-10820",
+   "country": "IT",
+   "published": "2026-12-07",
+   "category": "supplement",
+   "hazard": "other",
+   "name": "Integratore alimentare Serenity+ Energia positiva - Gocce di Litio spray",
+   "reason": "Unauthorized substance (lithium) in food supplements",
+   "action": "Recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891476"
+  },
   {
    "id": "eu-rasff-it-2026-10772",
    "country": "IT",

@@ -1,8 +1,26 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-sauce-caesar-de-la-marque-a-olivier",
+   "country": "LU",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Sauce Caesar",
+   "brand": "A L'OLIVIER",
+   "reason": "Présence de l'allergène lait non mentionnée sur l'étiquette",
+   "details": "Période de vente : 27/08/2026 – 04/12/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "L383, L384, L453",
+   "bestBefore": "08/2027 & 10/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/avertissement-allergene-sauce-caesar-de-la-marque-a-olivier.html",
+   "gtins": [
+    "83280160070683"
+   ]
+  },
   {
    "id": "lu-alva-2026-12-rappel-coques-vendues-en-vrac",
    "country": "LU",
@@ -14,6 +32,25 @@
    "details": "Période de vente : 28/11/2026 - 30/11/2026. Vente confirmée au Luxembourg par: Auchan. Une vente par d'autres exploitants ne peut être exclue.",
    "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-coques-vendues-en-vrac.html"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-melange-salade-la-croquante-de-la-marque-daco-bello",
+   "country": "LU",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Mélange Salade La Croquante",
+   "brand": "DACO BELLO",
+   "reason": "Teneur trop élevée en résidus de pesticides",
+   "details": "Période de vente : 18/11/2026 - 01/12/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "16317014",
+   "bestBefore": "11/07/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-melange-salade-la-croquante-de-la-marque-daco-bello.html",
+   "gtins": [
+    "3270720000308"
+   ],
+   "group": "gtin-3270720000308"
   },
   {
    "id": "lu-alva-2026-11-rappel-bifana-dinde-marinee-de-la-marque-cobolux-emo",
@@ -259,8 +296,7 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-wasabi-rice-crackers-de-la-marque-golden-turtle.html",
    "gtins": [
     "8717703617092"
-   ],
-   "group": "gtin-8717703617092"
+   ]
   },
   {
    "id": "lu-alva-2026-11-rappel-chou-vert-frise-vendu-en-vrac",

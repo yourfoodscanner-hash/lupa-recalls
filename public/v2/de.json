@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "DE",
  "recalls": [
   {
@@ -564,24 +564,6 @@
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261016_17_NI_Bohnenkraut,_gerebelt_und_getrocknet,_25_Gramm/261016_17_NI_Bohnenkraut,_gerebelt_und_getrocknet,_25_Gramm.html",
    "gtins": [
     "4012346154602"
-   ]
-  },
-  {
-   "id": "de-lmw-261023-23-nw-kaffee-gemahlen",
-   "country": "DE",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Gemahlener Kaffee mit Karamellgeschmack, 250 Gramm",
-   "reason": "Rückstände und Kontaminanten",
-   "details": "Dieses Produkt wird zurückgerufen, da bei den Tests festgestellt wurde, dass der Gehalt an Ochratoxin A den zulässigen Grenzwert überschreitet.",
-   "lots": "LC5 BD149T",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 29.05.2027",
-   "action": "Falls du das Produkt gekauft hast, verwende es bitte ab sofort nicht mehr und bringe es zu einem TK Maxx Store zurück.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261023_23_NW_Kaffee_gemahlen/261023_23_NW_Kaffee_gemahlen_Meldung.html",
-   "gtins": [
-    "8006363076203"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "ES",
  "recalls": [
   {
@@ -166,36 +166,6 @@
    "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
    "url": "https://www.aesan.gob.es/alertas/2026_75"
-  },
-  {
-   "id": "es-aesan-es2026-621",
-   "country": "ES",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "EROSKI Salsa Ricotta",
-   "reason": "Presencia de cuerpos extraños (fragmentos de vidrio)",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Foral de Navarra, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la presencia de cuerpos extraños (fragmentos de vidrio) en el producto Salsa Ricota de la marca EROSKI, del lote LA310CRI01 de fecha de caducidad 06/11/2028.",
-   "lots": "LA310CRI01",
-   "bestBefore": "06/11/2028",
-   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_73"
-  },
-  {
-   "id": "es-aesan-es2026-642",
-   "country": "ES",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Casa de Castrelo Clara de huevo pasteurizada",
-   "reason": "Presencia de Salmonella spp.",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por las autoridades sanitarias de la Junta de Andalucía a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI) de la presencia de Salmonella spp. Según la información disponible, la distribución inicial ha sido a la comunidad autónoma de Andalucía, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
-   "lots": "6265",
-   "bestBefore": "27/10/26",
-   "action": "en clara de huevo pasteurizada de la marca Casa de Castrelo con fecha de caducidad 27/10/2026 Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_74"
   }
  ]
 }

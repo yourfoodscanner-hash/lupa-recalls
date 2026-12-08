@@ -1,37 +1,37 @@
 {
- "generated": "2026-12-07T13:08:35Z",
- "total": 671,
+ "generated": "2026-12-08T14:15:31Z",
+ "total": 657,
  "curated": 0,
  "byCountry": {
-  "FR": 260,
-  "LU": 26,
-  "US": 59,
+  "FR": 252,
+  "HU": 11,
+  "LU": 28,
+  "AT": 9,
+  "CH": 39,
+  "IT": 18,
+  "SK": 6,
+  "US": 67,
   "BE": 11,
-  "DE": 38,
-  "IT": 16,
+  "DE": 37,
   "RO": 5,
-  "GB": 16,
-  "IE": 16,
-  "SI": 105,
-  "CH": 36,
+  "GB": 15,
+  "IE": 15,
+  "SI": 103,
   "FI": 7,
-  "CZ": 43,
-  "SK": 5,
-  "HU": 10,
-  "NL": 17,
+  "CZ": 39,
+  "NL": 16,
   "NO": 16,
   "DK": 22,
   "SE": 7,
   "MT": 4,
-  "ES": 13,
+  "ES": 11,
   "BG": 3,
   "IS": 11,
-  "PL": 10,
+  "PL": 9,
   "GR": 6,
   "CY": 1,
   "PT": 4,
-  "AT": 8,
-  "HR": 32,
+  "HR": 31,
   "EE": 1,
   "XK": 10,
   "BA": 1,
@@ -41,11 +41,11 @@
   "rappelconso": {
    "enabled": true,
    "ok": true,
-   "seen": 19423,
-   "published": 260,
+   "seen": 19432,
+   "published": 252,
    "dropped": {
-    "kategorija koju LUPA ne prikazuje": 4949,
-    "starije od prozora": 14214
+    "kategorija koju LUPA ne prikazuje": 4953,
+    "starije od prozora": 14227
    },
    "carried": 0,
    "error": null
@@ -53,10 +53,10 @@
   "lebensmittelwarnung": {
    "enabled": true,
    "ok": true,
-   "seen": 238,
-   "published": 38,
+   "seen": 236,
+   "published": 37,
    "dropped": {
-    "starije od prozora": 200
+    "starije od prozora": 199
    },
    "carried": 0,
    "error": null
@@ -64,11 +64,11 @@
   "govsi": {
    "enabled": true,
    "ok": true,
-   "seen": 1451,
-   "published": 105,
+   "seen": 1452,
+   "published": 103,
    "dropped": {
-    "kategorija koju LUPA ne prikazuje": 679,
-    "starije od prozora": 557,
+    "kategorija koju LUPA ne prikazuje": 680,
+    "starije od prozora": 559,
     "nije stiglo do potrošača u Sloveniji": 109,
     "bez razloga": 1
    },
@@ -79,12 +79,12 @@
    "enabled": true,
    "ok": true,
    "seen": 50,
-   "published": 32,
+   "published": 31,
    "dropped": {
     "hrana za životinje ili posuđe (LUPA ne prikazuje)": 8,
     "povlačenje ranije obavijesti": 2,
     "obavijest koju je inspektorat povukao": 1,
-    "starije od prozora": 7
+    "starije od prozora": 8
    },
    "carried": 0,
    "error": null
@@ -106,9 +106,9 @@
    "enabled": true,
    "ok": true,
    "seen": 17,
-   "published": 8,
+   "published": 9,
    "dropped": {
-    "starije od prozora": 9
+    "starije od prozora": 8
    },
    "carried": 0,
    "error": null
@@ -129,10 +129,10 @@
    "enabled": true,
    "ok": true,
    "seen": 100,
-   "published": 43,
+   "published": 39,
    "dropped": {
-    "pronađeno u ugostiteljstvu, ne u prodaji": 25,
-    "starije od prozora": 32
+    "pronađeno u ugostiteljstvu, ne u prodaji": 19,
+    "starije od prozora": 42
    },
    "carried": 0,
    "error": null
@@ -143,6 +143,7 @@
    "seen": 20,
    "published": 6,
    "dropped": {
+    "bez razloga": 1,
     "nije hrana (posuđe i sl.)": 1,
     "starije od prozora": 1
    },
@@ -165,9 +166,9 @@
    "enabled": true,
    "ok": true,
    "seen": 30,
-   "published": 16,
+   "published": 15,
    "dropped": {
-    "starije od prozora": 14
+    "starije od prozora": 15
    },
    "carried": 0,
    "error": null
@@ -176,9 +177,9 @@
    "enabled": true,
    "ok": true,
    "seen": 20,
-   "published": 10,
+   "published": 9,
    "dropped": {
-    "nije hrana (posuđe, druge obavijesti)": 2,
+    "nije hrana (posuđe, druge obavijesti)": 3,
     "starije od prozora": 8
    },
    "carried": 0,
@@ -187,11 +188,11 @@
   "nebih": {
    "enabled": true,
    "ok": true,
-   "seen": 31,
-   "published": 10,
+   "seen": 32,
+   "published": 11,
    "dropped": {
-    "starije od prozora": 15,
-    "nije hrana (hrana za životinje, posuđe)": 6
+    "nije hrana (hrana za životinje, posuđe)": 6,
+    "starije od prozora": 15
    },
    "carried": 0,
    "error": null
@@ -212,9 +213,9 @@
    "enabled": true,
    "ok": true,
    "seen": 34,
-   "published": 17,
+   "published": 16,
    "dropped": {
-    "starije od prozora": 4,
+    "starije od prozora": 5,
     "nije hrana (consumentenartikelen)": 13
    },
    "carried": 0,
@@ -223,12 +224,12 @@
   "fda": {
    "enabled": true,
    "ok": true,
-   "seen": 202,
-   "published": 59,
+   "seen": 223,
+   "published": 67,
    "dropped": {
     "nije hrana za ljude (FDA broj nije H-…)": 1,
     "isto saopćenje na španskom": 1,
-    "isti opoziv kao saopćenje firme": 22
+    "isti opoziv kao saopćenje firme": 25
    },
    "carried": 0,
    "error": null
@@ -236,8 +237,8 @@
   "fsa": {
    "enabled": true,
    "ok": true,
-   "seen": 16,
-   "published": 16,
+   "seen": 15,
+   "published": 15,
    "dropped": {},
    "carried": 0,
    "error": null
@@ -246,10 +247,10 @@
    "enabled": true,
    "ok": true,
    "seen": 60,
-   "published": 36,
+   "published": 39,
    "dropped": {
     "bez razloga": 2,
-    "starije od prozora": 19,
+    "starije od prozora": 16,
     "upozorenje BLV-a za isti proizvod kao objavljeni opoziv": 3
    },
    "carried": 0,
@@ -292,18 +293,18 @@
    "enabled": true,
    "ok": false,
    "seen": 0,
-   "published": 13,
+   "published": 11,
    "dropped": {},
-   "carried": 14,
+   "carried": 13,
    "error": "nema odgovora 60 s (aesan.gob.es/alertas/buscador-alertas)"
   },
   "alva": {
    "enabled": true,
    "ok": true,
    "seen": 49,
-   "published": 26,
+   "published": 28,
    "dropped": {
-    "starije od prozora": 21,
+    "starije od prozora": 19,
     "hrana za životinje": 1,
     "materijal u dodiru s hranom (posuđe)": 2
    },
@@ -327,8 +328,8 @@
   "rasff": {
    "enabled": true,
    "ok": true,
-   "seen": 117,
-   "published": 46,
+   "seen": 120,
+   "published": 49,
    "dropped": {
     "starije od prozora": 65,
     "nije hrana (hrana za životinje, materijali u dodiru s hranom …)": 6
@@ -341,6 +342,6 @@
   "aesan": "2026-12-06"
  },
  "warnings": [
-  "Izvor „aesan” nije pročitan (nema odgovora 60 s (aesan.gob.es/alertas/buscador-alertas)). Zadržano 14 njegovih obavijesti iz prethodnog fajla."
+  "Izvor „aesan” nije pročitan (nema odgovora 60 s (aesan.gob.es/alertas/buscador-alertas)). Zadržano 13 njegovih obavijesti iz prethodnog fajla."
  ]
 }

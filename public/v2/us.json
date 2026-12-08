@@ -1,8 +1,62 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-post-consumer-brands-recalls-select-cereal-products-due-potential-0k453mm",
+   "country": "US",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Millville, Malt-O-Meal, Great Value, Mom’s Best Cereals, Chestnut Hill, Amazon Grocery, Golden Valley Cereals, Bowl & Basket, Kiggins, Wegmans, Harris Teeter…",
+   "reason": "Due to a Potential Choking Hazard",
+   "details": "Post Consumer Brands. LAKEVILLE, Minn., December 4, 2026 -- Post Consumer Brands (Post), Lakeville, MN, is initiating a voluntary recall of the cereal products outlined below due to a potential choking hazard.",
+   "bestBefore": "AUG0427PCA JUN1027PCA SEP2627PC1, APR1627PCA APR1727PCA APR1827PCA APR1927PCA, APR1427PDA APR1527PDA AUG0727PDA…",
+   "action": "Millville Berry Kids Krunch 13 oz (46196) AUG0127PCA AUG0127PDA AUG0227PCA AUG0227PDA AUG0327PCA AUG0327PDA AUG0427PCA AUG0427PDA AUG0527PCA AUG0527PDA AUG0627PCA AUG0627PDA JUN0927PDA JUN1027PDA JUN1127PDA JUN1227PCA JUN1227PDA SEP2327PCA SEP2327PDA SEP2427PC1 SEP2427PCA SEP2427PD1 SEP2427PDA SEP2527PC1 SEP2527PD1 SEP2627PC1 SEP2627PD1 SEP2727PC1 SEP2727PD1 SEP2827PC1 SEP2827PD1 Malt-O-Meal Berry Colossal Crunch with Marshmallows 32 oz (20757) APR1427PDA APR1527PDA APR1627PDA APR1727PDA…",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/post-consumer-brands-recalls-select-cereal-products-due-potential-health-risk",
+   "gtins": [
+    "042400207573",
+    "194346525652",
+    "042400924784",
+    "042400462934",
+    "042400148623",
+    "042400402992",
+    "042400188971",
+    "194346679058",
+    "032251469800",
+    "042400067375",
+    "042400479482",
+    "042400062844",
+    "195515054973",
+    "087381103629",
+    "041190088317",
+    "051933050501",
+    "042400318606",
+    "077890585719",
+    "072036726698",
+    "042400410164",
+    "051933351226"
+   ]
+  },
+  {
+   "id": "us-fda-sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-0u9pk2m",
+   "country": "US",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Rabbit Creek Premium Baking Butterscotch Cookie Mix",
+   "reason": "Due to Undeclared Peanut",
+   "details": "Sunflower Food Company. Sunflower Food Company of Lenexa, Kansas is recalling 96 units of Rabbit Creek brand Butterscotch Cookie Mix because it may contain undeclared peanuts. Individuals with an allergy or severe sensitivity to peanuts are at risk of experiencing serious or life-threatening allergic reactions if they consume this product.",
+   "lots": "22926RC00",
+   "action": "Consumers with peanut allergies or other concerns with exposure to peanuts should not eat the impacted Butterscotch Cookie Mix, are urged to return it to the place of purchase for a full refund.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/sunflower-food-company-recalls-rabbit-creek-premium-butterscotch-cookie-mix-due-undeclared-peanut",
+   "gtins": [
+    "701175943474"
+   ]
+  },
   {
    "id": "us-fda-blue-chip-group-issues-allergy-alert-undeclared-wheat-augason-far-0d9m9cp",
    "country": "US",
@@ -42,6 +96,61 @@
    "details": "Raw Shrooms. Raw Shrooms is recalling all Raw Shrooms Rest Blend Gummies because they contain Amanita muscaria. FDA has determined that Amanita muscaria is not authorized for use in conventional food. Eating this product may cause poisoning.",
    "source": "U.S. Food and Drug Administration (FDA)",
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raw-shrooms-recalls-rest-blend-gummies-due-possible-health-risk"
+  },
+  {
+   "id": "us-fda-100272",
+   "country": "US",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Organic Fine Date Powder",
+   "reason": "Organic Date Powder positive for Salmonella",
+   "details": "NATURAL FOOD INGREDIENTS INC (Corona, CA). FDA Class I. Product was packaged in bulk containers and distributed to 6 direct accounts located in North Carolina, California, Illinois, and Minnesota, and used for further processing.",
+   "lots": "NFI26265ODP",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100272&limit=100"
+  },
+  {
+   "id": "us-fda-100284",
+   "country": "US",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "other",
+   "name": "Tortilleria Salazar Flour Tortillas",
+   "reason": "The ingredients statement declares flour but not wheat.",
+   "details": "Salazar Tortilleria, LLC (Rifle, CO). FDA Class II. Recalled product was distributed to retail and restaurant consignees in CO.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100284&limit=100"
+  },
+  {
+   "id": "us-fda-100385",
+   "country": "US",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Ethel's Baking Company Pecan Dandy Dessert Bars, 6oz",
+   "reason": "Undeclared soy lecithin",
+   "details": "Ethel's Bakery, LLC (Shelby Township, MI). FDA Class II. AR AZ CA CO CT FL GA HI IL IN KY MI MN MO NC NE NH NJ NV NY OH OK PA TX UT WI WY",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100385&limit=100",
+   "gtins": [
+    "850054166005"
+   ]
+  },
+  {
+   "id": "us-fda-99494",
+   "country": "US",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "ilum Sex Chocolate",
+   "reason": "FDA analysis has found the product to be tainted with tadalafil.",
+   "details": "Gear Isle (West Sacramento, CA). FDA Class I. The products were distribution nationwide through internet sales",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99494&limit=100",
+   "gtins": [
+    "1002448578911"
+   ]
   },
   {
    "id": "us-fda-kind-voluntarily-recalls-one-variety-granola-potential-undeclared-0y4xah5",
@@ -155,6 +264,24 @@
    "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100180&limit=100"
   },
   {
+   "id": "us-fda-100275",
+   "country": "US",
+   "published": "2026-11-25",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "SKU #20-1604, Sausage Cheddar Biscuit Sandwich, 9.7oz, SKU #20-409, French Toast Bagel with Sausage, Bacon, Egg and Cheese, 9.7oz, SKU # 20-706, Sundried…",
+   "reason": "Possible Listeria monocytogenes contamination.",
+   "details": "Seattle's Favorites LLC (Kent, WA). FDA Class II. Distributed in AZ, ID, CA, CO, MD, MT, NV, OR, and WA",
+   "lots": "6246, 6272, 6287",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100275&limit=100",
+   "gtins": [
+    "698840201604",
+    "698840200409",
+    "698840200706"
+   ]
+  },
+  {
    "id": "us-fda-100282",
    "country": "US",
    "published": "2026-11-25",
@@ -182,6 +309,18 @@
    "gtins": [
     "032327008902"
    ]
+  },
+  {
+   "id": "us-fda-100345",
+   "country": "US",
+   "published": "2026-11-25",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Sanniu Evergreen Biscuits, Sanniu Salt and Pepper Soda Biscuits",
+   "reason": "Undeclared allergen ingredients (milk, shellfish)",
+   "details": "Shanghai Sanniu Food Co., Ltd (Shanghai). FDA Class I. Product was distributed to 14 US importers located in California, Illinois, Massachusetts, and New York.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100345&limit=100"
   },
   {
    "id": "us-fda-prime-food-processing-llc-issues-safety-warning-regarding-two-une-0c8xsj9",
@@ -365,7 +504,11 @@
    "bestBefore": "12/18/2026",
    "action": "Consumers experiencing these problems should seek immediate medical attention.",
    "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because"
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
+   "gtins": [
+    "4069366427872",
+    "4069366428190"
+   ]
   },
   {
    "id": "us-fda-larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "IE",
  "recalls": [
   {
@@ -210,21 +210,6 @@
    "action": "This may make the batch unsafe for consumers who are allergic to or intolerant to egg and milk and therefore, these consumers should not eat the implicated batch.",
    "source": "FSAI",
    "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/undeclared-egg-and-milk-in-a-batch-of-mispacked-du"
-  },
-  {
-   "id": "ie-fsai-recall-of-a-batch-of-bialetti-perfetto-moka-carame",
-   "country": "IE",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Bialetti Perfetto Moka Caffe Macinato Caramello",
-   "reason": "Elevated level of Ochratoxin A",
-   "details": "The implicated batch contains Ochratoxin A above the legal maximum level. Ochratoxin A is a naturally occurring toxin produced by certain moulds. Ochratoxin A mainly forms after harvest during the storage of crops and foodstuffs. Although the consumption of the contaminated product does not pose an immediate risk to health, continuous consumption over a long period of time may pose a potential risk to health. Therefore, exposure to Ochratoxin A needs to be minimised.",
-   "lots": "LC5 BD149T",
-   "bestBefore": "29/05/2027",
-   "action": "Consumers are advised not to use the implicated batch.",
-   "source": "FSAI",
-   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-bialetti-perfetto-moka-carame"
   }
  ]
 }

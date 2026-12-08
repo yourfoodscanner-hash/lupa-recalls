@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "GB",
  "recalls": [
   {
@@ -217,20 +217,6 @@
    "action": "If you have bought the above product and have an allergy or intolerance to milk or milk constituents, do not eat it. Instead, return it to where you bought it, for a full refund.",
    "source": "Food Standards Agency (FSA)",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-49-2026"
-  },
-  {
-   "id": "gb-fsa-prin-51-2026",
-   "country": "GB",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Arla Protein Pudding, Chocolate, Arla Protein Pudding, Salted Caramel, Arla Protein Pudding, Vanilla Cookie",
-   "reason": "These products may contain glass which makes them unsafe to eat",
-   "details": "Arla Foods Ltd. Arla Protein Pudding, Chocolate 200g; Arla Protein Pudding, Salted Caramel 200g; Arla Protein Pudding, Vanilla Cookie 200g. These products may contain glass which makes them unsafe to eat",
-   "bestBefore": "11 January 2027; 18 January 2027; 20 January 2027; 6 February 2027; 21 January 2027; 23 January 2027; 31 January 2027…",
-   "action": "If you have bought the above products, do not eat them. Instead, return them to where you bought them from for a full refund. For further information, please contact 01133 827009 or hello@arlafoods.com.",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-51-2026"
   }
  ]
 }

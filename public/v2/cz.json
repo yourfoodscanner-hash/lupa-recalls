@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "CZ",
  "recalls": [
   {
@@ -521,61 +521,6 @@
    "bestBefore": "18.08.2026",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202295"
-  },
-  {
-   "id": "cz-pranyr-201954",
-   "country": "CZ",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Ennjoi Grape Fruit Shaped Jelly 228g",
-   "reason": "Ve výrobku bylo zjištěno použití barviva amaranth (E 123), které není pro tento typ výrobků povoleno",
-   "details": "Ve výrobku bylo zjištěno použití barviva amaranth (E 123), které není pro tento typ výrobků povoleno. Výrobek obsahoval syntetická barviva brilantní modř FCF (E133), allura červeň AC (E129), která nebyla uvedena ve složení na etiketě v českém jazyce.",
-   "lots": "11/02/2027",
-   "bestBefore": "11/02/2027",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=201954"
-  },
-  {
-   "id": "cz-pranyr-202228",
-   "country": "CZ",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Čerstvé KUŘECÍ STEHNA",
-   "reason": "U potraviny byla zjištěna netypická, nepříjemná, cizí vůně po zkaženém mase",
-   "details": "U potraviny byla zjištěna netypická, nepříjemná, cizí vůně po zkaženém mase. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "lots": "L:172625200",
-   "bestBefore": "18.09.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202228"
-  },
-  {
-   "id": "cz-pranyr-202229",
-   "country": "CZ",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "KUKUŘIČNÉ KUŘE HORNÍ STEHNA - ŠPALÍČKY",
-   "reason": "U potraviny byla zjištěna netypická, nepříjemná, cizí vůně po zkaženém mase",
-   "details": "U potraviny byla zjištěna netypická, nepříjemná, cizí vůně po zkaženém mase. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "lots": "0082511608",
-   "bestBefore": "19.09.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202229"
-  },
-  {
-   "id": "cz-pranyr-202269",
-   "country": "CZ",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "KOREAN TRADITIONAL COOKIE á 56 g",
-   "reason": "Na etiketě v českém jazyce nebyla uvedena informace, že výrobek obsahuje arašídy, přestože výrobek arašídy ve značném množství obsahoval",
-   "details": "Na etiketě v českém jazyce nebyla uvedena informace, že výrobek obsahuje arašídy, přestože výrobek arašídy ve značném množství obsahoval. Na povrchu potraviny byla zjištěna sezamová semínka, vůně a chuť byly mírně po seznamu. Na etiketě v českém jazyce nebyla uvedena informace, že výrobek obsahuje sezam, přestože výrobek sezam obsahoval.",
-   "bestBefore": "2026.06.03",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202269"
   }
  ]
 }

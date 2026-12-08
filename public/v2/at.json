@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "AT",
  "recalls": [
+  {
+   "id": "at-ages-happy-harvest-express-bulgur-quinoa",
+   "country": "AT",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Happy Harvest Express Bulgur & Quinoa",
+   "reason": "Pestizidrückstand",
+   "details": "In Verkehr gebracht von: Aldi Schweiz. Hersteller: BLM Prod.- u. Vertriebsges. mbH & Co. KG",
+   "lots": "63419",
+   "bestBefore": "16.02.2028",
+   "source": "AGES",
+   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/happy-harvest-express-bulgur-quinoa"
+  },
   {
    "id": "at-ages-gurkerl-yutto-pinienkerne-50-g",
    "country": "AT",

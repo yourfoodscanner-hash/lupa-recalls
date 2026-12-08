@@ -1,8 +1,24 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "HU",
  "recalls": [
+  {
+   "id": "hu-nebih-2879496694",
+   "country": "HU",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "other",
+   "name": "Kokonte maniókaliszt 900 g",
+   "brand": "Bigi-mama",
+   "reason": "Határérték feletti hidrogén-cianid tartalom",
+   "lots": "020726",
+   "bestBefore": "02-07-2028",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2879496694",
+   "group": "rasff-2026-10360"
+  },
   {
    "id": "hu-nebih-2854613852",
    "country": "HU",

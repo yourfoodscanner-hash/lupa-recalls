@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "HR",
  "recalls": [
   {
@@ -430,19 +430,6 @@
    "bestBefore": "26.11.26, 01.12.26, 03.12.26",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-grof-lovski-salama-s-mesom-jelena-250-g-2/"
-  },
-  {
-   "id": "hr-hapih-30864",
-   "country": "HR",
-   "published": "2026-06-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Grof Lovski – Salama s mesom jelena, 250 g",
-   "reason": "utvrđene bakterije Listeria monocytogenes",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda, Salama s mesom jelena, 250g, sljedećih LOT brojeva i datuma roka trajanja:",
-   "bestBefore": "26.11.26, 01.12.26, 03.12.26",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-grof-lovski-salama-s-mesom-jelena-250-g/"
   }
  ]
 }

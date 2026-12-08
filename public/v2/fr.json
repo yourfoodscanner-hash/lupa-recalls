@@ -1,8 +1,38 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0086",
+   "country": "FR",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Ballotine belle époque / de dinde",
+   "reason": "Présence listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24314/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0087",
+   "country": "FR",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "other",
+   "name": "Emincés de poulet saveur kebab 2 x 90g",
+   "brand": "Isla Mondial",
+   "reason": "Défaut process",
+   "details": "Autre risque",
+   "action": "Ne plus consommer. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24315/interne",
+   "gtins": [
+    "3459860005460"
+   ]
+  },
   {
    "id": "fr-rc-2026-12-0062",
    "country": "FR",
@@ -63,6 +93,20 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24292/interne"
   },
   {
+   "id": "fr-rc-2026-12-0070",
+   "country": "FR",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Coques 3kg",
+   "brand": "Auchan le Poissonnier",
+   "reason": "Présence de escherichia coli",
+   "details": "Escherichia coli",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24297/interne"
+  },
+  {
    "id": "fr-rc-2026-12-0075",
    "country": "FR",
    "published": "2026-12-07",
@@ -90,6 +134,36 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24304/interne",
    "gtins": [
     "3450970123273"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0081",
+   "country": "FR",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Coque moyenne pêche viviante",
+   "reason": "Dénombrement e. coli >230/100g",
+   "details": "Escherichia coli",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24309/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0085",
+   "country": "FR",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pavés de saumon herbes & epices 220g",
+   "brand": "Aussitôt Bon",
+   "reason": "Détection de listeria monocytogenes dans la matière première",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24313/interne",
+   "gtins": [
+    "3701565401093"
    ]
   },
   {
@@ -651,7 +725,8 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24229/interne",
    "gtins": [
     "3270720000308"
-   ]
+   ],
+   "group": "gtin-3270720000308"
   },
   {
    "id": "fr-rc-2026-12-0011",
@@ -3788,203 +3863,6 @@
    "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/23934/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0135",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "baby",
-   "hazard": "other",
-   "name": "Croissance nature 1l bio monoprix",
-   "brand": "Monoprix Bio",
-   "reason": "Présence d'une odeur et/ou d'un goût inhabituel",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23806/interne",
-   "gtins": [
-    "3350033877665",
-    "3350033877672"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0208",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Pâté pur cochon 180g et 280g",
-   "brand": "Le Cochon du Madres",
-   "reason": "Défaut de fabrication",
-   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23880/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0221",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Pâté de chevreuil 180g",
-   "brand": "Le Cochon du Madres",
-   "reason": "Défaut de fabrication",
-   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23893/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0222",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Térrine de sanglier180g",
-   "brand": "Le Cochon du Madres",
-   "reason": "Defaut de fabrication",
-   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23894/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0238",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Pâté pur cochon 180g et 280g",
-   "brand": "Le Cochon du Madres",
-   "reason": "Défaut de fabrication",
-   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23910/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0240",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Gratin dauphinois",
-   "brand": "Auchan (en Vente Assistée)",
-   "reason": "Présence de listeria monocytogenes (agent responsable de la listériose)",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23912/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0242",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Noix de saint jacques de la baie de saint brieuc label rouge",
-   "brand": "Celtarmor",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23914/interne",
-   "gtins": [
-    "3563243012621",
-    "3563243012829",
-    "3563243014625"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0245",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Tete de veau en gelee",
-   "brand": "Ferme de Larcher",
-   "reason": "Risque de toxi- infections alimentaires causées par la présence d’asr se traduisent par des crampes et douleurs abdominales, et une diarrhée.",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23918/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0248",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Crackers au wasabi 125g golden turtle",
-   "brand": "Golden Turtle",
-   "reason": "Teneur élevée en esters glycidyliques d’acides gras",
-   "details": "Autres contaminants chimiques",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23921/interne",
-   "gtins": [
-    "8717703617092"
-   ],
-   "group": "gtin-8717703617092"
-  },
-  {
-   "id": "fr-rc-2026-10-0249",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Blanquette st jacques",
-   "brand": "Sk",
-   "reason": "Listeria monocytogenes détectée dans les noix de st jacques de notre fournisseur celtarmor",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23922/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0250",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Noix de saint-jacques fraîches baie de saint brieuc, sans corail, 200g",
-   "brand": "Filière Qualité Carrefour",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23923/interne",
-   "gtins": [
-    "3523680388727"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0251",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Coque très grosse pêche vivante",
-   "reason": "Dénombrement e. coli >230/100g",
-   "details": "Escherichia coli",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23924/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0252",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Tempeh artisanal frais et bio du diois",
-   "brand": "Les Culotté.E.S",
-   "reason": "Analyses microbiologiques au dessus des normes en vigueur, sur le lot précédent. retrait des produits de ce lot par précaution.",
-   "details": "Bacillus cereus. Staphylococcus aureus (agent responsable d'intoxination staphylococcique)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23925/interne"
   }
  ]
 }

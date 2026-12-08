@@ -1,7 +1,122 @@
 {
  "version": 1,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0086",
+   "country": "FR",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Ballotine belle époque / de dinde",
+   "reason": "Présence listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24314/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0087",
+   "country": "FR",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "other",
+   "name": "Emincés de poulet saveur kebab 2 x 90g",
+   "brand": "Isla Mondial",
+   "reason": "Défaut process",
+   "details": "Autre risque",
+   "action": "Ne plus consommer. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24315/interne",
+   "gtins": [
+    "3459860005460"
+   ]
+  },
+  {
+   "id": "hu-nebih-2879496694",
+   "country": "HU",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "other",
+   "name": "Kokonte maniókaliszt 900 g",
+   "brand": "Bigi-mama",
+   "reason": "Határérték feletti hidrogén-cianid tartalom",
+   "lots": "020726",
+   "bestBefore": "02-07-2028",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2879496694",
+   "group": "rasff-2026-10360"
+  },
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-sauce-caesar-de-la-marque-a-olivier",
+   "country": "LU",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Sauce Caesar",
+   "brand": "A L'OLIVIER",
+   "reason": "Présence de l'allergène lait non mentionnée sur l'étiquette",
+   "details": "Période de vente : 27/08/2026 – 04/12/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "L383, L384, L453",
+   "bestBefore": "08/2027 & 10/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/avertissement-allergene-sauce-caesar-de-la-marque-a-olivier.html",
+   "gtins": [
+    "83280160070683"
+   ]
+  },
+  {
+   "id": "at-ages-happy-harvest-express-bulgur-quinoa",
+   "country": "AT",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Happy Harvest Express Bulgur & Quinoa",
+   "reason": "Pestizidrückstand",
+   "details": "In Verkehr gebracht von: Aldi Schweiz. Hersteller: BLM Prod.- u. Vertriebsges. mbH & Co. KG",
+   "lots": "63419",
+   "bestBefore": "16.02.2028",
+   "source": "AGES",
+   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/happy-harvest-express-bulgur-quinoa"
+  },
+  {
+   "id": "eu-rasff-it-2026-10818",
+   "country": "IT",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Frozen gutted headless sardine",
+   "reason": "Histamine in frozen sardines from Croatia",
+   "details": "histamine - biological contaminants",
+   "action": "Withdrawal from recipient(s)",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891520"
+  },
+  {
+   "id": "eu-rasff-it-2026-10820",
+   "country": "IT",
+   "published": "2026-12-07",
+   "category": "supplement",
+   "hazard": "other",
+   "name": "Integratore alimentare Serenity+ Energia positiva - Gocce di Litio spray",
+   "reason": "Unauthorized substance (lithium) in food supplements",
+   "action": "Recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891476"
+  },
+  {
+   "id": "eu-rasff-sk-2026-10830",
+   "country": "SK",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Salted herring fillets in oil",
+   "reason": "Stwierdzenie obecności Listeria monocytogenes w filetach śledziowych a'la Matjas solonych w oleju pochodzących z Polski/// Detection of Listeria monocytogenes…",
+   "details": "Listeria monocytogenes - pathogenic micro-organisms",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889312"
+  },
   {
    "id": "fr-rc-2026-12-0062",
    "country": "FR",
@@ -62,6 +177,20 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24292/interne"
   },
   {
+   "id": "fr-rc-2026-12-0070",
+   "country": "FR",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Coques 3kg",
+   "brand": "Auchan le Poissonnier",
+   "reason": "Présence de escherichia coli",
+   "details": "Escherichia coli",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24297/interne"
+  },
+  {
    "id": "fr-rc-2026-12-0075",
    "country": "FR",
    "published": "2026-12-07",
@@ -92,6 +221,36 @@
    ]
   },
   {
+   "id": "fr-rc-2026-12-0081",
+   "country": "FR",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Coque moyenne pêche viviante",
+   "reason": "Dénombrement e. coli >230/100g",
+   "details": "Escherichia coli",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24309/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0085",
+   "country": "FR",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pavés de saumon herbes & epices 220g",
+   "brand": "Aussitôt Bon",
+   "reason": "Détection de listeria monocytogenes dans la matière première",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24313/interne",
+   "gtins": [
+    "3701565401093"
+   ]
+  },
+  {
    "id": "lu-alva-2026-12-rappel-coques-vendues-en-vrac",
    "country": "LU",
    "published": "2026-12-07",
@@ -102,6 +261,25 @@
    "details": "Période de vente : 28/11/2026 - 30/11/2026. Vente confirmée au Luxembourg par: Auchan. Une vente par d'autres exploitants ne peut être exclue.",
    "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-coques-vendues-en-vrac.html"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-melange-salade-la-croquante-de-la-marque-daco-bello",
+   "country": "LU",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Mélange Salade La Croquante",
+   "brand": "DACO BELLO",
+   "reason": "Teneur trop élevée en résidus de pesticides",
+   "details": "Période de vente : 18/11/2026 - 01/12/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "16317014",
+   "bestBefore": "11/07/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-melange-salade-la-croquante-de-la-marque-daco-bello.html",
+   "gtins": [
+    "3270720000308"
+   ],
+   "group": "gtin-3270720000308"
   },
   {
    "id": "be-favv-terugroeping-van-terra-distribution",
@@ -979,7 +1157,8 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24229/interne",
    "gtins": [
     "3270720000308"
-   ]
+   ],
+   "group": "gtin-3270720000308"
   },
   {
    "id": "fr-rc-2026-12-0011",
@@ -6602,8 +6781,7 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-wasabi-rice-crackers-de-la-marque-golden-turtle.html",
    "gtins": [
     "8717703617092"
-   ],
-   "group": "gtin-8717703617092"
+   ]
   },
   {
    "id": "cz-pranyr-202266",
@@ -7993,306 +8171,6 @@
    "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/lidl-nautica-regenbogen-forellenfilets-natur-125g-und-nautica-regenbogen-forellenfilets-pfeffer-125g"
   },
   {
-   "id": "cz-pranyr-201954",
-   "country": "CZ",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Ennjoi Grape Fruit Shaped Jelly 228g",
-   "reason": "Ve výrobku bylo zjištěno použití barviva amaranth (E 123), které není pro tento typ výrobků povoleno",
-   "details": "Ve výrobku bylo zjištěno použití barviva amaranth (E 123), které není pro tento typ výrobků povoleno. Výrobek obsahoval syntetická barviva brilantní modř FCF (E133), allura červeň AC (E129), která nebyla uvedena ve složení na etiketě v českém jazyce.",
-   "lots": "11/02/2027",
-   "bestBefore": "11/02/2027",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=201954"
-  },
-  {
-   "id": "cz-pranyr-202228",
-   "country": "CZ",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Čerstvé KUŘECÍ STEHNA",
-   "reason": "U potraviny byla zjištěna netypická, nepříjemná, cizí vůně po zkaženém mase",
-   "details": "U potraviny byla zjištěna netypická, nepříjemná, cizí vůně po zkaženém mase. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "lots": "L:172625200",
-   "bestBefore": "18.09.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202228"
-  },
-  {
-   "id": "cz-pranyr-202229",
-   "country": "CZ",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "KUKUŘIČNÉ KUŘE HORNÍ STEHNA - ŠPALÍČKY",
-   "reason": "U potraviny byla zjištěna netypická, nepříjemná, cizí vůně po zkaženém mase",
-   "details": "U potraviny byla zjištěna netypická, nepříjemná, cizí vůně po zkaženém mase. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "lots": "0082511608",
-   "bestBefore": "19.09.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202229"
-  },
-  {
-   "id": "cz-pranyr-202269",
-   "country": "CZ",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "KOREAN TRADITIONAL COOKIE á 56 g",
-   "reason": "Na etiketě v českém jazyce nebyla uvedena informace, že výrobek obsahuje arašídy, přestože výrobek arašídy ve značném množství obsahoval",
-   "details": "Na etiketě v českém jazyce nebyla uvedena informace, že výrobek obsahuje arašídy, přestože výrobek arašídy ve značném množství obsahoval. Na povrchu potraviny byla zjištěna sezamová semínka, vůně a chuť byly mírně po seznamu. Na etiketě v českém jazyce nebyla uvedena informace, že výrobek obsahuje sezam, přestože výrobek sezam obsahoval.",
-   "bestBefore": "2026.06.03",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202269"
-  },
-  {
-   "id": "de-lmw-261023-23-nw-kaffee-gemahlen",
-   "country": "DE",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Gemahlener Kaffee mit Karamellgeschmack, 250 Gramm",
-   "reason": "Rückstände und Kontaminanten",
-   "details": "Dieses Produkt wird zurückgerufen, da bei den Tests festgestellt wurde, dass der Gehalt an Ochratoxin A den zulässigen Grenzwert überschreitet.",
-   "lots": "LC5 BD149T",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 29.05.2027",
-   "action": "Falls du das Produkt gekauft hast, verwende es bitte ab sofort nicht mehr und bringe es zu einem TK Maxx Store zurück.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261023_23_NW_Kaffee_gemahlen/261023_23_NW_Kaffee_gemahlen_Meldung.html",
-   "gtins": [
-    "8006363076203"
-   ]
-  },
-  {
-   "id": "es-aesan-es2026-621",
-   "country": "ES",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "EROSKI Salsa Ricotta",
-   "reason": "Presencia de cuerpos extraños (fragmentos de vidrio)",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Foral de Navarra, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la presencia de cuerpos extraños (fragmentos de vidrio) en el producto Salsa Ricota de la marca EROSKI, del lote LA310CRI01 de fecha de caducidad 06/11/2028.",
-   "lots": "LA310CRI01",
-   "bestBefore": "06/11/2028",
-   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_73"
-  },
-  {
-   "id": "es-aesan-es2026-642",
-   "country": "ES",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Casa de Castrelo Clara de huevo pasteurizada",
-   "reason": "Presencia de Salmonella spp.",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por las autoridades sanitarias de la Junta de Andalucía a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI) de la presencia de Salmonella spp. Según la información disponible, la distribución inicial ha sido a la comunidad autónoma de Andalucía, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
-   "lots": "6265",
-   "bestBefore": "27/10/26",
-   "action": "en clara de huevo pasteurizada de la marca Casa de Castrelo con fecha de caducidad 27/10/2026 Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_74"
-  },
-  {
-   "id": "fr-rc-2026-10-0135",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "baby",
-   "hazard": "other",
-   "name": "Croissance nature 1l bio monoprix",
-   "brand": "Monoprix Bio",
-   "reason": "Présence d'une odeur et/ou d'un goût inhabituel",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23806/interne",
-   "gtins": [
-    "3350033877665",
-    "3350033877672"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0208",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Pâté pur cochon 180g et 280g",
-   "brand": "Le Cochon du Madres",
-   "reason": "Défaut de fabrication",
-   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23880/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0221",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Pâté de chevreuil 180g",
-   "brand": "Le Cochon du Madres",
-   "reason": "Défaut de fabrication",
-   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23893/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0222",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Térrine de sanglier180g",
-   "brand": "Le Cochon du Madres",
-   "reason": "Defaut de fabrication",
-   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23894/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0238",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Pâté pur cochon 180g et 280g",
-   "brand": "Le Cochon du Madres",
-   "reason": "Défaut de fabrication",
-   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23910/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0240",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Gratin dauphinois",
-   "brand": "Auchan (en Vente Assistée)",
-   "reason": "Présence de listeria monocytogenes (agent responsable de la listériose)",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23912/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0242",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Noix de saint jacques de la baie de saint brieuc label rouge",
-   "brand": "Celtarmor",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23914/interne",
-   "gtins": [
-    "3563243012621",
-    "3563243012829",
-    "3563243014625"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0245",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "other",
-   "name": "Tete de veau en gelee",
-   "brand": "Ferme de Larcher",
-   "reason": "Risque de toxi- infections alimentaires causées par la présence d’asr se traduisent par des crampes et douleurs abdominales, et une diarrhée.",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23918/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0248",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Crackers au wasabi 125g golden turtle",
-   "brand": "Golden Turtle",
-   "reason": "Teneur élevée en esters glycidyliques d’acides gras",
-   "details": "Autres contaminants chimiques",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23921/interne",
-   "gtins": [
-    "8717703617092"
-   ],
-   "group": "gtin-8717703617092"
-  },
-  {
-   "id": "fr-rc-2026-10-0249",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Blanquette st jacques",
-   "brand": "Sk",
-   "reason": "Listeria monocytogenes détectée dans les noix de st jacques de notre fournisseur celtarmor",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23922/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0250",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Noix de saint-jacques fraîches baie de saint brieuc, sans corail, 200g",
-   "brand": "Filière Qualité Carrefour",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23923/interne",
-   "gtins": [
-    "3523680388727"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0251",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Coque très grosse pêche vivante",
-   "reason": "Dénombrement e. coli >230/100g",
-   "details": "Escherichia coli",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23924/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0252",
-   "country": "FR",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Tempeh artisanal frais et bio du diois",
-   "brand": "Les Culotté.E.S",
-   "reason": "Analyses microbiologiques au dessus des normes en vigueur, sur le lot précédent. retrait des produits de ce lot par précaution.",
-   "details": "Bacillus cereus. Staphylococcus aureus (agent responsable d'intoxination staphylococcique)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23925/interne"
-  },
-  {
    "id": "hr-hapih-32556",
    "country": "HR",
    "published": "2026-10-23",
@@ -8307,35 +8185,6 @@
     "7804677410079",
     "8718969326797"
    ]
-  },
-  {
-   "id": "ie-fsai-recall-of-a-batch-of-bialetti-perfetto-moka-carame",
-   "country": "IE",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Bialetti Perfetto Moka Caffe Macinato Caramello",
-   "reason": "Elevated level of Ochratoxin A",
-   "details": "The implicated batch contains Ochratoxin A above the legal maximum level. Ochratoxin A is a naturally occurring toxin produced by certain moulds. Ochratoxin A mainly forms after harvest during the storage of crops and foodstuffs. Although the consumption of the contaminated product does not pose an immediate risk to health, continuous consumption over a long period of time may pose a potential risk to health. Therefore, exposure to Ochratoxin A needs to be minimised.",
-   "lots": "LC5 BD149T",
-   "bestBefore": "29/05/2027",
-   "action": "Consumers are advised not to use the implicated batch.",
-   "source": "FSAI",
-   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-bialetti-perfetto-moka-carame"
-  },
-  {
-   "id": "nl-nvwa-melkunie-protein-pudding",
-   "country": "NL",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Melkunie Protein Pudding",
-   "reason": "Melkunie roept een partij Melkunie Protein Pudding in de smaken chocolade en crème brûlée terug omdat ze mogelijk kleine glasdeeltjes bevatten",
-   "details": "Melkunie Protein Pudding Chocolate THT-data: 07-01-2027, 09-01-2027 en 06-02-2027, Melkunie Protein Pudding Crème Brûlée THT-datum: 25-01-2027",
-   "bestBefore": "07-01-2027, 09-01-2027, 06-02-2027, 25-01-2027",
-   "action": "Eet het product niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/23/veiligheidswaarschuwing-melkunie-protein-pudding"
   },
   {
    "id": "si-gov-rizevi-krekerji",
@@ -8759,21 +8608,6 @@
    "bestBefore": "15.12.2026",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-dalmatinska-panceta-narezak-100g/"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-parti-0896u1u",
-   "country": "PL",
-   "published": "2026-10-08",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boczek wieprzowy wędzony plastry",
-   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w jednej partii boczku wędzonego",
-   "details": "W wyniku badań właścicielskich zakładu wykryto obecność Listeria monocytogenes w 2 z 5 próbek wskazanego poniżej produktu. Postępowanie administracyjne w sprawie prowadzi Inspekcja Weterynaryjna. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
-   "lots": "40911",
-   "bestBefore": "06.11.2026",
-   "action": "Nie należy spożywać produktu wskazanego w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-boczku-wedzonego"
   },
   {
    "id": "si-gov-gumijasti-bonboni",
@@ -9874,52 +9708,6 @@
    "action": "Živila so se prodajala v toplotekah trgovskih verig in v nekaterih obratih javne prehrane in so bila zaužita na dan nakupa. V primeru morebitnega shranjevanja doma pa potrošnikom svetujemo, da živila zavržejo.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/krompirjeva-musaka/"
-  },
-  {
-   "id": "hr-hapih-30864",
-   "country": "HR",
-   "published": "2026-06-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Grof Lovski – Salama s mesom jelena, 250 g",
-   "reason": "utvrđene bakterije Listeria monocytogenes",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda, Salama s mesom jelena, 250g, sljedećih LOT brojeva i datuma roka trajanja:",
-   "bestBefore": "26.11.26, 01.12.26, 03.12.26",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-grof-lovski-salama-s-mesom-jelena-250-g/"
-  },
-  {
-   "id": "si-gov-polnilo-za-praline",
-   "country": "SI",
-   "published": "2026-06-10",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Lešnikove praline",
-   "brand": "FUNCAKES",
-   "reason": "Neoznačena prisotnost alergena - mandljev",
-   "action": "Potrošnikom občutljivim na mandlje svetujemo, da živilo ne zaužijejo in ga vrnejo na mesto nakupa. Živilo ne predstavlja tveganja za običajnega potrošnika.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/polnilo-za-praline/"
-  },
-  {
-   "id": "si-gov-spar-francoska-solata",
-   "country": "SI",
-   "published": "2026-06-10",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "SPAR francoska solata",
-   "reason": "Neoznačena prisotnost žveplovega dioksida v proizvodu",
-   "bestBefore": "15.6.2026, 13.6.2026, 8.6.2026",
-   "action": "Potrošnikom občutljivim na žveplov dioksid svetujemo, da živil ne uporabijo/zaužijejo. Za vračilo izdelka se naj obrnejo na mesto nakupa. Za vse ostale potrošnike so živila varno. V kolikor je navedba alergena na živilu deklarirana, se le to lahko trži.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/spar-francoska-solata/",
-   "gtins": [
-    "3831115317915",
-    "3831115317892",
-    "3831115317922",
-    "3831115317908",
-    "3831115339900"
-   ]
   }
  ]
 }

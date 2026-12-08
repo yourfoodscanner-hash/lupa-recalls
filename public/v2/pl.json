@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-07T13:08:35Z",
+ "generated": "2026-12-08T14:15:31Z",
  "country": "PL",
  "recalls": [
   {
@@ -135,21 +135,6 @@
    "action": "Nie należy spożywać produktu wskazanego w komunikacie",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-serow-rozne-rodzaje"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-parti-0896u1u",
-   "country": "PL",
-   "published": "2026-10-08",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boczek wieprzowy wędzony plastry",
-   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w jednej partii boczku wędzonego",
-   "details": "W wyniku badań właścicielskich zakładu wykryto obecność Listeria monocytogenes w 2 z 5 próbek wskazanego poniżej produktu. Postępowanie administracyjne w sprawie prowadzi Inspekcja Weterynaryjna. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
-   "lots": "40911",
-   "bestBefore": "06.11.2026",
-   "action": "Nie należy spożywać produktu wskazanego w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-boczku-wedzonego"
   }
  ]
 }
