@@ -1,8 +1,19 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "EE",
  "recalls": [
+  {
+   "id": "eu-rasff-ee-2026-10868",
+   "country": "EE",
+   "published": "2026-12-07",
+   "category": "supplement",
+   "hazard": "other",
+   "name": "Food supplement",
+   "reason": "Unauthorized novel food zinc-l-carnosine in food supplements from UK via Estonia",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891674"
+  },
   {
    "id": "eu-rasff-ee-2026-9991",
    "country": "EE",

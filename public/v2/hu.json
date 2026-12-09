@@ -1,8 +1,52 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "HU",
  "recalls": [
+  {
+   "id": "hu-nebih-2883756427",
+   "country": "HU",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Golden Turtle Wasabi Crackers, 125 g",
+   "brand": "Golden Turtle",
+   "reason": "Magas glicidil-észter tartalom",
+   "details": "• 02-02-2027; • 24-02-2027; • 19-03-2027; • 18-05-2027; • 05-06-2027; A Nébih felhívja a fogyasztók figyelmét, hogy amennyiben a fent megjelölt azonosító adatokkal rendelkező termékből vásárolt és a termék még a birtokában van, azt ne fogyassza el, javasoljuk vigyék vissza a terméket a vásárlás helyére. A probléma jellegéről bővebben itt olvashat.",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2883756427"
+  },
+  {
+   "id": "hu-nebih-2883757463",
+   "country": "HU",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "100% Natúr gyorsfagyasztott gesztenyemassza",
+   "brand": "Gelato Italiano",
+   "reason": "Érzékszervi kifogás (kellemetlen, penészes idegen íz)",
+   "lots": "26271",
+   "bestBefore": "2027.09.28",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2883757463"
+  },
+  {
+   "id": "hu-nebih-2883761991",
+   "country": "HU",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Perfetto Moka Mogyoró ízű őrölt kávé",
+   "brand": "Bialetti",
+   "reason": "Határérték feletti ochratoxin A-tartalom",
+   "lots": "BD161B",
+   "bestBefore": "2027.06.10",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2883761991"
+  },
   {
    "id": "hu-nebih-2879496694",
    "country": "HU",

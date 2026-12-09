@@ -1,8 +1,30 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "NL",
  "recalls": [
+  {
+   "id": "nl-nvwa-healthy-fit-proteinerepen-allergenen",
+   "country": "NL",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Onderstaande producten kunnen noten bevatten:, Onderstaande producten kunnen pinda's bevatten:",
+   "reason": "In deze producten zijn pinda’s of noten aanwezig. Dit staat niet op de verpakking vermeld",
+   "details": "Onderstaande producten kunnen noten bevatten:: Healthy Fit, Protein Bar Peanut Butter, THT t/m 09-2027, Streepjescode: 8720892340856, SportyFeel, Peanut Butter Flavour, THT t/m 11-2027, Streepjescode: 4335619139312; Onderstaande producten kunnen pinda's bevatten:: Healthy Fit, Protein Bar Hazelnut Praline, THT t/m 09-2027, Streepjescode: 8720892346360, Healthy Fit, Protein Bar Pistachio, THT t/m 09-2027, Streepjescode: 8721161716471, Healthy Fit, Hazelnut Madness Protein Bar, THT t/m 10-2027, Streepjescode: 8721161716730, Healthy Fit, Clean Bar Appel-Kaneel, THT t/m 11-2027, Streepjescode: 8721161716778, SportyFeel, Hazelnut Praline Flavor, THT t/m 10-2027, Streepjescode: 4335619139398",
+   "action": "Eet de repen niet als u allergisch bent voor pinda's of noten.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/08/veiligheidswaarschuwing-healthy-fit-proteinerepen-allergenen",
+   "gtins": [
+    "8720892340856",
+    "4335619139312",
+    "8720892346360",
+    "8721161716471",
+    "8721161716730",
+    "8721161716778",
+    "4335619139398"
+   ]
+  },
   {
    "id": "nl-nvwa-hakubaku-organic-soba-8x270-gram-allergenen",
    "country": "NL",
@@ -260,18 +282,6 @@
    "gtins": [
     "8717056394411"
    ]
-  },
-  {
-   "id": "nl-nvwa-ah-pokebowl-sticky-tempeh-allergenen",
-   "country": "NL",
-   "published": "2026-10-24",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "AH Pokebowl sticky tempeh (allergenen)",
-   "reason": "Op de verpakking staat een vegan-logo, terwijl het product ei bevat",
-   "action": "Eet het product niet als u allergisch bent voor ei of een veganistisch dieet volgt.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/24/veiligheidswaarschuwing-ah-pokebowl-sticky-tempeh-allergenen"
   }
  ]
 }

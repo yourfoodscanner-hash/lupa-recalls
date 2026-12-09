@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "NO",
  "recalls": [
   {
@@ -212,38 +212,6 @@
    "action": "Forbrukere som har kjøpt produktet, oppfordres til å kaste det eller levere det tilbake til butikken der det ble kjøpt",
    "source": "Mattilsynet",
    "url": "https://www.mattilsynet.no/tilbakekallinger/exim-line-as-tilbakekaller-surkal-med-tranebaer-fra-polen-etter-funn-av-mulig-glassbit-i-produktet"
-  },
-  {
-   "id": "no-mattilsynet-asian-food-import-as-trekker-tilbake-sweet-basil-fra-thai-02c5jok",
-   "country": "NO",
-   "published": "2026-10-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Sweet basil (Class1)",
-   "reason": "E.coli i produktet",
-   "details": "Asian Food Import AS. Tilbakekallingen gjelder \"Sweet basil\" fra Thailand med lotnr. TH 03102026. Produktet er pakket i plastposer à 80 g. Årsaken til tilbakekallingen er funn av E.coli i produktet.",
-   "lots": "TH 03102026",
-   "action": "Kunder som har kjøpt produktet rådes til å kaste det, eller levere det tilbake til butikken.",
-   "source": "Mattilsynet",
-   "url": "https://www.mattilsynet.no/tilbakekallinger/asian-food-import-as-trekker-tilbake-sweet-basil-fra-thailand-etter-pavist-e.coli-i-produktet"
-  },
-  {
-   "id": "no-mattilsynet-rema-1000-tilbakekaller-sjoko-popp-90-g-pa-grunn-av-mulig-1cmn3bv",
-   "country": "NO",
-   "published": "2026-10-09",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "SJOKO POPP, kandiserte popcorn med melkesjokolade og havsalt",
-   "reason": "At varen kan inneholde allergenet hasselnøtt",
-   "details": "Rema 1000 Norge AS. Sjoko Popp, kandiserte popcorn med melkesjokolade og havsalt, 90 g, tilbakekalles. Tilbakekallingen gjelder varer med holdbarhetsdato 04.10.2027. Årsaken er fare for at varen kan inneholde hasselnøtter uten at dette er oppgitt i innholdsfortegnelsen.",
-   "lots": "1973",
-   "bestBefore": "04.10.2027",
-   "action": "Personer med nøtteallergi eller overfølsomhet for hasselnøtter må ikke spise varen.",
-   "source": "Mattilsynet",
-   "url": "https://www.mattilsynet.no/tilbakekallinger/rema-1000-tilbakekaller-sjoko-popp-90-g-pa-grunn-av-mulig-innhold-av-hasselnotter",
-   "gtins": [
-    "7032069211144"
-   ]
   }
  ]
 }

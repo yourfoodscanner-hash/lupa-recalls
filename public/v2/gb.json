@@ -1,8 +1,23 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "GB",
  "recalls": [
+  {
+   "id": "gb-fsa-aa-57-2026",
+   "country": "GB",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Fresh AF IPA, Fresh: Mosaic Edition AF Hazy IPA, Kopra (x Bundobust) AF DDH Pale, Tasty AF Cherry & Hibiscus Sour",
+   "reason": "Undeclared wheat (gluten)",
+   "details": "Cloudwater Brew Co. Fresh AF IPA 440ml; Fresh: Mosaic Edition AF Hazy IPA 440ml; Kopra (x Bundobust) AF DDH Pale 440ml; Tasty AF Cherry & Hibiscus Sour 440ml. Wheat (gluten) These products contain wheat (gluten) making it a possible health risk for anyone with an allergy or intolerance to wheat or gluten, or with coeliac disease",
+   "lots": "2180, 2191, 2207, 2218, 2223, 2241, 2222, 2269, 2212",
+   "bestBefore": "28 December 2026; 18 January 2027; 18 February 2027; 19 March 2027; 26 March 2027; 12 Apr 2027; 17 March 2027; 3 June…",
+   "action": "If you have bought the above product and have an allergy or intolerance to wheat or gluten or have coeliac disease, do not drink it. Instead, return them to the store you bought them from for a full refund, with or without a receipt. If you bought them from the online shop, contact the company for a refund via the following link: info@cloudwaterbrew.co",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-57-2026"
+  },
   {
    "id": "gb-fsa-aa-56-2026",
    "country": "GB",
@@ -203,20 +218,6 @@
    "action": "If you have bought the above product and have an allergy or intolerance to wheat or gluten or have coeliac disease, do not eat it. Instead, please call the PepsiCo Consumer Care Line on 0800274777 or visit contact.pepsico.com/walkers to receive a full refund.",
    "source": "Food Standards Agency (FSA)",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026-update-1"
-  },
-  {
-   "id": "gb-fsa-aa-49-2026",
-   "country": "GB",
-   "published": "2026-10-24",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Emma Basic Curry Cubes Japanese Style",
-   "reason": "Undeclared milk",
-   "details": "The Basic Ingredients Ltd. Emma Basic Curry Cubes Japanese Style 200g. Allergens: Milk This product may contain milk making it a possible health risk for anyone with an allergy or intolerance to milk or milk constituents",
-   "bestBefore": "29 December 2026 24 February 2027 18 March 2027 12 May 2027 23 July 2027 14 September 2027 12 October 2027 26 March 2028",
-   "action": "If you have bought the above product and have an allergy or intolerance to milk or milk constituents, do not eat it. Instead, return it to where you bought it, for a full refund.",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-49-2026"
   }
  ]
 }

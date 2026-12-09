@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "US",
  "recalls": [
   {
@@ -1028,23 +1028,6 @@
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/taylor-farms-issues-recall-h-e-b-backyard-bbq-chop-salad-kit-due-potential-undeclared-soy-and-tree",
    "gtins": [
     "041220300457"
-   ]
-  },
-  {
-   "id": "us-fda-tonight-we-ride-llc-issues-voluntary-recall-ultimate-forza-male-s-0ehgmn8",
-   "country": "US",
-   "published": "2026-10-24",
-   "category": "supplement",
-   "hazard": "chemical",
-   "name": "Ultimate Forza Male Supplement",
-   "reason": "Product contains undeclared Sildenafil, Tadalafil, and Dapoxetine",
-   "details": "Tonight We Ride, LLC. October 24, 2026, Tonight We Ride, LLC of Lakeville, Minnesota is voluntarily recalling all lots of Ultimate Forza Male Supplement capsules to the consumer level because it has been found to contain undeclared Sildenafil, Tadalafil, and Dapoxetine.",
-   "action": "Consumers should stop using Ultimate Forza Male Supplement immediately.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/tonight-we-ride-llc-issues-voluntary-recall-ultimate-forza-male-supplement-due-presence-undeclared",
-   "gtins": [
-    "868592000002",
-    "868592000040"
    ]
   }
  ]

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "FI",
  "recalls": [
   {
@@ -89,24 +89,6 @@
    "action": "Kuluttajia, jotka ovat ostaneet kyseisiä tuotteita, pyydetään olemaan käyttämättä niitä ja hävittämään ne.",
    "source": "Ruokavirasto",
    "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/proteiinivanukkaissa-mahdollisesti-lasinsiruja/"
-  },
-  {
-   "id": "fi-ruokavirasto-kananmunien-takaisinveto2",
-   "country": "FI",
-   "published": "2026-10-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Kotimaista Ulko M10 580 g, Laitilan Kanatarha Ulko L6 408 g, Laitilan Kanatarha Ulko L10 680 g, Pirkka Ulko M8 464g",
-   "reason": "Kananmunien takaisinveto",
-   "details": "Munax Oy ilmoittaa, että viranomaisen näytteenoton yhteydessä yhdessä sen sopimustuottajan kanalassa on todettu salmonellaa. Munia on ollut myynnissä ainakin K- ja S-ketjujen myymälöissä tuotemerkeillä, jotka näkyvät alla olevassa listassa.",
-   "source": "Ruokavirasto",
-   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/kananmunien-takaisinveto2/",
-   "gtins": [
-    "6415715101210",
-    "6430017904017",
-    "6430017900576",
-    "6410405224316"
-   ]
   }
  ]
 }

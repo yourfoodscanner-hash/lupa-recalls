@@ -1,11 +1,88 @@
 {
  "version": 1,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "recalls": [
+  {
+   "id": "de-lmw-261106-07-by-synapsensause",
+   "country": "DE",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "other",
+   "name": "TNT Synapsensause, 440 Gramm",
+   "reason": "Sonstige Gründe",
+   "details": "Bei einer amtlichen Untersuchung wurde der Koffeingehalt pro Portion als zu hoch bewertet. Je Portion (22 Gramm) wurden bis zu 445 Milligramm Koffein aufgenommen.",
+   "lots": "Charge (Lot): 94350, 82882, 97658, 85527, 98434, 87552, 94232",
+   "bestBefore": "Mindesthaltbarkeitsdaten: 17.12.2027, 15.04.2028, 03.09.2028",
+   "action": "Empfehlung der Firma PFS GmbH: Was Sie jetzt tun sollten • Verzehren Sie das Produkt nicht mehr. • Melden Sie sich per E-Mail bei uns: info@tnt-supplements.de • Sie erhalten von uns ein kostenloses Retourenetikett für die Rücksendung der Dose. • Sobald die Dose bei uns eingegangen ist, erstatten wir Ihnen den Kaufpreis – auch für angebrochene Dosen und unabhängig davon, wo Sie das Produkt gekauft haben.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261106_07_BY_Synapsensause/261106_07_BY_Synapsensause.html",
+   "gtins": [
+    "4260677731805",
+    "4260677730846",
+    "4260677730037",
+    "4260677730150"
+   ]
+  },
+  {
+   "id": "de-lmw-261209-04-by-lebkuchen",
+   "country": "DE",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Feine Schoko Lebkuchen/Feine Schokolebkuchen Bruch",
+   "reason": "Fremdkörper",
+   "details": "Information der Firma Lebkuchen-Schmidt GmbH & Co. KG: Uns liegt leider ein Hinweis vor, dass in einem Lebkuchen einer Charge möglicherweise ein kleines blaues Plastikteil eines Teigschabers enthalten sein könnte. Das Plastikteil ist so groß, dass es bei einem etwaigen Verzehr sofort auffallen würde.",
+   "lots": "Charge L1214",
+   "bestBefore": "Mindesthaltbarkeitsdatum 05.05.2027",
+   "action": "Empfehlung der Firma Lebkuchen-Schmidt GmbH & Co. KG: Bitte vergleichen Sie die Chargennummer und das Mindesthaltbarkeitsdatum auf Ihrer Verpackung. Bei Übereinstimmung geben Sie die betroffene Packung beim Filialteam ab. Wenn Sie die Lebkuchen verschenkt haben, informieren Sie bitte die Empfänger. Sie erhalten einen kostenlosen Ersatz. Ein Kassenbon ist dafür nicht notwendig.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261209_04_BY_Lebkuchen/261209_04_BY_Lebkuchen.html"
+  },
+  {
+   "id": "de-lmw-261209-05-ni-verschiedene-braten-und-pfannenprodukte",
+   "country": "DE",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Verschiedene Braten und Pfannenprodukte",
+   "reason": "Fremdkörper",
+   "details": "Grund für die Warnung ist ein möglicher Eintrag von Metallspänen",
+   "bestBefore": "Betroffene Produkte mit den dazugehörigen Mindesthaltbarkeitsdatum und Chargennummer: Gyrosbraten 1,3 Kilogramm…",
+   "action": "Von dem Verzehr der betroffenen Produkte wird abgeraten.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261209_05_NI_Verschiedene_Braten_und_Pfannenprodukte_/261209_05_NI_Verschiedene_Braten_und_Pfannenprodukte_.html"
+  },
+  {
+   "id": "dk-fvst-2026-dec-biller-i-groedris",
+   "country": "DK",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Pama grødris",
+   "reason": "Der er risiko for, at der kan være biller i produktet",
+   "details": "Der er risiko for, at der kan være biller i produktet. Biller i produktet gør det uegnet til menneskeføde.",
+   "action": "Har du produktet, bør du levere det tilbage til butikken, hvor det er købt, eller kassere det.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/biller-i-groedris"
+  },
+  {
+   "id": "fr-rc-2026-12-0038",
+   "country": "FR",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Moules de bouchot (vente assistée)",
+   "brand": "Auchan le Poissonnier",
+   "reason": "Suite à la présence de la salmonella spp (agent responsable de la salmonellose)¤",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24265/interne"
+  },
   {
    "id": "fr-rc-2026-12-0086",
    "country": "FR",
-   "published": "2026-12-08",
+   "published": "2026-12-09",
    "category": "food",
    "hazard": "microbe",
    "name": "Ballotine belle époque / de dinde",
@@ -13,7 +90,220 @@
    "details": "Listeria monocytogenes (agent responsable de la listériose)",
    "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le point de vente.",
    "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24314/interne"
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24321/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0091",
+   "country": "FR",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Ministou à la fourme d'ambert",
+   "brand": "Le Batistou",
+   "reason": "Présence de listeria",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24319/interne",
+   "gtins": [
+    "3521832403069"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0094",
+   "country": "FR",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "other",
+   "name": "Plats préparés -toutes références",
+   "brand": "Dnch2",
+   "reason": "Mesure de précaution demandée par l'administration à la suite d'une inspection de l'établissement de fabrication : la conformité des produits ne peut être gara…",
+   "details": "Autre risque",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24323/interne",
+   "gtins": [
+    "3760079530002",
+    "3760079530026",
+    "3760079530040",
+    "3760079530057",
+    "3760079530170"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0095",
+   "country": "FR",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Choucroute garnie 1 et 2 personnes",
+   "brand": "Cochonnailles du Haut Bois",
+   "reason": "Listeria monocytogenes détectée - < 10 ufc / g",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24324/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0097",
+   "country": "FR",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Fromage de brebis au piment d'espelette / don andrés queso de oveja con piment d'espelette",
+   "brand": "Don Andrés",
+   "reason": "Listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24326/interne",
+   "gtins": [
+    "8436025980959"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0098",
+   "country": "FR",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "other",
+   "name": "Soupe et bouillon",
+   "brand": "Les Garçons Bouchers",
+   "reason": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24327/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0108",
+   "country": "FR",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "other",
+   "name": "Plat cuisine",
+   "brand": "Les Garçons Bouchers",
+   "reason": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24337/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0110",
+   "country": "FR",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "other",
+   "name": "Plat prepare",
+   "brand": "Les Garçons Bouchers",
+   "reason": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24339/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0111",
+   "country": "FR",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "other",
+   "name": "Terrine, pate et tartinable",
+   "brand": "Les Garçons Bouchers",
+   "reason": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24340/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0112",
+   "country": "FR",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "other",
+   "name": "Legumes cuisines",
+   "brand": "Les Garçons Bouchers",
+   "reason": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24341/interne"
+  },
+  {
+   "id": "hu-nebih-2883756427",
+   "country": "HU",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Golden Turtle Wasabi Crackers, 125 g",
+   "brand": "Golden Turtle",
+   "reason": "Magas glicidil-észter tartalom",
+   "details": "• 02-02-2027; • 24-02-2027; • 19-03-2027; • 18-05-2027; • 05-06-2027; A Nébih felhívja a fogyasztók figyelmét, hogy amennyiben a fent megjelölt azonosító adatokkal rendelkező termékből vásárolt és a termék még a birtokában van, azt ne fogyassza el, javasoljuk vigyék vissza a terméket a vásárlás helyére. A probléma jellegéről bővebben itt olvashat.",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2883756427"
+  },
+  {
+   "id": "hu-nebih-2883757463",
+   "country": "HU",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "100% Natúr gyorsfagyasztott gesztenyemassza",
+   "brand": "Gelato Italiano",
+   "reason": "Érzékszervi kifogás (kellemetlen, penészes idegen íz)",
+   "lots": "26271",
+   "bestBefore": "2027.09.28",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2883757463"
+  },
+  {
+   "id": "hu-nebih-2883761991",
+   "country": "HU",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Perfetto Moka Mogyoró ízű őrölt kávé",
+   "brand": "Bialetti",
+   "reason": "Határérték feletti ochratoxin A-tartalom",
+   "lots": "BD161B",
+   "bestBefore": "2027.06.10",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2883761991"
+  },
+  {
+   "id": "si-gov-eau-de-parfum-qurbat-kahve",
+   "country": "SI",
+   "published": "2026-12-09",
+   "category": "cosmetic",
+   "hazard": "allergen",
+   "name": "Eau de Parfum Qurbat kahve",
+   "reason": "V izdelku je bil z analizo določen alergen cinamal , ki ni naveden na seznamu sestavin izdelka",
+   "details": "V izdelku je bil z analizo določen alergen cinamal , ki ni naveden na seznamu sestavin izdelka. Nanos parfuma na kožo lahko povzroči alergijsko reakcijo. Izdelek tudi nima navedenega namena in načina uporabe.",
+   "action": "Izdelka ne uporabljajte, vrnite ga na mesto nakupa.",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/eau-de-parfum-qurbat-kahve/",
+   "gtins": [
+    "8904174439487"
+   ]
+  },
+  {
+   "id": "si-gov-kajzerice",
+   "country": "SI",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Kajzerice za dopeko",
+   "reason": "Možna prisotnost kovinskih in plastičnih tujkov v izdelku",
+   "lots": "26120710",
+   "bestBefore": "09.12.2026, 06.04.2027",
+   "action": "Potrošnikom svetujemo, da živila ne uporabijo in zaužijejo, temveč ga vrnejo na mesto nakupa ali zavržejo. Sporna serija kajzeric, ki je predmet odpoklica je bila v dopeki in prodaji v Mercatorjevih poslovalnicah le na dan 08.12.2026.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/kajzerice/"
   },
   {
    "id": "fr-rc-2026-12-0087",
@@ -33,6 +323,23 @@
    ]
   },
   {
+   "id": "hr-hapih-33217",
+   "country": "HR",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "ARO KRASTAVAC (6-9 cm), 680 g",
+   "reason": "povišena razine pesticida metalaksila",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda ARO KRASTAVAC (6-9cm), 680g, LOT: 1850706026/1/D1, EAN kod: 3856024709507 Rok trajanja: 04.07.2028., zbog povišena razine pesticida metalaksila.",
+   "lots": "1850706026/1/D1",
+   "bestBefore": "04.07.2028",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-aro-krastavac-6-9-cm-680-g/",
+   "gtins": [
+    "3856024709507"
+   ]
+  },
+  {
    "id": "hu-nebih-2879496694",
    "country": "HU",
    "published": "2026-12-08",
@@ -47,6 +354,19 @@
    "source": "Nébih",
    "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2879496694",
    "group": "rasff-2026-10360"
+  },
+  {
+   "id": "ie-fsai-a-update-3-presence-of-peanut-or-nuts-in-all-batches",
+   "country": "IE",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Healthy Fit Vegan Protein Bar Hazelnut Nougat, Healthy Fit Protein Bar Hazelnut Praline, Healthy Fit Protein Bar Pistachio, Healthy Fit Protein Bar Peanut…",
+   "reason": "Update 3: Presence of peanut or nuts",
+   "details": "Further to FSAI food allergen alert 2026.A31 (Update 2) , all batches of Healthy Fit Vegan Protein Bar Hazelnut Nougat, Healthy Fit Protein Bar Hazelnut Praline , and Healthy Fit Protein Bar Pistachio contain peanut which is not declared in the list of ingredients on the label",
+   "action": "This may make these batches unsafe for consumers who are allergic to or intolerant of peanut and therefore, these consumers should not eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/update-3-presence-of-peanut-or-nuts-in-all-batches"
   },
   {
    "id": "lu-alva-2026-12-avertissement-allergene-sauce-caesar-de-la-marque-a-olivier",
@@ -67,6 +387,28 @@
    ]
   },
   {
+   "id": "nl-nvwa-healthy-fit-proteinerepen-allergenen",
+   "country": "NL",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Onderstaande producten kunnen noten bevatten:, Onderstaande producten kunnen pinda's bevatten:",
+   "reason": "In deze producten zijn pinda’s of noten aanwezig. Dit staat niet op de verpakking vermeld",
+   "details": "Onderstaande producten kunnen noten bevatten:: Healthy Fit, Protein Bar Peanut Butter, THT t/m 09-2027, Streepjescode: 8720892340856, SportyFeel, Peanut Butter Flavour, THT t/m 11-2027, Streepjescode: 4335619139312; Onderstaande producten kunnen pinda's bevatten:: Healthy Fit, Protein Bar Hazelnut Praline, THT t/m 09-2027, Streepjescode: 8720892346360, Healthy Fit, Protein Bar Pistachio, THT t/m 09-2027, Streepjescode: 8721161716471, Healthy Fit, Hazelnut Madness Protein Bar, THT t/m 10-2027, Streepjescode: 8721161716730, Healthy Fit, Clean Bar Appel-Kaneel, THT t/m 11-2027, Streepjescode: 8721161716778, SportyFeel, Hazelnut Praline Flavor, THT t/m 10-2027, Streepjescode: 4335619139398",
+   "action": "Eet de repen niet als u allergisch bent voor pinda's of noten.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/08/veiligheidswaarschuwing-healthy-fit-proteinerepen-allergenen",
+   "gtins": [
+    "8720892340856",
+    "4335619139312",
+    "8720892346360",
+    "8721161716471",
+    "8721161716730",
+    "8721161716778",
+    "4335619139398"
+   ]
+  },
+  {
    "id": "at-ages-happy-harvest-express-bulgur-quinoa",
    "country": "AT",
    "published": "2026-12-07",
@@ -79,6 +421,17 @@
    "bestBefore": "16.02.2028",
    "source": "AGES",
    "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/happy-harvest-express-bulgur-quinoa"
+  },
+  {
+   "id": "eu-rasff-ee-2026-10868",
+   "country": "EE",
+   "published": "2026-12-07",
+   "category": "supplement",
+   "hazard": "other",
+   "name": "Food supplement",
+   "reason": "Unauthorized novel food zinc-l-carnosine in food supplements from UK via Estonia",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891674"
   },
   {
    "id": "eu-rasff-it-2026-10818",
@@ -3206,6 +3559,18 @@
    "group": "rasff-2026-10406"
   },
   {
+   "id": "eu-rasff-se-2026-10368",
+   "country": "SE",
+   "published": "2026-11-23",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Vegan protein bar",
+   "reason": "Presence of peanut allergen in a vegan protein bar, from the Netherlands",
+   "details": "peanut - presence - allergens",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600"
+  },
+  {
    "id": "eu-rasff-se-2026-10406",
    "country": "SE",
    "published": "2026-11-23",
@@ -5902,24 +6267,6 @@
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261106_04_BW_Pinienkerne/261106_04_BW_Pinienkerne_Meldung.html"
   },
   {
-   "id": "de-lmw-261106-07-by-synapsensause-wild-berry",
-   "country": "DE",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "other",
-   "name": "TNT Synapsensause Wild Berry, 440 Gramm",
-   "reason": "Sonstige Gründe",
-   "details": "Bei einer amtlichen Untersuchung wurde der Koffeingehalt pro Portion als zu hoch bewertet. Je Portion (22 Gramm) werden rund 439 Milligramm Koffein aufgenommen.",
-   "lots": "Charge (Lot): 87552",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 17.12.2027",
-   "action": "Empfehlung der Firma PFS GmbH: Was Sie jetzt tun sollen • Verzehren Sie das Produkt nicht mehr. • Melden Sie sich per E-Mail bei uns: info@tnt-supplements.de • Sie erhalten von uns ein kostenloses Retourenetikett für die Rücksendung der Dose. • Sobald die Dose bei uns eingegangen ist, erstatten wir Ihnen den Kaufpreis – auch für angebrochene Dosen und unabhängig davon, wo Sie das Produkt gekauft haben.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261106_07_BY_Synapsensause_Wild_Berry/261106_07_BY_Synapsensause_Wild_Berry.html",
-   "gtins": [
-    "4260677731805"
-   ]
-  },
-  {
    "id": "de-lmw-261106-08-hh-soft-aprikosen",
    "country": "DE",
    "published": "2026-11-06",
@@ -8146,18 +8493,6 @@
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/toast-5/"
   },
   {
-   "id": "nl-nvwa-ah-pokebowl-sticky-tempeh-allergenen",
-   "country": "NL",
-   "published": "2026-10-24",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "AH Pokebowl sticky tempeh (allergenen)",
-   "reason": "Op de verpakking staat een vegan-logo, terwijl het product ei bevat",
-   "action": "Eet het product niet als u allergisch bent voor ei of een veganistisch dieet volgt.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/24/veiligheidswaarschuwing-ah-pokebowl-sticky-tempeh-allergenen"
-  },
-  {
    "id": "at-ages-lidl-nautica-regenbogen-forellenfilets-natur-125g-und-nautica-re-0zkb9me",
    "country": "AT",
    "published": "2026-10-23",
@@ -8562,24 +8897,6 @@
    "lots": "918MUR, 918MVP, 918MXH, 918N1Y, 918MUX, 918MUS, 918MXK, 918MRJ, 918MPW",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-dalmatinska-panceta-narezak-100g-2/"
-  },
-  {
-   "id": "fi-ruokavirasto-kananmunien-takaisinveto2",
-   "country": "FI",
-   "published": "2026-10-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Kotimaista Ulko M10 580 g, Laitilan Kanatarha Ulko L6 408 g, Laitilan Kanatarha Ulko L10 680 g, Pirkka Ulko M8 464g",
-   "reason": "Kananmunien takaisinveto",
-   "details": "Munax Oy ilmoittaa, että viranomaisen näytteenoton yhteydessä yhdessä sen sopimustuottajan kanalassa on todettu salmonellaa. Munia on ollut myynnissä ainakin K- ja S-ketjujen myymälöissä tuotemerkeillä, jotka näkyvät alla olevassa listassa.",
-   "source": "Ruokavirasto",
-   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/kananmunien-takaisinveto2/",
-   "gtins": [
-    "6415715101210",
-    "6430017904017",
-    "6430017900576",
-    "6410405224316"
-   ]
   },
   {
    "id": "si-gov-bio-sladoled-jagoda",
@@ -9683,31 +10000,6 @@
    "action": "Živilo je bilo ocenjeno kot varno. Potrošniki lahko živilo vrnejo na mesto nakupa.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/paradiznikov-koncentrat/"
-  },
-  {
-   "id": "hr-hapih-30880",
-   "country": "HR",
-   "published": "2026-06-11",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Grof Lovski, Salama s mesom jelena, 250 g",
-   "reason": "utvrđene bakterije Listeria monocytogenes",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda, Salama s mesom jelena, 250g, sljedećih LOT brojeva i datuma roka trajanja:",
-   "bestBefore": "26.11.26, 01.12.26, 03.12.26",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-grof-lovski-salama-s-mesom-jelena-250-g-2/"
-  },
-  {
-   "id": "si-gov-krompirjeva-musaka",
-   "country": "SI",
-   "published": "2026-06-11",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Krompirjeva musaka",
-   "reason": "Izmerjena vsebnost žveplovega dioksida predstavlja tveganje za zdravje odraslih in otrok, še posebej pa tistih z alergijo na žveplov dioksid",
-   "action": "Živila so se prodajala v toplotekah trgovskih verig in v nekaterih obratih javne prehrane in so bila zaužita na dan nakupa. V primeru morebitnega shranjevanja doma pa potrošnikom svetujemo, da živila zavržejo.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/krompirjeva-musaka/"
   }
  ]
 }

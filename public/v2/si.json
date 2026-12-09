@@ -1,8 +1,38 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "SI",
  "recalls": [
+  {
+   "id": "si-gov-eau-de-parfum-qurbat-kahve",
+   "country": "SI",
+   "published": "2026-12-09",
+   "category": "cosmetic",
+   "hazard": "allergen",
+   "name": "Eau de Parfum Qurbat kahve",
+   "reason": "V izdelku je bil z analizo določen alergen cinamal , ki ni naveden na seznamu sestavin izdelka",
+   "details": "V izdelku je bil z analizo določen alergen cinamal , ki ni naveden na seznamu sestavin izdelka. Nanos parfuma na kožo lahko povzroči alergijsko reakcijo. Izdelek tudi nima navedenega namena in načina uporabe.",
+   "action": "Izdelka ne uporabljajte, vrnite ga na mesto nakupa.",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/eau-de-parfum-qurbat-kahve/",
+   "gtins": [
+    "8904174439487"
+   ]
+  },
+  {
+   "id": "si-gov-kajzerice",
+   "country": "SI",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Kajzerice za dopeko",
+   "reason": "Možna prisotnost kovinskih in plastičnih tujkov v izdelku",
+   "lots": "26120710",
+   "bestBefore": "09.12.2026, 06.04.2027",
+   "action": "Potrošnikom svetujemo, da živila ne uporabijo in zaužijejo, temveč ga vrnejo na mesto nakupa ali zavržejo. Sporna serija kajzeric, ki je predmet odpoklica je bila v dopeki in prodaji v Mercatorjevih poslovalnicah le na dan 08.12.2026.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/kajzerice/"
+  },
   {
    "id": "si-gov-bio-rzena-moka",
    "country": "SI",
@@ -1491,18 +1521,6 @@
    "action": "Živilo je bilo ocenjeno kot varno. Potrošniki lahko živilo vrnejo na mesto nakupa.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/paradiznikov-koncentrat/"
-  },
-  {
-   "id": "si-gov-krompirjeva-musaka",
-   "country": "SI",
-   "published": "2026-06-11",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Krompirjeva musaka",
-   "reason": "Izmerjena vsebnost žveplovega dioksida predstavlja tveganje za zdravje odraslih in otrok, še posebej pa tistih z alergijo na žveplov dioksid",
-   "action": "Živila so se prodajala v toplotekah trgovskih verig in v nekaterih obratih javne prehrane in so bila zaužita na dan nakupa. V primeru morebitnega shranjevanja doma pa potrošnikom svetujemo, da živila zavržejo.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/krompirjeva-musaka/"
   }
  ]
 }

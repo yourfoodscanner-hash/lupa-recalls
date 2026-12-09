@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "CH",
  "recalls": [
   {
@@ -452,30 +452,6 @@
    "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Kägi Söhne AG das Produkt «Kägi Butterbiscuits» wegen Fremdkörper (Metallfragmente) zurück (Aktualisierung vom 02.10.2026).",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1151"
-  },
-  {
-   "id": "ch-recallswiss-1149",
-   "country": "CH",
-   "published": "2026-10-09",
-   "category": "food",
-   "hazard": "other",
-   "name": "SOUPE DE CHALET & MACARONIS DE CHALET",
-   "reason": "Einer unterbrochenen Kühlkette",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Lidl Schweiz die Produkte «SOUPE DE CHALET» und «MACARONIS DE CHALET» wegen einer unterbrochenen Kühlkette zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1149"
-  },
-  {
-   "id": "ch-recallswiss-1150",
-   "country": "CH",
-   "published": "2026-10-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cokoc Fruchtgummis Spiegeleier",
-   "reason": "Schimmel",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Action Switzerland das Produkt «Cokoc Fruchtgummi Spiegeleier 80 g» aufgrund von Schimmel zurück",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1150"
   }
  ]
 }

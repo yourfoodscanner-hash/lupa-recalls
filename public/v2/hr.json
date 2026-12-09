@@ -1,8 +1,25 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "HR",
  "recalls": [
+  {
+   "id": "hr-hapih-33217",
+   "country": "HR",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "ARO KRASTAVAC (6-9 cm), 680 g",
+   "reason": "povišena razine pesticida metalaksila",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda ARO KRASTAVAC (6-9cm), 680g, LOT: 1850706026/1/D1, EAN kod: 3856024709507 Rok trajanja: 04.07.2028., zbog povišena razine pesticida metalaksila.",
+   "lots": "1850706026/1/D1",
+   "bestBefore": "04.07.2028",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-aro-krastavac-6-9-cm-680-g/",
+   "gtins": [
+    "3856024709507"
+   ]
+  },
   {
    "id": "hr-hapih-33036",
    "country": "HR",
@@ -417,19 +434,6 @@
    "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda Sjemenke lana ApnaBaba, ALSI (LINSEED) 400g, EAN kod 050519871235, najbolje upotrijebiti 20.06.2027., zbog povišene razine cijanovodične kiseline.",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-sjemenke-lana-apnababa-alsi-lineseed-400-g/"
-  },
-  {
-   "id": "hr-hapih-30880",
-   "country": "HR",
-   "published": "2026-06-11",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Grof Lovski, Salama s mesom jelena, 250 g",
-   "reason": "utvrđene bakterije Listeria monocytogenes",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda, Salama s mesom jelena, 250g, sljedećih LOT brojeva i datuma roka trajanja:",
-   "bestBefore": "26.11.26, 01.12.26, 03.12.26",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-grof-lovski-salama-s-mesom-jelena-250-g-2/"
   }
  ]
 }

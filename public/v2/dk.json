@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "DK",
  "recalls": [
+  {
+   "id": "dk-fvst-2026-dec-biller-i-groedris",
+   "country": "DK",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Pama grødris",
+   "reason": "Der er risiko for, at der kan være biller i produktet",
+   "details": "Der er risiko for, at der kan være biller i produktet. Biller i produktet gør det uegnet til menneskeføde.",
+   "action": "Har du produktet, bør du levere det tilbage til butikken, hvor det er købt, eller kassere det.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/biller-i-groedris"
+  },
   {
    "id": "dk-fvst-2026-dec-tilbagekald-risiko-for-mykotoksiner-i-frikadellemix",
    "country": "DK",

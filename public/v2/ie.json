@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-08T14:15:31Z",
+ "generated": "2026-12-09T16:28:21Z",
  "country": "IE",
  "recalls": [
+  {
+   "id": "ie-fsai-a-update-3-presence-of-peanut-or-nuts-in-all-batches",
+   "country": "IE",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Healthy Fit Vegan Protein Bar Hazelnut Nougat, Healthy Fit Protein Bar Hazelnut Praline, Healthy Fit Protein Bar Pistachio, Healthy Fit Protein Bar Peanut…",
+   "reason": "Update 3: Presence of peanut or nuts",
+   "details": "Further to FSAI food allergen alert 2026.A31 (Update 2) , all batches of Healthy Fit Vegan Protein Bar Hazelnut Nougat, Healthy Fit Protein Bar Hazelnut Praline , and Healthy Fit Protein Bar Pistachio contain peanut which is not declared in the list of ingredients on the label",
+   "action": "This may make these batches unsafe for consumers who are allergic to or intolerant of peanut and therefore, these consumers should not eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/update-3-presence-of-peanut-or-nuts-in-all-batches"
+  },
   {
    "id": "ie-fsai-a-potential-presence-of-undeclared-milk-in-specific",
    "country": "IE",
