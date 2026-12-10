@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-09T16:28:21Z",
+ "generated": "2026-12-10T17:59:43Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-protein-bar-noisette-et-peanut-b-0wtri57",
+   "country": "LU",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Protein Bar Noisette, Protein Bar Peanut Butter",
+   "brand": "Healthy Fit",
+   "reason": "Présence possible de l'allergène arachides (Protein Bar Noisette) et de l’allergène fruits à coque (Protein Bar Peanut Butter)",
+   "details": "Période de vente : 13/01/2026 - 09/12/2026. Vente confirmée au Luxembourg par: Lidl",
+   "lots": "3733 - 12/2026 ; 3680 - 01/2027 ; 3903 - 01/2027 ; 3960 - 03/2027 ; 4031 - 03/2027 ; 4243 - 06/2027 ; 4499 - 08/2027 ; 4597 - 09/2027, 3639 - 12/2026 ; 3731 - 12/2026 ; 3596 - 01/2027 ; 3800 - 02/2027 ; 3958 - 03/2027 ; 4215 - 05/2027 ; 4313 - 07/2027 ; 4589 - 09/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/avertissement-allergene-protein-bar-noisette-et-peanut-butter-de-la-marque-healthy-fit.html"
+  },
   {
    "id": "lu-alva-2026-12-avertissement-allergene-sauce-caesar-de-la-marque-a-olivier",
    "country": "LU",

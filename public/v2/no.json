@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-09T16:28:21Z",
+ "generated": "2026-12-10T17:59:43Z",
  "country": "NO",
  "recalls": [
+  {
+   "id": "no-mattilsynet-tilbakekalling-av-monster-med-innhold-av-stoffet-l-karnit-136giyy",
+   "country": "NO",
+   "published": "2026-12-10",
+   "category": "food",
+   "hazard": "other",
+   "name": "Alle Monster-produkter som inneholder L-karnitin-L-tartrat",
+   "reason": "Tilbakekalling av Monster med innhold av stoffet L-karnitin-L-tartrat",
+   "details": "En rekke varianter av energidrikken Monster tilbakekalles på grunn av innhold av stoffet L-karnitin-L-tartrat.",
+   "action": "Dersom ingredienslisten viser at produktet inneholder L-karnitin-L-tartrat, ber vi om at produktet kastes eller leveres tilbake til utsalgsstedet.",
+   "source": "Mattilsynet",
+   "url": "https://www.mattilsynet.no/tilbakekallinger/tilbakekalling-av-monster-med-innhold-av-stoffet-l-karnitin-l-tartrat"
+  },
   {
    "id": "no-mattilsynet-maci-as-kaller-tilbake-red-holy-basil-fra-thailand-etter-0fntg5k",
    "country": "NO",

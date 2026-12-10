@@ -1,8 +1,36 @@
 {
  "version": 2,
- "generated": "2026-12-09T16:28:21Z",
+ "generated": "2026-12-10T17:59:43Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-261209-05-ni-verschiedene-braten-und-pfannenprodukte",
+   "country": "DE",
+   "published": "2026-12-10",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Verschiedene Braten und Pfannenprodukte",
+   "reason": "Fremdkörper",
+   "details": "Grund für die Warnung ist ein möglicher Eintrag von Metallspänen",
+   "bestBefore": "Betroffene Produkte mit den dazugehörigen Einkaufsdatum und Chargennummer: Gyrosbraten aus der Bedientheke…",
+   "action": "Von dem Verzehr der betroffenen Produkte wird abgeraten. Produkte mit anderen Mindesthaltbarkeitsdaten oder Chargennummern sind von dieser vorsorglichen Maßnahme nicht betroffen. Das gilt auch für Produkte, die vor dem 08.12.2026 an den Bedientheken gekauft wurden. Kunden können das Produkt im Markt zurückgeben und bekommen den Kaufpreis erstattet, auch ohne Vorlage des Kassenbons.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261209_05_NI_Verschiedene_Braten_und_Pfannenprodukte_/261209_05_NI_Verschiedene_Braten_und_Pfannenprodukte_.html"
+  },
+  {
+   "id": "de-lmw-261210-06-ni-zwiebelringe-maissnack",
+   "country": "DE",
+   "published": "2026-12-10",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Zwiebelringe Maissnack",
+   "reason": "Krankheitserreger",
+   "details": "Es kann nicht ausgeschlossen werden, dass einzelne Packungen mit den genannten Mindesthaltbarkeitsdaten mit Salmonellen belastet sind. Ein Verzehr könnte zu gesundheitlichen Beeinträchtigungen führen.",
+   "bestBefore": "GUT und GÜNSTIG Zwiebelringe: 17.07.2027, 18.07.2027 Clarkys Zwiebelringe: 02.07.2027, 03.07.2027, 16.07.2027…",
+   "action": "Von dem Verzehr des betroffenen Produktes wird dringend abgeraten. Weitere Mindesthaltbarkeitsdaten sind nicht betroffen. Kund:innen, die das entsprechende Produkt gekauft haben, können dieses gegen Erstattung des Kaufpreises auch ohne Vorlage des Kassenbons in ihren Einkaufsstätten zurückgeben.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261210_06_NI_Zwiebelringe_Maissnack/261210_06_NI_Zwiebelringe_Maissnack.html"
+  },
   {
    "id": "de-lmw-261106-07-by-synapsensause",
    "country": "DE",
@@ -38,20 +66,6 @@
    "action": "Empfehlung der Firma Lebkuchen-Schmidt GmbH & Co. KG: Bitte vergleichen Sie die Chargennummer und das Mindesthaltbarkeitsdatum auf Ihrer Verpackung. Bei Übereinstimmung geben Sie die betroffene Packung beim Filialteam ab. Wenn Sie die Lebkuchen verschenkt haben, informieren Sie bitte die Empfänger. Sie erhalten einen kostenlosen Ersatz. Ein Kassenbon ist dafür nicht notwendig.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261209_04_BY_Lebkuchen/261209_04_BY_Lebkuchen.html"
-  },
-  {
-   "id": "de-lmw-261209-05-ni-verschiedene-braten-und-pfannenprodukte",
-   "country": "DE",
-   "published": "2026-12-09",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Verschiedene Braten und Pfannenprodukte",
-   "reason": "Fremdkörper",
-   "details": "Grund für die Warnung ist ein möglicher Eintrag von Metallspänen",
-   "bestBefore": "Betroffene Produkte mit den dazugehörigen Mindesthaltbarkeitsdatum und Chargennummer: Gyrosbraten 1,3 Kilogramm…",
-   "action": "Von dem Verzehr der betroffenen Produkte wird abgeraten.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261209_05_NI_Verschiedene_Braten_und_Pfannenprodukte_/261209_05_NI_Verschiedene_Braten_und_Pfannenprodukte_.html"
   },
   {
    "id": "de-lmw-261204-02-ni-natives-olivenol-extra-orto-mio",

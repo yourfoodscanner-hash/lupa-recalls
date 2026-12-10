@@ -1,8 +1,24 @@
 {
  "version": 2,
- "generated": "2026-12-09T16:28:21Z",
+ "generated": "2026-12-10T17:59:43Z",
  "country": "BE",
  "recalls": [
+  {
+   "id": "be-favv-terugroeping-van-livwise",
+   "country": "BE",
+   "published": "2026-12-10",
+   "category": "food",
+   "hazard": "other",
+   "name": "Dynamic Centre stand en verhoogd rooster",
+   "brand": "Barbecook",
+   "reason": "Overschrijding van de migratielimieten voor 3 zware metalen: ijzer - Fe, mangaan - Mn en arseen - As",
+   "details": "Naam product: Dynamic Centre stand en verhoogd rooster; Merk: Barbecook; Periode van verkoop : vanaf 18/03/2026; Artikelnummer: BC-ACC-7453; EAN-code: 5404035701485; Aard van de verpakking : kartonnen doos",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-livwise",
+   "gtins": [
+    "5404035701485"
+   ]
+  },
   {
    "id": "be-favv-terugroeping-van-terra-distribution",
    "country": "BE",

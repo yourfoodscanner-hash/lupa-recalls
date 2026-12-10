@@ -1,8 +1,50 @@
 {
  "version": 2,
- "generated": "2026-12-09T16:28:21Z",
+ "generated": "2026-12-10T17:59:43Z",
  "country": "GB",
  "recalls": [
+  {
+   "id": "gb-fsa-aa-54-2026-update-2",
+   "country": "GB",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Healthy Fit Vegan Protein Bar Hazelnut Nougat, Healthy Fit Protein Bar Pistachio, Healthy Fit Protein Bar Hazelnut Praline",
+   "reason": "Undeclared peanuts",
+   "details": "Update 2 - Healthy Fit. Healthy Fit Vegan Protein Bar Hazelnut Nougat 60g; Healthy Fit Protein Bar Pistachio 60g; Healthy Fit Protein Bar Hazelnut Praline 60g. Allergen: Peanuts These products contain peanuts making them a possible health risk for anyone with an allergy to peanuts",
+   "bestBefore": "Up to and including October 2027",
+   "action": "If you have bought the above products, do not eat them. Instead, return them to where you bought them from for a full refund. Any customers with queries or concerns can contact Lidl Customer Services team (Northern Ireland) on 0289 568 488.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-54-2026-update-2"
+  },
+  {
+   "id": "gb-fsa-aa-58-2026",
+   "country": "GB",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Healthy Fit Protein Bar Peanut Butter",
+   "reason": "Undeclared almond, cashew, hazelnut and pistachio (nuts)",
+   "details": "Healthy Fit. Healthy Fit Protein Bar Peanut Butter 60g. The product contains almond, cashew, hazelnut and pistachio (nuts) making it a possible health risk for anyone with an allergy to almond, cashew, hazelnut and/or pistachio",
+   "bestBefore": "Up to and including October 2027",
+   "action": "If you have bought the above product, do not eat it. Instead, return it to where you bought it from for a full refund. Any customers with queries or concerns can contact Lidl Customer Services team (Northern Ireland) on 0289 568 488.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-58-2026"
+  },
+  {
+   "id": "gb-fsa-aa-59-2026",
+   "country": "GB",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Beef & Red Wine Bolognese Sauce",
+   "reason": "Undeclared celery",
+   "details": "COOK. Beef & Red Wine Bolognese Sauce 400g. Celery This product contains celery making it a possible health risk for anyone with an allergy to celery",
+   "bestBefore": "All dates between09 April 2027and up to and including12 August 2027",
+   "action": "If you have bought the above product and have an allergy to celery, do not eat it. Instead return it to the store from where it was bought, call COOK on 01732 759000, or email edandrosie@cookfood.net for a full refund.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-59-2026"
+  },
   {
    "id": "gb-fsa-aa-57-2026",
    "country": "GB",

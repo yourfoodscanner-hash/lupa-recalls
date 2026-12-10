@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-09T16:28:21Z",
+ "generated": "2026-12-10T17:59:43Z",
  "country": "SE",
  "recalls": [
   {
@@ -91,19 +91,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885886",
    "group": "rasff-2026-9973"
-  },
-  {
-   "id": "eu-rasff-se-2026-9939",
-   "country": "SE",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "other",
-   "name": "Cocoa powder",
-   "reason": "PAH and Benzo(a)pyrene in organic cocoa powder from Germany",
-   "details": "polycyclic aromatic hydrocarbons - environmental pollutants; benzo(a)pyrene - environmental pollutants",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885398",
-   "group": "rasff-2026-9939"
   }
  ]
 }

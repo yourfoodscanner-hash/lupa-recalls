@@ -1,8 +1,25 @@
 {
  "version": 2,
- "generated": "2026-12-09T16:28:21Z",
+ "generated": "2026-12-10T17:59:43Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+   "country": "US",
+   "published": "2026-12-10",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Nuwati Herbals Toxaway Teas Net Wt. 6oz (170g) Toxaway Teas Net Wt. 3oz (85g)",
+   "reason": "Potential to be contaminated with Salmonella",
+   "details": "Nuwati Herbals. Nuwati Herbals of Trenton, Texas is recalling Nuwati Herbals brand Toxaway Tea, because it has the potential to be contaminated with Salmonella, an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Healthy persons infected with Salmonella often experience fever, diarrhea (which may be bloody), nausea, vomiting and abdominal pain. In rare circumstances, infection with Salmonella can result in the organism getting into the bloodstream and producing more severe illnesses such as arterial infections (i.e., infected aneurysms), endocarditis and arthritis.",
+   "action": "Consumers who have purchased the affected Toxaway Tea with the batch number 261502 are urged to discontinue use of the product, immediately discard it, and contact Nuwati Herbals for a full refund or product replacement.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
+   "gtins": [
+    "859254000751",
+    "859254000768"
+   ]
+  },
   {
    "id": "us-fda-post-consumer-brands-recalls-select-cereal-products-due-potential-0k453mm",
    "country": "US",
