@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "SI",
  "recalls": [
+  {
+   "id": "si-gov-pecena-mesna-slanina",
+   "country": "SI",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pečena mesna slanina",
+   "reason": "Prisotnost bakterije Listera monocytogenes",
+   "lots": "6334",
+   "bestBefore": "20.12.2026, 21.12.2026, 24.12.2026, 26.12.2026, 27.12.2026",
+   "action": "Potrošnikom svetujemo, da živilo ne uživajo in ga vrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/pecena-mesna-slanina/"
+  },
   {
    "id": "si-gov-tatarski-biftek-8",
    "country": "SI",

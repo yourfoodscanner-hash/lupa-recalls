@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "IT",
  "recalls": [
   {
@@ -114,6 +114,19 @@
    "group": "rasff-2026-10469"
   },
   {
+   "id": "eu-rasff-it-2026-10368",
+   "country": "IT",
+   "published": "2026-11-23",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Vegan protein bar",
+   "reason": "Presence of peanut allergen in a vegan protein bar, from the Netherlands",
+   "details": "peanut - presence - allergens",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
+   "group": "rasff-2026-10368"
+  },
+  {
    "id": "eu-rasff-it-2026-10406",
    "country": "IT",
    "published": "2026-11-23",
@@ -203,32 +216,6 @@
    "details": "Salmonella Agona - pathogenic micro-organisms",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/886785"
-  },
-  {
-   "id": "eu-rasff-it-2026-9973",
-   "country": "IT",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Marshmallow",
-   "reason": "Salmonella in marshmallow from Belgium",
-   "details": "Salmonella - pathogenic micro-organisms",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885886",
-   "group": "rasff-2026-9973"
-  },
-  {
-   "id": "eu-rasff-it-2026-9985",
-   "country": "IT",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Chicken pops",
-   "reason": "Salmonella in chicken pops",
-   "details": "Salmonella - pathogenic micro-organisms",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885928",
-   "group": "rasff-2026-9985"
   }
  ]
 }

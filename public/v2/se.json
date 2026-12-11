@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "SE",
  "recalls": [
   {
@@ -77,20 +77,6 @@
    "reason": "Presence of beetles in frozen peas from Belgium",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887420"
-  },
-  {
-   "id": "eu-rasff-se-2026-9973",
-   "country": "SE",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Marshmallow",
-   "reason": "Salmonella in marshmallow from Belgium",
-   "details": "Salmonella - pathogenic micro-organisms",
-   "action": "No action taken",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885886",
-   "group": "rasff-2026-9973"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "SK",
  "recalls": [
   {
@@ -40,6 +40,19 @@
    "group": "rasff-2026-10469"
   },
   {
+   "id": "eu-rasff-sk-2026-10368",
+   "country": "SK",
+   "published": "2026-11-23",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Vegan protein bar",
+   "reason": "Presence of peanut allergen in a vegan protein bar, from the Netherlands",
+   "details": "peanut - presence - allergens",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
+   "group": "rasff-2026-10368"
+  },
+  {
    "id": "eu-rasff-sk-2026-10406",
    "country": "SK",
    "published": "2026-11-23",
@@ -51,19 +64,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
    "group": "rasff-2026-10406"
-  },
-  {
-   "id": "eu-rasff-sk-2026-9973",
-   "country": "SK",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Marshmallow",
-   "reason": "Salmonella in marshmallow from Belgium",
-   "details": "Salmonella - pathogenic micro-organisms",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885886",
-   "group": "rasff-2026-9973"
   }
  ]
 }

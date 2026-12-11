@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "HR",
  "recalls": [
+  {
+   "id": "hr-hapih-33229",
+   "country": "HR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Lebensbaum Piment mljeveni 40 g",
+   "reason": "utvrđenih ostataka klorata",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da subjekt u poslovanju s hranom BIOVEGA d.o.o., Zagreb iz predostrožnosti opoziva proizvod Piment mljeveni 40 g Lebensbaum, LOT broj 103734, najbolje upotrijebiti do 30.06.2028., zbog utvrđenih ostataka klorata.",
+   "lots": "103734",
+   "bestBefore": "30.06.2028",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-lebensbaum-piment-mljeveni-40-g/"
+  },
   {
    "id": "hr-hapih-33217",
    "country": "HR",

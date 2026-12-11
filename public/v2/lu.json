@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "LU",
  "recalls": [
   {
@@ -440,23 +440,6 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-treat-cozy-cardamom-de-la-marque-britannia.html",
    "gtins": [
     "8901063166684"
-   ]
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-protein-pudding-chocolat-de-la-marque-melkunie",
-   "country": "LU",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Protein Pudding Chocolat",
-   "brand": "Melkunie",
-   "reason": "Présence possible de corps étranger de type verre",
-   "details": "Période de vente : 08/08/2026 - 23/10/2026. Distribution dans des points de vente au Luxembourg.",
-   "bestBefore": "07/01/2027 ; 09/01/2027 ; 06/02/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-protein-pudding-chocolat-de-la-marque-melkunie.html",
-   "gtins": [
-    "5711953221408"
    ]
   }
  ]

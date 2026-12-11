@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-260105-02-he-babynahrung",
+   "country": "DE",
+   "published": "2026-12-11",
+   "category": "baby",
+   "hazard": "chemical",
+   "name": "BEBA- und ALFAMINO-Produkte (Update zu Netto)",
+   "reason": "Gesundheitsschädliche Substanz",
+   "details": "Vorhandensein von Cereulid, das durch den Mikroorganismus Bacillus Cereus produziert wird.",
+   "action": "Empfehlung der Nestlé Deutschland AG: Eltern, die eines oder mehrere der betroffenen Produkte mit den entsprechenden Chargennummern/Mindesthaltbarkeitsdaten gekauft haben, werden gebeten, ihre Kinder hiermit nicht mehr zu füttern, sondern die Produkte dort zurückzugeben, wo diese gekauft wurden. Der Kaufpreis der BEBA-Produkte wird auch ohne Vorlage des Kassenbons erstattet. Wenn Eltern Bedenken hinsichtlich der Gesundheit ihres Kindes haben, raten wir ihnen, mit ihrem Kinderarzt oder einer…",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/01_Januar/260105_02_HE_Babynahrung/260105_02_HE_Babynahrung_Meldung.html"
+  },
   {
    "id": "de-lmw-261209-05-ni-verschiedene-braten-und-pfannenprodukte",
    "country": "DE",
@@ -578,39 +591,6 @@
    "action": "Von dem Verzehr des betroffenen Produktes wird abgeraten",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261027_26_HH_Himbeeren_gefroren/261027_26_HH_Himbeeren_gefroren.html"
-  },
-  {
-   "id": "de-lmw-261015-16-sh-esn-designer-protein-bar",
-   "country": "DE",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "ESN Designer Protein Bar Dark Chocolate, 45 Gramm",
-   "reason": "Fremdkörper",
-   "details": "Information des Unternehmens: In einzelnen Riegeln dieser Charge wurde ein harter, transparenter Fremdkörper aus Kunststoff in der Größe der enthaltenen Mandelstückchen gefunden. Ein Eintrag innerhalb der Produktionskette ist zum aktuellen Wissensstand unwahrscheinlich, ein Eintrag entlang der Lieferkette kann nicht ausgeschlossen werden. Vorsorglich wurden bereits potenziell betroffene Bestände gesperrt und die Kund:innen über eine Rücknahme informiert. Da sich betroffene Riegel innerhalb der Charge nicht sicher eingrenzen lassen, wird im Sinne des Schutzes der Kund:innen die Charge im benannten Zeitraum zurückgerufen. Alle anderen Chargen dieses Produkts sowie alle anderen ESNProdukte sind nach aktuellem Stand nicht betroffen.",
-   "lots": "L3226505-11",
-   "bestBefore": "13.04.2027",
-   "action": "Betroffene Riegel bitte nicht verzehren und nicht weitergeben.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261015_16_SH_ESN_Designer_Protein_Bar/261015_16_SH_ESN_Designer_Protein_Bar_Meldung.html"
-  },
-  {
-   "id": "de-lmw-261016-17-ni-bohnenkraut-gerebelt-und-getrocknet-25-gramm",
-   "country": "DE",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Bohnenkraut, gerebelt und getrocknet, 25 Gramm",
-   "reason": "Rückstände und Kontaminanten",
-   "details": "Kontamination mit Pyrrolizidinalkaloiden und deren N-Oxiden wurde nachgewiesen.",
-   "lots": "Chargen: 103150, 104062 und 104731",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 31.08.2028, Charge:103150 Mindesthaltbarkeitsdatum: 31.12.2028, Charge:104062…",
-   "action": "Verbraucherinnen und Verbraucher, die das betroffene Produkt gekauft haben, werden gebeten, dieses nicht zu verzehren und sich bezüglich der Rückgabe an die jeweilige Verkaufsstelle zu wenden.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261016_17_NI_Bohnenkraut,_gerebelt_und_getrocknet,_25_Gramm/261016_17_NI_Bohnenkraut,_gerebelt_und_getrocknet,_25_Gramm.html",
-   "gtins": [
-    "4012346154602"
-   ]
   }
  ]
 }

@@ -1,8 +1,182 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0107",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "other",
+   "name": "Gummies 30mg pomme / myrtille / coca / fraise -- gummies 10mg cola / blackberry / cola / apple",
+   "reason": "Non conformité des produits dù à un taux de thc trop élevé conduisant à un dépassement de la dose de référence aiguë en delta 9 thc.",
+   "details": "Autre risque",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24336/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0114",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Adidas eau de toilette",
+   "brand": "Adidas",
+   "reason": "Ingrédient dangereux :¤butylphenyl methylpropional¤hydroxyisohexyl 3-cyclohexene carboxaldehyde",
+   "details": "Risque chimique",
+   "action": "Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24343/interne",
+   "gtins": [
+    "3412241210204",
+    "3412242310071",
+    "3412242610089",
+    "3607342734425",
+    "3607346551035"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0116",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Gibor eau de parfum",
+   "brand": "Gibor",
+   "reason": "Ingrédients dangeureux: ¤le butylphenyl methylpropional / lilial ¤l'hydroxyisohexyl 3-cyclohexene carboxaldéhyde / lyral.",
+   "details": "Risque chimique",
+   "action": "Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24345/interne",
+   "gtins": [
+    "0752084310031",
+    "0752084310062",
+    "0752084310079"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0144",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Hache a cuisiner a la dinde",
+   "brand": "Maitre Coq",
+   "reason": "Détection de salmonelle",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24376/interne",
+   "gtins": [
+    "3230890051777"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0145",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Noix de cajou crues",
+   "brand": "Le Fourgon",
+   "reason": "Suspicion de présence de morceaux de verre.",
+   "details": "Blessures",
+   "action": "Ne plus consommer. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24377/interne",
+   "gtins": [
+    "3760377560725"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0146",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Céréales fourrées chocolat - noisette / muesli croustillant chocolat",
+   "brand": "Le Fourgon",
+   "reason": "Suspicion de présence de morceaux de verre",
+   "details": "Blessures",
+   "action": "Ne plus consommer. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24378/interne",
+   "gtins": [
+    "3760377560848",
+    "3760377560862"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0147",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Pâtes alphabet",
+   "brand": "Le Fourgon",
+   "reason": "Suspicion de présence de morceaux de verre",
+   "details": "Blessures",
+   "action": "Ne plus consommer. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24379/interne",
+   "gtins": [
+    "3760377561432"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0148",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "label",
+   "name": "Nems porc40g",
+   "brand": "Papylee",
+   "reason": "Erreur d'étiquetage du fournisseur : nems aux crevettes ont été conditionnés et étiquetés à la place des nems au porc.",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24380/interne",
+   "gtins": [
+    "3460871620115",
+    "3460873202715",
+    "3460874460114",
+    "3460876489373"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0149",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "other",
+   "name": "Bloc de foie gras de canard mi-cuit",
+   "brand": "Ernest Soulard",
+   "reason": "Rupture de la chaine du froid en magasin",
+   "details": "Autre risque",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24381/interne",
+   "gtins": [
+    "3274760819807",
+    "3274760819814"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0151",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Nouilles",
+   "brand": "Lustucru",
+   "reason": "Suspicion de présence de morceaux de verre",
+   "details": "Inertes (verre, métal, plastique, papier, textile…)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24383/interne"
+  },
   {
    "id": "fr-rc-2026-12-0115",
    "country": "FR",
@@ -3939,96 +4113,6 @@
     "3760148070309",
     "3760148070392"
    ]
-  },
-  {
-   "id": "fr-rc-2026-10-0140",
-   "country": "FR",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Gummies afranchi lab 10 mg",
-   "brand": "Afranchi Lab",
-   "reason": "Teneur en delta 8 et delta 9 thc supérieur a la dose de référence aigue.",
-   "details": "Présence de substance interdite",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23812/interne",
-   "gtins": [
-    "3760356070368"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0225",
-   "country": "FR",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Paupiette de poulet au chorizo vendue à l'unité au rayon boucherie traditionnelle",
-   "reason": "Présence de salmonelle détectée dans le produit",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23897/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0253",
-   "country": "FR",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Noix st jacques lr usaveurs 200 g et 400 g pêchées ane",
-   "brand": "U Saveurs",
-   "reason": "Non conformite microbiologique",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23926/interne",
-   "gtins": [
-    "3256229776074",
-    "3256229776081"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0259",
-   "country": "FR",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Bohnenkraut - sarriette",
-   "brand": "Natur Und Mensch Lebensbaum",
-   "reason": "Dépassement de la lm pour les alcaloïdes pyrrolizidiniques dans la sarriette biologique moulue et séchée provenant d'allemagne",
-   "details": "Autres contaminants chimiques",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23932/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0260",
-   "country": "FR",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pâté aux olives",
-   "brand": "Stemmelen",
-   "reason": "Détection de listeria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23933/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0261",
-   "country": "FR",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Gummies vrac 30 mg le grossiste du cbd",
-   "brand": "Le Grossiste du Cbd",
-   "reason": "Teneur en delta thc supérieur a la dose de référence aigue",
-   "details": "Présence de substance interdite",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23934/interne"
   }
  ]
 }

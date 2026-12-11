@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "BG",
  "recalls": [
   {
@@ -26,6 +26,19 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889185",
    "group": "rasff-2026-10469"
+  },
+  {
+   "id": "eu-rasff-bg-2026-10368",
+   "country": "BG",
+   "published": "2026-11-23",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Vegan protein bar",
+   "reason": "Presence of peanut allergen in a vegan protein bar, from the Netherlands",
+   "details": "peanut - presence - allergens",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
+   "group": "rasff-2026-10368"
   },
   {
    "id": "eu-rasff-bg-2026-10141",

@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "CH",
  "recalls": [
+  {
+   "id": "ch-recallswiss-1215",
+   "country": "CH",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Express Bulgur & Quinoa",
+   "reason": "Chlorpyrifos in Express Bulgur & Quinoa der Marke Happy Harvest, verkauft bei ALDI SUISSE AG",
+   "details": "Im Produkt «Express Bulgur & Quinoa» der Marke Happy Harvest, verkauft bei ALDI SUISSE AG wurden Rückstände des Pflanzenschutzmittel-Wirkstoffs Chlorpyrifos nachgewiesen. Eine Gesundheitsgefährdung kann nicht ausgeschlossen werden. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) empfiehlt, das betroffene Produkt nicht zu konsumieren. ALDI SUISSE AG hat das Produkt umgehend aus dem Verkauf genommen und einen Rückruf durchgeführt.",
+   "action": "Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) empfiehlt, das betroffene Produkt nicht zu konsumieren.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1215"
+  },
   {
    "id": "ch-recallswiss-1208",
    "country": "CH",

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "ES",
  "recalls": [
   {
@@ -151,21 +151,6 @@
    "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
    "url": "https://www.aesan.gob.es/alertas/2026_76"
-  },
-  {
-   "id": "es-aesan-es2026-648",
-   "country": "ES",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Arkan Pure Sesame Tahini",
-   "reason": "Presencia de Salmonella",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por las autoridades sanitarias de Malta, a través de la Red de Alerta Alimentaria Europea (RASFF), de la presencia de Salmonella spp. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Cataluña, Madrid, Islas Baleares y Comunidad Valenciana, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
-   "lots": "0257502493",
-   "bestBefore": "12/2027",
-   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_75"
   }
  ]
 }

@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-10T17:59:43Z",
+ "generated": "2026-12-11T19:23:12Z",
  "country": "PT",
  "recalls": [
+  {
+   "id": "eu-rasff-pt-2026-10456",
+   "country": "PT",
+   "published": "2026-11-24",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Chocolate cereal bars",
+   "reason": "Metal foreign bodies in chocolate cereal bars distributed to Finland and Iceland",
+   "details": "fragments metal - foreign bodies / physical danger",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889186"
+  },
   {
    "id": "eu-rasff-pt-2026-10406",
    "country": "PT",
@@ -41,19 +53,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887091",
    "group": "rasff-2026-10164"
-  },
-  {
-   "id": "eu-rasff-pt-2026-9985",
-   "country": "PT",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Chicken pops",
-   "reason": "Salmonella in chicken pops",
-   "details": "Salmonella - pathogenic micro-organisms",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885928",
-   "group": "rasff-2026-9985"
   }
  ]
 }
