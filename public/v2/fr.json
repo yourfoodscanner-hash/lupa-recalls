@@ -1,8 +1,26 @@
 {
  "version": 2,
- "generated": "2026-12-11T19:23:12Z",
+ "generated": "2026-12-12T18:00:22Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0157",
+   "country": "FR",
+   "published": "2026-12-12",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Tortilla",
+   "brand": "Toque du Chef",
+   "reason": "Une analyse a mis en évidence la présence de clostridium botulinum (agent responsable du botulisme)",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24389/interne",
+   "gtins": [
+    "4335619209480",
+    "4335619209497"
+   ]
+  },
   {
    "id": "fr-rc-2026-12-0107",
    "country": "FR",
@@ -176,6 +194,23 @@
    "action": "Ne plus consommer. Rapporter le produit au point de vente.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24383/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0156",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Auchan la cocina en espana tortilla chorizo 500g",
+   "brand": "Auchan",
+   "reason": "Suspicion de présence de clostridium botulinum",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
+   "gtins": [
+    "3596710529575"
+   ]
   },
   {
    "id": "fr-rc-2026-12-0115",
@@ -4040,78 +4075,6 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/23945/interne",
    "gtins": [
     "3560070184200"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0256",
-   "country": "FR",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cuisse de poulet farcie",
-   "brand": "U",
-   "reason": "Présence de salmonella typhimurum",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23929/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0257",
-   "country": "FR",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Huitre spéciale boulan n3 n4",
-   "brand": "Spéciale Boulan",
-   "reason": "Présence de norovirus",
-   "details": "Norovirus",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23930/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0258",
-   "country": "FR",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Poulet basilic",
-   "brand": "Tafa",
-   "reason": "Présence du germe listeria <10ufc/g",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23931/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0267",
-   "country": "FR",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "other",
-   "name": "Pâté de caille au sauternes-pâté foie canard 20% fg-caille fourrée au foie-gras-magrets fourrés-jambonneau-confit de canard-pâté foie canard 50% fg-galantine d…",
-   "brand": "La Drosera Gourmande",
-   "reason": "Valeurs stérilisatrices non validées",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23941/interne",
-   "gtins": [
-    "3760148070057",
-    "3760148070071",
-    "3760148070132",
-    "3760148070149",
-    "3760148070156",
-    "3760148070170",
-    "3760148070194",
-    "3760148070200",
-    "3760148070224",
-    "3760148070231",
-    "3760148070248",
-    "3760148070255",
-    "3760148070309",
-    "3760148070392"
    ]
   }
  ]

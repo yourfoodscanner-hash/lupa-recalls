@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-11T19:23:12Z",
+ "generated": "2026-12-12T18:00:22Z",
  "country": "US",
  "recalls": [
   {
@@ -1016,36 +1016,6 @@
    "lots": "W4105, W4475",
    "source": "U.S. Food and Drug Administration (FDA)",
    "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99985&limit=100"
-  },
-  {
-   "id": "us-fda-haifa-smoked-fish-recalls-cold-smoked-sprats-due-potential-health-risk",
-   "country": "US",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cold Smoked Sprat Fish",
-   "reason": "Potential contamination with Clostridium botulinum",
-   "details": "D&M Smoked Fish Inc. dba Haifa Smoked Fish Inc.. HAIFA SMOKED FISH of QUEENS NY is recalling approximately 560 lbs. of Cold Smoked Sprats, due to potential contamination with Clostridium botulinum , a bacterium which can cause life-threatening illness. Consumers are warned not to use the product even if it does not look or smell spoiled.",
-   "action": "Consumers who have purchased Cold Smoked Sprats are urged to return it to the place of purchase for a full refund.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/haifa-smoked-fish-recalls-cold-smoked-sprats-due-potential-health-risk"
-  },
-  {
-   "id": "us-fda-taylor-farms-issues-recall-h-e-b-backyard-bbq-chop-salad-kit-due-06z6qb0",
-   "country": "US",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "H-E-B BBQ Chop Salad Kit",
-   "reason": "Undeclared soy and tree nuts (almonds)",
-   "details": "Taylor Farms. Taylor Farms of Dallas, Texas is recalling H-E-B Backyard BBQ Chop Salad kit due to the potential undeclared soy and tree nuts(almonds).",
-   "bestBefore": "October 30, 2026",
-   "action": "The recalled product is packaged in plastic bags and can be identified by the Best If Used By date and UPC code below: Backyard BBQ Chop Salad Kit 13.4 oz Customers who purchased the products should not consume the items.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/taylor-farms-issues-recall-h-e-b-backyard-bbq-chop-salad-kit-due-potential-undeclared-soy-and-tree",
-   "gtins": [
-    "041220300457"
-   ]
   }
  ]
 }

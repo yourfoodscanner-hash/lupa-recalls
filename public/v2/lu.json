@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-11T19:23:12Z",
+ "generated": "2026-12-12T18:00:22Z",
  "country": "LU",
  "recalls": [
   {
@@ -409,38 +409,6 @@
    "bestBefore": "26/07/2027",
    "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
    "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/10/avertissement-allergene-raisins-secs-sultanines-de-la-marque-menzil-pazari.html"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-boulgour-fin-a-la-libanaise-sans-marque",
-   "country": "LU",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boulgour fin à la libanaise",
-   "reason": "Présence de Listeria monocytogenes",
-   "details": "Période de vente : 19/10/2026 - 26/10/2026. Vente confirmée au Luxembourg par: Grand Frais. Une vente par d'autres exploitants ne peut être exclue.",
-   "lots": "288",
-   "bestBefore": "05/11/2026",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-boulgour-fin-a-la-libanaise-sans-marque.html"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-treat-cozy-cardamom-de-la-marque-britannia",
-   "country": "LU",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Treat Cozy Cardamom (Biscuits à la farine de blé et à la cardamome)",
-   "brand": "Britannia",
-   "reason": "Teneur trop élevée en MCPDs, glycidol et leurs esters (Contaminants industriels)",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "HX2595/10GC02R",
-   "bestBefore": "09/01/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-treat-cozy-cardamom-de-la-marque-britannia.html",
-   "gtins": [
-    "8901063166684"
-   ]
   }
  ]
 }

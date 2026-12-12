@@ -1,7 +1,25 @@
 {
  "version": 1,
- "generated": "2026-12-11T19:23:12Z",
+ "generated": "2026-12-12T18:00:22Z",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0157",
+   "country": "FR",
+   "published": "2026-12-12",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Tortilla",
+   "brand": "Toque du Chef",
+   "reason": "Une analyse a mis en évidence la présence de clostridium botulinum (agent responsable du botulisme)",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24389/interne",
+   "gtins": [
+    "4335619209480",
+    "4335619209497"
+   ]
+  },
   {
    "id": "cz-pranyr-202358",
    "country": "CZ",
@@ -163,6 +181,18 @@
    "action": "Empfehlung der Nestlé Deutschland AG: Eltern, die eines oder mehrere der betroffenen Produkte mit den entsprechenden Chargennummern/Mindesthaltbarkeitsdaten gekauft haben, werden gebeten, ihre Kinder hiermit nicht mehr zu füttern, sondern die Produkte dort zurückzugeben, wo diese gekauft wurden. Der Kaufpreis der BEBA-Produkte wird auch ohne Vorlage des Kassenbons erstattet. Wenn Eltern Bedenken hinsichtlich der Gesundheit ihres Kindes haben, raten wir ihnen, mit ihrem Kinderarzt oder einer…",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/01_Januar/260105_02_HE_Babynahrung/260105_02_HE_Babynahrung_Meldung.html"
+  },
+  {
+   "id": "eu-rasff-lt-2026-11070",
+   "country": "LT",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Bulgur and quinoa mix (precooked)",
+   "reason": "Chlorpyriphos in precooked bulgur and quinoa mixture",
+   "details": "chlorpyrifos - unauthorised substance - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892718"
   },
   {
    "id": "fi-ruokavirasto-valkosipulikastikkeessa-allergeenien-merkintavirhe-puutt-1n1u7pw",
@@ -352,6 +382,23 @@
    "action": "Ne plus consommer. Rapporter le produit au point de vente.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24383/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0156",
+   "country": "FR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Auchan la cocina en espana tortilla chorizo 500g",
+   "brand": "Auchan",
+   "reason": "Suspicion de présence de clostridium botulinum",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
+   "gtins": [
+    "3596710529575"
+   ]
   },
   {
    "id": "hr-hapih-33229",
@@ -1928,21 +1975,6 @@
    "action": "Bitte bringen Sie die Produkte zur jeweiliegn Verkaufsstelle zurück. Der Kaufpreis wird selbstverständlich erstattet. Sollten Ihnen Personen bekannt sein, die Produkte aus Gänse- und Entenbrust der Berschneider GmbH gekauft haben, geben Sie diese Information bitte weiter.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_31_MV_Gaensebrust/261126_31_MV_Gaensebrust.html"
-  },
-  {
-   "id": "de-lmw-261127-32-mv-entenbrust",
-   "country": "DE",
-   "published": "2026-12-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Entenbrust",
-   "reason": "Krankheitserreger",
-   "details": "In dem Produkt wurden Salmonellen nachgewiesen.",
-   "lots": "Chargen unabhängig",
-   "bestBefore": "alle Mindesthaltbarkeitsdaten",
-   "action": "Bitte bringen Sie die Produkte zur jeweiligen Verkaufsstelle zurück. Der Kaufpreis wird selbstverständlich erstattet. Sollten Ihnen Personen bekannt sein, die Produkte aus Gänse- und Entenbrust der Berschneider GmbH gekauft haben, geben Sie diese Information bitte weiter.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_32_MV_Entenbrust/261127_32_MV_Entenbrust.html"
   },
   {
    "id": "de-lmw-261127-34-by-entenbrust-gaensebrust",
@@ -8444,52 +8476,6 @@
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/toast-sunka/"
   },
   {
-   "id": "de-lmw-261002-03-by-sesampaste",
-   "country": "DE",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Sesampaste (Tahina), 12x800 Gramm",
-   "brand": "Chtoura Garden",
-   "reason": "Krankheitserreger",
-   "details": "Das Produkt enthält möglicherweise Salmonellen.",
-   "lots": "L#80 925 TF",
-   "bestBefore": "Mindesthaltbarkeitsdatum: EXP 10-2027",
-   "action": "Empfehlung der Firma Tema Fine Foods: Kundinnen und Kunden werden dringend gebeten, das betroffene Produkt nicht zu verzehren und es stattdessen in die entsprechende Filiale zurückzubringen.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261002_03_BY_Sesampaste/261002_03_BY_Sesampaste.html"
-  },
-  {
-   "id": "de-lmw-261027-26-hh-himbeeren-gefroren",
-   "country": "DE",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "GUT&GÜNSTIG Himbeeren tiefgefroren, 500 Gramm",
-   "reason": "Fremdkörper",
-   "details": "Es kann nicht ausgeschlossen werden, dass in einzelnen Beuteln des betreffenden Mindesthaltbarkeitsdatums Glasstücke enthalten sein könnten.",
-   "lots": "L050826 DP",
-   "bestBefore": "Mindesthaltbarkeitsdatum 05.08.2028",
-   "action": "Von dem Verzehr des betroffenen Produktes wird abgeraten",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261027_26_HH_Himbeeren_gefroren/261027_26_HH_Himbeeren_gefroren.html"
-  },
-  {
-   "id": "es-aesan-es2026-647",
-   "country": "ES",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Arla protein Vanilla cookie flavour pudding",
-   "reason": "Posible presencia de fragmentos de cristal",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por el Estado miembro de Dinamarca, a través de la Red de Alerta Alimentaria Europea (RASFF), de la posible presencia de fragmentos de cristal en pudding de la marca Arla, con fecha de caducidad 25/04/2027. Según la información disponible, la distribución inicial se ha realizado en casi todo el territorio nacional.",
-   "lots": "ES26271001",
-   "bestBefore": "25/04/2027",
-   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_76"
-  },
-  {
    "id": "fi-ruokavirasto-pakastetussa-chilissa-kadmiumylitys",
    "country": "FI",
    "published": "2026-10-27",
@@ -8506,124 +8492,6 @@
     "7340191134195"
    ],
    "group": "gtin-7340191134195"
-  },
-  {
-   "id": "fr-rc-2026-10-0256",
-   "country": "FR",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cuisse de poulet farcie",
-   "brand": "U",
-   "reason": "Présence de salmonella typhimurum",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23929/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0257",
-   "country": "FR",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Huitre spéciale boulan n3 n4",
-   "brand": "Spéciale Boulan",
-   "reason": "Présence de norovirus",
-   "details": "Norovirus",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23930/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0258",
-   "country": "FR",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Poulet basilic",
-   "brand": "Tafa",
-   "reason": "Présence du germe listeria <10ufc/g",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23931/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0267",
-   "country": "FR",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "other",
-   "name": "Pâté de caille au sauternes-pâté foie canard 20% fg-caille fourrée au foie-gras-magrets fourrés-jambonneau-confit de canard-pâté foie canard 50% fg-galantine d…",
-   "brand": "La Drosera Gourmande",
-   "reason": "Valeurs stérilisatrices non validées",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23941/interne",
-   "gtins": [
-    "3760148070057",
-    "3760148070071",
-    "3760148070132",
-    "3760148070149",
-    "3760148070156",
-    "3760148070170",
-    "3760148070194",
-    "3760148070200",
-    "3760148070224",
-    "3760148070231",
-    "3760148070248",
-    "3760148070255",
-    "3760148070309",
-    "3760148070392"
-   ]
-  },
-  {
-   "id": "hu-nebih-2702170612",
-   "country": "HU",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Hántolt pisztácia/ Darált pisztácia",
-   "brand": "Kalifa",
-   "reason": "Aflatoxin szennyezettség",
-   "details": "A probléma jellegéről bővebben itt olvashat .",
-   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező termékeket ne fogyasszák el!",
-   "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2702170612"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-boulgour-fin-a-la-libanaise-sans-marque",
-   "country": "LU",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boulgour fin à la libanaise",
-   "reason": "Présence de Listeria monocytogenes",
-   "details": "Période de vente : 19/10/2026 - 26/10/2026. Vente confirmée au Luxembourg par: Grand Frais. Une vente par d'autres exploitants ne peut être exclue.",
-   "lots": "288",
-   "bestBefore": "05/11/2026",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-boulgour-fin-a-la-libanaise-sans-marque.html"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-treat-cozy-cardamom-de-la-marque-britannia",
-   "country": "LU",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Treat Cozy Cardamom (Biscuits à la farine de blé et à la cardamome)",
-   "brand": "Britannia",
-   "reason": "Teneur trop élevée en MCPDs, glycidol et leurs esters (Contaminants industriels)",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "HX2595/10GC02R",
-   "bestBefore": "09/01/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-treat-cozy-cardamom-de-la-marque-britannia.html",
-   "gtins": [
-    "8901063166684"
-   ]
   },
   {
    "id": "si-gov-toast-6",
@@ -9095,34 +8963,6 @@
    "action": "Nie należy spożywać wskazanej w komunikacie partii produktu",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-mozliwa-obecnosc-fragmentow-szkla-w-jednej-partii-wody-butelkowanej"
-  },
-  {
-   "id": "dk-fvst-2026-okt-fremmedlegeme-i-tuber-med-makrelkraes",
-   "country": "DK",
-   "published": "2026-10-12",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Amanda Makrelkræs tube 80 gram",
-   "reason": "Der er risiko for forekomst af metalstykker i produktet",
-   "details": "Der er risiko for forekomst af metalstykker i produktet. Metalstykkerne menes at stamme fra produktionen af emballagen.",
-   "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor det er købt eller at kassere det. Hvis du har spørgsmål til symptomer, skal du kontakte egen læge eller vagtlægen.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/fremmedlegeme-i-tuber-med-makrelkraes"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-parti-1wrjag4",
-   "country": "PL",
-   "published": "2026-10-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Ser regionalny Gałka Naturalna 250 g",
-   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w jednej partii serów (różne rodzaje)",
-   "details": "W wyniku działań urzędowych Inspekcji Weterynaryjnej wykryto obecność Listeria monocytogenes w 5 z 5 próbek wskazanej poniżej partii produktów. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
-   "lots": "261.2026/M",
-   "bestBefore": "18.10.2026, 07.11.2026",
-   "action": "Nie należy spożywać produktu wskazanego w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-serow-rozne-rodzaje"
   },
   {
    "id": "hr-hapih-32360",

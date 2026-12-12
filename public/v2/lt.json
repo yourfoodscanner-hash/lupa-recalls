@@ -1,0 +1,19 @@
+{
+ "version": 2,
+ "generated": "2026-12-12T18:00:22Z",
+ "country": "LT",
+ "recalls": [
+  {
+   "id": "eu-rasff-lt-2026-11070",
+   "country": "LT",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Bulgur and quinoa mix (precooked)",
+   "reason": "Chlorpyriphos in precooked bulgur and quinoa mixture",
+   "details": "chlorpyrifos - unauthorised substance - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892718"
+  }
+ ]
+}

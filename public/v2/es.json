@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-11T19:23:12Z",
+ "generated": "2026-12-12T18:00:22Z",
  "country": "ES",
  "recalls": [
   {
@@ -136,21 +136,6 @@
    "action": "Como medida de precaución, se recomienda a aquellas PERSONAS CON ALERGIA AL HUEVO que pudieran tener el producto anteriormente mencionado en sus hogares se abstengan de consumirlo.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
    "url": "https://www.aesan.gob.es/alertas/2026_77"
-  },
-  {
-   "id": "es-aesan-es2026-647",
-   "country": "ES",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Arla protein Vanilla cookie flavour pudding",
-   "reason": "Posible presencia de fragmentos de cristal",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por el Estado miembro de Dinamarca, a través de la Red de Alerta Alimentaria Europea (RASFF), de la posible presencia de fragmentos de cristal en pudding de la marca Arla, con fecha de caducidad 25/04/2027. Según la información disponible, la distribución inicial se ha realizado en casi todo el territorio nacional.",
-   "lots": "ES26271001",
-   "bestBefore": "25/04/2027",
-   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_76"
   }
  ]
 }

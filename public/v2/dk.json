@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-11T19:23:12Z",
+ "generated": "2026-12-12T18:00:22Z",
  "country": "DK",
  "recalls": [
   {
@@ -346,19 +346,6 @@
    "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor det er købt eller at kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
    "source": "Fødevarestyrelsen",
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/listeria-i-roeget-oerred"
-  },
-  {
-   "id": "dk-fvst-2026-okt-fremmedlegeme-i-tuber-med-makrelkraes",
-   "country": "DK",
-   "published": "2026-10-12",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Amanda Makrelkræs tube 80 gram",
-   "reason": "Der er risiko for forekomst af metalstykker i produktet",
-   "details": "Der er risiko for forekomst af metalstykker i produktet. Metalstykkerne menes at stamme fra produktionen af emballagen.",
-   "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor det er købt eller at kassere det. Hvis du har spørgsmål til symptomer, skal du kontakte egen læge eller vagtlægen.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/fremmedlegeme-i-tuber-med-makrelkraes"
   }
  ]
 }

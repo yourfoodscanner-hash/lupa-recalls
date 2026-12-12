@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-11T19:23:12Z",
+ "generated": "2026-12-12T18:00:22Z",
  "country": "PL",
  "recalls": [
   {
@@ -120,21 +120,6 @@
    "action": "Nie należy spożywać wskazanej w komunikacie partii produktu",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-mozliwa-obecnosc-fragmentow-szkla-w-jednej-partii-wody-butelkowanej"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-parti-1wrjag4",
-   "country": "PL",
-   "published": "2026-10-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Ser regionalny Gałka Naturalna 250 g",
-   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w jednej partii serów (różne rodzaje)",
-   "details": "W wyniku działań urzędowych Inspekcji Weterynaryjnej wykryto obecność Listeria monocytogenes w 5 z 5 próbek wskazanej poniżej partii produktów. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
-   "lots": "261.2026/M",
-   "bestBefore": "18.10.2026, 07.11.2026",
-   "action": "Nie należy spożywać produktu wskazanego w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-serow-rozne-rodzaje"
   }
  ]
 }

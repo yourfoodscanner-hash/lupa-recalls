@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-11T19:23:12Z",
+ "generated": "2026-12-12T18:00:22Z",
  "country": "DE",
  "recalls": [
   {
@@ -138,21 +138,6 @@
    "action": "Bitte bringen Sie die Produkte zur jeweiliegn Verkaufsstelle zurück. Der Kaufpreis wird selbstverständlich erstattet. Sollten Ihnen Personen bekannt sein, die Produkte aus Gänse- und Entenbrust der Berschneider GmbH gekauft haben, geben Sie diese Information bitte weiter.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_31_MV_Gaensebrust/261126_31_MV_Gaensebrust.html"
-  },
-  {
-   "id": "de-lmw-261127-32-mv-entenbrust",
-   "country": "DE",
-   "published": "2026-12-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Entenbrust",
-   "reason": "Krankheitserreger",
-   "details": "In dem Produkt wurden Salmonellen nachgewiesen.",
-   "lots": "Chargen unabhängig",
-   "bestBefore": "alle Mindesthaltbarkeitsdaten",
-   "action": "Bitte bringen Sie die Produkte zur jeweiligen Verkaufsstelle zurück. Der Kaufpreis wird selbstverständlich erstattet. Sollten Ihnen Personen bekannt sein, die Produkte aus Gänse- und Entenbrust der Berschneider GmbH gekauft haben, geben Sie diese Information bitte weiter.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_32_MV_Entenbrust/261127_32_MV_Entenbrust.html"
   },
   {
    "id": "de-lmw-261127-34-by-entenbrust-gaensebrust",
@@ -560,37 +545,6 @@
    "action": "Kunden, die das betreffende Produkt gekauft haben, können dieses in Ihrem Geschäft zurückgeben und erhalten eine Rückerstattung des Kaufpreises, auch ohne Vorlage der Quittung.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261026_24_SH_Sumak/261026_24_SH_Sumak.html"
-  },
-  {
-   "id": "de-lmw-261002-03-by-sesampaste",
-   "country": "DE",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Sesampaste (Tahina), 12x800 Gramm",
-   "brand": "Chtoura Garden",
-   "reason": "Krankheitserreger",
-   "details": "Das Produkt enthält möglicherweise Salmonellen.",
-   "lots": "L#80 925 TF",
-   "bestBefore": "Mindesthaltbarkeitsdatum: EXP 10-2027",
-   "action": "Empfehlung der Firma Tema Fine Foods: Kundinnen und Kunden werden dringend gebeten, das betroffene Produkt nicht zu verzehren und es stattdessen in die entsprechende Filiale zurückzubringen.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261002_03_BY_Sesampaste/261002_03_BY_Sesampaste.html"
-  },
-  {
-   "id": "de-lmw-261027-26-hh-himbeeren-gefroren",
-   "country": "DE",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "GUT&GÜNSTIG Himbeeren tiefgefroren, 500 Gramm",
-   "reason": "Fremdkörper",
-   "details": "Es kann nicht ausgeschlossen werden, dass in einzelnen Beuteln des betreffenden Mindesthaltbarkeitsdatums Glasstücke enthalten sein könnten.",
-   "lots": "L050826 DP",
-   "bestBefore": "Mindesthaltbarkeitsdatum 05.08.2028",
-   "action": "Von dem Verzehr des betroffenen Produktes wird abgeraten",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261027_26_HH_Himbeeren_gefroren/261027_26_HH_Himbeeren_gefroren.html"
   }
  ]
 }
