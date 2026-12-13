@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "IS",
  "recalls": [
   {
@@ -180,21 +180,6 @@
    "gtins": [
     "5694311960501"
    ]
-  },
-  {
-   "id": "is-mast-salmonella-i-kryddi",
-   "country": "IS",
-   "published": "2026-10-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Medelys Timur berry (Zanthoxylum armatum) / Baie De Timur Nepal",
-   "brand": "Medelys",
-   "reason": "Salmonella í kryddi",
-   "details": "Medelys. Matvælastofnun varar við neyslu á Timur berry kryddi frá Lifa ehf. (selt í Kokka, Laugarvegi 47) þar sem Salmonella greindist í kryddinu. Fyrirtækið hefur, í samráði við Heilbrigðiseftirlit Reykjavíkur, innkallað vöruna.",
-   "bestBefore": "05.05.2030",
-   "action": "Neytendum sem hafa verslað vöruna er bent á að neyta hennar ekki og farga eða skila í viðkomandi verslun.",
-   "source": "Matvælastofnun (MAST)",
-   "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/salmonella-i-kryddi"
   }
  ]
 }

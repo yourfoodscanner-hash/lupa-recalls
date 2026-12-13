@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "PL",
  "recalls": [
   {
@@ -105,21 +105,6 @@
    "action": "Nie należy spożywać produktów wskazanych w komunikacie",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-salami"
-  },
-  {
-   "id": "pl-gis-mozliwa-obecnosc-fragmentow-szkla-w-jednej-partii-wody-butelkowanej",
-   "country": "PL",
-   "published": "2026-10-13",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "KRYSTYNKA naturalna woda mineralna gazowana",
-   "reason": "Możliwa obecność fragmentów szkła w jednej partii wody butelkowanej",
-   "details": "Organy Państwowej Inspekcji Sanitarnej zostały poinformowane o skardze konsumenta na obecność fragmentu szkła w produkcie pn. KRYSTYNKA naturalna woda mineralna gazowana, 330 ml. Po otrzymaniu informacji o skardze konsumenckiej i przeprowadzeniu wewnętrznej analizy producent na zasadzie ostrożności rozpoczął wycofanie kwestionowanej partii produktu.",
-   "lots": "FS224/3",
-   "bestBefore": "12/08/2027",
-   "action": "Nie należy spożywać wskazanej w komunikacie partii produktu",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-mozliwa-obecnosc-fragmentow-szkla-w-jednej-partii-wody-butelkowanej"
   }
  ]
 }

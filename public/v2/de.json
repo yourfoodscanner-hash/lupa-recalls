@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "DE",
  "recalls": [
   {
@@ -530,21 +530,6 @@
    "action": "Empfehlung der Firma SSP Konsumgüter Trade & Consult GmbH: Die Ware ist nicht verkehrsfähig. Sie darf nicht weiterverwendet werden.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261028_27_HE_Rice_Cracker/261028_27_HE_Rice_Cracker.html"
-  },
-  {
-   "id": "de-lmw-261026-24-sh-sumak",
-   "country": "DE",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Abido Sumak, 50 Gramm",
-   "reason": "Gesundheitsschädliche Substanz, Rückstände und Kontaminanten",
-   "details": "Es wurden erhöhte Werte von Chlorpyrifos (Insektizid und Akarizid) und das Vorhandensein des unzulässigen Farbstoffs E 122 festgestellt.",
-   "lots": "10-3-2618952 OH",
-   "bestBefore": "10.03.2029",
-   "action": "Kunden, die das betreffende Produkt gekauft haben, können dieses in Ihrem Geschäft zurückgeben und erhalten eine Rückerstattung des Kaufpreises, auch ohne Vorlage der Quittung.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261026_24_SH_Sumak/261026_24_SH_Sumak.html"
   }
  ]
 }

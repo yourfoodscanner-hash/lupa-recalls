@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "ES",
  "recalls": [
   {
@@ -109,33 +109,6 @@
    "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
    "url": "https://www.aesan.gob.es/alertas/2026_80"
-  },
-  {
-   "id": "es-aesan-es2026-654",
-   "country": "ES",
-   "published": "2026-10-28",
-   "category": "supplement",
-   "hazard": "chemical",
-   "name": "Enerup Premium",
-   "reason": "Presencia de sildenafilo",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) informa de la retirada de “Enerup Premium”, comercializado como complemento alimenticio por presencia de sildenafilo no declarado en el etiquetado, y que puede producir reacciones adversas de diversa gravedad.",
-   "action": "Se recomienda a las personas que tengan en su domicilio el productos incluido en esta alerta se abstengan de consumirlo.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_78"
-  },
-  {
-   "id": "es-aesan-es2026-655",
-   "country": "ES",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "DIA Mari Marinera MeloDIA marinera con gambas al ajillo",
-   "reason": "Presencia de huevo no declarado",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ADVIERTE A LAS PERSONAS CON ALERGIA AL HUEVO de la comercialización del producto MeloDIA marinera con gambas al ajillo de la marca DIA Mari Marinera con presencia de huevo no incluido en el etiquetado. Según la información disponible, la distribución se ha realizado en todo el territorio nacional.",
-   "lots": "L260747GGO, L260754GGO, L260942GGO, L260951GGO",
-   "action": "Como medida de precaución, se recomienda a aquellas PERSONAS CON ALERGIA AL HUEVO que pudieran tener el producto anteriormente mencionado en sus hogares se abstengan de consumirlo.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_77"
   }
  ]
 }

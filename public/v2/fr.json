@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "FR",
  "recalls": [
   {
@@ -4042,40 +4042,6 @@
    "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/23959/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0270",
-   "country": "FR",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Bacon fumé 12 tranches",
-   "brand": "Saint Alby",
-   "reason": "Une analyse a mis en évidence la présence de salmonelles.",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23944/interne",
-   "gtins": [
-    "4335619177451"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0271",
-   "country": "FR",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Bonbons saveur caramel sans sucres",
-   "brand": "Carrefour Original",
-   "reason": "Mise en évidence de la présence de sulfites non mentionnés sur l’étiquetage",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23945/interne",
-   "gtins": [
-    "3560070184200"
-   ]
   }
  ]
 }

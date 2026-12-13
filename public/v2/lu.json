@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "LU",
  "recalls": [
   {
@@ -394,21 +394,6 @@
     "00000050112579",
     "05449000202741"
    ]
-  },
-  {
-   "id": "lu-alva-2026-10-avertissement-allergene-raisins-secs-sultanines-de-la-ma-1k6icte",
-   "country": "LU",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Raisins secs Sultanines",
-   "brand": "Menzil Pazarı",
-   "reason": "Présence de l'allergène sulfites non mentionnée sur l'étiquette",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "69026025",
-   "bestBefore": "26/07/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/10/avertissement-allergene-raisins-secs-sultanines-de-la-marque-menzil-pazari.html"
   }
  ]
 }

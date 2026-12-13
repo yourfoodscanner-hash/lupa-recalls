@@ -1,8 +1,29 @@
 {
  "version": 2,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "NL",
  "recalls": [
+  {
+   "id": "nl-nvwa-diverse-proteinerepen-allergenen",
+   "country": "NL",
+   "published": "2026-12-12",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "XXL Nutrition Crunchy Protein Bar Peanut Butter, XXL Nutrition Vegan Protein Gut Bar Choco Hazelnoot, XXL Nutrition Crunchy Protein Bar Pistachio Ice Cream…",
+   "reason": "In deze producten zijn mogelijk pinda’s of noten aanwezig. Dit staat niet op de verpakking vermeld",
+   "details": "XXL Nutrition Crunchy Protein Bar Peanut Butter: Streepjescode: 8719881031257, Ten minste houdbaar tot (THT): 23-01-2027 (batchcode 3710); XXL Nutrition Vegan Protein Gut Bar Choco Hazelnoot: Streepjescode: 8719881987899 (losse reep), Ten minste houdbaar tot (THT): 17-05-2027 (batchcode 4308); XXL Nutrition Crunchy Protein Bar Pistachio Ice Cream: Artikelnummer: 17940016, Ten minste houdbaar tot (THT): 12-2026 (batchcode 3498); Parformance Energy Bar Berry: Streepjescode: 8720844106233, Ten minste houdbaar tot (THT): 03-2027 (lotcode 4254); Parformance Energy Bar Salty Caramel Peanut: Streepjescode: 8720844106240, Ten minste houdbaar tot (THT): 03-2027 (lotcode 4253)",
+   "lots": "4254, 4253",
+   "bestBefore": "23-01-2027, 17-05-2027, 12-2026, 03-2027",
+   "action": "Eet de repen niet als u allergisch bent voor pinda's of noten.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/12/veiligheidswaarschuwing-diverse-proteinerepen-allergenen",
+   "gtins": [
+    "8719881031257",
+    "8719881987899",
+    "8720844106233",
+    "8720844106240"
+   ]
+  },
   {
    "id": "nl-nvwa-healthy-fit-proteinerepen-allergenen",
    "country": "NL",
@@ -264,23 +285,6 @@
    "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/29/veiligheidswaarschuwing-madegood-crunchy-cookies-vanilla",
    "gtins": [
     "687456284347"
-   ]
-  },
-  {
-   "id": "nl-nvwa-lochtman-hollandse-hachee-allergenen",
-   "country": "NL",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Lochtman Hollandse Hachee 500 gram",
-   "reason": "In de verpakking zit de verkeerde inhoud, namelijk Hongaarse Goulash. De goulash bevat de allergenen soja en selderij",
-   "details": "Product: Lochtman Hollandse Hachee 500 gram, Streepjescode: 8717056394411, Batch: 740531, Ten minste houdbaar tot (THT): 08-01-2027, Verkocht bij: Jumbo supermarkten",
-   "lots": "740531",
-   "bestBefore": "08-01-2027",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/28/veiligheidswaarschuwing-lochtman-hollandse-hachee-allergenen",
-   "gtins": [
-    "8717056394411"
    ]
   }
  ]

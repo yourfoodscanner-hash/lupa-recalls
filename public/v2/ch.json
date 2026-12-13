@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "CH",
  "recalls": [
   {
@@ -453,18 +453,6 @@
    "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Rossmann Schweiz AG das Produkt «ESN Designer Protein Bar Dark Chocolate Salted Almond» wegen Fremdkörper (Kunststofffragmente) zurück.",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1152"
-  },
-  {
-   "id": "ch-recallswiss-1151",
-   "country": "CH",
-   "published": "2026-10-13",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Kägi Butterbiscuits",
-   "reason": "Fremdkörper (Metallfragmente)",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Kägi Söhne AG das Produkt «Kägi Butterbiscuits» wegen Fremdkörper (Metallfragmente) zurück (Aktualisierung vom 02.10.2026).",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1151"
   }
  ]
 }

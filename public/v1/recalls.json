@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "recalls": [
   {
    "id": "fr-rc-2026-12-0157",
@@ -18,6 +18,27 @@
    "gtins": [
     "4335619209480",
     "4335619209497"
+   ]
+  },
+  {
+   "id": "nl-nvwa-diverse-proteinerepen-allergenen",
+   "country": "NL",
+   "published": "2026-12-12",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "XXL Nutrition Crunchy Protein Bar Peanut Butter, XXL Nutrition Vegan Protein Gut Bar Choco Hazelnoot, XXL Nutrition Crunchy Protein Bar Pistachio Ice Cream…",
+   "reason": "In deze producten zijn mogelijk pinda’s of noten aanwezig. Dit staat niet op de verpakking vermeld",
+   "details": "XXL Nutrition Crunchy Protein Bar Peanut Butter: Streepjescode: 8719881031257, Ten minste houdbaar tot (THT): 23-01-2027 (batchcode 3710); XXL Nutrition Vegan Protein Gut Bar Choco Hazelnoot: Streepjescode: 8719881987899 (losse reep), Ten minste houdbaar tot (THT): 17-05-2027 (batchcode 4308); XXL Nutrition Crunchy Protein Bar Pistachio Ice Cream: Artikelnummer: 17940016, Ten minste houdbaar tot (THT): 12-2026 (batchcode 3498); Parformance Energy Bar Berry: Streepjescode: 8720844106233, Ten minste houdbaar tot (THT): 03-2027 (lotcode 4254); Parformance Energy Bar Salty Caramel Peanut: Streepjescode: 8720844106240, Ten minste houdbaar tot (THT): 03-2027 (lotcode 4253)",
+   "lots": "4254, 4253",
+   "bestBefore": "23-01-2027, 17-05-2027, 12-2026, 03-2027",
+   "action": "Eet de repen niet als u allergisch bent voor pinda's of noten.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/12/veiligheidswaarschuwing-diverse-proteinerepen-allergenen",
+   "gtins": [
+    "8719881031257",
+    "8719881987899",
+    "8720844106233",
+    "8720844106240"
    ]
   },
   {
@@ -8324,114 +8345,6 @@
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/mesanica-hrustljavih-arasidov/"
   },
   {
-   "id": "de-lmw-261026-24-sh-sumak",
-   "country": "DE",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Abido Sumak, 50 Gramm",
-   "reason": "Gesundheitsschädliche Substanz, Rückstände und Kontaminanten",
-   "details": "Es wurden erhöhte Werte von Chlorpyrifos (Insektizid und Akarizid) und das Vorhandensein des unzulässigen Farbstoffs E 122 festgestellt.",
-   "lots": "10-3-2618952 OH",
-   "bestBefore": "10.03.2029",
-   "action": "Kunden, die das betreffende Produkt gekauft haben, können dieses in Ihrem Geschäft zurückgeben und erhalten eine Rückerstattung des Kaufpreises, auch ohne Vorlage der Quittung.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261026_24_SH_Sumak/261026_24_SH_Sumak.html"
-  },
-  {
-   "id": "es-aesan-es2026-654",
-   "country": "ES",
-   "published": "2026-10-28",
-   "category": "supplement",
-   "hazard": "chemical",
-   "name": "Enerup Premium",
-   "reason": "Presencia de sildenafilo",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) informa de la retirada de “Enerup Premium”, comercializado como complemento alimenticio por presencia de sildenafilo no declarado en el etiquetado, y que puede producir reacciones adversas de diversa gravedad.",
-   "action": "Se recomienda a las personas que tengan en su domicilio el productos incluido en esta alerta se abstengan de consumirlo.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_78"
-  },
-  {
-   "id": "es-aesan-es2026-655",
-   "country": "ES",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "DIA Mari Marinera MeloDIA marinera con gambas al ajillo",
-   "reason": "Presencia de huevo no declarado",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ADVIERTE A LAS PERSONAS CON ALERGIA AL HUEVO de la comercialización del producto MeloDIA marinera con gambas al ajillo de la marca DIA Mari Marinera con presencia de huevo no incluido en el etiquetado. Según la información disponible, la distribución se ha realizado en todo el territorio nacional.",
-   "lots": "L260747GGO, L260754GGO, L260942GGO, L260951GGO",
-   "action": "Como medida de precaución, se recomienda a aquellas PERSONAS CON ALERGIA AL HUEVO que pudieran tener el producto anteriormente mencionado en sus hogares se abstengan de consumirlo.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_77"
-  },
-  {
-   "id": "fr-rc-2026-10-0270",
-   "country": "FR",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Bacon fumé 12 tranches",
-   "brand": "Saint Alby",
-   "reason": "Une analyse a mis en évidence la présence de salmonelles.",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23944/interne",
-   "gtins": [
-    "4335619177451"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0271",
-   "country": "FR",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Bonbons saveur caramel sans sucres",
-   "brand": "Carrefour Original",
-   "reason": "Mise en évidence de la présence de sulfites non mentionnés sur l’étiquetage",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23945/interne",
-   "gtins": [
-    "3560070184200"
-   ]
-  },
-  {
-   "id": "lu-alva-2026-10-avertissement-allergene-raisins-secs-sultanines-de-la-ma-1k6icte",
-   "country": "LU",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Raisins secs Sultanines",
-   "brand": "Menzil Pazarı",
-   "reason": "Présence de l'allergène sulfites non mentionnée sur l'étiquette",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "69026025",
-   "bestBefore": "26/07/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/10/avertissement-allergene-raisins-secs-sultanines-de-la-marque-menzil-pazari.html"
-  },
-  {
-   "id": "nl-nvwa-lochtman-hollandse-hachee-allergenen",
-   "country": "NL",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Lochtman Hollandse Hachee 500 gram",
-   "reason": "In de verpakking zit de verkeerde inhoud, namelijk Hongaarse Goulash. De goulash bevat de allergenen soja en selderij",
-   "details": "Product: Lochtman Hollandse Hachee 500 gram, Streepjescode: 8717056394411, Batch: 740531, Ten minste houdbaar tot (THT): 08-01-2027, Verkocht bij: Jumbo supermarkten",
-   "lots": "740531",
-   "bestBefore": "08-01-2027",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/28/veiligheidswaarschuwing-lochtman-hollandse-hachee-allergenen",
-   "gtins": [
-    "8717056394411"
-   ]
-  },
-  {
    "id": "pl-gis-stwierdzenie-substancji-psychoaktywnej-w-suplemencie-diety",
    "country": "PL",
    "published": "2026-10-28",
@@ -8948,21 +8861,6 @@
    "action": "Potrošnikom, ki so prehransko dopolnilo že kupili, svetujemo, da ga ne zaužijejo.",
    "source": "Zdravstveni inšpektorat",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/prehransko-dopolnilo-dr-hard/"
-  },
-  {
-   "id": "pl-gis-mozliwa-obecnosc-fragmentow-szkla-w-jednej-partii-wody-butelkowanej",
-   "country": "PL",
-   "published": "2026-10-13",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "KRYSTYNKA naturalna woda mineralna gazowana",
-   "reason": "Możliwa obecność fragmentów szkła w jednej partii wody butelkowanej",
-   "details": "Organy Państwowej Inspekcji Sanitarnej zostały poinformowane o skardze konsumenta na obecność fragmentu szkła w produkcie pn. KRYSTYNKA naturalna woda mineralna gazowana, 330 ml. Po otrzymaniu informacji o skardze konsumenckiej i przeprowadzeniu wewnętrznej analizy producent na zasadzie ostrożności rozpoczął wycofanie kwestionowanej partii produktu.",
-   "lots": "FS224/3",
-   "bestBefore": "12/08/2027",
-   "action": "Nie należy spożywać wskazanej w komunikacie partii produktu",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-mozliwa-obecnosc-fragmentow-szkla-w-jednej-partii-wody-butelkowanej"
   },
   {
    "id": "hr-hapih-32360",
@@ -10053,18 +9951,6 @@
    "action": "Potrošnike, ki so navedeni izdelek kupili pozivamo, naj ga ne uživajo in naj ga zavržejo ali vrnejo prodajalcu.",
    "source": "Zdravstveni inšpektorat",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/prehransko-dopolnilo-cbd-kapljice-1000-mg-10/"
-  },
-  {
-   "id": "hr-hapih-30964",
-   "country": "HR",
-   "published": "2026-06-15",
-   "category": "food",
-   "hazard": "other",
-   "name": "SJEMENKE LANA ApnaBaba ALSI (LINESEED) 400 g",
-   "reason": "povišene razine cijanovodične kiseline",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda Sjemenke lana ApnaBaba, ALSI (LINSEED) 400g, EAN kod 050519871235, najbolje upotrijebiti 20.06.2027., zbog povišene razine cijanovodične kiseline.",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-sjemenke-lana-apnababa-alsi-lineseed-400-g/"
   }
  ]
 }

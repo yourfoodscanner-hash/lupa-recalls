@@ -1,8 +1,48 @@
 {
  "version": 2,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-16bza2e",
+   "country": "US",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "San Francisco Herb Company Yellow Dock Root",
+   "reason": "Potential to be contaminated with Salmonella",
+   "details": "Hanscomb & Marra, Inc.. Hanscomb & Marra Inc. DBA San Francisco Herb Company of San Francisco, California is recalling 226 one-pound packages of Yellow Dock Root, because it has the potential to be contaminated with Salmonella , an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Healthy persons infected with Salmonella often experience fever, diarrhea (which may be bloody), nausea, vomiting and abdominal pain. In rare circumstances, infection with Salmonella can result in the organism getting into the bloodstream and producing more severe illnesses such as arterial infections (i.e., infected aneurysms), endocarditis and arthritis.",
+   "lots": "180",
+   "action": "Customers who have who have purchased the Yellow Dock Root in our wholesale outlet store are urged to return it to the place of purchase for a full refund.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-dock-root-because-possible-health"
+  },
+  {
+   "id": "us-fda-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby",
+   "country": "US",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Bakreu Dried Goby 250g",
+   "reason": "The product was found to be improperly eviscerated",
+   "details": "Zenith Foods LLC. Zenith Foods LLC of Staten Island, NY, is recalling its 250 g packages of “BAKREU Dried Goby” because the product was found to be improperly eviscerated.",
+   "action": "Consumers who have purchased the recalled 250 g packages of “BAKREU Dried Goby” should not consume the product and are urged to return it to the place of purchase for a full refund.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-goby"
+  },
+  {
+   "id": "us-fda-zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar",
+   "country": "US",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Bakreu Dried Taranka with Caviar 1.13lb",
+   "reason": "The product was found to be improperly eviscerated",
+   "details": "Zenith Foods LLC. Zenith Foods LLC of Staten Island, NY, is recalling its 1.13 lb. “BAKREU Dried Taranka with Caviar” because the product was found to be improperly eviscerated.",
+   "action": "Consumers who have purchased the recalled 1.13 lb packages of “BAKREU Dried Taranka with Caviar” should not consume the product and are urged to return it to the place of purchase for a full refund.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar"
+  },
   {
    "id": "us-fda-nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
    "country": "US",
@@ -168,6 +208,20 @@
    "gtins": [
     "1002448578911"
    ]
+  },
+  {
+   "id": "us-fda-99809",
+   "country": "US",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "other",
+   "name": "Lipofit Extreme Fat Burner 2.0, 60 tablets per box",
+   "reason": "Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets and 2,4-dinitrophenol in the nighttime (pm) tablets not listed on the product…",
+   "details": "Ana Salazar Modela Tu Cuerpo (Davie, FL). FDA Class I. Sold in the United States through direct-to-consumer online sales, according to the reconciled customer list.",
+   "lots": "25M12F",
+   "bestBefore": "09/2027",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99809&limit=100"
   },
   {
    "id": "us-fda-kind-voluntarily-recalls-one-variety-granola-potential-undeclared-0y4xah5",
@@ -692,6 +746,18 @@
    ]
   },
   {
+   "id": "us-fda-99783",
+   "country": "US",
+   "published": "2026-11-11",
+   "category": "food",
+   "hazard": "other",
+   "name": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag…",
+   "reason": "Product packaging mix-up. Product containing whey (milk), were distributed in packaging that did not reveal the presence of milk.",
+   "details": "Crystal Temptations (North Arlington, NJ). FDA Class II. AZ, TX, VA, GA, MA, NC, IN, NV, CA, NJ, CT, OH, WY",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99783&limit=100"
+  },
+  {
    "id": "us-fda-family-farmstead-dairy-announces-recall-all-cheddar-cheese-produc-02u7gxr",
    "country": "US",
    "published": "2026-11-10",
@@ -862,160 +928,6 @@
    "gtins": [
     "0688474302754"
    ]
-  },
-  {
-   "id": "us-fda-100052",
-   "country": "US",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Trader Joe's Crispy Rice Milk Chocolate Bar",
-   "reason": "Undeclared wheat. Product outer label incorrect; contains wrong allergen ingredients.",
-   "details": "Trader Joe's Company (Monrovia, CA). FDA Class II. Firm received and distributed to Distribution Centers all product received from contract manufacturer. DCs further distributed to stores located in the following states: CT, FL, GA, MA, ME, NH, NJ, NY, PA, RI, SC, VT.",
-   "lots": "LT26189",
-   "bestBefore": "10.08.2027",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100052&limit=100"
-  },
-  {
-   "id": "us-fda-100060",
-   "country": "US",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "other",
-   "name": "Voila! juice 100% SQUEEZED ORANGE VOILA! OAKLAND, CA 94601 16 OZ, Andronico's COMMUNITY MARKETS 100% SQUEEZED ORANGE ANDROINCO'S COMMUNITY MARKETS SAN…",
-   "reason": "Product not processed to achieve 5-log pathogen reduction.",
-   "details": "Voila Juice Company (Oakland, CA). FDA Class II. Domestic: CA. Foreign: Not applicable.",
-   "bestBefore": "10/14/26",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100060&limit=100",
-   "gtins": [
-    "701725001074",
-    "701725001081",
-    "701725001098",
-    "701725001104",
-    "675643050967",
-    "675643050974",
-    "675643050981"
-   ]
-  },
-  {
-   "id": "us-fda-100125",
-   "country": "US",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Great Value Fruit Cocktail in Fruit Juice from Concentrate",
-   "reason": "Potential contamination with elevated levels of lead.",
-   "details": "Pacific Coast Producers (Lodi, CA). FDA Class II. Domestic: AL, AZ, LA, NM, PA, WA, WY. Foreign: Not applicable.",
-   "lots": "6FCB 04 C2263",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100125&limit=100",
-   "gtins": [
-    "078742369570"
-   ]
-  },
-  {
-   "id": "us-fda-98583",
-   "country": "US",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "PRIMAL HERBS, VOLUME, HERBAL SUPPLEMENT",
-   "reason": "FDA laboratory analysis confirmed that Primal Herbs Volume contains sildenafil not listed on the product label.",
-   "details": "PRIMAL SUPPLEMENTS GROUP LLC (Albuquerque, NM). FDA Class I. Product was sold on the website primalherbs.com",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:98583&limit=100"
-  },
-  {
-   "id": "us-fda-99727",
-   "country": "US",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Jovy Gummy Worms Neon, Milk Chocolate Covered Raisins, Whole wheat flour, Special Red Almond Mole Powder, Fritura mixed dry fruit, Black Sesame Seeds, 10X10…",
-   "reason": "undeclared allergen ingredient (Red#40, Yellow#5, Yellow#6, Blue#1)",
-   "details": "El Ruisenor De Mexico, Inc. (Vernon, CA). FDA Class II, Class III, Class I. Recalling firm distributes primarily to California customers both retail and wholesale. Additional distribution to limited customers in Hawaii, Illinois, Kansas, Nevada, Oregon, and Washington.",
-   "lots": "6156, 630-715, 14250, 10989, 3260420701, 3263290501, 6155, 14929, 261705, 124624, 440024553-11-001, KW-R01-44, 1400/08067-25098-1, 101026, 6124, 14944, 15052, 261245XXX18L04A, KP02036, 5120, 181759P, 6087, 14968, 1493261035, 15132, 3032026, 6101, 630-035",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99727&limit=100",
-   "gtins": [
-    "712199083411",
-    "712199085156",
-    "712199083404",
-    "712199083558",
-    "712199083398",
-    "712199083510"
-   ]
-  },
-  {
-   "id": "us-fda-99942",
-   "country": "US",
-   "published": "2026-10-28",
-   "category": "supplement",
-   "hazard": "other",
-   "name": "Evexias Health Solutions Amino Ultra, 90-capsules, dietary supplement in white plastic bottles with blue/green/white labeling",
-   "reason": "The product is mislabeled and fails to declare fish oil.",
-   "details": "EVEXIAS HEALTH SOLUTION (Southlake, TX). FDA Class II. FL, NM, PA, NY, TN, SD, ND, KY, WA",
-   "lots": "594886001 MFG 1125",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99942&limit=100"
-  },
-  {
-   "id": "us-fda-99944",
-   "country": "US",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "GEARHARTS FINE CHOCOLATES",
-   "reason": "Foreign Object - Broken glass was found in a piece of finished product.",
-   "details": "Gearharts Fine Chocolates, Inc. (Charlottesville, VA). FDA Class II. Product was shipped to the following states: CA, CT, GA, IL, KY, MA, MD, ME, MN, NC, NJ, NY, OH, SC, TX, VA & WA.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99944&limit=100",
-   "gtins": [
-    "898111002057"
-   ]
-  },
-  {
-   "id": "us-fda-99958",
-   "country": "US",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Marca El Pato Salsa para Enchiladas",
-   "reason": "Undeclared salt, garlic, and onions",
-   "details": "Walker Foods, Inc (Los Angeles, CA). FDA Class II. Product was shipped to 32 direct account customers across the country. 15 of those are distributors, with the remaining 17 being retail groceries.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99958&limit=100"
-  },
-  {
-   "id": "us-fda-99981",
-   "country": "US",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Sempio Yellow Peach",
-   "reason": "elevated level of lead in canned peaches",
-   "details": "Sempio Food Services, Inc (Cerritos, CA). FDA Class II. Product was primarily distributed to Asian grocery stores in California, Washington, Nevada, Arizona, Hawaii, New Jersey, Georgia, Maryland, New York, Illinois, and Virginia.",
-   "lots": "2026 06 01",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99981&limit=100",
-   "gtins": [
-    "8801005320825"
-   ]
-  },
-  {
-   "id": "us-fda-99985",
-   "country": "US",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Wild West Seeds Broccoli Seeds Green Sprouting Calabrese lot #4105",
-   "reason": "Salmonella",
-   "details": "Wild West Seed Inc (Albany, OR). FDA Class I. Distributed in CA, FL, GA, ID, MD, ME, NC, OR, PA, TX, UT, and United Kingdom.",
-   "lots": "W4105, W4475",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99985&limit=100"
   }
  ]
 }

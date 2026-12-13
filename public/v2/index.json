@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "countries": [
   {
    "country": "AT",
@@ -33,8 +33,8 @@
   {
    "country": "CH",
    "file": "ch.json",
-   "recalls": 38,
-   "chars": 22569,
+   "recalls": 37,
+   "chars": 22031,
    "newest": "2026-12-11"
   },
   {
@@ -54,8 +54,8 @@
   {
    "country": "DE",
    "file": "de.json",
-   "recalls": 36,
-   "chars": 36203,
+   "recalls": 35,
+   "chars": 35356,
    "newest": "2026-12-11"
   },
   {
@@ -75,8 +75,8 @@
   {
    "country": "ES",
    "file": "es.json",
-   "recalls": 9,
-   "chars": 10484,
+   "recalls": 7,
+   "chars": 8682,
    "newest": "2026-11-27"
   },
   {
@@ -89,8 +89,8 @@
   {
    "country": "FR",
    "file": "fr.json",
-   "recalls": 265,
-   "chars": 151065,
+   "recalls": 263,
+   "chars": 149838,
    "newest": "2026-12-12"
   },
   {
@@ -110,8 +110,8 @@
   {
    "country": "HR",
    "file": "hr.json",
-   "recalls": 32,
-   "chars": 22872,
+   "recalls": 31,
+   "chars": 22241,
    "newest": "2026-12-11"
   },
   {
@@ -131,8 +131,8 @@
   {
    "country": "IS",
    "file": "is.json",
-   "recalls": 11,
-   "chars": 10609,
+   "recalls": 10,
+   "chars": 9805,
    "newest": "2026-11-26"
   },
   {
@@ -152,8 +152,8 @@
   {
    "country": "LU",
    "file": "lu.json",
-   "recalls": 26,
-   "chars": 20397,
+   "recalls": 25,
+   "chars": 19667,
    "newest": "2026-12-09"
   },
   {
@@ -174,8 +174,8 @@
    "country": "NL",
    "file": "nl.json",
    "recalls": 16,
-   "chars": 13721,
-   "newest": "2026-12-08"
+   "chars": 14502,
+   "newest": "2026-12-12"
   },
   {
    "country": "NO",
@@ -187,8 +187,8 @@
   {
    "country": "PL",
    "file": "pl.json",
-   "recalls": 8,
-   "chars": 9212,
+   "recalls": 7,
+   "chars": 8186,
    "newest": "2026-11-26"
   },
   {
@@ -229,9 +229,9 @@
   {
    "country": "US",
    "file": "us.json",
-   "recalls": 65,
-   "chars": 59161,
-   "newest": "2026-12-10"
+   "recalls": 60,
+   "chars": 56833,
+   "newest": "2026-12-11"
   },
   {
    "country": "XK",

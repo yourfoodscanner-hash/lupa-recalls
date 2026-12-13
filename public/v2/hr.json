@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-12T18:00:22Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "HR",
  "recalls": [
   {
@@ -436,18 +436,6 @@
    "bestBefore": "20.02.2027, 25.02.2027, 10.03.2027",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-lan-smedi-150g-200g/"
-  },
-  {
-   "id": "hr-hapih-30964",
-   "country": "HR",
-   "published": "2026-06-15",
-   "category": "food",
-   "hazard": "other",
-   "name": "SJEMENKE LANA ApnaBaba ALSI (LINESEED) 400 g",
-   "reason": "povišene razine cijanovodične kiseline",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda Sjemenke lana ApnaBaba, ALSI (LINSEED) 400g, EAN kod 050519871235, najbolje upotrijebiti 20.06.2027., zbog povišene razine cijanovodične kiseline.",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-sjemenke-lana-apnababa-alsi-lineseed-400-g/"
   }
  ]
 }
