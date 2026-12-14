@@ -1,0 +1,141 @@
+{
+ "at": "2026-12-14T09:37:02.445Z",
+ "since": "2026-10-30",
+ "node": "v22.23.5",
+ "publishedBefore": 13,
+ "seen": 36,
+ "skipped": {
+  "nije hrana (hrana za životinje, posuđe)": 6,
+  "starije od prozora": 16
+ },
+ "notices": 14,
+ "same": 12,
+ "different": 1,
+ "new": 1,
+ "other": 0,
+ "missing": [],
+ "rows": [
+  {
+   "id": "hu-nebih-2879560784",
+   "published": "2026-12-11",
+   "name": "Culligan szűrt ivóvíz",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879560784",
+   "result": "NEW"
+  },
+  {
+   "id": "hu-nebih-2883756427",
+   "published": "2026-12-09",
+   "name": "Golden Turtle Wasabi Crackers, 125 g",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879560284",
+   "result": "SAME"
+  },
+  {
+   "id": "hu-nebih-2883757463",
+   "published": "2026-12-09",
+   "name": "100% Natúr gyorsfagyasztott gesztenyemassza",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879560328",
+   "result": "SAME"
+  },
+  {
+   "id": "hu-nebih-2883761991",
+   "published": "2026-12-09",
+   "name": "Perfetto Moka Mogyoró ízű őrölt kávé",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879560660",
+   "result": "SAME"
+  },
+  {
+   "id": "hu-nebih-2879496694",
+   "published": "2026-12-08",
+   "name": "Kokonte maniókaliszt 900 g",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879559927",
+   "result": "SAME"
+  },
+  {
+   "id": "hu-nebih-2854613852",
+   "published": "2026-12-02",
+   "name": "SPAR Natur Pur Bio kölesgolyó gluténmentes termékek",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541783",
+   "result": "SAME"
+  },
+  {
+   "id": "hu-nebih-2850348991",
+   "published": "2026-12-01",
+   "name": "NUTREND EXCELENT fehérjeszeletek",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541779",
+   "result": "DIFFERENT",
+   "differs": {
+    "reason": {
+     "was": "Nem jelölt allergén (glutén)",
+     "now": "Határérték feletti gluténtartalom"
+    }
+   }
+  },
+  {
+   "id": "hu-nebih-2829237189",
+   "published": "2026-11-26",
+   "name": "Inglese gluténmentes natúr keksz, 200 g",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541775",
+   "result": "SAME"
+  },
+  {
+   "id": "hu-nebih-2813979324",
+   "published": "2026-11-23",
+   "name": "YUTTO fenyőmag 50 g",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541767",
+   "result": "SAME"
+  },
+  {
+   "id": "hu-nebih-2796296588",
+   "published": "2026-11-19",
+   "name": "Tesco barna rizs főzőtasakban 4 x 125 g (500 g)",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541771",
+   "result": "SAME"
+  },
+  {
+   "id": "hu-nebih-2793743029",
+   "published": "2026-11-18",
+   "name": "Richard „Royal Winter” tea",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541763",
+   "result": "SAME"
+  },
+  {
+   "id": "hu-nebih-2789106677",
+   "published": "2026-11-17",
+   "name": "Fenyőmagok/ Salátamagok-Mix",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541759",
+   "result": "SAME"
+  },
+  {
+   "id": "hu-nebih-2789099582",
+   "published": "2026-11-17",
+   "name": "Paprikás vastagkolbász füstölt, érlelés-szabályozóval készült, szeletelt",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541755",
+   "result": "SAME"
+  },
+  {
+   "id": "hu-nebih-2735471721",
+   "published": "2026-11-04",
+   "name": "Auchan darált mák 200 g",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541743",
+   "result": "SAME"
+  }
+ ],
+ "requests": [
+  {
+   "url": "https://portal.nebih.gov.hu/termekvisszahivas",
+   "status": 200,
+   "type": "text/html;charset=UTF-8",
+   "bytes": 165166,
+   "ms": 2343,
+   "file": "62bb775c1c4e.txt"
+  },
+  {
+   "url": "https://portal.nebih.gov.hu/o/c/datalisttermekvisszahivases/?page=1&pageSize=100&sort=datum%3Adesc&fields=id%2Cdatum%2CtermekNeve%2CproblemaJellege%2Creszletek",
+   "status": 200,
+   "type": "application/json",
+   "bytes": 71997,
+   "ms": 240,
+   "file": "05c5099df858.txt"
+  }
+ ]
+}
