@@ -1,8 +1,87 @@
 {
  "version": 2,
- "generated": "2026-11-27T17:48:00Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "NL",
  "recalls": [
+  {
+   "id": "nl-nvwa-diverse-proteinerepen-allergenen",
+   "country": "NL",
+   "published": "2026-12-12",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "XXL Nutrition Crunchy Protein Bar Peanut Butter, XXL Nutrition Vegan Protein Gut Bar Choco Hazelnoot, XXL Nutrition Crunchy Protein Bar Pistachio Ice Cream…",
+   "reason": "In deze producten zijn mogelijk pinda’s of noten aanwezig. Dit staat niet op de verpakking vermeld",
+   "details": "XXL Nutrition Crunchy Protein Bar Peanut Butter: Streepjescode: 8719881031257, Ten minste houdbaar tot (THT): 23-01-2027 (batchcode 3710); XXL Nutrition Vegan Protein Gut Bar Choco Hazelnoot: Streepjescode: 8719881987899 (losse reep), Ten minste houdbaar tot (THT): 17-05-2027 (batchcode 4308); XXL Nutrition Crunchy Protein Bar Pistachio Ice Cream: Artikelnummer: 17940016, Ten minste houdbaar tot (THT): 12-2026 (batchcode 3498); Parformance Energy Bar Berry: Streepjescode: 8720844106233, Ten minste houdbaar tot (THT): 03-2027 (lotcode 4254); Parformance Energy Bar Salty Caramel Peanut: Streepjescode: 8720844106240, Ten minste houdbaar tot (THT): 03-2027 (lotcode 4253)",
+   "lots": "4254, 4253",
+   "bestBefore": "23-01-2027, 17-05-2027, 12-2026, 03-2027",
+   "action": "Eet de repen niet als u allergisch bent voor pinda's of noten.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/12/veiligheidswaarschuwing-diverse-proteinerepen-allergenen",
+   "gtins": [
+    "8719881031257",
+    "8719881987899",
+    "8720844106233",
+    "8720844106240"
+   ]
+  },
+  {
+   "id": "nl-nvwa-healthy-fit-proteinerepen-allergenen",
+   "country": "NL",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Onderstaande producten kunnen noten bevatten:, Onderstaande producten kunnen pinda's bevatten:",
+   "reason": "In deze producten zijn pinda’s of noten aanwezig. Dit staat niet op de verpakking vermeld",
+   "details": "Onderstaande producten kunnen noten bevatten:: Healthy Fit, Protein Bar Peanut Butter, THT t/m 09-2027, Streepjescode: 8720892340856, SportyFeel, Peanut Butter Flavour, THT t/m 11-2027, Streepjescode: 4335619139312; Onderstaande producten kunnen pinda's bevatten:: Healthy Fit, Protein Bar Hazelnut Praline, THT t/m 09-2027, Streepjescode: 8720892346360, Healthy Fit, Protein Bar Pistachio, THT t/m 09-2027, Streepjescode: 8721161716471, Healthy Fit, Hazelnut Madness Protein Bar, THT t/m 10-2027, Streepjescode: 8721161716730, Healthy Fit, Clean Bar Appel-Kaneel, THT t/m 11-2027, Streepjescode: 8721161716778, SportyFeel, Hazelnut Praline Flavor, THT t/m 10-2027, Streepjescode: 4335619139398",
+   "action": "Eet de repen niet als u allergisch bent voor pinda's of noten.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/08/veiligheidswaarschuwing-healthy-fit-proteinerepen-allergenen",
+   "gtins": [
+    "8720892340856",
+    "4335619139312",
+    "8720892346360",
+    "8721161716471",
+    "8721161716730",
+    "8721161716778",
+    "4335619139398"
+   ]
+  },
+  {
+   "id": "nl-nvwa-hakubaku-organic-soba-8x270-gram-allergenen",
+   "country": "NL",
+   "published": "2026-12-02",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Hakubaku Organic Soba Noodles 8 x 270 gram",
+   "reason": "Het product bevat mogelijk een onjuist etiket, waardoor het allergeen mosterd niet wordt vermeld",
+   "details": "Product: Hakubaku Organic Soba Noodles 8 x 270 gram, Streepjescode: 837328000029, Ten minste houdbaar tot (THT): 01-06-2028, Verkooppunten: Diverse supermarkten, Verkoopperiode: Tot voor kort",
+   "bestBefore": "01-06-2028",
+   "action": "Eet het product niet als u allergisch bent voor mosterd.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/02/veiligheidswaarschuwing-hakubaku-organic-soba-8x270-gram-allergenen",
+   "gtins": [
+    "837328000029"
+   ],
+   "group": "gtin-837328000029"
+  },
+  {
+   "id": "nl-nvwa-jumbos-gevulde-paprika-mexicaans-jumbos-gevulde-paprika-gegrilde-04gzan9",
+   "country": "NL",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "other",
+   "name": "Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groente puree",
+   "reason": "Op de verpakkingen staat de houdbaarheidsdatum 30-12-2026. De juiste houdbaarheidsdatum is 30-11-2026",
+   "details": "Product: Jumbo’s gevulde paprika Mexicaans en Jumbo’s gevulde paprika gegrilde groente puree, Streepjescodes: 8726900049414 en 8726900049407, Te gebruiken tot (TGT): 30-12-2026",
+   "bestBefore": "30-12-2026",
+   "action": "Eet de gevulde paprika's niet.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/30/veiligheidswaarschuwing-jumbos-gevulde-paprika-mexicaans-jumbos-gevulde-paprika-gegrilde-groenten-puree",
+   "gtins": [
+    "8726900049414",
+    "8726900049407"
+   ]
+  },
   {
    "id": "nl-nvwa-diverse-salades-van-marqt-keuken",
    "country": "NL",
@@ -206,164 +285,6 @@
    "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/29/veiligheidswaarschuwing-madegood-crunchy-cookies-vanilla",
    "gtins": [
     "687456284347"
-   ]
-  },
-  {
-   "id": "nl-nvwa-lochtman-hollandse-hachee-allergenen",
-   "country": "NL",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Lochtman Hollandse Hachee 500 gram",
-   "reason": "In de verpakking zit de verkeerde inhoud, namelijk Hongaarse Goulash. De goulash bevat de allergenen soja en selderij",
-   "details": "Product: Lochtman Hollandse Hachee 500 gram, Streepjescode: 8717056394411, Batch: 740531, Ten minste houdbaar tot (THT): 08-01-2027, Verkocht bij: Jumbo supermarkten",
-   "lots": "740531",
-   "bestBefore": "08-01-2027",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/28/veiligheidswaarschuwing-lochtman-hollandse-hachee-allergenen",
-   "gtins": [
-    "8717056394411"
-   ]
-  },
-  {
-   "id": "nl-nvwa-ah-pokebowl-sticky-tempeh-allergenen",
-   "country": "NL",
-   "published": "2026-10-24",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "AH Pokebowl sticky tempeh (allergenen)",
-   "reason": "Op de verpakking staat een vegan-logo, terwijl het product ei bevat",
-   "action": "Eet het product niet als u allergisch bent voor ei of een veganistisch dieet volgt.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/24/veiligheidswaarschuwing-ah-pokebowl-sticky-tempeh-allergenen"
-  },
-  {
-   "id": "nl-nvwa-melkunie-protein-pudding",
-   "country": "NL",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Melkunie Protein Pudding",
-   "reason": "Melkunie roept een partij Melkunie Protein Pudding in de smaken chocolade en crème brûlée terug omdat ze mogelijk kleine glasdeeltjes bevatten",
-   "details": "Melkunie Protein Pudding Chocolate THT-data: 07-01-2027, 09-01-2027 en 06-02-2027, Melkunie Protein Pudding Crème Brûlée THT-datum: 25-01-2027",
-   "bestBefore": "07-01-2027, 09-01-2027, 06-02-2027, 25-01-2027",
-   "action": "Eet het product niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/23/veiligheidswaarschuwing-melkunie-protein-pudding"
-  },
-  {
-   "id": "nl-nvwa-ah-ossenworst-van-albert-heijn",
-   "country": "NL",
-   "published": "2026-10-22",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "AH Ossenworst van Albert Heijn",
-   "brand": "Albert Heijn",
-   "reason": "De shigatoxine-producerende E. coli-bacterie (STEC) kan aanwezig zijn in het product",
-   "details": "Te gebruiken tot (TGT): 20-10-2026, 21-10-2026, 23-10-2026 en 26-10-2026",
-   "bestBefore": "20-10-2026, 21-10-2026, 23-10-2026, 26-10-2026",
-   "action": "Eet de ossenworst niet",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/22/veiligheidswaarschuwing-ah-ossenworst-van-albert-heijn"
-  },
-  {
-   "id": "nl-nvwa-lavacake-chocoladeletter-van-jamin",
-   "country": "NL",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Lavacake Chocoladeletter van Jamin",
-   "brand": "Jamin",
-   "reason": "In een aantal producten is schimmel aangetroffen. Dit kan een risico vormen voor de gezondheid",
-   "details": "Product: Lavacake Chocoladeletter van Jamin, Streepjescode (EAN): 08716739197561, Batchnummer(s) / THT: 10-01-2027, Producent: Winters – the chocolate company, Verkocht van: 5 oktober 2026 tot en met 19 oktober 2026, Verkocht bij: Fysieke Jamin-winkels en online via Jamin",
-   "bestBefore": "10-01-2027",
-   "action": "Eet het product niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/20/veiligheidswaarschuwing-lavacake-chocoladeletter-van-jamin",
-   "gtins": [
-    "08716739197561"
-   ]
-  },
-  {
-   "id": "nl-nvwa-esn-designer-protein-bar-dark-chocolate-salted-almond",
-   "country": "NL",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "ESN Designer Protein Bar Dark Chocolate Salted Almond, 45 g",
-   "reason": "De proteïnereep bevat mogelijk kunststof vreemde delen",
-   "details": "Product: ESN Designer Protein Bar Dark Chocolate Salted Almond, 45 g, Streepjescode: 4250519680279, Batch: L3226505-11, Ten minste houdbaar tot (THT): 13 april 2027, Verkocht bij: Jumbo Supermarkten",
-   "lots": "L3226505-11",
-   "action": "Eet het product niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/19/veiligheidswaarschuwing-esn-designer-protein-bar-dark-chocolate-salted-almond",
-   "gtins": [
-    "4250519680279"
-   ]
-  },
-  {
-   "id": "nl-nvwa-jumbo-pulled-chicken",
-   "country": "NL",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "other",
-   "name": "Jumbo pulled chicken",
-   "reason": "De pulled chicken bevat mogelijk rauwe kip, terwijl deze voorgegaard hoort te zijn",
-   "details": "Product: Jumbo pulled chicken, Streepjescode: 8726900034397, Te gebruiken tot (TGT): 02-12-2026",
-   "bestBefore": "02-12-2026",
-   "action": "Eet het product niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/19/veiligheidswaarschuwing-jumbo-pulled-chicken",
-   "gtins": [
-    "8726900034397"
-   ]
-  },
-  {
-   "id": "nl-nvwa-peterselie-krul-40g-van-aldi-allergenen",
-   "country": "NL",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Peterselie krul 40g",
-   "reason": "In de verpakking zit selderij. Dit staat niet vermeld op het etiket",
-   "details": "Product: Peterselie krul 40g, Streepjescode: 2003021095749, Ten minste houdbaar tot (THT): 28-10-2026",
-   "bestBefore": "28-10-2026",
-   "action": "Eet het product niet als u allergisch bent voor selderij.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/16/veiligheidswaarschuwing-peterselie-krul-40g-van-aldi-allergenen"
-  },
-  {
-   "id": "nl-nvwa-cook-kerrie-mild",
-   "country": "NL",
-   "published": "2026-10-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cook Kerrie mild",
-   "reason": "Het product bevat mogelijk salmonella",
-   "details": "Product: Cook Kerrie mild, Streepjescode: 3417960022657, Artikelnummer Odin: 10743, Ten minste houdbaar tot (THT): 08-2028",
-   "bestBefore": "08-2028",
-   "action": "Gebruik de kerrie niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/13/veiligheidswaarschuwing-cook-kerrie-mild",
-   "gtins": [
-    "3417960022657"
-   ]
-  },
-  {
-   "id": "nl-nvwa-cook-korianderzaad-gemalen",
-   "country": "NL",
-   "published": "2026-10-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cook korianderzaad Gemalen",
-   "reason": "Het product bevat mogelijk salmonella",
-   "details": "Product: Cook korianderzaad Gemalen, Streepjescode: 3417960022619, Artikelnummer: 5005719, Artikelnummer Odin: 10749, Ten minste houdbaar tot (THT): 08-2028",
-   "bestBefore": "08-2028",
-   "action": "Gebruik het korianderzaad niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/13/veiligheidswaarschuwing-cook-korianderzaad-gemalen",
-   "gtins": [
-    "3417960022619"
    ]
   }
  ]

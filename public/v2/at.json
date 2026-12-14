@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-11-27T17:48:00Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "AT",
  "recalls": [
+  {
+   "id": "at-ages-happy-harvest-express-bulgur-quinoa",
+   "country": "AT",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Happy Harvest Express Bulgur & Quinoa",
+   "reason": "Pestizidrückstand",
+   "details": "In Verkehr gebracht von: Aldi Schweiz. Hersteller: BLM Prod.- u. Vertriebsges. mbH & Co. KG",
+   "lots": "63419",
+   "bestBefore": "16.02.2028",
+   "source": "AGES",
+   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/happy-harvest-express-bulgur-quinoa"
+  },
   {
    "id": "at-ages-gurkerl-yutto-pinienkerne-50-g",
    "country": "AT",
@@ -105,33 +119,6 @@
    "reason": "Salmonellen",
    "source": "AGES",
    "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/produktwarnung-salmonellen-in-tomaten-aus-zwei-regionen-in-sizilien"
-  },
-  {
-   "id": "at-ages-mango-aegypten-offene-ware",
-   "country": "AT",
-   "published": "2026-09-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Mango / Ägypten, offene Ware",
-   "reason": "Rückstände Pflanzenschutzmittel",
-   "details": "In Verkehr gebracht von: Green Global Handels FlexCo",
-   "source": "AGES",
-   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/mango-aegypten-offene-ware"
-  },
-  {
-   "id": "at-ages-sweet-land-veganer-fruchtgummi-sour-fruit-mix-180-g",
-   "country": "AT",
-   "published": "2026-09-30",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "SWEET LAND Veganer Fruchtgummi, Sour Fruit Mix 180 g",
-   "reason": "Metallfragmente",
-   "details": "In Verkehr gebracht von: HOFER. Hersteller: Vidal Deutschland GmbH",
-   "source": "AGES",
-   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/sweet-land-veganer-fruchtgummi-sour-fruit-mix-180-g",
-   "gtins": [
-    "4061459455298"
-   ]
   }
  ]
 }

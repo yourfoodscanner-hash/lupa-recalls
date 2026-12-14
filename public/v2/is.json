@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-27T17:48:00Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "IS",
  "recalls": [
   {
@@ -179,39 +179,6 @@
    "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/adskotahlutur-i-hnetublondu",
    "gtins": [
     "5694311960501"
-   ]
-  },
-  {
-   "id": "is-mast-salmonella-i-kryddi",
-   "country": "IS",
-   "published": "2026-10-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Medelys Timur berry (Zanthoxylum armatum) / Baie De Timur Nepal",
-   "brand": "Medelys",
-   "reason": "Salmonella í kryddi",
-   "details": "Medelys. Matvælastofnun varar við neyslu á Timur berry kryddi frá Lifa ehf. (selt í Kokka, Laugarvegi 47) þar sem Salmonella greindist í kryddinu. Fyrirtækið hefur, í samráði við Heilbrigðiseftirlit Reykjavíkur, innkallað vöruna.",
-   "bestBefore": "05.05.2030",
-   "action": "Neytendum sem hafa verslað vöruna er bent á að neyta hennar ekki og farga eða skila í viðkomandi verslun.",
-   "source": "Matvælastofnun (MAST)",
-   "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/salmonella-i-kryddi"
-  },
-  {
-   "id": "is-mast-ologlegt-varnarefni-i-pistasium",
-   "country": "IS",
-   "published": "2026-10-01",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Krónan Pistasíuhnetur ristaðar og saltaðar",
-   "brand": "Krónan",
-   "reason": "Ólöglegt varnarefni í pistasíum",
-   "details": "Salvía ehf. Matvælastofnun varar við neyslu á einni lotu af ristuðum og söltuðum pistasíum merkt Krónunni sem Salvía efh. flytur inn en það greindist ólöglegt varnarefni Clothianidin í vörunni við markaðseftirlit. Fyrirtækið hefur í samráði við Heilbrigðiseftirlitið innkallað vöruna.",
-   "bestBefore": "03.01.2027",
-   "action": "Viðskiptavinum sem hafa verslað vöruna í verslunum Krónunnar er bent á að skila henni í viðkomandi verslun gegn fullri endurgreiðslu.",
-   "source": "Matvælastofnun (MAST)",
-   "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/ologlegt-varnarefni-i-pistasium",
-   "gtins": [
-    "5694310451291"
    ]
   }
  ]

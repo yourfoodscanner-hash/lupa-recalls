@@ -2,8 +2,9 @@
 /**
  * The adapters of Belgium, Ireland, Poland, Hungary, Finland and the Netherlands, on what their sources
  * really answered on 27 Nov 2026 (test/fixtures/live/*-2026-11-27.json: the answers as recorded on
- * GitHub Actions, cut to fewer notices and to the part of a page the adapter reads). And what each does
- * when its source answers something else: it stops with a message — it never publishes a guess.
+ * GitHub Actions, cut to fewer notices and to the part of a page the adapter reads). Hungary's office
+ * replaced its list on 11 Dec 2026: its answers are those of 13 Dec (…/nebih-2026-12-13.json). And what
+ * each does when its source answers something else: it stops with a message — it never publishes a guess.
  */
 const { verify } = require('./no-network');   // first: no test may touch the network
 const test = require('node:test');
@@ -144,24 +145,206 @@ test('PL: warnings about food — kitchenware left out, updates kept, batches an
 });
 
 // ── Hungary ──────────────────────────────────────────────────────────────────────────────────────────
-test('HU: the list of 50, each recall\'s fields — pet food and kitchenware left out, the RASFF reference as the group', async () => {
-  const { fetchImpl, asked } = server(live('nebih'));
+// The office replaced its list on 11 Dec 2026. These are the answers of 13 Dec, recorded in a browser: the
+// list's page cut to the element the adapter reads, the service's answer cut to six of its 36 entries.
+const liveHu = require('./fixtures/live/nebih-2026-12-13.json');
+const HU_PAGE = 'https://portal.nebih.gov.hu/termekvisszahivas';
+const huEntries = (page, site = 'https://portal.nebih.gov.hu') => `${site}/o/c/datalisttermekvisszahivases/?page=${page}&pageSize=100&sort=datum%3Adesc&fields=id%2Cdatum%2CtermekNeve%2CproblemaJellege%2Creszletek`;
+/** The recorded answers with the service's answer changed by `change`. */
+const huWith = (change) => ({ ...liveHu, [huEntries(1)]: JSON.stringify(change(JSON.parse(liveHu[huEntries(1)]))) });
+
+test('HU: the page says where the entries are, one request gives them — pet food and kitchenware left out, the RASFF reference as the group', async () => {
+  const { fetchImpl, asked } = server(liveHu);
   const got = await HU.fetchNotices({ fetchImpl, since: '2026-10-13' });
   sound(HU, got.notices);
-  assert.ok(asked.some((u) => /_delta=50/.test(u)), 'the list with 50 rows');
-  assert.equal(got.notices.length, 6);
+  assert.deepEqual(asked, [HU_PAGE, huEntries(1)]);
+  assert.equal(got.seen, 6);
+  assert.deepEqual(got.notices.map((x) => x.id), ['hu-nebih-2879560784', 'hu-nebih-2879560284', 'hu-nebih-2879541775', 'hu-nebih-2879541771']);
   assert.deepEqual(got.skipped, { 'nije hrana (hrana za životinje, posuđe)': 2 });
-  assert.deepEqual(byId(got.notices)['hu-nebih-2829237189'], {
-    id: 'hu-nebih-2829237189', country: 'HU', published: '2026-11-26', category: 'food', hazard: 'allergen',
+  const n = byId(got.notices);
+  // the recall as its own page gave it on 27 Nov, field for field — but for the number and the address, which the office changed
+  assert.deepEqual(n['hu-nebih-2879541775'], {
+    id: 'hu-nebih-2879541775', country: 'HU', published: '2026-11-26', category: 'food', hazard: 'allergen',
     name: 'Inglese gluténmentes natúr keksz, 200 g', brand: 'Inglese Glutenfree', reason: 'Nem jelölt allergén jelenléte (mandula)',
     details: undefined, lots: '260513050', bestBefore: '05.2027',
     action: 'A Nébih kéri a mandulára érzékeny vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!',
-    source: 'Nébih', url: 'https://portal.nebih.gov.hu/l/termekvisszahivas/2829237189', gtins: [], group: 'rasff-2026-10359',
+    source: 'Nébih', url: 'https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541775', gtins: [], group: 'rasff-2026-10359',
   });
-  // "Frissítve:" (updated) is not part of the product's name; "2026.12.27" is a date
-  assert.ok(got.notices.some((x) => x.name === 'Tesco barna rizs főzőtasakban 4 x 125 g (500 g)'));
-  assert.ok(got.notices.some((x) => x.bestBefore === '2026.12.27'));
-  await assert.rejects(HU.fetchNotices({ fetchImpl: server(replacing(live('nebih'), /termekvisszahivas($|\?)/, MAINTENANCE)).fetchImpl, since: '2026-10-13' }), /format se promijenio/);
+  // "Frissítve:" (updated) is not part of the product's name
+  assert.equal(n['hu-nebih-2879541771'].name, 'Tesco barna rizs főzőtasakban 4 x 125 g (500 g)');
+  // a line break inside a paragraph ends a line: the dates under "… minőségmegőrzési idők:" stay in the notice,
+  // and the label after a picture ("picture<br><br>Minőségmegőrzési idő: …") is read as a label
+  assert.equal(n['hu-nebih-2879560284'].details, '• 02-02-2027; • 24-02-2027; • 19-03-2027; • 18-05-2027; • 05-06-2027; A Nébih felhívja a fogyasztók figyelmét, hogy amennyiben a fent megjelölt azonosító adatokkal rendelkező termékből vásárolt és a termék még a birtokában van, azt ne fogyassza el, javasoljuk vigyék vissza a terméket a vásárlás helyére. A probléma jellegéről bővebben itt olvashat.');
+  assert.equal(n['hu-nebih-2879560284'].group, 'rasff-2026-9682');
+  assert.deepEqual(n['hu-nebih-2879560784'], {
+    id: 'hu-nebih-2879560784', country: 'HU', published: '2026-12-11', category: 'food', hazard: 'foreign',
+    name: 'Culligan szűrt ivóvíz', brand: 'Culligan', reason: 'Idegen anyag esetleges jelenléte',
+    details: undefined, lots: undefined, bestBefore: '2027.03.04',
+    action: 'A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!',
+    source: 'Nébih', url: 'https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879560784', gtins: [],
+  });
+  // the window
+  const late = await HU.fetchNotices({ fetchImpl: server(liveHu).fetchImpl, since: '2026-12-01' });
+  assert.deepEqual(late.notices.map((x) => x.id), ['hu-nebih-2879560784', 'hu-nebih-2879560284']);
+  assert.deepEqual(late.skipped, { 'starije od prozora': 2, 'nije hrana (hrana za životinje, posuđe)': 2 });
+  // what the servers are asked: the page as a page, the service as JSON, both under the job's name
+  const sent = [];
+  const noting = async (url, options) => { sent.push([url, options.headers['User-Agent'], options.headers.Accept.split(',')[0]]); return fetchImpl(url); };
+  await HU.fetchNotices({ fetchImpl: noting, since: '2026-10-13', userAgent: 'lupa-recalls-test' });
+  assert.deepEqual(sent, [[HU_PAGE, 'lupa-recalls-test', 'text/html'], [huEntries(1), 'lupa-recalls-test', 'application/json']]);
+  // another address of the list (config.json → url): its site is the one that is asked and linked to
+  const moved = { 'https://example.test/lista': liveHu[HU_PAGE], [huEntries(1, 'https://example.test')]: liveHu[huEntries(1)] };
+  const there = await HU.fetchNotices({ fetchImpl: server(moved).fetchImpl, url: 'https://example.test/lista', since: '2026-10-13' });
+  assert.equal(there.notices[0].url, 'https://example.test/e/termekvisszahivasok/2879539437/2879560784');
+});
+
+test('HU: a recall published before under another number keeps its id — it is known by its day and name', async () => {
+  const was = (id, published, name) => ({ id, country: 'HU', published, category: 'food', hazard: 'other', name, reason: 'kako je objavljeno prije', source: 'Nébih', url: `https://portal.nebih.gov.hu/l/termekvisszahivas/${id.slice(9)}` });
+  const knownOf = (list) => new Map(list.map((x) => [x.id, x]));
+  const known = knownOf([
+    was('hu-nebih-2829237189', '2026-11-26', 'Inglese gluténmentes natúr keksz, 200 g'),
+    was('hu-nebih-2796296588', '2026-11-19', 'TESCO  barna rizs fozotasakban 4 x 125 g (500 g)'),   // the list says "Frissítve: Tesco …"; case, accents and spaces apart
+    was('hu-nebih-2883756427', '2026-12-08', 'Golden Turtle Wasabi Crackers, 125 g'),              // the same name on another day: another recall
+    was('hu-nebih-2763740284', '2026-11-11', 'Hőérzékelő kanál hot safe'),                           // kitchenware stays out
+  ]);
+  const got = await HU.fetchNotices({ fetchImpl: server(liveHu).fetchImpl, since: '2026-10-13', known });
+  sound(HU, got.notices);
+  assert.deepEqual(got.notices.map((x) => x.id), ['hu-nebih-2879560784', 'hu-nebih-2879560284', 'hu-nebih-2829237189', 'hu-nebih-2796296588']);
+  // the id is all that is kept: the notice is what the office says today, with the address that opens today
+  const biscuit = byId(got.notices)['hu-nebih-2829237189'];
+  assert.equal(biscuit.reason, 'Nem jelölt allergén jelenléte (mandula)');
+  assert.equal(biscuit.url, 'https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541775');
+  assert.equal(byId(got.notices)['hu-nebih-2796296588'].name, 'Tesco barna rizs főzőtasakban 4 x 125 g (500 g)');
+  // the next day it is known under the kept id: the same again
+  const again = await HU.fetchNotices({ fetchImpl: server(liveHu).fetchImpl, since: '2026-10-13', known: knownOf(got.notices) });
+  assert.deepEqual(again.notices, got.notices);
+  // two entries of one day and name: one of them gets the id, the other keeps its own number
+  const twice = huWith((a) => ({ ...a, items: [...a.items, { ...a.items[2], id: 2879999999 }] }));
+  const both = await HU.fetchNotices({ fetchImpl: server(twice).fetchImpl, since: '2026-10-13', known });
+  sound(HU, both.notices);
+  assert.deepEqual(both.notices.filter((x) => x.name.startsWith('Inglese')).map((x) => x.id), ['hu-nebih-2829237189', 'hu-nebih-2879999999']);
+  // an entry whose own number is known is that recall — an older twin's id is not put on it
+  const own = knownOf([...known.values(), was('hu-nebih-2879541775', '2026-11-26', 'Inglese gluténmentes natúr keksz, 200 g')]);
+  const kept = await HU.fetchNotices({ fetchImpl: server(liveHu).fetchImpl, since: '2026-10-13', known: own });
+  assert.deepEqual(kept.notices.map((x) => x.id), ['hu-nebih-2879560784', 'hu-nebih-2879560284', 'hu-nebih-2879541775', 'hu-nebih-2796296588']);
+  // an id that an entry of today has by its own number is never given to another one
+  const taken = knownOf([was('hu-nebih-2879560784', '2026-11-26', 'Inglese gluténmentes natúr keksz, 200 g')]);
+  const apart = await HU.fetchNotices({ fetchImpl: server(liveHu).fetchImpl, since: '2026-10-13', known: taken });
+  sound(HU, apart.notices);
+  assert.deepEqual(apart.notices.map((x) => x.id), ['hu-nebih-2879560784', 'hu-nebih-2879560284', 'hu-nebih-2879541775', 'hu-nebih-2879541771']);
+  assert.equal(byId(apart.notices)['hu-nebih-2879560784'].name, 'Culligan szűrt ivóvíz');
+  // … and the recall's own earlier id, listed after such a one, is still found
+  const behind = knownOf([...taken.values(), was('hu-nebih-2829237189', '2026-11-26', 'Inglese gluténmentes natúr keksz, 200 g')]);
+  const found = await HU.fetchNotices({ fetchImpl: server(liveHu).fetchImpl, since: '2026-10-13', known: behind });
+  assert.deepEqual(found.notices.map((x) => x.id), ['hu-nebih-2879560784', 'hu-nebih-2879560284', 'hu-nebih-2829237189', 'hu-nebih-2879541771']);
+});
+
+test('HU: a page or a service in another form stops the adapter — nothing unknown goes into an address', async () => {
+  const run = (pages) => HU.fetchNotices({ fetchImpl: server(pages).fetchImpl, since: '2026-10-13' });
+  const page = liveHu[HU_PAGE];
+  assert.deepEqual(HU.listPlace(page), { path: 'datalisttermekvisszahivases', classNameId: '2879539437', pattern: 'e/termekvisszahivasok/{classNameId}/{id}' });
+  // inside a whole page, with the attributes in another order and other quotes, after an attribute with ">" in it
+  assert.deepEqual(HU.listPlace('<html><body><div><nebih-datalist-table caption="a > b" CLASS-NAME-ID=\'7\' detail-url-pattern="e/x/{id}" object-path="abc"></nebih-datalist-table></div></body></html>'), { path: 'abc', classNameId: '7', pattern: 'e/x/{id}' });
+  // an attribute is read once, under its whole name: the first of two, and not one of another name that ends the same
+  assert.equal(HU.listPlace(page.replace(' object-path="', ' x:object-path="wrong" object-path="')).path, 'datalisttermekvisszahivases');
+  assert.equal(HU.listPlace(page.replace(' class-name-id="', ' object-path="other" class-name-id="')).path, 'datalisttermekvisszahivases');
+  // maintenance; the page as it was until 11 Dec; an element of another name
+  for (const html of [MAINTENANCE, '<div id="ocerSearchContainer"><a href="/l/termekvisszahivas/2829237189">Megtekintés</a></div>', page.replace('<nebih-datalist-table ', '<nebih-datalist-tablet '), page.replace('<nebih-datalist-table ', '<nebih-datalist-table-head ')]) {
+    await assert.rejects(run({ ...liveHu, [HU_PAGE]: html }), /stranica nije lista termékvisszahívás \(format se promijenio\?\)/);
+  }
+  for (const [what, html] of [
+    ['no object-path', page.replace(/ object-path="[^"]*"/, '')],
+    ['an object-path that is not a name', page.replace('object-path="datalisttermekvisszahivases"', 'object-path="../../api/jsonws"')],
+    ['no class-name-id', page.replace(/ class-name-id="[^"]*"/, '')],
+    ['a class-name-id that is not a number', page.replace('class-name-id="2879539437"', 'class-name-id="1/../2"')],
+    ['no detail-url-pattern (admin-edit-url-pattern is not it)', page.replace(/ detail-url-pattern="[^"]*"/, '')],
+    ['an address of another site', page.replace('detail-url-pattern="e/', 'detail-url-pattern="https://example.com/e/')],
+    ['an address that climbs', page.replace('detail-url-pattern="e/', 'detail-url-pattern="../e/')],
+    ['a place to fill that is not known', page.replace('{classNameId}/{id}"', '{externalReferenceCode}/{id}"')],
+    ['no place for the number', page.replace('{classNameId}/{id}"', '{classNameId}"')],
+    ['two places for the number', page.replace('{classNameId}/{id}"', '{id}/{id}"')],
+    ['an address with a query', page.replace('{classNameId}/{id}"', '{classNameId}/{id}?x=1"')],
+  ]) {
+    assert.notEqual(html, page, what);
+    await assert.rejects(run({ ...liveHu, [HU_PAGE]: html }), /ne kaže gdje su unosi ni kako glasi adresa opoziva \(format se promijenio\?\)/, what);
+  }
+  // the service
+  const api = huEntries(1);
+  await assert.rejects(run({ ...liveHu, [api]: MAINTENANCE }), /nije odgovorio JSON-om \(format se promijenio\?\)/);
+  await assert.rejects(run({ ...liveHu, [api]: '{"status":"NOT_FOUND"}' }), /nije odgovorio listom „items” \(format se promijenio\?\)/);
+  await assert.rejects(run({ ...liveHu, [api]: 'null' }), /nije odgovorio listom „items”/);
+  await assert.rejects(run({ ...liveHu, [api]: '{"items":[],"lastPage":1,"page":1,"pageSize":100,"totalCount":0}' }), /lista termékvisszahívás je prazna \(format se promijenio\?\)/);
+  await assert.rejects(run({ [HU_PAGE]: page }), /HTTP 404 \(portal\.nebih\.gov\.hu\/o\/c\/datalisttermekvisszahivases/);
+  await assert.rejects(run({ [api]: liveHu[api] }), /HTTP 404 \(portal\.nebih\.gov\.hu\/termekvisszahivas\)/);
+  // entries under other names: none is a recall
+  await assert.rejects(run(huWith((a) => ({ ...a, items: a.items.map(({ datum, ...rest }) => ({ ...rest, date: datum })) }))), /nijedan unos nije u obliku visszahívás \(6\) — format se promijenio\?/);
+  // one odd entry among the others is counted and left out
+  const one = await run(huWith((a) => ({ ...a, items: [{ id: 'x' }, ...a.items] })));
+  assert.equal(one.notices.length, 4);
+  assert.equal(one.seen, 7);
+  assert.deepEqual(one.skipped, { 'unos nije u obliku visszahívás': 1, 'nije hrana (hrana za životinje, posuđe)': 2 });
+});
+
+test('HU: the next hundred is asked for only while the one just read reaches into the window', async () => {
+  const entry = (id, day) => ({ id, datum: `${day}T00:00:00.000Z`, termekNeve: `Termék ${id}`, problemaJellege: 'nem jelölt allergén jelenléte (mandula)', reszletek: '<p>A Nébih kéri a vásárlókat, hogy a terméket ne fogyasszák el!</p>' });
+  const answer = (items, page, lastPage) => JSON.stringify({ items, lastPage, page, pageSize: 100, totalCount: 150 });
+  const run = async (first, second, lastPage = 2) => {
+    const s = server({ [HU_PAGE]: liveHu[HU_PAGE], [huEntries(1)]: answer(first, 1, lastPage), [huEntries(2)]: answer(second, 2, lastPage) });
+    const got = await HU.fetchNotices({ fetchImpl: s.fetchImpl, since: '2026-11-01' });
+    sound(HU, got.notices);
+    return { asked: s.asked.length - 1, ids: got.notices.map((x) => x.id.slice(9)).join(' '), skipped: got.skipped, seen: got.seen };
+  };
+  // the first hundred ends inside the window (on its first day too): the second is read
+  assert.deepEqual(await run([entry(4, '2026-12-10'), entry(3, '2026-12-01')], [entry(2, '2026-11-20'), entry(1, '2026-09-01')]), { asked: 2, ids: '4 3 2', skipped: { 'starije od prozora': 1 }, seen: 4 });
+  assert.deepEqual(await run([entry(4, '2026-12-10'), entry(3, '2026-11-01')], [entry(2, '2026-09-01')]), { asked: 2, ids: '4 3', skipped: { 'starije od prozora': 1 }, seen: 3 });
+  // it ends before the window: what follows is older still
+  assert.deepEqual(await run([entry(4, '2026-12-10'), entry(3, '2026-10-31')], [entry(2, '2026-09-01')]), { asked: 1, ids: '4', skipped: { 'starije od prozora': 1 }, seen: 2 });
+  assert.deepEqual(await run([entry(4, '2026-12-10'), entry(3, '2026-10-31'), entry(5, '2026-10-31')], [entry(2, '2026-09-01')]), { asked: 1, ids: '4', skipped: { 'starije od prozora': 2 }, seen: 3 });
+  // not newest first (the service did not sort), or a day that cannot be read: the order says nothing, every hundred is read
+  assert.deepEqual(await run([entry(1, '2026-09-01'), entry(2, '2026-10-01')], [entry(3, '2026-12-01'), entry(4, '2026-12-10')]), { asked: 2, ids: '3 4', skipped: { 'starije od prozora': 2 }, seen: 4 });
+  assert.deepEqual(await run([entry(4, '2026-12-10'), { ...entry(9, '2026-12-01'), datum: 'tegnap' }, entry(3, '2026-10-31')], [entry(2, '2026-11-20')]), { asked: 2, ids: '4 2', skipped: { 'unos nije u obliku visszahívás': 1, 'starije od prozora': 1 }, seen: 4 });
+  // the service names one hundred only, or the hundred is empty: nothing more is asked
+  assert.deepEqual(await run([entry(4, '2026-12-10')], [entry(2, '2026-11-20')], 1), { asked: 1, ids: '4', skipped: {}, seen: 1 });
+  assert.deepEqual(await run([entry(4, '2026-12-10')], [entry(2, '2026-11-20')], 'many'), { asked: 1, ids: '4', skipped: {}, seen: 1 });
+  assert.deepEqual(await run([entry(4, '2026-12-10')], [], 3), { asked: 2, ids: '4', skipped: {}, seen: 1 });
+  // an entry that moved into the next hundred between the two requests is one notice
+  assert.deepEqual(await run([entry(4, '2026-12-10'), entry(3, '2026-12-01')], [entry(3, '2026-12-01'), entry(2, '2026-11-20')]), { asked: 2, ids: '4 3 2', skipped: {}, seen: 4 });
+  // a service that never ends is left after MAX_LISTS hundreds
+  const asked = [];
+  const endless = async (url) => {
+    asked.push(url);
+    const page = Number((/[?&]page=(\d+)/.exec(url) ?? [])[1]);
+    const body = url === HU_PAGE ? liveHu[HU_PAGE] : answer([entry(1000 - page, '2026-12-10')], page, 999);
+    return { ok: true, status: 200, text: async () => body, json: async () => JSON.parse(body) };
+  };
+  const got = await HU.fetchNotices({ fetchImpl: endless, since: '2026-11-01' });
+  assert.equal(HU.MAX_LISTS, 10);
+  assert.deepEqual(asked, [HU_PAGE, ...Array.from({ length: 10 }, (_, i) => huEntries(i + 1))]);
+  assert.equal(got.notices.length, 10);
+});
+
+test('HU: the day of a recall is the day in Hungary; an entry is read as a recall\'s own page was', () => {
+  assert.equal(HU.dayOf('2026-11-26T00:00:00.000Z'), '2026-11-26');
+  assert.equal(HU.dayOf('2026-11-25T23:00:00.000Z'), '2026-11-26');   // midnight in Budapest in winter
+  assert.equal(HU.dayOf('2026-06-30T22:00:00Z'), '2026-07-01');        // … and in summer
+  assert.equal(HU.dayOf('2026-11-26T00:30+01:00'), '2026-11-26');
+  assert.equal(HU.dayOf(' 2026-11-26 '), '2026-11-26');
+  for (const odd of ['2026-11-26T00:00:00', '26.11.2026', '2026-13-45', '2026-02-30', '2026-02-30T00:00:00Z', '2026-11-26T25:00:00Z', 'tegnap', '', null, undefined, 1795697449530, {}]) assert.equal(HU.dayOf(odd), null, String(odd));
+  const item = JSON.parse(liveHu[huEntries(1)]).items[0];
+  const parts = HU.entryParts(item);
+  assert.equal(parts.key, '2879560784');
+  assert.deepEqual(parts.fields, { datum: '2026-12-11', 'termek neve': 'Culligan szűrt ivóvíz', 'problema jellege': 'idegen anyag esetleges jelenléte' });
+  // the picture's paragraph: nothing of the picture, the label after its line breaks as a line of its own
+  assert.deepEqual(parts.paragraphs.slice(5, 8), ['Kép a termékről:', 'Minőségmegőrzési idő: 2027.03.04.', 'Tételszám: 04.03.2027 ÓÓ:PP 1234 (a ballon kupakján található)']);
+  assert.equal(HU.entryParts({ ...item, id: '2879560784' }).key, '2879560784');   // the number as text
+  for (const odd of [null, 'x', 7, [], {}, { ...item, id: undefined }, { ...item, id: '12a' }, { ...item, id: 1.5 }, { ...item, id: -3 }, { ...item, id: { n: 1 } }, { ...item, id: [12] }, { ...item, id: true }, { ...item, datum: '11.12.2026' }, { ...item, datum: undefined }, { ...item, termekNeve: null }]) {
+    assert.equal(HU.entryParts(odd), null, JSON.stringify(odd).slice(0, 60));
+  }
+  // a name with breaks and spaces in it is one line; an entry without details or a reason is not published
+  const bare = HU.entryParts({ ...item, termekNeve: '  Frissítve:  Culligan\n szűrt   ivóvíz ', reszletek: undefined, problemaJellege: undefined });
+  assert.deepEqual(bare, { key: '2879560784', fields: { datum: '2026-12-11', 'termek neve': 'Frissítve: Culligan szűrt ivóvíz', 'problema jellege': '' }, paragraphs: [] });
+  assert.deepEqual(HU.toNotice({ key: bare.key, url: 'https://portal.nebih.gov.hu/e/x/1' }, bare), { skip: 'bez razloga' });
+  assert.equal(HU.toNotice({ key: parts.key, url: 'https://portal.nebih.gov.hu/e/x/1' }, { ...parts, fields: { ...parts.fields, 'termek neve': bare.fields['termek neve'] } }).notice.name, 'Culligan szűrt ivóvíz');
 });
 
 // ── Finland ──────────────────────────────────────────────────────────────────────────────────────────

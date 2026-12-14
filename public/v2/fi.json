@@ -1,8 +1,35 @@
 {
  "version": 2,
- "generated": "2026-11-27T17:48:00Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "FI",
  "recalls": [
+  {
+   "id": "fi-ruokavirasto-valkosipulikastikkeessa-allergeenien-merkintavirhe-puutt-1n1u7pw",
+   "country": "FI",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Valkosipulikastikkeessa allergeenien merkintävirhe (puuttuu maito / maitoproteiini ja kananmuna)",
+   "reason": "Valkosipulikastikkeessa allergeenien merkintävirhe (puuttuu maito / maitoproteiini ja kananmuna)",
+   "details": "Tapola Oy Lihanjalostustehdas ilmoittaa, että yhdessä markkinoille tuodussa erässä valkosipulikastiketta Abu Fuad valkosipulikastike 330 g, jonka parasta ennen päivämäärä on 6.7.2027, on virheellinen etiketti.",
+   "source": "Ruokavirasto",
+   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/valkosipulikastikkeessa-allergeenien-merkintavirhe-puuttuu-maito--maitoproteiini-ja-kananmuna/",
+   "gtins": [
+    "6409490003548"
+   ]
+  },
+  {
+   "id": "fi-ruokavirasto-hyvaksymatonta-uuselintarviketta-ravintolisissa",
+   "country": "FI",
+   "published": "2026-12-03",
+   "category": "supplement",
+   "hazard": "other",
+   "name": "THERA Nordic Rezcue, 120 g ja 240 g, THERA Nordic Healia, 200 g ja 600 g",
+   "reason": "Hyväksymätöntä uuselintarviketta ravintolisissä",
+   "details": "THERA Nordic Oy ilmoittaa kahden ravintolisän takaisinvedosta. Takaisinveto tehdään, koska ravintolisät sisältävät hyväksymättömäksi uuselintarvikkeeksi katsottavaa sinkkikarnosiinia. Hyväksymättömän uuselintarvikkeen markkinoille saattaminen ei ole sallittua, sillä sen turvallisuutta elintarvikkeena ei ole arvioitu.",
+   "source": "Ruokavirasto",
+   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/hyvaksymatonta-uuselintarviketta-ravintolisissa/"
+  },
   {
    "id": "fi-ruokavirasto-k-supermarket-tapiolan-kalapihveissa-nitriittisuolaa",
    "country": "FI",
@@ -77,49 +104,6 @@
    "action": "Kuluttajia, jotka ovat ostaneet kyseisiä tuotteita, pyydetään olemaan käyttämättä niitä ja hävittämään ne.",
    "source": "Ruokavirasto",
    "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/proteiinivanukkaissa-mahdollisesti-lasinsiruja/"
-  },
-  {
-   "id": "fi-ruokavirasto-kananmunien-takaisinveto2",
-   "country": "FI",
-   "published": "2026-10-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Kotimaista Ulko M10 580 g, Laitilan Kanatarha Ulko L6 408 g, Laitilan Kanatarha Ulko L10 680 g, Pirkka Ulko M8 464g",
-   "reason": "Kananmunien takaisinveto",
-   "details": "Munax Oy ilmoittaa, että viranomaisen näytteenoton yhteydessä yhdessä sen sopimustuottajan kanalassa on todettu salmonellaa. Munia on ollut myynnissä ainakin K- ja S-ketjujen myymälöissä tuotemerkeillä, jotka näkyvät alla olevassa listassa.",
-   "source": "Ruokavirasto",
-   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/kananmunien-takaisinveto2/",
-   "gtins": [
-    "6415715101210",
-    "6430017904017",
-    "6430017900576",
-    "6410405224316"
-   ]
-  },
-  {
-   "id": "fi-ruokavirasto-taytetyn-patongin-ainesosaluettelo-virheellinen-allergeenivaara",
-   "country": "FI",
-   "published": "2026-10-06",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Chef Lundén Kana-caesar patonki 200 g",
-   "reason": "Täytetyn patongin ainesosaluettelo virheellinen, allergeenivaara",
-   "details": "Lunden Food OÜ ilmoitti tekevänsä takaisinvedon tuotteelle Chef Lundén Kana-caesar patonki 200 g. Osassa yhden tuote-erän pakkauksia on toisen tuotteen takaetiketti, jossa on mm. ainesosaluettelo. Virheen vuoksi etiketti ei kerro kaikkia tuotteen sisältämiä ainesosia, mm. anjovisuute on mainitsematta. Erityisesti kalalle allergisten on syytä huomioida asia.",
-   "source": "Ruokavirasto",
-   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/taytetyn-patongin-ainesosaluettelo-virheellinen-allergeenivaara/"
-  },
-  {
-   "id": "fi-ruokavirasto-proteiiniriisipuurossa-mahdollisesti-gluteenijaamia",
-   "country": "FI",
-   "published": "2026-10-01",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Juustoportti Proteiiniriisipuuro 300 g",
-   "reason": "Proteiiniriisipuurossa mahdollisesti gluteenijäämiä",
-   "details": "Juustoportti Oy ilmoitti tiistaina 29.9.2026 tekevänsä takaisinvedon tuotteelle Juustoportti Proteiiniriisipuuro 300 g. Takaisinveto koskee tuotteen erää, jonka viimeinen käyttöpäivä -merkintä on 16.10.2026. Kyseisen päiväyksen erä saattaa sisältää pinaattia sekä gluteenijäämiä, joten tuote saattaa aiheuttaa oireita gluteenille herkille kuluttajille. Markkinoijan mukaan virhe ei koske muita Juustoportin myynnissä olevia eriä tai tuotteita.",
-   "action": "Markkinoija neuvoo kuluttajia palauttamaan tuotteen siihen myymälään, josta tuote on ostettu.",
-   "source": "Ruokavirasto",
-   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/proteiiniriisipuurossa-mahdollisesti-gluteenijaamia/"
   }
  ]
 }

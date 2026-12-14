@@ -1,8 +1,120 @@
 {
  "version": 2,
- "generated": "2026-11-27T17:48:00Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-protein-bar-noisette-et-peanut-b-0wtri57",
+   "country": "LU",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Protein Bar Noisette, Protein Bar Peanut Butter",
+   "brand": "Healthy Fit",
+   "reason": "Présence possible de l'allergène arachides (Protein Bar Noisette) et de l’allergène fruits à coque (Protein Bar Peanut Butter)",
+   "details": "Période de vente : 13/01/2026 - 09/12/2026. Vente confirmée au Luxembourg par: Lidl",
+   "lots": "3733 - 12/2026 ; 3680 - 01/2027 ; 3903 - 01/2027 ; 3960 - 03/2027 ; 4031 - 03/2027 ; 4243 - 06/2027 ; 4499 - 08/2027 ; 4597 - 09/2027, 3639 - 12/2026 ; 3731 - 12/2026 ; 3596 - 01/2027 ; 3800 - 02/2027 ; 3958 - 03/2027 ; 4215 - 05/2027 ; 4313 - 07/2027 ; 4589 - 09/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/avertissement-allergene-protein-bar-noisette-et-peanut-butter-de-la-marque-healthy-fit.html"
+  },
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-sauce-caesar-de-la-marque-a-olivier",
+   "country": "LU",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Sauce Caesar",
+   "brand": "A L'OLIVIER",
+   "reason": "Présence de l'allergène lait non mentionnée sur l'étiquette",
+   "details": "Période de vente : 27/08/2026 – 04/12/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "L383, L384, L453",
+   "bestBefore": "08/2027 & 10/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/avertissement-allergene-sauce-caesar-de-la-marque-a-olivier.html",
+   "gtins": [
+    "83280160070683"
+   ]
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-coques-vendues-en-vrac",
+   "country": "LU",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Coques",
+   "reason": "Présence E.coli",
+   "details": "Période de vente : 28/11/2026 - 30/11/2026. Vente confirmée au Luxembourg par: Auchan. Une vente par d'autres exploitants ne peut être exclue.",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-coques-vendues-en-vrac.html"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-melange-salade-la-croquante-de-la-marque-daco-bello",
+   "country": "LU",
+   "published": "2026-12-07",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Mélange Salade La Croquante",
+   "brand": "DACO BELLO",
+   "reason": "Teneur trop élevée en résidus de pesticides",
+   "details": "Période de vente : 18/11/2026 - 01/12/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "16317014",
+   "bestBefore": "11/07/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-melange-salade-la-croquante-de-la-marque-daco-bello.html",
+   "gtins": [
+    "3270720000308"
+   ],
+   "group": "gtin-3270720000308"
+  },
+  {
+   "id": "lu-alva-2026-11-rappel-bifana-dinde-marinee-de-la-marque-cobolux-emo",
+   "country": "LU",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Bifana dinde marinée x5",
+   "brand": "Cobolux / EMO",
+   "reason": "Présence de Salmonella",
+   "details": "Période de vente : 28/11/2026 - 30/11/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "P0266713",
+   "bestBefore": "05/12/2026",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-bifana-dinde-marinee-de-la-marque-cobolux-emo.html"
+  },
+  {
+   "id": "lu-alva-2026-11-rappel-filet-poulet-de-la-marque-emo-cobolux",
+   "country": "LU",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Filet Poulet x2",
+   "brand": "EMO/COBOLUX",
+   "reason": "Présence de Salmonella",
+   "details": "Période de vente : 28/11/2026 - 30/11/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "P0266651",
+   "bestBefore": "05/12/2026",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-filet-poulet-de-la-marque-emo-cobolux.html"
+  },
+  {
+   "id": "lu-alva-2026-11-rappel-fuze-tea-peche-de-la-marque-fuze-tea",
+   "country": "LU",
+   "published": "2026-11-30",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Fuze Tea Pêche",
+   "brand": "Fuze Tea",
+   "reason": "Teneur trop élevée en chlorate (Contaminant environnemental)",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "207388 ; 207389",
+   "bestBefore": "31/08/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-fuze-tea-peche-de-la-marque-fuze-tea.html",
+   "gtins": [
+    "5449000232250",
+    "5449000232403"
+   ]
+  },
   {
    "id": "lu-alva-2026-11-avertissement-coca-cola-zero-de-la-marque-coca-cola",
    "country": "LU",
@@ -198,8 +310,7 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-wasabi-rice-crackers-de-la-marque-golden-turtle.html",
    "gtins": [
     "8717703617092"
-   ],
-   "group": "gtin-8717703617092"
+   ]
   },
   {
    "id": "lu-alva-2026-11-rappel-chou-vert-frise-vendu-en-vrac",
@@ -282,140 +393,6 @@
    "gtins": [
     "00000050112579",
     "05449000202741"
-   ]
-  },
-  {
-   "id": "lu-alva-2026-10-avertissement-allergene-raisins-secs-sultanines-de-la-ma-1k6icte",
-   "country": "LU",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Raisins secs Sultanines",
-   "brand": "Menzil Pazarı",
-   "reason": "Présence de l'allergène sulfites non mentionnée sur l'étiquette",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "69026025",
-   "bestBefore": "26/07/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/10/avertissement-allergene-raisins-secs-sultanines-de-la-marque-menzil-pazari.html"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-boulgour-fin-a-la-libanaise-sans-marque",
-   "country": "LU",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boulgour fin à la libanaise",
-   "reason": "Présence de Listeria monocytogenes",
-   "details": "Période de vente : 19/10/2026 - 26/10/2026. Vente confirmée au Luxembourg par: Grand Frais. Une vente par d'autres exploitants ne peut être exclue.",
-   "lots": "288",
-   "bestBefore": "05/11/2026",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-boulgour-fin-a-la-libanaise-sans-marque.html"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-treat-cozy-cardamom-de-la-marque-britannia",
-   "country": "LU",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Treat Cozy Cardamom (Biscuits à la farine de blé et à la cardamome)",
-   "brand": "Britannia",
-   "reason": "Teneur trop élevée en MCPDs, glycidol et leurs esters (Contaminants industriels)",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "HX2595/10GC02R",
-   "bestBefore": "09/01/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-treat-cozy-cardamom-de-la-marque-britannia.html",
-   "gtins": [
-    "8901063166684"
-   ]
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-protein-pudding-chocolat-de-la-marque-melkunie",
-   "country": "LU",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Protein Pudding Chocolat",
-   "brand": "Melkunie",
-   "reason": "Présence possible de corps étranger de type verre",
-   "details": "Période de vente : 08/08/2026 - 23/10/2026. Distribution dans des points de vente au Luxembourg.",
-   "bestBefore": "07/01/2027 ; 09/01/2027 ; 06/02/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-protein-pudding-chocolat-de-la-marque-melkunie.html",
-   "gtins": [
-    "5711953221408"
-   ]
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-bohnenkraut-gerebelt-und-getrocknet-de-la-marque-07rt4jr",
-   "country": "LU",
-   "published": "2026-10-22",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Bohnenkraut gerebelt und getrocknet",
-   "brand": "Natur und Mensch Lebensbaum",
-   "reason": "Teneur trop élevée en alcaloïdes pyrrolizidiniques",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "103150- 08/2028* ; 104062 - 12/2028 ; 104731 - 03/2029",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-bohnenkraut-gerebelt-und-getrocknet-de-la-marque-natur-und-mensch-lebensbaum.html"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-crevette-entiere-cuite-refrigere-de-la-marque-auc-0cj8way",
-   "country": "LU",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Crevette entière cuite réfrigérée 10/20, Crevette entière cuite réfrigérée 10/15, Crevette entière cuite réfrigérée U10",
-   "brand": "Auchan le poissonnier",
-   "reason": "Présence possible de Listeria monocytogenes",
-   "details": "Période de vente : 07/10/2063 - 16/10/2026. Vente confirmée au Luxembourg par Auchan. Une vente par d'autres exploitants ne peut être exclue.",
-   "lots": "9262800100, 540766, 9262800157",
-   "bestBefore": "19/10/2026",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-crevette-entiere-cuite-refrigere-de-la-marque-auchan-le-poissonnier-et-vente-en-vrac.html",
-   "gtins": [
-    "3760082430320"
-   ],
-   "group": "gtin-3760082430320"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-lait-croissance-3-nature-de-la-marque-auchan-baby-bio",
-   "country": "LU",
-   "published": "2026-10-15",
-   "category": "baby",
-   "hazard": "other",
-   "name": "Lait Croissance 3 Nature",
-   "brand": "Auchan Baby bio",
-   "reason": "Défaut organoleptique (goût et odeur)",
-   "details": "Période de vente : 31/08/2026 - 13/10/2026. Vente confirmée au Luxembourg par: Auchan",
-   "lots": "26205PC",
-   "bestBefore": "20/04/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-lait-croissance-3-nature-de-la-marque-auchan-baby-bio.html",
-   "gtins": [
-    "3596710527519",
-    "3596710527526"
-   ],
-   "group": "gtin-3596710527519"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-coriandre-moulue-de-la-marque-cook",
-   "country": "LU",
-   "published": "2026-10-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Coriandre moulue Bio",
-   "brand": "COOK",
-   "reason": "Présence possible de Salmonella",
-   "details": "Période de vente : 08/09/2026-13/10/2026. Distribution dans des points de vente au Luxembourg.",
-   "bestBefore": "31/08/2028",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-coriandre-moulue-de-la-marque-cook.html",
-   "gtins": [
-    "03417960022619"
    ]
   }
  ]

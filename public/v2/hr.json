@@ -1,8 +1,39 @@
 {
  "version": 2,
- "generated": "2026-11-27T17:48:00Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "HR",
  "recalls": [
+  {
+   "id": "hr-hapih-33229",
+   "country": "HR",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Lebensbaum Piment mljeveni 40 g",
+   "reason": "utvrđenih ostataka klorata",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da subjekt u poslovanju s hranom BIOVEGA d.o.o., Zagreb iz predostrožnosti opoziva proizvod Piment mljeveni 40 g Lebensbaum, LOT broj 103734, najbolje upotrijebiti do 30.06.2028., zbog utvrđenih ostataka klorata.",
+   "lots": "103734",
+   "bestBefore": "30.06.2028",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-lebensbaum-piment-mljeveni-40-g/"
+  },
+  {
+   "id": "hr-hapih-33217",
+   "country": "HR",
+   "published": "2026-12-08",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "ARO KRASTAVAC (6-9 cm), 680 g",
+   "reason": "povišena razine pesticida metalaksila",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda ARO KRASTAVAC (6-9cm), 680g, LOT: 1850706026/1/D1, EAN kod: 3856024709507 Rok trajanja: 04.07.2028., zbog povišena razine pesticida metalaksila.",
+   "lots": "1850706026/1/D1",
+   "bestBefore": "04.07.2028",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-aro-krastavac-6-9-cm-680-g/",
+   "gtins": [
+    "3856024709507"
+   ]
+  },
   {
    "id": "hr-hapih-33036",
    "country": "HR",
@@ -405,100 +436,6 @@
    "bestBefore": "20.02.2027, 25.02.2027, 10.03.2027",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-lan-smedi-150g-200g/"
-  },
-  {
-   "id": "hr-hapih-30964",
-   "country": "HR",
-   "published": "2026-06-15",
-   "category": "food",
-   "hazard": "other",
-   "name": "SJEMENKE LANA ApnaBaba ALSI (LINESEED) 400 g",
-   "reason": "povišene razine cijanovodične kiseline",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda Sjemenke lana ApnaBaba, ALSI (LINSEED) 400g, EAN kod 050519871235, najbolje upotrijebiti 20.06.2027., zbog povišene razine cijanovodične kiseline.",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-sjemenke-lana-apnababa-alsi-lineseed-400-g/"
-  },
-  {
-   "id": "hr-hapih-30880",
-   "country": "HR",
-   "published": "2026-06-11",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Grof Lovski, Salama s mesom jelena, 250 g",
-   "reason": "utvrđene bakterije Listeria monocytogenes",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda, Salama s mesom jelena, 250g, sljedećih LOT brojeva i datuma roka trajanja:",
-   "bestBefore": "26.11.26, 01.12.26, 03.12.26",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-grof-lovski-salama-s-mesom-jelena-250-g-2/"
-  },
-  {
-   "id": "hr-hapih-30864",
-   "country": "HR",
-   "published": "2026-06-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Grof Lovski – Salama s mesom jelena, 250 g",
-   "reason": "utvrđene bakterije Listeria monocytogenes",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda, Salama s mesom jelena, 250g, sljedećih LOT brojeva i datuma roka trajanja:",
-   "bestBefore": "26.11.26, 01.12.26, 03.12.26",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-grof-lovski-salama-s-mesom-jelena-250-g/"
-  },
-  {
-   "id": "hr-hapih-30854",
-   "country": "HR",
-   "published": "2026-06-09",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "BAREBELLS PLOČICA SOFT PROTEIN BAR COCO CHOCO 55 g",
-   "reason": "neoznačenih alergena kikirikija i proteina soje na proizvodu",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda BAREBELLS PLOČICA, SOFT PROTEIN BAR COCO CHOCO 55 g, LOT broja L 6055-R, najbolje upotrijebiti do 24.02.2027., zbog neoznačenih alergena kikirikija i proteina soje na proizvodu.",
-   "lots": "L 6055-R",
-   "bestBefore": "24.02.2027",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-barebells-plocica-soft-protein-bar-coco-choco-55-g/"
-  },
-  {
-   "id": "hr-hapih-30840",
-   "country": "HR",
-   "published": "2026-06-08",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Ile de France Petit Brie 125g, Ile de France Petit Camembert, 125g",
-   "reason": "prisutnosti enterotoksina bakterije Staphylococcus auerus u proizvodu",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da se iz predostrožnosti opozivaju sljedeći proizvodi:",
-   "bestBefore": "06/06/27, 09/06/27",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-ile-de-france-petit-brie-125g-ile-de-france-petit-camembert-125g/"
-  },
-  {
-   "id": "hr-hapih-30815",
-   "country": "HR",
-   "published": "2026-06-06",
-   "category": "food",
-   "hazard": "other",
-   "name": "NATUR PUR BIO SJEMENKE LANA cijele 300g",
-   "reason": "povišenog sadržaja cijanovodične kiseline",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda NATUR PUR BIO SJEMENKE LANA cijele 300 g , EAN kod 9100000830834, rok trajanja 31.12.2026 LOT 25343S0425, zbog povišenog sadržaja cijanovodične kiseline.",
-   "lots": "25343S0425",
-   "bestBefore": "31.12.2026",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-natur-pur-bio-sjemenke-lana-cijele-300g/",
-   "gtins": [
-    "9100000830834"
-   ]
-  },
-  {
-   "id": "hr-hapih-30781",
-   "country": "HR",
-   "published": "2026-06-03",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Dopunska krmna smjesa za tov svinja UNI SUPER-S 35%, 10kg",
-   "reason": "utvrđene bakterije iz roda Salmonella spp",
-   "details": "Državni inspektorat obavještava potrošače o opozivu proizvoda dopunske krmne smjese za tov svinja UNI SUPER-S 35% 10 kg, LOT broja 11.04.2026., s rokom trajanja od 4 mjeseca od datuma proizvodnje, zbog utvrđene bakterije iz roda Salmonella spp .",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-dopunska-krmna-smjesa-za-tov-svinja-uni-super-s-35-10kg/"
   }
  ]
 }

@@ -1,19 +1,18 @@
 {
  "version": 2,
- "generated": "2026-11-27T17:48:00Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "EE",
  "recalls": [
   {
-   "id": "eu-rasff-ee-2026-9991",
+   "id": "eu-rasff-ee-2026-10868",
    "country": "EE",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Mussels",
-   "reason": "Too high count of E.coli in mussels from The Netherlands",
-   "details": "Escherichia coli - pathogenic micro-organisms",
+   "published": "2026-12-07",
+   "category": "supplement",
+   "hazard": "other",
+   "name": "Food supplement",
+   "reason": "Unauthorized novel food zinc-l-carnosine in food supplements from UK via Estonia",
    "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/885799"
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891674"
   }
  ]
 }

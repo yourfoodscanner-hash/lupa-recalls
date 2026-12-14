@@ -1,8 +1,35 @@
 {
  "version": 2,
- "generated": "2026-11-27T17:48:00Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "DK",
  "recalls": [
+  {
+   "id": "dk-fvst-2026-dec-biller-i-groedris",
+   "country": "DK",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Pama grødris",
+   "reason": "Der er risiko for, at der kan være biller i produktet",
+   "details": "Der er risiko for, at der kan være biller i produktet. Biller i produktet gør det uegnet til menneskeføde.",
+   "action": "Har du produktet, bør du levere det tilbage til butikken, hvor det er købt, eller kassere det.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/biller-i-groedris"
+  },
+  {
+   "id": "dk-fvst-2026-dec-tilbagekald-risiko-for-mykotoksiner-i-frikadellemix",
+   "country": "DK",
+   "published": "2026-12-01",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Madværket frikadellemix",
+   "reason": "Der er risiko for mykotoksiner i produktet, og en sundhedsmæssig risiko kan derfor ikke udelukkes",
+   "details": "Der er risiko for mykotoksiner i produktet, og en sundhedsmæssig risiko kan derfor ikke udelukkes. Der er dog ikke tale om en akut sundhedsmæssig påvirkning. Ved tvivl kontaktes egen læge. Læs mere om mykotoksiner i fødevarer",
+   "bestBefore": "30.09.2027",
+   "action": "Har du produktet, bør du kassere det, eller levere det tilbage hvor det er købt.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-mykotoksiner-i-frikadellemix"
+  },
   {
    "id": "dk-fvst-2026-nov-tilbagekald-smaakager-coronet",
    "country": "DK",
@@ -319,19 +346,6 @@
    "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor det er købt eller at kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
    "source": "Fødevarestyrelsen",
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/listeria-i-roeget-oerred"
-  },
-  {
-   "id": "dk-fvst-2026-okt-fremmedlegeme-i-tuber-med-makrelkraes",
-   "country": "DK",
-   "published": "2026-10-12",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Amanda Makrelkræs tube 80 gram",
-   "reason": "Der er risiko for forekomst af metalstykker i produktet",
-   "details": "Der er risiko for forekomst af metalstykker i produktet. Metalstykkerne menes at stamme fra produktionen af emballagen.",
-   "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor det er købt eller at kassere det. Hvis du har spørgsmål til symptomer, skal du kontakte egen læge eller vagtlægen.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/fremmedlegeme-i-tuber-med-makrelkraes"
   }
  ]
 }

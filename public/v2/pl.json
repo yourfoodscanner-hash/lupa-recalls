@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-11-27T17:48:00Z",
+ "generated": "2026-12-13T17:29:23Z",
  "country": "PL",
  "recalls": [
   {
@@ -105,81 +105,6 @@
    "action": "Nie należy spożywać produktów wskazanych w komunikacie",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-salami"
-  },
-  {
-   "id": "pl-gis-mozliwa-obecnosc-fragmentow-szkla-w-jednej-partii-wody-butelkowanej",
-   "country": "PL",
-   "published": "2026-10-13",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "KRYSTYNKA naturalna woda mineralna gazowana",
-   "reason": "Możliwa obecność fragmentów szkła w jednej partii wody butelkowanej",
-   "details": "Organy Państwowej Inspekcji Sanitarnej zostały poinformowane o skardze konsumenta na obecność fragmentu szkła w produkcie pn. KRYSTYNKA naturalna woda mineralna gazowana, 330 ml. Po otrzymaniu informacji o skardze konsumenckiej i przeprowadzeniu wewnętrznej analizy producent na zasadzie ostrożności rozpoczął wycofanie kwestionowanej partii produktu.",
-   "lots": "FS224/3",
-   "bestBefore": "12/08/2027",
-   "action": "Nie należy spożywać wskazanej w komunikacie partii produktu",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-mozliwa-obecnosc-fragmentow-szkla-w-jednej-partii-wody-butelkowanej"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-parti-1wrjag4",
-   "country": "PL",
-   "published": "2026-10-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Ser regionalny Gałka Naturalna 250 g",
-   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w jednej partii serów (różne rodzaje)",
-   "details": "W wyniku działań urzędowych Inspekcji Weterynaryjnej wykryto obecność Listeria monocytogenes w 5 z 5 próbek wskazanej poniżej partii produktów. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
-   "lots": "261.2026/M",
-   "bestBefore": "18.10.2026, 07.11.2026",
-   "action": "Nie należy spożywać produktu wskazanego w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-serow-rozne-rodzaje"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-parti-0896u1u",
-   "country": "PL",
-   "published": "2026-10-08",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boczek wieprzowy wędzony plastry",
-   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w jednej partii boczku wędzonego",
-   "details": "W wyniku badań właścicielskich zakładu wykryto obecność Listeria monocytogenes w 2 z 5 próbek wskazanego poniżej produktu. Postępowanie administracyjne w sprawie prowadzi Inspekcja Weterynaryjna. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
-   "lots": "40911",
-   "bestBefore": "06.11.2026",
-   "action": "Nie należy spożywać produktu wskazanego w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-boczku-wedzonego"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-escherichia-coli-produkujacej-toksyne-0yc36qn",
-   "country": "PL",
-   "published": "2026-10-06",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Camembert au lait cru",
-   "reason": "Wykrycie obecności bakterii Escherichia coli produkującej toksynę Shiga (STEC) w dwóch rodzajach sera z surowego mleka krowiego",
-   "details": "Główny Inspektorat Sanitarny został poinformowany poprzez System Wczesnego Ostrzegania o Niebezpiecznej Żywności i Paszach o wycofywaniu z obrotu przez francuską firmę Gillot SAS określonej partii serów z surowego mleka krowiego. Spożycie produktu zanieczyszczonego Escherichia coli produkującą toksynę Shiga (STEC) wiąże się z ryzykiem zatrucia pokarmowego.",
-   "lots": "232511",
-   "bestBefore": "17/10/26, 21/10/26",
-   "action": "Nie należy spożywać produktów wskazanych w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-escherichia-coli-produkujacej-toksyne-shiga-stec-w-dwoch-rodzajach-sera-z-surowego-mleka-krowiego"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-parti-0kxyz4u",
-   "country": "PL",
-   "published": "2026-09-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Ćwiartka wędzona z kurczaka",
-   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w jednej partii ćwiartki wędzonej z kurczaka",
-   "details": "W wyniku działań urzędowych Inspekcji Weterynaryjnej wykryto obecność Listeria monocytogenes w 1 z 5 próbek wskazanego poniżej produktu. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
-   "lots": "2679401",
-   "bestBefore": "10/10/2026",
-   "action": "Nie należy spożywać produktu wskazanego w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-cwiartki-wedzonej-z-kurczaka"
   }
  ]
 }
