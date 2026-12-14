@@ -137,7 +137,7 @@ git push
 | FAVV/AFSCA „Terugroepingen” (`favv`) | Belgija | lista (10 po stranici) + stranica svakog novog opoziva | 30 dana | 19 (27. 11.) |
 | FSAI „All Alerts” (`fsai`) | Irska | lista food i allergen alerts + stranica svakog novog upozorenja | 45 dana | 15 (27. 11.) |
 | GIS „Ostrzeżenia” (`gis`) | Poljska | lista (10 po stranici) + stranica svakog novog upozorenja o hrani | 60 dana | 12 (27. 11.) |
-| Nébih „Termékvisszahívás” (`nebih`) | Mađarska | lista (50) + stranica svakog novog opoziva | 45 dana | 11 (27. 11.) |
+| Nébih „Termékvisszahívás” (`nebih`) | Mađarska | stranica liste (gdje su unosi) + JSON servis sajta, svi unosi jednim upitom | 45 dana | 11 (27. 11.) |
 | Ruokavirasto „Takaisinvedot” (`ruokavirasto`) | Finska | lista + stranica svakog novog opoziva | 60 dana | 8 (27. 11.) |
 | NVWA „Veiligheidswaarschuwingen” (`nvwa`) | Holandija | pretraga sajta („veiligheidswaarschuwing”, najnovije prvo) + news sitemap i 3 najnovija upozorenja + stranica svakog novog | 45 dana | 22 (27. 11.) |
 | U.S. FDA (`fda`) — samo v2 | SAD | saopćenja firmi (lista sa fda.gov + stranica svakog novog) i Enforcement Report (openFDA API `api.fda.gov/food/enforcement.json`), hrana i dodaci prehrani | 45 dana | 60 (27. 11.) |
@@ -250,8 +250,11 @@ prenosi; raspon roka („vanaf 07-12-26 tot 13-12-26”) ostaje raspon („07-12
 Irska: food i allergen alerts s iste liste; tabela proizvoda se čita kao „Kolona: vrijednost”, pa se i
 iz nje uzimaju samo označene serije i rokovi; „Batch Code: Use by date …” nije serija. Poljska: samo
 upozorenja „dotyczące żywności” (posuđe „wyrób do kontaktu z żywnością” se izostavlja), ažuriranja
-ostaju kao zasebne obavijesti. Mađarska: lista ne daje ni datum ni naziv, pa se čita stranica svakog
-novog opoziva, od najnovijeg dok dva kruga zaredom nisu starija od prozora; hrana za kućne ljubimce
+ostaju kao zasebne obavijesti. Mađarska: ured je 11. 12. 2026. zamijenio listu — redove sada crta
+skripta, pa se sa stranice čita samo element `nebih-datalist-table` (gdje su unosi i kako glasi adresa
+opoziva), a unosi se uzimaju jednim upitom JSON servisu sajta (`/o/c/…`, najnoviji prvo); tada su svi
+opozivi dobili nove brojeve, pa već objavljen opoziv zadržava svoj `id` (prepoznaje se po datumu i
+nazivu); prelom reda unutar pasusa završava red („Oznaka:<br>• vrijednost”); hrana za kućne ljubimce
 („ne adják kedvencüknek”) i posuđe se izostavljaju; opoziv s „RASFF referencia szám” dobije `group`
 te notifikacije. Finska: proizvod je ono što stranica navede kao proizvod (spisak proizvoda,
 „… -tuotetta”, „nimellä …”), inače naslov; posuđe se izostavlja. Holandija: listu upozorenja
