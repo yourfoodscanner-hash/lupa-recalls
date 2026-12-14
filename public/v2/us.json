@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "US",
  "recalls": [
   {
@@ -911,22 +911,6 @@
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/vitality-works-inc-recalls-365-whole-foods-market-ashwagandha-capsules-sold-nationwide-due-potential",
    "gtins": [
     "099482520991"
-   ]
-  },
-  {
-   "id": "us-fda-slr-food-distribution-inc-recalls-wise-wife-brand-ground-cinnamon-0u96l04",
-   "country": "US",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wise Wife Ground cinnamon",
-   "reason": "Potential to be contaminated with elevated levels of lead",
-   "details": "SLR Food Distribution Inc.. SLR Food Distribution Inc. of Hicksville, New York, is voluntarily recalling Wise Wife Brand Ground Cinnamon because it has the potential to be contaminated with elevated levels of lead.",
-   "action": "Consumers should not consume the recalled product and should either discard it or return it to the place of purchase for a full refund.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/slr-food-distribution-inc-recalls-wise-wife-brand-ground-cinnamon-due-elevated-lead-levels",
-   "gtins": [
-    "0688474302754"
    ]
   }
  ]

@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-261214-07-he-chillipulver",
+   "country": "DE",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "SCHANI Chilli Powder - Extra Hot",
+   "reason": "Gesundheitsschädliche Substanz, Rückstände und Kontaminanten",
+   "details": "Nachweis der nicht zugelassenen Insektizide Clothianidin und Thiamethoxam.",
+   "lots": "Losnummern SCCHP250812-1, SCCHP250812-2 und SCCHP250812-3",
+   "bestBefore": "Mindesthaltbarkeitsdatum 31.08.2027",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261214_07_HE_Chillipulver/261214_07_HE_Chilipulver_Meldung.html"
+  },
   {
    "id": "de-lmw-260105-02-he-babynahrung",
    "country": "DE",
@@ -516,20 +530,6 @@
    "action": "Empfehlung der Firma Heiderbeck GmbH: Kund:innen können das Produkt im jeweiligen Markt zurückgeben und der Kaufpreis wird selbstverständlich erstattet.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261029_28_BY_Mini_Brie/261029_28_BY_Mini_Brie.html"
-  },
-  {
-   "id": "de-lmw-261028-27-he-rice-cracker",
-   "country": "DE",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Himemaru Rice Cracker, 98 Gramm",
-   "reason": "Gesundheitsschädliche Substanz",
-   "details": "Es wurde ein erhöhter Gehalt an Glycidyl-Fettsäureester (ausgedrückt als Glycidol) festgestellt.",
-   "bestBefore": "Es werden alle noch gültigen Mindesthaltbarkeitsdaten zurückgerufen.",
-   "action": "Empfehlung der Firma SSP Konsumgüter Trade & Consult GmbH: Die Ware ist nicht verkehrsfähig. Sie darf nicht weiterverwendet werden.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261028_27_HE_Rice_Cracker/261028_27_HE_Rice_Cracker.html"
   }
  ]
 }

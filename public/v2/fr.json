@@ -1,8 +1,101 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0143",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Gommes detente",
+   "brand": "Gmg Production",
+   "reason": "Produit contenant un ingrédient relevant des nouveaux aliments (novel food) non autorisé au sens du règlement (ue) 2015/2283, et teneur en delta-9-thc entraîna…",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24373/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0153",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Pommes de terre de consommation - 5 kg - eco +",
+   "brand": "Eco +",
+   "reason": "Risque de présence de corps étrangers métalliques dans le sachet.",
+   "details": "Inertes (verre, métal, plastique, papier, textile…)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24385/interne",
+   "gtins": [
+    "3450970049399"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0154",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Haché de dinde 350g – volandrie",
+   "brand": "Volandrie",
+   "reason": "Présence de salmonelle spp",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24386/interne",
+   "gtins": [
+    "3564706800489"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0155",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Masque en stick parfumé",
+   "brand": "Inuwet",
+   "reason": "Le produit contient des substances interdites dans les produits cosmétiques conformément à l'annexe ii du règlement (ce) n°1223/2009 relatif aux produits cosmé…",
+   "details": "Risque chimique",
+   "action": "Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24387/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0160",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Poisson a soupe rouge 3kg med",
+   "brand": "Rigaill",
+   "reason": "Présence de listéria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24392/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0162",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Chiffonnade de poulet - l'original - casher",
+   "brand": "Beneli",
+   "reason": "Présence de listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24394/interne",
+   "gtins": [
+    "3760454240137"
+   ]
+  },
   {
    "id": "fr-rc-2026-12-0157",
    "country": "FR",
@@ -3905,143 +3998,6 @@
    "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/23977/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0254",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "other",
-   "name": "Filet de lieu noir 200/400",
-   "brand": "Pomona Terre Azur",
-   "reason": "Non conformité abvt",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23927/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0263",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boulgour fin à la libanaise",
-   "reason": "Détection de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23937/interne",
-   "gtins": [
-    "3760370320470"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0265",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Tartinette",
-   "brand": "Tartinette",
-   "reason": "Presence liesteria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23939/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0274",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boudin à la viande",
-   "reason": "Présence de listeria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23949/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0275",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Kippers",
-   "reason": "Présence de listéria monocytogène (inférieur à 10 ufc/g)",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23950/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0276",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Salade de riz composée",
-   "reason": "Détection de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23951/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0277",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cassoulet de porc",
-   "brand": "Hardouin",
-   "reason": "Cassoulet de porc - présence de listéria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23952/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0278",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Fromage blanc fermier",
-   "brand": "Produit à la Ferme - le Goût du Vrai",
-   "reason": "Détection de listéria monocytogene",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23953/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0281",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boeuf cuit",
-   "reason": "Listeria monocytogènes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23956/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0284",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisse de strasbourg",
-   "reason": "Vente du produit après la date limite",
-   "details": "Listeria monocytogenes (agent responsable de la listériose). Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23959/interne"
   }
  ]
 }

@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "IE",
  "recalls": [
+  {
+   "id": "ie-fsai-a-incorrectly-declared-hazelnut-in-a-batch-of-sugar",
+   "country": "IE",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Sugar Plum Sweetery The Golden Gift Milk Chocolate Bueno",
+   "reason": "Incorrectly declared hazelnut",
+   "details": "The above batches of Sugar Plum Sweetery The Golden Gift Milk Chocolate Bueno contain nuts (hazelnuts) which are incorrectly declared in the list of ingredients",
+   "action": "This may make the batches unsafe for consumers who are allergic to or intolerant of nuts (hazelnuts) and therefore, these consumers should not eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/incorrectly-declared-hazelnut-in-a-batch-of-sugar"
+  },
   {
    "id": "ie-fsai-a-update-3-presence-of-peanut-or-nuts-in-all-batches",
    "country": "IE",

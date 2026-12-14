@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "BE",
  "recalls": [
   {
@@ -158,36 +158,6 @@
    "action": "RAMAUT vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt, waar ze een terugbetaling zullen ontvangen .",
    "source": "FAVV",
    "url": "https://favv-afsca.be/nl/producten/terugroeping-van-ramaut"
-  },
-  {
-   "id": "be-favv-terugroeping-van-fgpo-appelino-bv",
-   "country": "BE",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Appelsap 1L",
-   "brand": "Appelino",
-   "reason": "Te hoog gehalte aan patuline",
-   "details": "Naam van het product: Appelsap 1L; Merk: Appelino; Minimale houdbaarheidsdatum (THT: Ten minste houdbaar tot…): 19/11/2027; Lotnummer: POMME19/11/2027; Periode van verkoop: vanaf 01/01/2026 tot en met 12/11/2026; Aard van de verpakking: glazen fles; Gewicht: 1L",
-   "lots": "POMME19/11/2027",
-   "action": "FGPO Appelino BV vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het werd aangekocht.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-fgpo-appelino-bv"
-  },
-  {
-   "id": "be-favv-terugroeping-van-het-favv-160",
-   "country": "BE",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Parle-G Original Gluco Bicuits",
-   "brand": "Parle",
-   "reason": "Te hoog gehalte aan 3-MCPD en glycidyl esters",
-   "details": "Naam van het product: Parle-G Original Gluco Bicuits; Merk: Parle; Houdbaarheidsdatum “ten minste houdbaar tot” (THT): 17/12/2026; Aard van de verpakking: plastic zakje",
-   "bestBefore": "17/12/2026",
-   "action": "Het FAVV vraagt om het product niet te consumeren en het terug te brengen naar het verkooppunt.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-160"
   }
  ]
 }

@@ -1,7 +1,190 @@
 {
  "version": 1,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "recalls": [
+  {
+   "id": "de-lmw-261214-07-he-chillipulver",
+   "country": "DE",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "SCHANI Chilli Powder - Extra Hot",
+   "reason": "Gesundheitsschädliche Substanz, Rückstände und Kontaminanten",
+   "details": "Nachweis der nicht zugelassenen Insektizide Clothianidin und Thiamethoxam.",
+   "lots": "Losnummern SCCHP250812-1, SCCHP250812-2 und SCCHP250812-3",
+   "bestBefore": "Mindesthaltbarkeitsdatum 31.08.2027",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261214_07_HE_Chillipulver/261214_07_HE_Chilipulver_Meldung.html"
+  },
+  {
+   "id": "fr-rc-2026-12-0143",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Gommes detente",
+   "brand": "Gmg Production",
+   "reason": "Produit contenant un ingrédient relevant des nouveaux aliments (novel food) non autorisé au sens du règlement (ue) 2015/2283, et teneur en delta-9-thc entraîna…",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24373/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0153",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Pommes de terre de consommation - 5 kg - eco +",
+   "brand": "Eco +",
+   "reason": "Risque de présence de corps étrangers métalliques dans le sachet.",
+   "details": "Inertes (verre, métal, plastique, papier, textile…)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24385/interne",
+   "gtins": [
+    "3450970049399"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0154",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Haché de dinde 350g – volandrie",
+   "brand": "Volandrie",
+   "reason": "Présence de salmonelle spp",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24386/interne",
+   "gtins": [
+    "3564706800489"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0155",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Masque en stick parfumé",
+   "brand": "Inuwet",
+   "reason": "Le produit contient des substances interdites dans les produits cosmétiques conformément à l'annexe ii du règlement (ce) n°1223/2009 relatif aux produits cosmé…",
+   "details": "Risque chimique",
+   "action": "Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24387/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0160",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Poisson a soupe rouge 3kg med",
+   "brand": "Rigaill",
+   "reason": "Présence de listéria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24392/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0162",
+   "country": "FR",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Chiffonnade de poulet - l'original - casher",
+   "brand": "Beneli",
+   "reason": "Présence de listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24394/interne",
+   "gtins": [
+    "3760454240137"
+   ]
+  },
+  {
+   "id": "ie-fsai-a-incorrectly-declared-hazelnut-in-a-batch-of-sugar",
+   "country": "IE",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Sugar Plum Sweetery The Golden Gift Milk Chocolate Bueno",
+   "reason": "Incorrectly declared hazelnut",
+   "details": "The above batches of Sugar Plum Sweetery The Golden Gift Milk Chocolate Bueno contain nuts (hazelnuts) which are incorrectly declared in the list of ingredients",
+   "action": "This may make the batches unsafe for consumers who are allergic to or intolerant of nuts (hazelnuts) and therefore, these consumers should not eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/incorrectly-declared-hazelnut-in-a-batch-of-sugar"
+  },
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-crunchy-protein-bar-pistachio-ic-05veg13",
+   "country": "LU",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Crunchy Protein Bar Pistachio Ice Cream",
+   "brand": "XXL Nutrition",
+   "reason": "Présence possible de l'allergène arachides",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "3498",
+   "bestBefore": "12/2026",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/12/avertissement-allergene-crunchy-protein-bar-pistachio-ice-cream-de-la-marque-xxl-nutrition.html"
+  },
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-golden-bar-salty-peanut-de-la-ma-17n8le1",
+   "country": "LU",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Golden Bar Salty Peanut",
+   "brand": "Clean Nutrition",
+   "reason": "Présence possible de l'allergène arachides",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "4196 - 10/06/2027 ; 4291 - 26/06/2027 ; 4414 - 16/07/2027 ; 4454 - 13/08/2027 ; 4450 - 04/09/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/12/avertissement-allergene-golden-bar-salty-peanut-de-la-marque-clean-nutrition.html",
+   "gtins": [
+    "18720985683126"
+   ]
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-chilli-powder-extra-hot-schani",
+   "country": "LU",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli Powder Extra Hot",
+   "brand": "SCHANI",
+   "reason": "Teneur trop élevée en résidus de pesticides",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "SCCHP250812-1; SCCHP250812-2; SCCHP250812-3",
+   "bestBefore": "31/08/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-chilli-powder-extra-hot-schani.html"
+  },
+  {
+   "id": "si-gov-proteinske-ploscice",
+   "country": "SI",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "other",
+   "name": "Proteinske energijske ploščice",
+   "brand": "4Endurance",
+   "reason": "V izdelkih je bila ugotovljena prisotnost arašidov, ki na embalaži niso navedeni med sestavinami, kar predstavlja nesprejemljivo tveganje za zdravje otrok in…",
+   "details": "V izdelkih je bila ugotovljena prisotnost arašidov, ki na embalaži niso navedeni med sestavinami, kar predstavlja nesprejemljivo tveganje za zdravje otrok in odraslih z močno alergijo na arašide.",
+   "lots": "L3869, L3994, L4171, L4180, L4354, L3663, L4099, L4267, L4268, L3653, L3654, L4266, L4615",
+   "bestBefore": "08-2027, 11-2027, 12-2027, 02-2028, 09-2027, 10-2027, 01-2028, 07-2027, 04-2028",
+   "action": "Potrošnike, ki imajo alergijo na arašide, pozivamo, da izdelkov ne uporabljajo in uživajo. Izdelki so varni za običajne potrošnike, torej tiste, ki niso občutljivi na arašide/oreščke, vendar ne glede na to lahko potrošniki živilo vrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/proteinske-ploscice/"
+  },
   {
    "id": "fr-rc-2026-12-0157",
    "country": "FR",
@@ -202,6 +385,19 @@
    "action": "Empfehlung der Nestlé Deutschland AG: Eltern, die eines oder mehrere der betroffenen Produkte mit den entsprechenden Chargennummern/Mindesthaltbarkeitsdaten gekauft haben, werden gebeten, ihre Kinder hiermit nicht mehr zu füttern, sondern die Produkte dort zurückzugeben, wo diese gekauft wurden. Der Kaufpreis der BEBA-Produkte wird auch ohne Vorlage des Kassenbons erstattet. Wenn Eltern Bedenken hinsichtlich der Gesundheit ihres Kindes haben, raten wir ihnen, mit ihrem Kinderarzt oder einer…",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/01_Januar/260105_02_HE_Babynahrung/260105_02_HE_Babynahrung_Meldung.html"
+  },
+  {
+   "id": "eu-rasff-it-2026-11070",
+   "country": "IT",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Bulgur and quinoa mix (precooked)",
+   "reason": "Chlorpyriphos in precooked bulgur and quinoa mixture",
+   "details": "chlorpyrifos - unauthorised substance - pesticide residues",
+   "action": "Recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892718"
   },
   {
    "id": "eu-rasff-lt-2026-11070",
@@ -4111,6 +4307,19 @@
    "group": "rasff-2026-10406"
   },
   {
+   "id": "eu-rasff-pt-2026-10368",
+   "country": "PT",
+   "published": "2026-11-23",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Vegan protein bar",
+   "reason": "Undeclared allergen peanut (label includes may contain nuts) in various protein bars, from the Netherlands",
+   "details": "peanut - presence - allergens",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
+   "group": "rasff-2026-10368"
+  },
+  {
    "id": "eu-rasff-pt-2026-10406",
    "country": "PT",
    "published": "2026-11-23",
@@ -5484,36 +5693,6 @@
    ]
   },
   {
-   "id": "be-favv-terugroeping-van-fgpo-appelino-bv",
-   "country": "BE",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Appelsap 1L",
-   "brand": "Appelino",
-   "reason": "Te hoog gehalte aan patuline",
-   "details": "Naam van het product: Appelsap 1L; Merk: Appelino; Minimale houdbaarheidsdatum (THT: Ten minste houdbaar tot…): 19/11/2027; Lotnummer: POMME19/11/2027; Periode van verkoop: vanaf 01/01/2026 tot en met 12/11/2026; Aard van de verpakking: glazen fles; Gewicht: 1L",
-   "lots": "POMME19/11/2027",
-   "action": "FGPO Appelino BV vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het werd aangekocht.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-fgpo-appelino-bv"
-  },
-  {
-   "id": "be-favv-terugroeping-van-het-favv-160",
-   "country": "BE",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Parle-G Original Gluco Bicuits",
-   "brand": "Parle",
-   "reason": "Te hoog gehalte aan 3-MCPD en glycidyl esters",
-   "details": "Naam van het product: Parle-G Original Gluco Bicuits; Merk: Parle; Houdbaarheidsdatum “ten minste houdbaar tot” (THT): 17/12/2026; Aard van de verpakking: plastic zakje",
-   "bestBefore": "17/12/2026",
-   "action": "Het FAVV vraagt om het product niet te consumeren en het terug te brengen naar het verkooppunt.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-160"
-  },
-  {
    "id": "de-lmw-261111-12-sh-iso-getraenk",
    "country": "DE",
    "published": "2026-11-13",
@@ -5573,18 +5752,6 @@
    "action": "Har du produktet, bør du enten levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
    "source": "Fødevarestyrelsen",
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-salmonella-i-chicken-gyros"
-  },
-  {
-   "id": "eu-rasff-it-2026-10116",
-   "country": "IT",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pinienkerne /// pine nuts",
-   "reason": "Salmonella Agona in organic pine nuts from Italy",
-   "details": "Salmonella Agona - pathogenic micro-organisms",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/886785"
   },
   {
    "id": "fr-rc-2026-11-0090",
@@ -8096,157 +8263,6 @@
    "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/tafeltrauben-kernlos-hell-500g-von-villafrut-srl"
   },
   {
-   "id": "de-lmw-261028-27-he-rice-cracker",
-   "country": "DE",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Himemaru Rice Cracker, 98 Gramm",
-   "reason": "Gesundheitsschädliche Substanz",
-   "details": "Es wurde ein erhöhter Gehalt an Glycidyl-Fettsäureester (ausgedrückt als Glycidol) festgestellt.",
-   "bestBefore": "Es werden alle noch gültigen Mindesthaltbarkeitsdaten zurückgerufen.",
-   "action": "Empfehlung der Firma SSP Konsumgüter Trade & Consult GmbH: Die Ware ist nicht verkehrsfähig. Sie darf nicht weiterverwendet werden.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261028_27_HE_Rice_Cracker/261028_27_HE_Rice_Cracker.html"
-  },
-  {
-   "id": "fr-rc-2026-10-0254",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "other",
-   "name": "Filet de lieu noir 200/400",
-   "brand": "Pomona Terre Azur",
-   "reason": "Non conformité abvt",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23927/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0263",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boulgour fin à la libanaise",
-   "reason": "Détection de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23937/interne",
-   "gtins": [
-    "3760370320470"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0265",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Tartinette",
-   "brand": "Tartinette",
-   "reason": "Presence liesteria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23939/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0274",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boudin à la viande",
-   "reason": "Présence de listeria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23949/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0275",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Kippers",
-   "reason": "Présence de listéria monocytogène (inférieur à 10 ufc/g)",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23950/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0276",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Salade de riz composée",
-   "reason": "Détection de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23951/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0277",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cassoulet de porc",
-   "brand": "Hardouin",
-   "reason": "Cassoulet de porc - présence de listéria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23952/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0278",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Fromage blanc fermier",
-   "brand": "Produit à la Ferme - le Goût du Vrai",
-   "reason": "Détection de listéria monocytogene",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23953/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0281",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boeuf cuit",
-   "reason": "Listeria monocytogènes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23956/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0284",
-   "country": "FR",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisse de strasbourg",
-   "reason": "Vente du produit après la date limite",
-   "details": "Listeria monocytogenes (agent responsable de la listériose). Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23959/interne"
-  },
-  {
    "id": "gr-efet-5425",
    "country": "GR",
    "published": "2026-10-29",
@@ -8275,42 +8291,6 @@
    "url": "https://www.hapih.hr/opoziv-proizvoda-krastavac-6-9-670-g-k-classic/",
    "gtins": [
     "3858893130543"
-   ]
-  },
-  {
-   "id": "lu-alva-2026-10-avertissement-coca-cola-zero-sugar-de-la-marque-coca-cola",
-   "country": "LU",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "label",
-   "name": "Coca Cola Zero Sugar 12-Pack",
-   "brand": "Coca Cola",
-   "reason": "Erreur d’étiquetage",
-   "details": "Période de vente : 08/10/2026 - 28/10/2026. Certaines bouteilles contenant du ‘Coca Cola Zero Sugar’ et munies d’un bouchon noir, peuvent porter par erreur une étiquette de ‘Coca Cola Original Taste’. Leur contenu est sans sucre, contient des édulcorants et constitue donc une source de phénylalanine. Les personnes diabétiques sont invitées à faire preuve d’une vigilance particulière et à tenir compte du fait que le contenu réel est sans sucre et peut donc différer des informations figurant sur l’étiquette. Nous demandons également aux personnes atteintes de phénylcétonurie (PCU) ou sensibles à la phénylalanine de faire preuve d’une prudence particulière, car l’étiquette erronée pourrait les amener à consommer à leur insu un produit contenant des édulcorants. Ce produit est sans danger…",
-   "lots": "274AN2",
-   "bestBefore": "28/02/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/avertissement-coca-cola-zero-sugar-de-la-marque-coca-cola.html",
-   "gtins": [
-    "00000050112579",
-    "05449000202741"
-   ]
-  },
-  {
-   "id": "nl-nvwa-madegood-crunchy-cookies-vanilla",
-   "country": "NL",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "MadeGood Crunchy Cookies Vanilla",
-   "reason": "Op de verpakking staat de ingrediënten- en allergeneninformatie alleen in het Engels. Hierdoor is haver niet duidelijk als allergeen aangegeven",
-   "details": "Product: MadeGood Crunchy Cookies Vanilla, Streepjescode: 687456284347, Batchnummer:06082026, Ten minste houdbaar tot (THT):8 maart 2027",
-   "lots": "06082026",
-   "action": "Eet het product niet als u allergisch bent voor haver.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/29/veiligheidswaarschuwing-madegood-crunchy-cookies-vanilla",
-   "gtins": [
-    "687456284347"
    ]
   },
   {
@@ -9922,35 +9902,6 @@
    "action": "Živilo ni več v prometu. V koliko potrošniki živilo hranijo zamrznjeno doma, naj ga zavržejo.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/dagnje/"
-  },
-  {
-   "id": "hr-hapih-30984",
-   "country": "HR",
-   "published": "2026-06-16",
-   "category": "food",
-   "hazard": "other",
-   "name": "LAN SMEĐI 150g, 200g",
-   "reason": "povišene razine cijanovodične kiseline",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda:",
-   "lots": "70/26, 11/26, 83/26",
-   "bestBefore": "20.02.2027, 25.02.2027, 10.03.2027",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-lan-smedi-150g-200g/"
-  },
-  {
-   "id": "si-gov-prehransko-dopolnilo-cbd-kapljice-1000-mg-10",
-   "country": "SI",
-   "published": "2026-06-16",
-   "category": "supplement",
-   "hazard": "chemical",
-   "name": "Prehransko dopolnilo CBD kapljice, 1000 mg, 10 %",
-   "brand": "Agrosloven",
-   "reason": "Prisotnost THC (292,5 mg/kg) v zadevnem prehranskem dopolnilu, lahko predstavlja tveganje za zdravje ljudi",
-   "lots": "06/2025",
-   "bestBefore": "31. 12. 2026",
-   "action": "Potrošnike, ki so navedeni izdelek kupili pozivamo, naj ga ne uživajo in naj ga zavržejo ali vrnejo prodajalcu.",
-   "source": "Zdravstveni inšpektorat",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/prehransko-dopolnilo-cbd-kapljice-1000-mg-10/"
   }
  ]
 }

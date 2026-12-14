@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "NL",
  "recalls": [
   {
@@ -268,23 +268,6 @@
    "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/04/veiligheidswaarschuwing-granditalia-gnocchi-di-patate-500-gram",
    "gtins": [
     "8000050217221"
-   ]
-  },
-  {
-   "id": "nl-nvwa-madegood-crunchy-cookies-vanilla",
-   "country": "NL",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "MadeGood Crunchy Cookies Vanilla",
-   "reason": "Op de verpakking staat de ingrediënten- en allergeneninformatie alleen in het Engels. Hierdoor is haver niet duidelijk als allergeen aangegeven",
-   "details": "Product: MadeGood Crunchy Cookies Vanilla, Streepjescode: 687456284347, Batchnummer:06082026, Ten minste houdbaar tot (THT):8 maart 2027",
-   "lots": "06082026",
-   "action": "Eet het product niet als u allergisch bent voor haver.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/10/29/veiligheidswaarschuwing-madegood-crunchy-cookies-vanilla",
-   "gtins": [
-    "687456284347"
    ]
   }
  ]

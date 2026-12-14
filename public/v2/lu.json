@@ -1,8 +1,55 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-crunchy-protein-bar-pistachio-ic-05veg13",
+   "country": "LU",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Crunchy Protein Bar Pistachio Ice Cream",
+   "brand": "XXL Nutrition",
+   "reason": "Présence possible de l'allergène arachides",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "3498",
+   "bestBefore": "12/2026",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/12/avertissement-allergene-crunchy-protein-bar-pistachio-ice-cream-de-la-marque-xxl-nutrition.html"
+  },
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-golden-bar-salty-peanut-de-la-ma-17n8le1",
+   "country": "LU",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Golden Bar Salty Peanut",
+   "brand": "Clean Nutrition",
+   "reason": "Présence possible de l'allergène arachides",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "4196 - 10/06/2027 ; 4291 - 26/06/2027 ; 4414 - 16/07/2027 ; 4454 - 13/08/2027 ; 4450 - 04/09/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/12/avertissement-allergene-golden-bar-salty-peanut-de-la-marque-clean-nutrition.html",
+   "gtins": [
+    "18720985683126"
+   ]
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-chilli-powder-extra-hot-schani",
+   "country": "LU",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli Powder Extra Hot",
+   "brand": "SCHANI",
+   "reason": "Teneur trop élevée en résidus de pesticides",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "SCCHP250812-1; SCCHP250812-2; SCCHP250812-3",
+   "bestBefore": "31/08/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-chilli-powder-extra-hot-schani.html"
+  },
   {
    "id": "lu-alva-2026-12-avertissement-allergene-protein-bar-noisette-et-peanut-b-0wtri57",
    "country": "LU",
@@ -375,25 +422,6 @@
    "details": "Période de vente : 29/10/2026. Vente confirmée au Luxembourg par: Auchan Drive, Cactus Shoppi, Delhaize Proxy, Pall Center. Une vente par d'autres exploitants ne peut être exclue.",
    "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-chou-vert-frise-vendu-en-vrac0.html"
-  },
-  {
-   "id": "lu-alva-2026-10-avertissement-coca-cola-zero-sugar-de-la-marque-coca-cola",
-   "country": "LU",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "label",
-   "name": "Coca Cola Zero Sugar 12-Pack",
-   "brand": "Coca Cola",
-   "reason": "Erreur d’étiquetage",
-   "details": "Période de vente : 08/10/2026 - 28/10/2026. Certaines bouteilles contenant du ‘Coca Cola Zero Sugar’ et munies d’un bouchon noir, peuvent porter par erreur une étiquette de ‘Coca Cola Original Taste’. Leur contenu est sans sucre, contient des édulcorants et constitue donc une source de phénylalanine. Les personnes diabétiques sont invitées à faire preuve d’une vigilance particulière et à tenir compte du fait que le contenu réel est sans sucre et peut donc différer des informations figurant sur l’étiquette. Nous demandons également aux personnes atteintes de phénylcétonurie (PCU) ou sensibles à la phénylalanine de faire preuve d’une prudence particulière, car l’étiquette erronée pourrait les amener à consommer à leur insu un produit contenant des édulcorants. Ce produit est sans danger…",
-   "lots": "274AN2",
-   "bestBefore": "28/02/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/avertissement-coca-cola-zero-sugar-de-la-marque-coca-cola.html",
-   "gtins": [
-    "00000050112579",
-    "05449000202741"
-   ]
   }
  ]
 }

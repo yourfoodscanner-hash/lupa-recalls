@@ -1,8 +1,24 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "SI",
  "recalls": [
+  {
+   "id": "si-gov-proteinske-ploscice",
+   "country": "SI",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "other",
+   "name": "Proteinske energijske ploščice",
+   "brand": "4Endurance",
+   "reason": "V izdelkih je bila ugotovljena prisotnost arašidov, ki na embalaži niso navedeni med sestavinami, kar predstavlja nesprejemljivo tveganje za zdravje otrok in…",
+   "details": "V izdelkih je bila ugotovljena prisotnost arašidov, ki na embalaži niso navedeni med sestavinami, kar predstavlja nesprejemljivo tveganje za zdravje otrok in odraslih z močno alergijo na arašide.",
+   "lots": "L3869, L3994, L4171, L4180, L4354, L3663, L4099, L4267, L4268, L3653, L3654, L4266, L4615",
+   "bestBefore": "08-2027, 11-2027, 12-2027, 02-2028, 09-2027, 10-2027, 01-2028, 07-2027, 04-2028",
+   "action": "Potrošnike, ki imajo alergijo na arašide, pozivamo, da izdelkov ne uporabljajo in uživajo. Izdelki so varni za običajne potrošnike, torej tiste, ki niso občutljivi na arašide/oreščke, vendar ne glede na to lahko potrošniki živilo vrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/proteinske-ploscice/"
+  },
   {
    "id": "si-gov-pecena-mesna-slanina",
    "country": "SI",
@@ -1520,21 +1536,6 @@
    "action": "Živilo ni več v prometu. V koliko potrošniki živilo hranijo zamrznjeno doma, naj ga zavržejo.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/dagnje/"
-  },
-  {
-   "id": "si-gov-prehransko-dopolnilo-cbd-kapljice-1000-mg-10",
-   "country": "SI",
-   "published": "2026-06-16",
-   "category": "supplement",
-   "hazard": "chemical",
-   "name": "Prehransko dopolnilo CBD kapljice, 1000 mg, 10 %",
-   "brand": "Agrosloven",
-   "reason": "Prisotnost THC (292,5 mg/kg) v zadevnem prehranskem dopolnilu, lahko predstavlja tveganje za zdravje ljudi",
-   "lots": "06/2025",
-   "bestBefore": "31. 12. 2026",
-   "action": "Potrošnike, ki so navedeni izdelek kupili pozivamo, naj ga ne uživajo in naj ga zavržejo ali vrnejo prodajalcu.",
-   "source": "Zdravstveni inšpektorat",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/prehransko-dopolnilo-cbd-kapljice-1000-mg-10/"
   }
  ]
 }

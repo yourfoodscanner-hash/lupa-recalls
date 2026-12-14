@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "IT",
  "recalls": [
+  {
+   "id": "eu-rasff-it-2026-11070",
+   "country": "IT",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Bulgur and quinoa mix (precooked)",
+   "reason": "Chlorpyriphos in precooked bulgur and quinoa mixture",
+   "details": "chlorpyrifos - unauthorised substance - pesticide residues",
+   "action": "Recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892718"
+  },
   {
    "id": "eu-rasff-it-2026-10962",
    "country": "IT",
@@ -204,18 +217,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887091",
    "group": "rasff-2026-10164"
-  },
-  {
-   "id": "eu-rasff-it-2026-10116",
-   "country": "IT",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pinienkerne /// pine nuts",
-   "reason": "Salmonella Agona in organic pine nuts from Italy",
-   "details": "Salmonella Agona - pathogenic micro-organisms",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/886785"
   }
  ]
 }

@@ -1,8 +1,25 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "NO",
  "recalls": [
+  {
+   "id": "no-mattilsynet-thorbjornrud-brilliant-brie-250-gr-tilbakekalles-pa-grunn-1bbt9zd",
+   "country": "NO",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Thorbjørnrud Brilliant brie",
+   "reason": "E. coli",
+   "details": "Oluf Lorentzen AS. Oluf Lorentzen kaller tilbake Thorbjørnrud Brilliant brie med holdbarhetsdato etter 04.12.2026. Årsaken er at det er påvist høye verdier E. coli i flere produktprøver.",
+   "bestBefore": "04.12.2026",
+   "action": "Forbrukere kan kaste eller levere varen tilbake i butikk.",
+   "source": "Mattilsynet",
+   "url": "https://www.mattilsynet.no/tilbakekallinger/thorbjornrud-brilliant-brie-250-gr-tilbakekalles-pa-grunn-av-e.coli",
+   "gtins": [
+    "7090045600061"
+   ]
+  },
   {
    "id": "no-mattilsynet-tilbakekalling-av-monster-med-innhold-av-stoffet-l-karnit-136giyy",
    "country": "NO",

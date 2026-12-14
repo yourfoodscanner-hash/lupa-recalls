@@ -1,8 +1,36 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "IS",
  "recalls": [
+  {
+   "id": "is-mast-adskotahlutur-i-gosblondu",
+   "country": "IS",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Egils Malt og appelsín",
+   "brand": "Egils",
+   "reason": "Aðskotahlutur í gosblöndu",
+   "details": "Ölgerðin Egill Skallagrímsson ehf., Grjótháls 7-11, 110 Reykjavík. Matvælastofnun varar við neyslu á tveimur framleiðslulotum af Egils Malt og appelsín í 500 ml dósum frá Ölgerðinni vegna aðskotarhlutar sem fannst í vöru. Fyrirtækið hefur í samráði við Heilbrigðiseftirlitið í Reykjavík innkallað vöruna.",
+   "bestBefore": "28.06.2027, 29.06.2027",
+   "action": "Neytendur sem eiga umrædda vöru eru beðnir um að neyta hennar ekki heldur farga henni. Einnig er hægt að skila henni í versluninni þar sem hún var keypt gegn endurgreiðslu eða skiptum á samskonar vöru.",
+   "source": "Matvælastofnun (MAST)",
+   "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/adskotahlutur-i-gosblondu"
+  },
+  {
+   "id": "is-mast-gerjun-i-hrasalati",
+   "country": "IS",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "other",
+   "name": "Stjörnu Hrásalat, Krónu Hrásalat, Bónus hrásalat",
+   "reason": "Gerjun í hrásalati",
+   "details": "Salathúsið ehf. Sundagörðum 10. Matvælastofnun varar við neyslu einni framleiðslulotu af hrásalati frá Salathúsinu ehf. vegna hættu á að varan hafi gerjast. Fyrirtækið hefur í samráði við Heilbrigðiseftirlit Reykjavíkur tekið úr sölu og innkallað þrjú vörumerki af hrásalati.",
+   "action": "Neytendur sem keypt hafa vöruna skulu ekki neyta hennar heldur farga eða skila í verslun.",
+   "source": "Matvælastofnun (MAST)",
+   "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/gerjun-i-hrasalati"
+  },
   {
    "id": "is-mast-adskotahlutur-i-orkustykki",
    "country": "IS",

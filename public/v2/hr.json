@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-13T17:29:23Z",
+ "generated": "2026-12-14T18:59:23Z",
  "country": "HR",
  "recalls": [
   {
@@ -422,20 +422,6 @@
    "bestBefore": "28.09.2027",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-riza-basmati-integralna-soul-food-bio-500-g/"
-  },
-  {
-   "id": "hr-hapih-30984",
-   "country": "HR",
-   "published": "2026-06-16",
-   "category": "food",
-   "hazard": "other",
-   "name": "LAN SMEĐI 150g, 200g",
-   "reason": "povišene razine cijanovodične kiseline",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda:",
-   "lots": "70/26, 11/26, 83/26",
-   "bestBefore": "20.02.2027, 25.02.2027, 10.03.2027",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-lan-smedi-150g-200g/"
   }
  ]
 }
