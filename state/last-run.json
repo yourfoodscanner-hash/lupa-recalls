@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T18:12:44Z",
+ "generated": "2026-12-15T22:56:58Z",
  "total": 679,
  "curated": 0,
  "byCountry": {
@@ -189,15 +189,12 @@
   },
   "nebih": {
    "enabled": true,
-   "ok": true,
-   "seen": 36,
+   "ok": false,
+   "seen": 0,
    "published": 14,
-   "dropped": {
-    "nije hrana (hrana za životinje, posuđe)": 6,
-    "starije od prozora": 16
-   },
-   "carried": 0,
-   "error": null
+   "dropped": {},
+   "carried": 14,
+   "error": "fetch failed"
   },
   "ruokavirasto": {
    "enabled": true,
@@ -320,12 +317,17 @@
   },
   "auv": {
    "enabled": true,
-   "ok": false,
-   "seen": 0,
+   "ok": true,
+   "seen": 100,
    "published": 10,
-   "dropped": {},
-   "carried": 10,
-   "error": "fetch failed"
+   "dropped": {
+    "nije povlačenje proizvoda": 34,
+    "starije od prozora": 52,
+    "bez naziva": 2,
+    "hrana za životinje": 2
+   },
+   "carried": 0,
+   "error": null
   },
   "rasff": {
    "enabled": true,
@@ -341,9 +343,9 @@
   }
  },
  "failing": {
-  "auv": "2026-12-15"
+  "nebih": "2026-12-15"
  },
  "warnings": [
-  "Izvor „auv” nije pročitan (fetch failed). Zadržano 10 njegovih obavijesti iz prethodnog fajla."
+  "Izvor „nebih” nije pročitan (fetch failed). Zadržano 14 njegovih obavijesti iz prethodnog fajla."
  ]
 }
