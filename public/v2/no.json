@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "NO",
  "recalls": [
   {
@@ -227,21 +227,6 @@
    "gtins": [
     "8717624005695"
    ]
-  },
-  {
-   "id": "no-mattilsynet-exim-line-as-tilbakekaller-surkal-med-tranebaer-fra-polen-176acdn",
-   "country": "NO",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Leis - Sauerkraut with cranberries",
-   "reason": "Mulig glassbit i produktet",
-   "details": "Exim Line AS. Exim Line AS tilbakekaller Leis surkål med tranebær i 880 gram glasskrukke med best før-dato 03.03.2028. Årsaken er funn av et fremmedlegeme som er en mulig glassbit i en forbrukerpakning.",
-   "lots": "9408",
-   "bestBefore": "03.03.2028",
-   "action": "Forbrukere som har kjøpt produktet, oppfordres til å kaste det eller levere det tilbake til butikken der det ble kjøpt",
-   "source": "Mattilsynet",
-   "url": "https://www.mattilsynet.no/tilbakekallinger/exim-line-as-tilbakekaller-surkal-med-tranebaer-fra-polen-etter-funn-av-mulig-glassbit-i-produktet"
   }
  ]
 }

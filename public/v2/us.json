@@ -1,8 +1,28 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+   "country": "US",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Rize Chocolate Bars",
+   "reason": "Contains undeclared milk",
+   "details": "South Prime Enterprises, DBA Rize of Hope. Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because the bars contain undeclared milk. People who have a milk allergy or severe sensitivity to milk run the risk of a serious or life-threatening allergic reaction if they eat these products.",
+   "lots": "368762, 586489, 032643, 365110, 144911, 143677",
+   "bestBefore": "April 13, 2026, December 23, 2025, June 10, 2026, February 23, 2026, May 7, 2026, January 7, 2026",
+   "action": "Consumers with an allergy to milk who have any of the recalled bars should not eat them.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
+   "gtins": [
+    "634855376159",
+    "634855187786",
+    "634855208764"
+   ]
+  },
   {
    "id": "us-fda-hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-16bza2e",
    "country": "US",
@@ -58,6 +78,111 @@
    "gtins": [
     "859254000751",
     "859254000768"
+   ]
+  },
+  {
+   "id": "us-fda-100288",
+   "country": "US",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "CL BTR S-SPT BM BISC Chef's Line (US Foods) CHEF'S LINE BUTTER SIMPLE SPLIT BUTTERMILK BISCUIT 144/2.5 OZ WENDY'S PRBKD BISC BUNDLE Wendy's W WENDY'S PREBAKED…",
+   "reason": "Potential to be contaminated with Listeria monocytogenes",
+   "details": "Pioneer Frozen Foods, LLC (Dallas, TX). FDA Class I. FL, TN, GA",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100288&limit=100"
+  },
+  {
+   "id": "us-fda-100317",
+   "country": "US",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Roasted Garlic Pesto ---Plastic Lid (primary packaging)--- ARMANINO Brand INGREDIENTS: Roasted Garlic, Canola Oil, Parmesan Cheese (pasteurized part skim…",
+   "reason": "Undeclared tree nuts (pine nuts).",
+   "details": "Armanino Foods of Distinction, Inc. (Hayward, CA). FDA Class I. Domestic: CA, IL, TX. Foreign: Not applicable.",
+   "lots": "C7250047",
+   "bestBefore": "01/31/28",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100317&limit=100",
+   "gtins": [
+    "041622018073",
+    "041622018561",
+    "10041622018568"
+   ]
+  },
+  {
+   "id": "us-fda-100342",
+   "country": "US",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Sausage, Egg and Cheese Biscuit, Item 97007, 24 - 6.25 oz portions",
+   "reason": "Potential Listeria monocytogenes contamination.",
+   "details": "Buddy's Kitchen Inc (Burnsville, MN). FDA Class I. ME",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100342&limit=100",
+   "gtins": [
+    "10722652970070"
+   ]
+  },
+  {
+   "id": "us-fda-100349",
+   "country": "US",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Aroma Joe's Sausage Cheddar - Sausage Egg and Cheddar Cheese on Buttermilk Biscuit, 24 count case of 6.25 oz",
+   "reason": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
+   "details": "SK Food Group (Tolleson, AZ). FDA Class I. One distributor in VA",
+   "lots": "WO0287126S10",
+   "bestBefore": "11/14/2026, 02/13/2027",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100349&limit=100"
+  },
+  {
+   "id": "us-fda-100386",
+   "country": "US",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Simplot Simple Goodness Whole Edamame, frozen",
+   "reason": "Product contains pesticide residues above tolerance levels (Chlorfenapyr and Lufenuron)",
+   "details": "SIMPLOT GLOBAL FOOD LLC (Boise, ID). FDA Class III. 27 distributors in AL, FL, GA, NC, OK, SC, TN, and TX",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100386&limit=100",
+   "gtins": [
+    "071179003239"
+   ]
+  },
+  {
+   "id": "us-fda-100394",
+   "country": "US",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Fresh Location Edible Peanut Butter Cookie Dough Bites, 4.75 oz cup",
+   "reason": "Foreign object: potential metal shavings",
+   "details": "The H.T. Hackney Company (Indianapolis, IN). FDA Class II. MI, IL, KY, MO",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100394&limit=100",
+   "gtins": [
+    "850036694694"
+   ]
+  },
+  {
+   "id": "us-fda-100464",
+   "country": "US",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Van Lang Foods Bacon, Egg and Cheese Biscuit Sandwich 4.5 oz., item number #332203, 50 count case, GTIN 00813945024945",
+   "reason": "Potential listeria monocytogenes contamination",
+   "details": "Van-Lang Enterprises, Inc. (Countryside, IL). FDA Class II. IL",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100464&limit=100",
+   "gtins": [
+    "00813945024945"
    ]
   },
   {
@@ -893,24 +1018,6 @@
     "810003512840",
     "810003512918",
     "810003512925"
-   ]
-  },
-  {
-   "id": "us-fda-vitality-works-inc-recalls-365-whole-foods-market-ashwagandha-cap-0hkfmzr",
-   "country": "US",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "365 Whole Foods Market Standardized + Full Spectrum Blend Ashwagandha Capsules",
-   "reason": "Potential to be contaminated with Salmonella",
-   "details": "Vitality Works Inc.. “Firm press was updated on 10/30/2026 to reflect nationwide product distribution rather than to select states.”",
-   "lots": "2025-26227",
-   "bestBefore": "10/13/2028",
-   "action": "Customers who have the recalled product should not consume it.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/vitality-works-inc-recalls-365-whole-foods-market-ashwagandha-capsules-sold-nationwide-due-potential",
-   "gtins": [
-    "099482520991"
    ]
   }
  ]

@@ -1,8 +1,61 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "NL",
  "recalls": [
+  {
+   "id": "nl-nvwa-clean-nutrition-proteinereep-salty-peanut",
+   "country": "NL",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Clean Nutrition proteïnereep ⁠(Golden Bar⁠) Salty Peanut 50 gram",
+   "reason": "In het product kunnen pinda's of noten zitten, zonder dat dit op de verpakking staat",
+   "details": "Product: Clean Nutrition proteïnereep ⁠(Golden Bar⁠) Salty Peanut 50 gram, Action⁠-artikelnummer: 3224047, Streepjescode: 8720985683129, Batchnummer/houdbaarheidsdatum: 4196 / THT 10/06/2027, Verkocht in de periode: juli 2026 ⁠- december 2026",
+   "bestBefore": "10/06/2027",
+   "action": "Eet de reep niet als u allergisch bent voor pinda's of noten.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/15/veiligheidswaarschuwing-clean-nutrition-proteinereep-salty-peanut",
+   "gtins": [
+    "8720985683129"
+   ]
+  },
+  {
+   "id": "nl-nvwa-cosmic-dealer-koffee",
+   "country": "NL",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Chai Koffee 120 g Instantdrank, van nature cafeïnevrij, Chai Cacao 120 g Instant cacaodrank, Herbal Koffee 120 g Instantdrank, van nature cafeïnevrij",
+   "reason": "Op de verpakkingen ontbreekt een deel van de allergeneninformatie in het Nederlands",
+   "details": "Chai Koffee 120 g Instantdrank, van nature cafeïnevrij: Streepjescode: 3770025464497, Lotnummer: 511852, Ten minste houdbaar tot (THT): 09/2027; Chai Cacao 120 g Instant cacaodrank: Streepjescode: 3770025464633, Lotnummer: 511852 en 512731, Ten minste houdbaar tot (THT): 09/2027 en 03/2028; Herbal Koffee 120 g Instantdrank, van nature cafeïnevrij: Streepjescode: 3770025464473, Lotnummer: 511490",
+   "lots": "511852, 512731, 511490",
+   "bestBefore": "09/2027, 03/2028",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/15/veiligheidswaarschuwing-cosmic-dealer-koffee",
+   "gtins": [
+    "3770025464497",
+    "3770025464633",
+    "3770025464473"
+   ]
+  },
+  {
+   "id": "nl-nvwa-lassie-haverrijst-275-gram-allergenen",
+   "country": "NL",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Lassie Haverrijst 275 gram",
+   "reason": "Het product kan orzo bevatten, een pastasoort die gluten bevat. De mogelijke aanwezigheid van gluten is niet vermeld op de verpakking",
+   "details": "Product: Lassie Haverrijst 275 gram, Streepjescode: 8718781602390, Lotnummer: 1251XXXX6, Ten minste houdbaar tot (THT): september 2029",
+   "lots": "1251XXXX6",
+   "action": "Eet het product niet als u coeliakie, een glutenintolerantie of glutensensitiviteit heeft.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/15/veiligheidswaarschuwing-lassie-haverrijst-275-gram-allergenen",
+   "gtins": [
+    "8718781602390"
+   ]
+  },
   {
    "id": "nl-nvwa-diverse-proteinerepen-allergenen",
    "country": "NL",

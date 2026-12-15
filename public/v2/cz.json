@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "CZ",
  "recalls": [
   {
@@ -631,32 +631,6 @@
    "bestBefore": "22.03.2027",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202313"
-  },
-  {
-   "id": "cz-pranyr-202280",
-   "country": "CZ",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "ŽELEZNÁ BOHYNĚ OOLONG",
-   "reason": "V potravině byl překročen maximální limit rezidua pesticidu acetamiprid dvacetiosminásobně",
-   "details": "V potravině byl překročen maximální limit rezidua pesticidu acetamiprid dvacetiosminásobně.",
-   "bestBefore": "01.04.27",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202280"
-  },
-  {
-   "id": "cz-pranyr-202306",
-   "country": "CZ",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Šumavský eidam 45%",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní nazelenalé barvy viditelných pouhým okem přes obal potraviny",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní nazelenalé barvy viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "bestBefore": "07.11.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202306"
   }
  ]
 }

@@ -1,8 +1,47 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "LT",
  "recalls": [
+  {
+   "id": "eu-rasff-lt-2026-11101",
+   "country": "LT",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Pistachio-flavored frozen dessert",
+   "reason": "Undeclared allergens in a pistachio-flavored frozen dessert from Lithuania",
+   "details": "peanut - undeclared - allergens - faulty labelling or claims; peanut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims",
+   "action": "Recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892970",
+   "group": "rasff-2026-11101"
+  },
+  {
+   "id": "eu-rasff-lt-2026-11105",
+   "country": "LT",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  },
+  {
+   "id": "eu-rasff-lt-2026-11118",
+   "country": "LT",
+   "published": "2026-12-14",
+   "category": "supplement",
+   "hazard": "allergen",
+   "name": "Protein bars",
+   "reason": "Undeclared allergen (gluten) in protein bars from the Czech Republic",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
+   "group": "rasff-2026-11118"
+  },
   {
    "id": "eu-rasff-lt-2026-11070",
    "country": "LT",

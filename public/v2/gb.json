@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "GB",
  "recalls": [
+  {
+   "id": "gb-fsa-prin-57-2026",
+   "country": "GB",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Curly Parsley",
+   "reason": "This product may contain small pieces of metal which makes it unsafe to eat",
+   "details": "Asda. Curly Parsley 30g. This product may contain small pieces of metal which makes it unsafe to eat",
+   "bestBefore": "22 December 2026",
+   "action": "If you have bought any of the above product do not eat it. Instead, return it to an Asda store for a full refund. You do not need your receipt. For further information contact Asda Customer Relations on 0330 053 0111.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-57-2026"
+  },
   {
    "id": "gb-fsa-aa-54-2026-update-2",
    "country": "GB",
@@ -230,36 +244,6 @@
    "action": "If you have bought the above product and have a sensitivity to sulphur dioxide or sulphites, do not consume it. Instead, return it to where you bought it from for a full refund. For further information please contact consumercare@agbarr.co.uk.",
    "source": "Food Standards Agency (FSA)",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-51-2026"
-  },
-  {
-   "id": "gb-fsa-aa-50-2026",
-   "country": "GB",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Walkers Variety Snacks Sharing Box",
-   "reason": "Undeclared wheat (gluten) on the outer box",
-   "details": "PepsiCo. Walkers Variety Snacks Sharing Box 655g box (6 packs). Wheat (gluten) This product contains gluten making it a possible health risk for anyone with an allergy or intolerance to wheat or gluten, or with coeliac disease",
-   "lots": "107543",
-   "bestBefore": "21 November 2026",
-   "action": "If you have bought the above product and have an allergy or intolerance to wheat or gluten or have coeliac disease, do not eat it. Instead, please call the PepsiCo Consumer Care Line on 0800274777 or visit contact.pepsico.com/walkers to receive a full refund.",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026"
-  },
-  {
-   "id": "gb-fsa-aa-50-2026-update-1",
-   "country": "GB",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Walkers Variety Snacks Sharing Box",
-   "reason": "Undeclared wheat (gluten)",
-   "details": "PepsiCo. Walkers Variety Snacks Sharing Box 655g box (6 packs). Wheat (gluten) This product contains gluten making it a possible health risk for anyone with an allergy or intolerance to wheat or gluten, or with coeliac disease",
-   "lots": "107543",
-   "bestBefore": "21 November 2026 16 January 2027",
-   "action": "If you have bought the above product and have an allergy or intolerance to wheat or gluten or have coeliac disease, do not eat it. Instead, please call the PepsiCo Consumer Care Line on 0800274777 or visit contact.pepsico.com/walkers to receive a full refund.",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-50-2026-update-1"
   }
  ]
 }

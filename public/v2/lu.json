@@ -1,8 +1,27 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-rappel-tortilla-de-patatas-con-chorizo-auchan",
+   "country": "LU",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Tortilla de patatas con chorizo",
+   "brand": "Auchan",
+   "reason": "Présence possible de Clostridium botulinum",
+   "details": "Période de vente : 06/11/2026 - 11/12/2026. Vente confirmée au Luxembourg par: Auchan",
+   "lots": "01171",
+   "bestBefore": "02/02/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-tortilla-de-patatas-con-chorizo-auchan.html",
+   "gtins": [
+    "3596710529575"
+   ],
+   "group": "gtin-3596710529575"
+  },
   {
    "id": "lu-alva-2026-12-avertissement-allergene-crunchy-protein-bar-pistachio-ic-05veg13",
    "country": "LU",
@@ -384,44 +403,6 @@
    "lots": "026090; 026025",
    "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
    "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/11/avertissement-allergene-raisins-secs-sultana-de-la-marque-anatolia.html"
-  },
-  {
-   "id": "lu-alva-2026-10-mise-a-jour-rappel-jus-de-fruits-de-la-marque-la-cabane-a-jus",
-   "country": "LU",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Jus de pomme, Jus de pomme cassis, Jus de pomme cerise, Jus de pomme framboise, Jus de pomme poire",
-   "reason": "Teneur trop élevée en Patuline (Mycotoxine)",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "01/06/28, 29/05/28",
-   "bestBefore": "01/06/2028, 29/05/2028",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/mise-a-jour-rappel-jus-de-fruits-de-la-marque-la-cabane-a-jus.html"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-chou-vert-chou-de-savoie-vendu-en-vrac",
-   "country": "LU",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Chou vert (Chou de Savoie)",
-   "reason": "Teneur trop élevée en prothioconazole (résidu de pesticide)",
-   "details": "Période de vente : 14/10/2026 - 29/10/2026. Vente confirmée au Luxembourg par: \"Colruyt\". Une vente par d'autres exploitants ne peut être exclue.",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-chou-vert-chou-de-savoie-vendu-en-vrac.html"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-chou-vert-frise-vendu-en-vrac0",
-   "country": "LU",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Chou vert frisé",
-   "reason": "Teneur trop élevée en prothioconazole (résidu de pesticide)",
-   "details": "Période de vente : 29/10/2026. Vente confirmée au Luxembourg par: Auchan Drive, Cactus Shoppi, Delhaize Proxy, Pall Center. Une vente par d'autres exploitants ne peut être exclue.",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-chou-vert-frise-vendu-en-vrac0.html"
   }
  ]
 }

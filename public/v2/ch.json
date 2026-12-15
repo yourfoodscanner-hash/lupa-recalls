@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "CH",
  "recalls": [
   {
@@ -441,18 +441,6 @@
    "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Kellermann.ch AG dieverse Salat Schalen/Shaker mit Poulet wegen möglicherweise ungenügend gegartem Pouletfleisch zurück.",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1162"
-  },
-  {
-   "id": "ch-recallswiss-1152",
-   "country": "CH",
-   "published": "2026-10-15",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "ESN Designer Protein Bar Dark Chocolate Salted Almond",
-   "reason": "Fremdkörper (Kunststofffragmente)",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Rossmann Schweiz AG das Produkt «ESN Designer Protein Bar Dark Chocolate Salted Almond» wegen Fremdkörper (Kunststofffragmente) zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1152"
   }
  ]
 }

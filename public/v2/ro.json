@@ -1,8 +1,45 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "RO",
  "recalls": [
+  {
+   "id": "eu-rasff-ro-2026-11027",
+   "country": "RO",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Tortillas",
+   "reason": "Viable Clostridium botulinum producing type B toxins in tortillas from Spain",
+   "details": "Clostridium botulinum - pathogenic micro-organisms; Clostridium botulinum - pathogenic micro-organisms; Clostridium botulinum - pathogenic micro-organisms",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892570"
+  },
+  {
+   "id": "eu-rasff-ro-2026-11105",
+   "country": "RO",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  },
+  {
+   "id": "eu-rasff-ro-2026-11118",
+   "country": "RO",
+   "published": "2026-12-14",
+   "category": "supplement",
+   "hazard": "allergen",
+   "name": "Protein bars",
+   "reason": "Undeclared allergen (gluten) in protein bars from the Czech Republic",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
+   "group": "rasff-2026-11118"
+  },
   {
    "id": "eu-rasff-ro-2026-10808",
    "country": "RO",

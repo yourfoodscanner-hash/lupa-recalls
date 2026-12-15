@@ -1,8 +1,32 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "SE",
  "recalls": [
+  {
+   "id": "eu-rasff-se-2026-11105",
+   "country": "SE",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  },
+  {
+   "id": "eu-rasff-se-2026-11129",
+   "country": "SE",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pudding rice",
+   "reason": "Rice weevils in pudding rice",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893215"
+  },
   {
    "id": "eu-rasff-se-2026-10686",
    "country": "SE",

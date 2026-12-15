@@ -1,7 +1,107 @@
 {
  "version": 1,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "recalls": [
+  {
+   "id": "hr-hapih-33247",
+   "country": "HR",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Krvavice – polutrajni proizvod",
+   "reason": "neoznačenog alergena – glutena",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da subjekt u poslovanju s hranom MESNICA PRELEC d.o.o., Strmec Samoborski, opoziva proizvod Krvavice – polutrajni proizvod, LOT 00030211.11.2026, upotrijebiti do 26.12.2026., zbog neoznačenog alergena – glutena.",
+   "lots": "00030211.11.2026",
+   "bestBefore": "26.12.2026",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-krvavice-polutrajni-proizvod/"
+  },
+  {
+   "id": "hr-hapih-33250",
+   "country": "HR",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Domaća slanina 300 g, narezak",
+   "reason": "utvrđene bakterije Staphylococcus aureus u proizvodu",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da se iz predostrožnosti opoziva proizvod Domaća slanina 300 g, narezak, LOT: 918NWJ, upotrijebiti do 12.3.2027. i LOT: 918NYT, upotrijebiti do 19.3.2027., zbog utvrđene bakterije Staphylococcus aureus u proizvodu.",
+   "lots": "918NWJ, 918NYT",
+   "bestBefore": "12.3.2027, 19.3.2027",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-domaca-slanina-300-g-narezak/"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-tortilla-de-patatas-con-chorizo-auchan",
+   "country": "LU",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Tortilla de patatas con chorizo",
+   "brand": "Auchan",
+   "reason": "Présence possible de Clostridium botulinum",
+   "details": "Période de vente : 06/11/2026 - 11/12/2026. Vente confirmée au Luxembourg par: Auchan",
+   "lots": "01171",
+   "bestBefore": "02/02/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-tortilla-de-patatas-con-chorizo-auchan.html",
+   "gtins": [
+    "3596710529575"
+   ],
+   "group": "gtin-3596710529575"
+  },
+  {
+   "id": "nl-nvwa-clean-nutrition-proteinereep-salty-peanut",
+   "country": "NL",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Clean Nutrition proteïnereep ⁠(Golden Bar⁠) Salty Peanut 50 gram",
+   "reason": "In het product kunnen pinda's of noten zitten, zonder dat dit op de verpakking staat",
+   "details": "Product: Clean Nutrition proteïnereep ⁠(Golden Bar⁠) Salty Peanut 50 gram, Action⁠-artikelnummer: 3224047, Streepjescode: 8720985683129, Batchnummer/houdbaarheidsdatum: 4196 / THT 10/06/2027, Verkocht in de periode: juli 2026 ⁠- december 2026",
+   "bestBefore": "10/06/2027",
+   "action": "Eet de reep niet als u allergisch bent voor pinda's of noten.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/15/veiligheidswaarschuwing-clean-nutrition-proteinereep-salty-peanut",
+   "gtins": [
+    "8720985683129"
+   ]
+  },
+  {
+   "id": "nl-nvwa-cosmic-dealer-koffee",
+   "country": "NL",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Chai Koffee 120 g Instantdrank, van nature cafeïnevrij, Chai Cacao 120 g Instant cacaodrank, Herbal Koffee 120 g Instantdrank, van nature cafeïnevrij",
+   "reason": "Op de verpakkingen ontbreekt een deel van de allergeneninformatie in het Nederlands",
+   "details": "Chai Koffee 120 g Instantdrank, van nature cafeïnevrij: Streepjescode: 3770025464497, Lotnummer: 511852, Ten minste houdbaar tot (THT): 09/2027; Chai Cacao 120 g Instant cacaodrank: Streepjescode: 3770025464633, Lotnummer: 511852 en 512731, Ten minste houdbaar tot (THT): 09/2027 en 03/2028; Herbal Koffee 120 g Instantdrank, van nature cafeïnevrij: Streepjescode: 3770025464473, Lotnummer: 511490",
+   "lots": "511852, 512731, 511490",
+   "bestBefore": "09/2027, 03/2028",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/15/veiligheidswaarschuwing-cosmic-dealer-koffee",
+   "gtins": [
+    "3770025464497",
+    "3770025464633",
+    "3770025464473"
+   ]
+  },
+  {
+   "id": "nl-nvwa-lassie-haverrijst-275-gram-allergenen",
+   "country": "NL",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Lassie Haverrijst 275 gram",
+   "reason": "Het product kan orzo bevatten, een pastasoort die gluten bevat. De mogelijke aanwezigheid van gluten is niet vermeld op de verpakking",
+   "details": "Product: Lassie Haverrijst 275 gram, Streepjescode: 8718781602390, Lotnummer: 1251XXXX6, Ten minste houdbaar tot (THT): september 2029",
+   "lots": "1251XXXX6",
+   "action": "Eet het product niet als u coeliakie, een glutenintolerantie of glutensensitiviteit heeft.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/15/veiligheidswaarschuwing-lassie-haverrijst-275-gram-allergenen",
+   "gtins": [
+    "8718781602390"
+   ]
+  },
   {
    "id": "de-lmw-261214-07-he-chillipulver",
    "country": "DE",
@@ -15,6 +115,298 @@
    "bestBefore": "Mindesthaltbarkeitsdatum 31.08.2027",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261214_07_HE_Chillipulver/261214_07_HE_Chilipulver_Meldung.html"
+  },
+  {
+   "id": "dk-fvst-2026-dec-tilbagekald-risiko-for-rengoerningsrester-i-rugbroed",
+   "country": "DK",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "other",
+   "name": "Gælder kun rugbrød med følgende chipkoder!",
+   "reason": "Der er risiko for rengøringsmiddel i produktet, kan en sundhedsmæssig risiko kan derfor ikke udelukkes",
+   "details": "Der er risiko for rengøringsmiddel i produktet, kan en sundhedsmæssig risiko kan derfor ikke udelukkes. Ved tvivl kontaktes egen læge.",
+   "action": "Har du produktet, bør du kassere det, eller levere det tilbage hvor det er købt.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-rengoerningsrester-i-rugbroed",
+   "gtins": [
+    "5701246046337"
+   ]
+  },
+  {
+   "id": "eu-rasff-bg-2026-11105",
+   "country": "BG",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  },
+  {
+   "id": "eu-rasff-bg-2026-11118",
+   "country": "BG",
+   "published": "2026-12-14",
+   "category": "supplement",
+   "hazard": "allergen",
+   "name": "Protein bars",
+   "reason": "Undeclared allergen (gluten) in protein bars from the Czech Republic",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
+   "group": "rasff-2026-11118"
+  },
+  {
+   "id": "eu-rasff-cy-2026-11118",
+   "country": "CY",
+   "published": "2026-12-14",
+   "category": "supplement",
+   "hazard": "allergen",
+   "name": "Protein bars",
+   "reason": "Undeclared allergen (gluten) in protein bars from the Czech Republic",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
+   "group": "rasff-2026-11118"
+  },
+  {
+   "id": "eu-rasff-ee-2026-11101",
+   "country": "EE",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Pistachio-flavored frozen dessert",
+   "reason": "Undeclared allergens in a pistachio-flavored frozen dessert from Lithuania",
+   "details": "peanut - undeclared - allergens - faulty labelling or claims; peanut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892970",
+   "group": "rasff-2026-11101"
+  },
+  {
+   "id": "eu-rasff-it-2026-11105",
+   "country": "IT",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  },
+  {
+   "id": "eu-rasff-it-2026-11107",
+   "country": "IT",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Wurstel con tacchino e pollo",
+   "reason": "Presenza di proteine del latte - beta lattoglobuline (allergene) non dichiarate in etichetta in prodotto Wurstel con tacchino e pollo//Presence of milk…",
+   "details": "lactoprotein - undeclared - allergens - faulty labelling or claims",
+   "action": "Informing authorities, recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891403"
+  },
+  {
+   "id": "eu-rasff-it-2026-11118",
+   "country": "IT",
+   "published": "2026-12-14",
+   "category": "supplement",
+   "hazard": "allergen",
+   "name": "Protein bars",
+   "reason": "Undeclared allergen (gluten) in protein bars from the Czech Republic",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
+   "group": "rasff-2026-11118"
+  },
+  {
+   "id": "eu-rasff-lt-2026-11101",
+   "country": "LT",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Pistachio-flavored frozen dessert",
+   "reason": "Undeclared allergens in a pistachio-flavored frozen dessert from Lithuania",
+   "details": "peanut - undeclared - allergens - faulty labelling or claims; peanut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims",
+   "action": "Recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892970",
+   "group": "rasff-2026-11101"
+  },
+  {
+   "id": "eu-rasff-lt-2026-11105",
+   "country": "LT",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  },
+  {
+   "id": "eu-rasff-lt-2026-11118",
+   "country": "LT",
+   "published": "2026-12-14",
+   "category": "supplement",
+   "hazard": "allergen",
+   "name": "Protein bars",
+   "reason": "Undeclared allergen (gluten) in protein bars from the Czech Republic",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
+   "group": "rasff-2026-11118"
+  },
+  {
+   "id": "eu-rasff-lv-2026-11101",
+   "country": "LV",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Pistachio-flavored frozen dessert",
+   "reason": "Undeclared allergens in a pistachio-flavored frozen dessert from Lithuania",
+   "details": "peanut - undeclared - allergens - faulty labelling or claims; peanut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892970",
+   "group": "rasff-2026-11101"
+  },
+  {
+   "id": "eu-rasff-lv-2026-11105",
+   "country": "LV",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  },
+  {
+   "id": "eu-rasff-mt-2026-11118",
+   "country": "MT",
+   "published": "2026-12-14",
+   "category": "supplement",
+   "hazard": "allergen",
+   "name": "Protein bars",
+   "reason": "Undeclared allergen (gluten) in protein bars from the Czech Republic",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
+   "group": "rasff-2026-11118"
+  },
+  {
+   "id": "eu-rasff-pt-2026-11105",
+   "country": "PT",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  },
+  {
+   "id": "eu-rasff-pt-2026-11118",
+   "country": "PT",
+   "published": "2026-12-14",
+   "category": "supplement",
+   "hazard": "allergen",
+   "name": "Protein bars",
+   "reason": "Undeclared allergen (gluten) in protein bars from the Czech Republic",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
+   "group": "rasff-2026-11118"
+  },
+  {
+   "id": "eu-rasff-ro-2026-11027",
+   "country": "RO",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Tortillas",
+   "reason": "Viable Clostridium botulinum producing type B toxins in tortillas from Spain",
+   "details": "Clostridium botulinum - pathogenic micro-organisms; Clostridium botulinum - pathogenic micro-organisms; Clostridium botulinum - pathogenic micro-organisms",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892570"
+  },
+  {
+   "id": "eu-rasff-ro-2026-11105",
+   "country": "RO",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  },
+  {
+   "id": "eu-rasff-ro-2026-11118",
+   "country": "RO",
+   "published": "2026-12-14",
+   "category": "supplement",
+   "hazard": "allergen",
+   "name": "Protein bars",
+   "reason": "Undeclared allergen (gluten) in protein bars from the Czech Republic",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
+   "group": "rasff-2026-11118"
+  },
+  {
+   "id": "eu-rasff-se-2026-11105",
+   "country": "SE",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  },
+  {
+   "id": "eu-rasff-se-2026-11129",
+   "country": "SE",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pudding rice",
+   "reason": "Rice weevils in pudding rice",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893215"
+  },
+  {
+   "id": "eu-rasff-sk-2026-11105",
+   "country": "SK",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  },
+  {
+   "id": "eu-rasff-sk-2026-11118",
+   "country": "SK",
+   "published": "2026-12-14",
+   "category": "supplement",
+   "hazard": "allergen",
+   "name": "Protein bars",
+   "reason": "Undeclared allergen (gluten) in protein bars from the Czech Republic",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
+   "group": "rasff-2026-11118"
   },
   {
    "id": "fr-rc-2026-12-0143",
@@ -615,7 +1007,8 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
    "gtins": [
     "3596710529575"
-   ]
+   ],
+   "group": "gtin-3596710529575"
   },
   {
    "id": "hr-hapih-33229",
@@ -630,6 +1023,20 @@
    "bestBefore": "30.06.2028",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-lebensbaum-piment-mljeveni-40-g/"
+  },
+  {
+   "id": "hu-nebih-2879560784",
+   "country": "HU",
+   "published": "2026-12-11",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Culligan szűrt ivóvíz",
+   "brand": "Culligan",
+   "reason": "Idegen anyag esetleges jelenléte",
+   "bestBefore": "2027.03.04",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879560784"
   },
   {
    "id": "si-gov-pecena-mesna-slanina",
@@ -1281,7 +1688,7 @@
    "details": "• 02-02-2027; • 24-02-2027; • 19-03-2027; • 18-05-2027; • 05-06-2027; A Nébih felhívja a fogyasztók figyelmét, hogy amennyiben a fent megjelölt azonosító adatokkal rendelkező termékből vásárolt és a termék még a birtokában van, azt ne fogyassza el, javasoljuk vigyék vissza a terméket a vásárlás helyére. A probléma jellegéről bővebben itt olvashat.",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2883756427"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879560284"
   },
   {
    "id": "hu-nebih-2883757463",
@@ -1296,7 +1703,7 @@
    "bestBefore": "2027.09.28",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2883757463"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879560328"
   },
   {
    "id": "hu-nebih-2883761991",
@@ -1311,7 +1718,7 @@
    "bestBefore": "2027.06.10",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2883761991"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879560660"
   },
   {
    "id": "lu-alva-2026-12-avertissement-allergene-protein-bar-noisette-et-peanut-b-0wtri57",
@@ -1404,7 +1811,7 @@
    "bestBefore": "02-07-2028",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2879496694",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879559927",
    "group": "rasff-2026-10360"
   },
   {
@@ -2209,18 +2616,6 @@
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_34_BY_Entenbrust_Gaensebrust/261127_34_BY_Entenbrust_Gaensebrust.html"
   },
   {
-   "id": "eu-rasff-sk-2026-10717",
-   "country": "SK",
-   "published": "2026-12-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Herring fillets",
-   "reason": "Listeria monocytogenes in herring fillets à la Matjes in rapeseed oil from Poland",
-   "action": "Withdrawal from the market, public warning - press release",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890500"
-  },
-  {
    "id": "fr-rc-2026-12-0002",
    "country": "FR",
    "published": "2026-12-02",
@@ -2313,7 +2708,7 @@
    "bestBefore": "12.02.2027, 12.03.2027",
    "action": "A Nébih kéri a gluténre érzékeny vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2854613852"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541783"
   },
   {
    "id": "ie-fsai-a-presence-of-peanut-in-a-batch-of-healthyfit-vegan",
@@ -2569,12 +2964,12 @@
    "category": "food",
    "hazard": "allergen",
    "name": "NUTREND EXCELENT fehérjeszeletek",
-   "reason": "Nem jelölt allergén (glutén)",
+   "reason": "Határérték feletti gluténtartalom",
    "lots": "034088, 034085",
    "bestBefore": "13.10.2027, 14.10.2027",
    "action": "A Nébih kéri a gluténre érzékeny vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2850348991"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541779"
   },
   {
    "id": "lu-alva-2026-11-rappel-bifana-dinde-marinee-de-la-marque-cobolux-emo",
@@ -3382,7 +3777,7 @@
    "bestBefore": "05.2027",
    "action": "A Nébih kéri a mandulára érzékeny vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2829237189",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541775",
    "group": "rasff-2026-10359"
   },
   {
@@ -4560,7 +4955,7 @@
    "bestBefore": "03.10.2026, 19.10.2026, 26.10.2026, 27.10.2026, 01.12.2026, 22.12.2026, 29.12.2026, 19.01.2027, 26.01.2027…",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2813979324"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541767"
   },
   {
    "id": "ie-fsai-update-to-recall-of-a-batch-of-bialetti-perfetto-m",
@@ -5241,7 +5636,7 @@
    "reason": "Lehetséges rovarszennyezettség",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2796296588"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541771"
   },
   {
    "id": "ie-fsai-recall-of-a-batch-of-card-factory-candy-canes",
@@ -5370,7 +5765,7 @@
    "bestBefore": "13/07/2028",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2793743029"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541763"
   },
   {
    "id": "lu-alva-2026-11-rappel-gourmand-la-grecque-citron-yuzu-mamie-nova",
@@ -5492,7 +5887,7 @@
    "bestBefore": "2026.12.27",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2789099582"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541755"
   },
   {
    "id": "hu-nebih-2789106677",
@@ -5505,7 +5900,7 @@
    "reason": "Salmonella jelenléte",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező termékeket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2789106677"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541759"
   },
   {
    "id": "be-favv-terugroeping-van-ramaut",
@@ -7551,7 +7946,7 @@
    "lots": "L49",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/l/termekvisszahivas/2735471721"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541743"
   },
   {
    "id": "ie-fsai-a-incorrectly-declared-peanuts-in-various-tobby-food",
@@ -7913,32 +8308,6 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/11/avertissement-allergene-raisins-secs-sultana-de-la-marque-anatolia.html"
   },
   {
-   "id": "cz-pranyr-202280",
-   "country": "CZ",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "ŽELEZNÁ BOHYNĚ OOLONG",
-   "reason": "V potravině byl překročen maximální limit rezidua pesticidu acetamiprid dvacetiosminásobně",
-   "details": "V potravině byl překročen maximální limit rezidua pesticidu acetamiprid dvacetiosminásobně.",
-   "bestBefore": "01.04.27",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202280"
-  },
-  {
-   "id": "cz-pranyr-202306",
-   "country": "CZ",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Šumavský eidam 45%",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní nazelenalé barvy viditelných pouhým okem přes obal potraviny",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní nazelenalé barvy viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "bestBefore": "07.11.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202306"
-  },
-  {
    "id": "dk-fvst-2026-okt-tilbagekald-for-hoejt-indhold-af-cadmium-i-hakket-chili",
    "country": "DK",
    "published": "2026-10-30",
@@ -8009,192 +8378,6 @@
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/udeklareret-aeg-i-ispinde"
   },
   {
-   "id": "fr-rc-2026-09-0193",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisse fraîche de canard",
-   "brand": "Fontalbat Mazars",
-   "reason": "Présence de salmonelle",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23978/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0264",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Pizza saumon",
-   "brand": "E.Leclerc",
-   "reason": "Présence d'un corps étranger",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23974/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0272",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisse blanche à frire crue s/at",
-   "brand": "Thur",
-   "reason": "Présence de listéria monocytogènes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23946/interne",
-   "gtins": [
-    "3760050060795"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0288",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Arla protein pudding chocolat 200g",
-   "brand": "Arla Protein",
-   "reason": "Risque potentiel de présence de fragments de bris de verre.",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23963/interne",
-   "gtins": [
-    "5711953197529"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0289",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Coquillages filtreurs = coquillages du groupe 3, récoltés dans l'anse de carteau (13.06.01) à partir du 20/10/2026",
-   "reason": "E.coli",
-   "details": "Escherichia coli",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23964/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0290",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "cosmetic",
-   "hazard": "microbe",
-   "name": "Préservatifs",
-   "brand": "On)",
-   "reason": "Risques de transmission d’infections sexuellement transmissibles (ist) ou de grossesse non désirée.",
-   "details": "Risque microbiologique",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23965/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0291",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "cosmetic",
-   "hazard": "microbe",
-   "name": "Préservatifs",
-   "brand": "R&s",
-   "reason": "Risques de transmission d’infections sexuellement transmissibles (ist) ou de grossesse non désirée.",
-   "details": "Risque microbiologique",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23966/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0292",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "cosmetic",
-   "hazard": "microbe",
-   "name": "Préservatifs",
-   "brand": "Amor",
-   "reason": "Risques de transmission d’infections sexuellement transmissibles (ist) ou de grossesse non désirée.",
-   "details": "Risque microbiologique",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23967/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0295",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "cosmetic",
-   "hazard": "microbe",
-   "name": "Préservatifs",
-   "brand": "My Lubie",
-   "reason": "Risques de transmission d’infections sexuellement transmissibles (ist) ou de grossesse non désirée.",
-   "details": "Risque microbiologique",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23970/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0296",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "cosmetic",
-   "hazard": "microbe",
-   "name": "Préservatifs",
-   "brand": "Einhorn",
-   "reason": "Risques de transmission d’infections sexuellement transmissibles (ist) ou de grossesse non désirée.",
-   "details": "Risque microbiologique",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23971/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0299",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Steak haché",
-   "reason": "Présence de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23975/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0300",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Tome fraiche de cantal",
-   "brand": "Coopérative Laitière de la Planeze",
-   "reason": "Présence possible de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23976/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0301",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Saucisse de thon",
-   "brand": "Maison de la Bottarga",
-   "reason": "Rappel lot pour destruction car detection d'histamine",
-   "details": "Toxines endogènes : histamine",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23977/interne"
-  },
-  {
    "id": "hr-hapih-32717",
    "country": "HR",
    "published": "2026-10-30",
@@ -8210,44 +8393,6 @@
    "gtins": [
     "6224008286721"
    ]
-  },
-  {
-   "id": "lu-alva-2026-10-mise-a-jour-rappel-jus-de-fruits-de-la-marque-la-cabane-a-jus",
-   "country": "LU",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Jus de pomme, Jus de pomme cassis, Jus de pomme cerise, Jus de pomme framboise, Jus de pomme poire",
-   "reason": "Teneur trop élevée en Patuline (Mycotoxine)",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "01/06/28, 29/05/28",
-   "bestBefore": "01/06/2028, 29/05/2028",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/mise-a-jour-rappel-jus-de-fruits-de-la-marque-la-cabane-a-jus.html"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-chou-vert-chou-de-savoie-vendu-en-vrac",
-   "country": "LU",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Chou vert (Chou de Savoie)",
-   "reason": "Teneur trop élevée en prothioconazole (résidu de pesticide)",
-   "details": "Période de vente : 14/10/2026 - 29/10/2026. Vente confirmée au Luxembourg par: \"Colruyt\". Une vente par d'autres exploitants ne peut être exclue.",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-chou-vert-chou-de-savoie-vendu-en-vrac.html"
-  },
-  {
-   "id": "lu-alva-2026-10-rappel-chou-vert-frise-vendu-en-vrac0",
-   "country": "LU",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Chou vert frisé",
-   "reason": "Teneur trop élevée en prothioconazole (résidu de pesticide)",
-   "details": "Période de vente : 29/10/2026. Vente confirmée au Luxembourg par: Auchan Drive, Cactus Shoppi, Delhaize Proxy, Pall Center. Une vente par d'autres exploitants ne peut être exclue.",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/10/rappel-chou-vert-frise-vendu-en-vrac0.html"
   },
   {
    "id": "at-ages-tafeltrauben-kernlos-hell-500g-von-villafrut-srl",
@@ -9889,19 +10034,6 @@
    "action": "Živilu je rok uporabe potekel. V primeru, da so potrošniki živilo doma zamrznili, naj ga ne uporabijo - zaužijejo, temveč zavržejo ali vrnejo na mesto prodaje.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/sveze-mleto-puranje-meso/"
-  },
-  {
-   "id": "si-gov-dagnje",
-   "country": "SI",
-   "published": "2026-06-17",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Dagnje sveže",
-   "reason": "Escherichia coli kot indikator fekalne kontaminacije",
-   "lots": "2593526",
-   "action": "Živilo ni več v prometu. V koliko potrošniki živilo hranijo zamrznjeno doma, naj ga zavržejo.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/dagnje/"
   }
  ]
 }

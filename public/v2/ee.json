@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "EE",
  "recalls": [
+  {
+   "id": "eu-rasff-ee-2026-11101",
+   "country": "EE",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Pistachio-flavored frozen dessert",
+   "reason": "Undeclared allergens in a pistachio-flavored frozen dessert from Lithuania",
+   "details": "peanut - undeclared - allergens - faulty labelling or claims; peanut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892970",
+   "group": "rasff-2026-11101"
+  },
   {
    "id": "eu-rasff-ee-2026-10868",
    "country": "EE",

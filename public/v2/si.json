@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "SI",
  "recalls": [
   {
@@ -1523,19 +1523,6 @@
    "action": "Živilu je rok uporabe potekel. V primeru, da so potrošniki živilo doma zamrznili, naj ga ne uporabijo - zaužijejo, temveč zavržejo ali vrnejo na mesto prodaje.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/sveze-mleto-puranje-meso/"
-  },
-  {
-   "id": "si-gov-dagnje",
-   "country": "SI",
-   "published": "2026-06-17",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Dagnje sveže",
-   "reason": "Escherichia coli kot indikator fekalne kontaminacije",
-   "lots": "2593526",
-   "action": "Živilo ni več v prometu. V koliko potrošniki živilo hranijo zamrznjeno doma, naj ga zavržejo.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/dagnje/"
   }
  ]
 }

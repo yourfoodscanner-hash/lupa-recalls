@@ -1,0 +1,33 @@
+{
+ "version": 2,
+ "generated": "2026-12-15T18:12:44Z",
+ "country": "LV",
+ "recalls": [
+  {
+   "id": "eu-rasff-lv-2026-11101",
+   "country": "LV",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Pistachio-flavored frozen dessert",
+   "reason": "Undeclared allergens in a pistachio-flavored frozen dessert from Lithuania",
+   "details": "peanut - undeclared - allergens - faulty labelling or claims; peanut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims; hazelnut - undeclared - allergens - faulty labelling or claims",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892970",
+   "group": "rasff-2026-11101"
+  },
+  {
+   "id": "eu-rasff-lv-2026-11105",
+   "country": "LV",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chilli powder",
+   "reason": "Unauthorised substances clothianidin and thiamethoxam in chilli powder from India",
+   "details": "thiamethoxam - pesticide residues; clothianidin - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
+   "group": "rasff-2026-11105"
+  }
+ ]
+}

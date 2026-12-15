@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "FR",
  "recalls": [
   {
@@ -303,7 +303,8 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
    "gtins": [
     "3596710529575"
-   ]
+   ],
+   "group": "gtin-3596710529575"
   },
   {
    "id": "fr-rc-2026-12-0115",
@@ -3812,192 +3813,6 @@
    "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/23983/interne"
-  },
-  {
-   "id": "fr-rc-2026-09-0193",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisse fraîche de canard",
-   "brand": "Fontalbat Mazars",
-   "reason": "Présence de salmonelle",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23978/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0264",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Pizza saumon",
-   "brand": "E.Leclerc",
-   "reason": "Présence d'un corps étranger",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23974/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0272",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisse blanche à frire crue s/at",
-   "brand": "Thur",
-   "reason": "Présence de listéria monocytogènes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23946/interne",
-   "gtins": [
-    "3760050060795"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0288",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Arla protein pudding chocolat 200g",
-   "brand": "Arla Protein",
-   "reason": "Risque potentiel de présence de fragments de bris de verre.",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23963/interne",
-   "gtins": [
-    "5711953197529"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-10-0289",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Coquillages filtreurs = coquillages du groupe 3, récoltés dans l'anse de carteau (13.06.01) à partir du 20/10/2026",
-   "reason": "E.coli",
-   "details": "Escherichia coli",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23964/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0290",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "cosmetic",
-   "hazard": "microbe",
-   "name": "Préservatifs",
-   "brand": "On)",
-   "reason": "Risques de transmission d’infections sexuellement transmissibles (ist) ou de grossesse non désirée.",
-   "details": "Risque microbiologique",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23965/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0291",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "cosmetic",
-   "hazard": "microbe",
-   "name": "Préservatifs",
-   "brand": "R&s",
-   "reason": "Risques de transmission d’infections sexuellement transmissibles (ist) ou de grossesse non désirée.",
-   "details": "Risque microbiologique",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23966/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0292",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "cosmetic",
-   "hazard": "microbe",
-   "name": "Préservatifs",
-   "brand": "Amor",
-   "reason": "Risques de transmission d’infections sexuellement transmissibles (ist) ou de grossesse non désirée.",
-   "details": "Risque microbiologique",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23967/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0295",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "cosmetic",
-   "hazard": "microbe",
-   "name": "Préservatifs",
-   "brand": "My Lubie",
-   "reason": "Risques de transmission d’infections sexuellement transmissibles (ist) ou de grossesse non désirée.",
-   "details": "Risque microbiologique",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23970/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0296",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "cosmetic",
-   "hazard": "microbe",
-   "name": "Préservatifs",
-   "brand": "Einhorn",
-   "reason": "Risques de transmission d’infections sexuellement transmissibles (ist) ou de grossesse non désirée.",
-   "details": "Risque microbiologique",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23971/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0299",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Steak haché",
-   "reason": "Présence de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23975/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0300",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Tome fraiche de cantal",
-   "brand": "Coopérative Laitière de la Planeze",
-   "reason": "Présence possible de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23976/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0301",
-   "country": "FR",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Saucisse de thon",
-   "brand": "Maison de la Bottarga",
-   "reason": "Rappel lot pour destruction car detection d'histamine",
-   "details": "Toxines endogènes : histamine",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23977/interne"
   }
  ]
 }

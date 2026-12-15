@@ -1,8 +1,36 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "HR",
  "recalls": [
+  {
+   "id": "hr-hapih-33247",
+   "country": "HR",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Krvavice – polutrajni proizvod",
+   "reason": "neoznačenog alergena – glutena",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da subjekt u poslovanju s hranom MESNICA PRELEC d.o.o., Strmec Samoborski, opoziva proizvod Krvavice – polutrajni proizvod, LOT 00030211.11.2026, upotrijebiti do 26.12.2026., zbog neoznačenog alergena – glutena.",
+   "lots": "00030211.11.2026",
+   "bestBefore": "26.12.2026",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-krvavice-polutrajni-proizvod/"
+  },
+  {
+   "id": "hr-hapih-33250",
+   "country": "HR",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Domaća slanina 300 g, narezak",
+   "reason": "utvrđene bakterije Staphylococcus aureus u proizvodu",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da se iz predostrožnosti opoziva proizvod Domaća slanina 300 g, narezak, LOT: 918NWJ, upotrijebiti do 12.3.2027. i LOT: 918NYT, upotrijebiti do 19.3.2027., zbog utvrđene bakterije Staphylococcus aureus u proizvodu.",
+   "lots": "918NWJ, 918NYT",
+   "bestBefore": "12.3.2027, 19.3.2027",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-domaca-slanina-300-g-narezak/"
+  },
   {
    "id": "hr-hapih-33229",
    "country": "HR",

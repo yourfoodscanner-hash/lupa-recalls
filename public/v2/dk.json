@@ -1,8 +1,24 @@
 {
  "version": 2,
- "generated": "2026-12-14T18:59:23Z",
+ "generated": "2026-12-15T18:12:44Z",
  "country": "DK",
  "recalls": [
+  {
+   "id": "dk-fvst-2026-dec-tilbagekald-risiko-for-rengoerningsrester-i-rugbroed",
+   "country": "DK",
+   "published": "2026-12-14",
+   "category": "food",
+   "hazard": "other",
+   "name": "Gælder kun rugbrød med følgende chipkoder!",
+   "reason": "Der er risiko for rengøringsmiddel i produktet, kan en sundhedsmæssig risiko kan derfor ikke udelukkes",
+   "details": "Der er risiko for rengøringsmiddel i produktet, kan en sundhedsmæssig risiko kan derfor ikke udelukkes. Ved tvivl kontaktes egen læge.",
+   "action": "Har du produktet, bør du kassere det, eller levere det tilbage hvor det er købt.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-rengoerningsrester-i-rugbroed",
+   "gtins": [
+    "5701246046337"
+   ]
+  },
   {
    "id": "dk-fvst-2026-dec-biller-i-groedris",
    "country": "DK",
