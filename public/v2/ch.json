@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-15T22:56:58Z",
+ "generated": "2026-12-16T14:14:11Z",
  "country": "CH",
  "recalls": [
   {
@@ -417,30 +417,6 @@
    "action": "Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) empfiehlt, das betroffene Produkt nicht zu konsumieren.",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1166"
-  },
-  {
-   "id": "ch-recallswiss-1161",
-   "country": "CH",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "other",
-   "name": "vier Bowls mit Poulet",
-   "reason": "Möglicherweise ungenügend gegartem Pouletfleisch",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Migros vier Bowls mit Poulet wegen möglicherweise ungenügend gegartem Pouletfleisch zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1161"
-  },
-  {
-   "id": "ch-recallswiss-1162",
-   "country": "CH",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "other",
-   "name": "Salat Schale/Shaker mit Poulet",
-   "reason": "Möglicherweise ungenügend gegartem Pouletfleisch",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Kellermann.ch AG dieverse Salat Schalen/Shaker mit Poulet wegen möglicherweise ungenügend gegartem Pouletfleisch zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1162"
   }
  ]
 }

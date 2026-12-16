@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-15T22:56:58Z",
+ "generated": "2026-12-16T14:14:11Z",
  "country": "LU",
  "recalls": [
   {
@@ -389,20 +389,6 @@
    "details": "Période de vente : 14/10/2026 - 30/10/2026. Vente confirmée au Luxembourg par: La Grande Epicerie Massen. Une vente par d'autres exploitants ne peut être exclue.",
    "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-chou-vert-frise-vendu-en-vrac.html"
-  },
-  {
-   "id": "lu-alva-2026-11-avertissement-allergene-raisins-secs-sultana-de-la-marqu-0jbozsl",
-   "country": "LU",
-   "published": "2026-10-31",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Raisins secs Sultana",
-   "brand": "Anatolia",
-   "reason": "Présence de l'allergène sulfites non mentionnée sur l'étiquette",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "026090; 026025",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/11/avertissement-allergene-raisins-secs-sultana-de-la-marque-anatolia.html"
   }
  ]
 }

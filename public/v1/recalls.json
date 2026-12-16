@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-15T22:56:58Z",
+ "generated": "2026-12-16T14:14:11Z",
  "recalls": [
   {
    "id": "hr-hapih-33247",
@@ -3647,23 +3647,6 @@
    "action": "Empfehlung der Firma Weismainer Brauerei GmbH & Co. KG: Es kann nicht ausgeschlossen werden, dass Verbraucher aufgrund der fehlerhaften Kennzeichnung ungewollt alkoholhaltiges Bier zu sich nehmen. Kunden, die das entsprechende Produkt erworben haben, können dies an ihrer Einkaufsstelle zurückgeben. Der Kaufpreis wird auch ohne Vorlage des Kassenbons erstattet.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261126_29_BY_Wei%C3%9Fbier/261126_29_BY_Wei%C3%9Fbier.html"
-  },
-  {
-   "id": "dk-fvst-2026-nov-tilbagekald-af-oksekebab",
-   "country": "DK",
-   "published": "2026-11-26",
-   "category": "food",
-   "hazard": "other",
-   "name": "Heat'n Eat Okse kebab",
-   "reason": "Der er ved analyse påvist hjernevæv fra kvæg i produktet",
-   "details": "Der er ved analyse påvist hjernevæv fra kvæg i produktet. Hjernevæv fra kvæg på over 12 måneder er specificeret risikomateriale, som potentielt kan indeholde sygdomsfremkaldende prioner, og må ikke bruges til fødevarer.",
-   "bestBefore": "7/4-2028, 12/4-2028",
-   "action": "Har du produktet, bør du enten levere det tilbage til butikken, hvor det er købt, eller kassere det.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-af-oksekebab",
-   "gtins": [
-    "5705518183096"
-   ]
   },
   {
    "id": "fr-rc-2026-11-0187",
@@ -8294,20 +8277,6 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-chou-vert-frise-vendu-en-vrac.html"
   },
   {
-   "id": "lu-alva-2026-11-avertissement-allergene-raisins-secs-sultana-de-la-marqu-0jbozsl",
-   "country": "LU",
-   "published": "2026-10-31",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Raisins secs Sultana",
-   "brand": "Anatolia",
-   "reason": "Présence de l'allergène sulfites non mentionnée sur l'étiquette",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "026090; 026025",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/11/avertissement-allergene-raisins-secs-sultana-de-la-marque-anatolia.html"
-  },
-  {
    "id": "dk-fvst-2026-okt-tilbagekald-for-hoejt-indhold-af-cadmium-i-hakket-chili",
    "country": "DK",
    "published": "2026-10-30",
@@ -8833,17 +8802,6 @@
    "gtins": [
     "8588009856313"
    ]
-  },
-  {
-   "id": "at-ages-produktwarnung-salmonellen-in-tomaten-aus-zwei-regionen-in-sizilien",
-   "country": "AT",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Produktwarnung: Salmonellen in Tomaten aus zwei Regionen in Sizilien",
-   "reason": "Salmonellen",
-   "source": "AGES",
-   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/produktwarnung-salmonellen-in-tomaten-aus-zwei-regionen-in-sizilien"
   },
   {
    "id": "hr-hapih-32473",
@@ -10020,20 +9978,6 @@
    "action": "Potrošnikom svetujemo, da živila ne zaužijejo termično neobdelanega. Lahko ga tudi vrnejo na mesto nakupa ali zavržejo.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/lanena-semena/"
-  },
-  {
-   "id": "si-gov-sveze-mleto-puranje-meso",
-   "country": "SI",
-   "published": "2026-06-18",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Sveže mleto puranje meso",
-   "reason": "Salmonella spp",
-   "lots": "101027",
-   "bestBefore": "12.6.2026",
-   "action": "Živilu je rok uporabe potekel. V primeru, da so potrošniki živilo doma zamrznili, naj ga ne uporabijo - zaužijejo, temveč zavržejo ali vrnejo na mesto prodaje.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/sveze-mleto-puranje-meso/"
   }
  ]
 }

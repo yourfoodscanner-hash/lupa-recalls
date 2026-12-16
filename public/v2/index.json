@@ -1,12 +1,12 @@
 {
  "version": 2,
- "generated": "2026-12-15T22:56:58Z",
+ "generated": "2026-12-16T14:14:11Z",
  "countries": [
   {
    "country": "AT",
    "file": "at.json",
-   "recalls": 9,
-   "chars": 4855,
+   "recalls": 8,
+   "chars": 4380,
    "newest": "2026-12-07"
   },
   {
@@ -33,8 +33,8 @@
   {
    "country": "CH",
    "file": "ch.json",
-   "recalls": 36,
-   "chars": 21443,
+   "recalls": 34,
+   "chars": 20355,
    "newest": "2026-12-11"
   },
   {
@@ -61,8 +61,8 @@
   {
    "country": "DK",
    "file": "dk.json",
-   "recalls": 23,
-   "chars": 25071,
+   "recalls": 22,
+   "chars": 24224,
    "newest": "2026-12-14"
   },
   {
@@ -131,8 +131,8 @@
   {
    "country": "IS",
    "file": "is.json",
-   "recalls": 12,
-   "chars": 11527,
+   "recalls": 11,
+   "chars": 10541,
    "newest": "2026-12-14"
   },
   {
@@ -152,8 +152,8 @@
   {
    "country": "LU",
    "file": "lu.json",
-   "recalls": 25,
-   "chars": 19071,
+   "recalls": 24,
+   "chars": 18382,
    "newest": "2026-12-15"
   },
   {
@@ -187,8 +187,8 @@
   {
    "country": "NO",
    "file": "no.json",
-   "recalls": 15,
-   "chars": 13786,
+   "recalls": 14,
+   "chars": 12833,
    "newest": "2026-12-14"
   },
   {
@@ -222,8 +222,8 @@
   {
    "country": "SI",
    "file": "si.json",
-   "recalls": 104,
-   "chars": 77899,
+   "recalls": 103,
+   "chars": 77222,
    "newest": "2026-12-14"
   },
   {

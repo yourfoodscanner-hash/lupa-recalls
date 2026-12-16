@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-15T22:56:58Z",
+ "generated": "2026-12-16T14:14:11Z",
  "country": "DK",
  "recalls": [
   {
@@ -74,23 +74,6 @@
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbageklad-troeffelkugler-med-udeklareret-pistacienoed",
    "gtins": [
     "5709152020175"
-   ]
-  },
-  {
-   "id": "dk-fvst-2026-nov-tilbagekald-af-oksekebab",
-   "country": "DK",
-   "published": "2026-11-26",
-   "category": "food",
-   "hazard": "other",
-   "name": "Heat'n Eat Okse kebab",
-   "reason": "Der er ved analyse påvist hjernevæv fra kvæg i produktet",
-   "details": "Der er ved analyse påvist hjernevæv fra kvæg i produktet. Hjernevæv fra kvæg på over 12 måneder er specificeret risikomateriale, som potentielt kan indeholde sygdomsfremkaldende prioner, og må ikke bruges til fødevarer.",
-   "bestBefore": "7/4-2028, 12/4-2028",
-   "action": "Har du produktet, bør du enten levere det tilbage til butikken, hvor det er købt, eller kassere det.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-af-oksekebab",
-   "gtins": [
-    "5705518183096"
    ]
   },
   {

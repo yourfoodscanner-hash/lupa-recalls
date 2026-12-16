@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-15T22:56:58Z",
+ "generated": "2026-12-16T14:14:11Z",
  "country": "NO",
  "recalls": [
   {
@@ -210,23 +210,6 @@
    "action": "Kunder som er allergiske mot sesam bes om å ikke spise brødet.",
    "source": "Mattilsynet",
    "url": "https://www.mattilsynet.no/tilbakekallinger/goman-tilbakekaller-7-kornbrod-med-feil-emballasje-solgt-i-coop-sine-butikker"
-  },
-  {
-   "id": "no-mattilsynet-torkede-krystantemum-knopper-chrystantemum-bud-50-gram-ti-11vocuu",
-   "country": "NO",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Chrysanthemum bud",
-   "reason": "Funn av plantevernmidler over grenseverdi",
-   "details": "Norex Market AS. Norex Market AS tilbakekaller “Chrystantemum buds” 50 g, med best før dato 17.04.2028 på grunn av funn av plantevernmidler over grenseverdien for det som er tillatt. Varen er solgt i egen butikk i Bøkkerveien 4 i Oslo og via netthandelen: www.norexmarket.no.",
-   "bestBefore": "17.04.2028",
-   "action": "Du kan kaste varen eller levere den tilbake til butikken der du kjøpte den.",
-   "source": "Mattilsynet",
-   "url": "https://www.mattilsynet.no/tilbakekallinger/torkede-krystantemum-knopper-chrystantemum-bud-50-gram-tilbakekalles-pa-grunn-av-funn-av-plantevernmidler-over-grenseverdi",
-   "gtins": [
-    "8717624005695"
-   ]
   }
  ]
 }

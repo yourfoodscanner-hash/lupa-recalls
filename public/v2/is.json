@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-15T22:56:58Z",
+ "generated": "2026-12-16T14:14:11Z",
  "country": "IS",
  "recalls": [
   {
@@ -188,25 +188,6 @@
    "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/adskotahlutur-i-kanilkokublondu",
    "gtins": [
     "5690453977919"
-   ]
-  },
-  {
-   "id": "is-mast-adskotahlutur-i-hnetublondu",
-   "country": "IS",
-   "published": "2026-10-16",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Bónus Hnetublanda með trönuberjum og pistasíum",
-   "brand": "Bónus",
-   "reason": "Aðskotahlutur í hnetublöndu",
-   "details": "Pakkað af H-Berg í Hafnarfirði. Matvælastofnun varar við neyslu á einni framleiðslulotu af Bónus Hnetublöndu með trönuberjum og pistasíum vegna aðskotahluts (trábita) sem fannst í einum poka. Fyrirtækið Aðföng hefur í samráði við Heilbrigðiseftirlit Reykjavíkur innkallað vöruna.",
-   "lots": "150901",
-   "bestBefore": "15.05.2027",
-   "action": "Neytendur sem hafa keypt umrædda vöru eru beðnir um að hætta notkun hennar og farga en einnig má skila henni í versluninni þar sem hún var keypt gegn fullri endurgreiðslu.",
-   "source": "Matvælastofnun (MAST)",
-   "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/adskotahlutur-i-hnetublondu",
-   "gtins": [
-    "5694311960501"
    ]
   }
  ]
