@@ -1,8 +1,23 @@
 {
  "version": 2,
- "generated": "2026-12-16T14:14:11Z",
+ "generated": "2026-12-17T09:40:47Z",
  "country": "GB",
  "recalls": [
+  {
+   "id": "gb-fsa-aa-60-2026",
+   "country": "GB",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Old Peculier 5.6% beer",
+   "reason": "Undeclared wheat",
+   "details": "Theakston. Old Peculier 5.6% beer 500ml bottles. Allergen: Wheat This product contains wheat making it a possible health risk for anyone with an allergy or intolerance to wheat",
+   "lots": "L6321C",
+   "bestBefore": "November 2027",
+   "action": "If you have bought the above product and have an allergy or intolerance to wheat do not consume it. Instead return it to the store from where it was bought for a full refund or contact Theakston for support on 03303 243 333 or theakstons.co.uk.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-60-2026"
+  },
   {
    "id": "gb-fsa-prin-57-2026",
    "country": "GB",

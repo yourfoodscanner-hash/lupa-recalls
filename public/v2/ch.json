@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-16T14:14:11Z",
+ "generated": "2026-12-17T09:40:47Z",
  "country": "CH",
  "recalls": [
+  {
+   "id": "ch-recallswiss-1219",
+   "country": "CH",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Rajdhani Makki ka Atta (Maismehl)",
+   "reason": "Zu hoher Aflatoxin Werten",
+   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Gupta-Gastro-Line GmbH das Produkt «Rajdhani Makki ka Atta (Maismehl) 1 kg» wegen zu hoher Aflatoxin Werten zurück.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1219"
+  },
   {
    "id": "ch-recallswiss-1215",
    "country": "CH",

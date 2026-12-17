@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-16T14:14:11Z",
+ "generated": "2026-12-17T09:40:47Z",
  "country": "ES",
  "recalls": [
+  {
+   "id": "es-aesan-es2026-747",
+   "country": "ES",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "other",
+   "name": "Paté",
+   "reason": "Presencia de semillas de Abrus precatorius",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Cataluña, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la presencia de semillas de Abrus precatorius en patés de diferentes marcas. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Andalucía, Aragón, Asturias, Cantabria, Castilla y León, Castilla - La Mancha, Comunidad de Madrid, Comunidad Valenciana, Extremadura, Galicia, Islas Baleares, La Rioja, Navarra, País Vasco y Región de Murcia, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
+   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+   "url": "https://www.aesan.gob.es/alertas/2026_90"
+  },
   {
    "id": "es-aesan-es2026-716",
    "country": "ES",

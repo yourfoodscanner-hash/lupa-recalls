@@ -1,8 +1,23 @@
 {
  "version": 2,
- "generated": "2026-12-16T14:14:11Z",
+ "generated": "2026-12-17T09:40:47Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-261216-08-th-knackwurst-ohne-kuemmel",
+   "country": "DE",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Knackwurst ohne Kümmel",
+   "reason": "Fremdkörper",
+   "details": "Es kann nicht ausgeschlossen werden, dass sich in dem Artikel Fremdkörper befinden.",
+   "lots": "gelber Clip und Kordel",
+   "bestBefore": "14.12.2026",
+   "action": "Wir bitten Sie, das Produkt mit dem oben genannten MHD nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die Märkte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261216_08_TH_Knackwurst_ohne_Kuemmel/261216_08_TH_Knackwurst_Meldung.html"
+  },
   {
    "id": "de-lmw-261214-07-he-chillipulver",
    "country": "DE",

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-16T14:14:11Z",
+ "generated": "2026-12-17T09:40:47Z",
  "country": "IT",
  "recalls": [
   {
@@ -242,19 +242,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888019",
    "group": "rasff-2026-10303"
-  },
-  {
-   "id": "eu-rasff-it-2026-10164",
-   "country": "IT",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Chocolate cream",
-   "reason": "Undeclared allergen hazelnut in chocolate cream from Italy",
-   "details": "hazelnut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887091",
-   "group": "rasff-2026-10164"
   }
  ]
 }

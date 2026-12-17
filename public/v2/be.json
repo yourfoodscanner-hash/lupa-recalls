@@ -1,8 +1,39 @@
 {
  "version": 2,
- "generated": "2026-12-16T14:14:11Z",
+ "generated": "2026-12-17T09:40:47Z",
  "country": "BE",
  "recalls": [
+  {
+   "id": "be-favv-terugroeping-van-biofresh-belgium-8",
+   "country": "BE",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "lijnzaad gebroken",
+   "brand": "Your Organic Nature",
+   "reason": "Te hoog gehalte aan waterstofcyanide [HCN]",
+   "details": "Naam van het product: lijnzaad gebroken (etiket voorkant van de verpakking) – lijnzaad heel (achteretiket); Merk: Your Organic Nature; Lotnummer: A650B703; Houdbaarheidsdata (THT): 13/07/2027 en 26/10/2027; Periode van verkoop: vanaf 19/10/2026 tot en met 09/12/2026; Aard van de verpakking: plastiek zakje; Gewicht : 1kg",
+   "lots": "A650B703",
+   "bestBefore": "13/07/2027, 26/10/2027",
+   "action": "Biofresh Belgium vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt, waar het terugbetaald zal worden.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-biofresh-belgium-8"
+  },
+  {
+   "id": "be-favv-terugroeping-van-cj-wildbird-foods-europe-bv",
+   "country": "BE",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "other",
+   "name": "Premium Silomix 1.5L",
+   "brand": "CJ Wildbird Foods Europe B.V",
+   "reason": "Overschrijding toegestane gehalte Ambrosia spp.-zaden.",
+   "details": "Naam van het product: Premium Silomix 1.5L; Merk: CJ Wildbird Foods Europe B.V.; Minimale houdbaarheidsdatum (THT) (\"Ten minste houdbaar tot\"): 29.02.2028; Lotnummer: 0000018099; Periode van verkoop: vanaf 28.09.2026 tot 15.12.2026; Aard van de verpakking: plastic zakgoed; Gewicht: 670g",
+   "lots": "0000018099",
+   "bestBefore": "29.02.2028",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-cj-wildbird-foods-europe-bv"
+  },
   {
    "id": "be-favv-terugroeping-van-livwise",
    "country": "BE",
@@ -142,22 +173,6 @@
    "gtins": [
     "3560071221058"
    ]
-  },
-  {
-   "id": "be-favv-terugroeping-van-ramaut",
-   "country": "BE",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pops de poulet panés",
-   "brand": "Délices & Snack",
-   "reason": "Mogelijke aanwezigheid van Salmonella",
-   "details": "Naam van het product: Pops de poulet panés (kip); Merk: Délices & Snack; Houdbaarheidsdatum (THT): 13/07/2028; Lotnummer: 19426; Periode van verkoop: vanaf 06/10/2026 tot 09/11/2026; Aard van de verpakking: zak; Gewicht: 1Kg",
-   "lots": "19426",
-   "bestBefore": "13/07/2028",
-   "action": "RAMAUT vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt, waar ze een terugbetaling zullen ontvangen .",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-ramaut"
   }
  ]
 }

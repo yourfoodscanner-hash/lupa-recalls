@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-16T14:14:11Z",
+ "generated": "2026-12-17T09:40:47Z",
  "country": "IE",
  "recalls": [
+  {
+   "id": "ie-fsai-a-undeclared-milk-in-a-batch-of-mispacked-supervalu",
+   "country": "IE",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "SuperValu Signature Tastes Irish Hampshire Stuffed Pork Steak",
+   "reason": "Undeclared milk",
+   "details": "The above batch of SuperValu Signature Tastes Irish Hampshire Stuffed Pork Steak was mispacked with a sausage meat stuffing",
+   "bestBefore": "25/12/2026",
+   "action": "This may make the batch unsafe for consumers who are allergic to or intolerant of milk and therefore, these consumers should not eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/undeclared-milk-in-a-batch-of-mispacked-supervalu"
+  },
   {
    "id": "ie-fsai-a-incorrectly-declared-hazelnut-in-a-batch-of-sugar",
    "country": "IE",

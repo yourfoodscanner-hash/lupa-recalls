@@ -1,8 +1,86 @@
 {
  "version": 2,
- "generated": "2026-12-16T14:14:11Z",
+ "generated": "2026-12-17T09:40:47Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-0re5vm7",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Amy’s Breakfast Tofu Scramble Wrap",
+   "reason": "May contain undeclared milk",
+   "details": "Amy’s Kitchen. Amy’s Kitchen, LLC of Petaluma, California is recalling 341 cases of Amy’s Kitchen brand Gluten Free Breakfast Tofu Scramble Wraps, lot code 30I1626J, because it may contain undeclared milk. People who have a sensitivity or allergy to dairy may be at risk of a serious adverse reaction if they consume this product.",
+   "lots": "30I1626J",
+   "bestBefore": "09/2028",
+   "action": "Consumers with a sensitivity or allergy to dairy who possess the product should not consume the product and are urged to dispose or return it to the store where it was purchased for an exchange or full refund.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-due-undeclared-milk",
+   "gtins": [
+    "042272008070"
+   ]
+  },
+  {
+   "id": "us-fda-delicious-food-distribution-inc-issues-alert-undeclared-sulfites-142iczp",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Ayyub Natural Organic Apricots with Pits",
+   "reason": "Undeclared sulfites",
+   "details": "Delicious Food Distribution Inc.. Delicious Food Distribution Inc., 660 Atkins Avenue Brooklyn, NY 11208, is recalling Ayyub Natural Apricot with pits in 1lb (454g) plastic bags because they contain undeclared sulfites. Consumers who have severe sensitivity to sulfites run the risk of serious or life-threatening allergic reactions if they consume this product.",
+   "action": "Consumers who have purchased 1lb (454g) packages of “ Ayyub Natural Organic Apricot with pits ” are urged to return them to the place of purchase for a full refund.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/delicious-food-distribution-inc-issues-alert-undeclared-sulfites-ayyub-natural-organic-apricots-pits"
+  },
+  {
+   "id": "us-fda-flowers-foods-issues-recall-select-products-due-possible-foreign-07z5s2n",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "other",
+   "name": "Country Kitchen, Dave’s Killer Bread, Great Value, Hannaford, Harris Teeter, L’Oven Fresh, Nature’s Own Multiple types of bread loaves",
+   "reason": "Potential presence of aluminum metal fragments",
+   "details": "Flowers Foods, Inc.. THOMASVILLE, GA., December 14, 2026 – Flowers Foods, Inc. (NYSE: FLO) is recalling multiple products produced at Lepage Bakeries – Cedar St. in Lewiston, Maine, due to the potential presence of aluminum fragments.",
+   "bestBefore": "Dec 31 26, Dec 22 26 Dec 23 26 Dec 23 26, Dec 22 26, Dec 23 26, Dec 26 26, Dec 29 26 Dec 29 26, Dec 29 26, Dec 27 26…",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/flowers-foods-issues-recall-select-products-due-possible-foreign-matter-contamination",
+   "gtins": [
+    "845215988602",
+    "4099100042832",
+    "4061459284096",
+    "4061459284089",
+    "4061459284034",
+    "4061459284102",
+    "4061459284041"
+   ],
+   "group": "gtin-845215988602"
+  },
+  {
+   "id": "us-fda-rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-0hol96y",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Rize of Hope Chocolate Bars",
+   "reason": "Undeclared milk, wheat, and soy allergens",
+   "details": "South Prime Enterprises dba Rize of Hope. December 16, 2026 — Calabasas, California — South Prime Enterprises, doing business as Rize of Hope, is recalling the Rize of Hope chocolate bar lots listed below because all three flavors contain undeclared milk and soy. The Shortcake Dream and Cookies and Cream lots also contain undeclared wheat. People with an allergy or severe sensitivity to milk, wheat or soy may have a serious or life-threatening allergic reaction if they eat a recalled bar containing the allergen.",
+   "lots": "368762, 586489, 032643, 365110, 144911, 143677",
+   "bestBefore": "April 13, 2026, December 23, 2025, June 10, 2026, February 23, 2026, May 7, 2026, January 7, 2026",
+   "action": "Consumers with a milk or soy allergy should not eat any of the recalled bars.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk-wheat-and-soy",
+   "gtins": [
+    "634855376159",
+    "634855187786",
+    "634855208764",
+    "634855368703",
+    "634855144048",
+    "634855181203"
+   ],
+   "group": "gtin-634855187786"
+  },
   {
    "id": "us-fda-rize-hope-recalls-three-chocolate-bar-flavors-because-undeclared-milk",
    "country": "US",
@@ -21,7 +99,8 @@
     "634855376159",
     "634855187786",
     "634855208764"
-   ]
+   ],
+   "group": "gtin-634855187786"
   },
   {
    "id": "us-fda-hanscomb-marra-inc-dba-san-francisco-herb-company-recalls-yellow-16bza2e",
@@ -379,7 +458,8 @@
     "845215988602",
     "845215988701",
     "725272730843"
-   ]
+   ],
+   "group": "gtin-845215988602"
   },
   {
    "id": "us-fda-abdallah-candies-issues-voluntary-recall-plain-chocolate-fudge-du-1nt6v50",

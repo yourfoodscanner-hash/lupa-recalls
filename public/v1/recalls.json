@@ -1,7 +1,126 @@
 {
  "version": 1,
- "generated": "2026-12-16T14:14:11Z",
+ "generated": "2026-12-17T09:40:47Z",
  "recalls": [
+  {
+   "id": "si-gov-gel-lak-st-312-red-shoto",
+   "country": "SI",
+   "published": "2026-12-17",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Gel lak Victoria Vynn št. 312 Red Shoto",
+   "reason": "V izdelku so bila določena barvila CI 45160, CI 45174 in Solvent Yellow 172 , ki niso dovoljena za uporabo v kozmetičnih izdelkih",
+   "details": "V izdelku so bila določena barvila CI 45160, CI 45174 in Solvent Yellow 172 , ki niso dovoljena za uporabo v kozmetičnih izdelkih. Izdelek je tudi neustrezno označen, saj navedbe glede varnostnih ukrepov niso v slovenskem jeziku, seznam sestavin pa je nepopoln, kar potrošnikom onemogoča ustrezno seznanitev s sestavo izdelka.",
+   "action": "Izdelka ne uporabljajte, vrnite ga na mesto nakupa.",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/gel-lak-st-312-red-shoto/",
+   "gtins": [
+    "5902533314478"
+   ]
+  },
+  {
+   "id": "si-gov-kakav-v-prahu-3",
+   "country": "SI",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Kakav v prahu",
+   "reason": "Presežena vrednost ohratoksina A",
+   "lots": "L0406PA2601",
+   "action": "Potrošnikom svetujemo, da živila ne uporabijo, temveč ga vrnejo na mesto nakupa ali zavržejo.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/kakav-v-prahu-3/"
+  },
+  {
+   "id": "si-gov-toaletna-voda-michela-valenti-deceive-self",
+   "country": "SI",
+   "published": "2026-12-17",
+   "category": "cosmetic",
+   "hazard": "allergen",
+   "name": "Toaletna voda Michela Valenti Deceive Self",
+   "reason": "Analiza izdelka je pokazala prisotnost alergenov Benzyl Benzoate, Hexyl Cinnamal, Alpha-Isomethyl Ionone, Coumarin, Limonene, Linalool, vendar ti niso…",
+   "details": "Analiza izdelka je pokazala prisotnost alergenov Benzyl Benzoate, Hexyl Cinnamal, Alpha-Isomethyl Ionone, Coumarin, Limonene, Linalool, vendar ti niso navedeni na seznamu sestavin. Uporaba izdelka lahko pri preobčutljivih osebah povzroči alergijsko reakcijo.",
+   "lots": "167",
+   "action": "Izdelka ne uporabljajte, vrnite ga na prodajno mesto.",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/toaletna-voda-michela-valenti-deceive-self/",
+   "gtins": [
+    "8433751558216"
+   ]
+  },
+  {
+   "id": "be-favv-terugroeping-van-biofresh-belgium-8",
+   "country": "BE",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "lijnzaad gebroken",
+   "brand": "Your Organic Nature",
+   "reason": "Te hoog gehalte aan waterstofcyanide [HCN]",
+   "details": "Naam van het product: lijnzaad gebroken (etiket voorkant van de verpakking) – lijnzaad heel (achteretiket); Merk: Your Organic Nature; Lotnummer: A650B703; Houdbaarheidsdata (THT): 13/07/2027 en 26/10/2027; Periode van verkoop: vanaf 19/10/2026 tot en met 09/12/2026; Aard van de verpakking: plastiek zakje; Gewicht : 1kg",
+   "lots": "A650B703",
+   "bestBefore": "13/07/2027, 26/10/2027",
+   "action": "Biofresh Belgium vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt, waar het terugbetaald zal worden.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-biofresh-belgium-8"
+  },
+  {
+   "id": "be-favv-terugroeping-van-cj-wildbird-foods-europe-bv",
+   "country": "BE",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "other",
+   "name": "Premium Silomix 1.5L",
+   "brand": "CJ Wildbird Foods Europe B.V",
+   "reason": "Overschrijding toegestane gehalte Ambrosia spp.-zaden.",
+   "details": "Naam van het product: Premium Silomix 1.5L; Merk: CJ Wildbird Foods Europe B.V.; Minimale houdbaarheidsdatum (THT) (\"Ten minste houdbaar tot\"): 29.02.2028; Lotnummer: 0000018099; Periode van verkoop: vanaf 28.09.2026 tot 15.12.2026; Aard van de verpakking: plastic zakgoed; Gewicht: 670g",
+   "lots": "0000018099",
+   "bestBefore": "29.02.2028",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-cj-wildbird-foods-europe-bv"
+  },
+  {
+   "id": "de-lmw-261216-08-th-knackwurst-ohne-kuemmel",
+   "country": "DE",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Knackwurst ohne Kümmel",
+   "reason": "Fremdkörper",
+   "details": "Es kann nicht ausgeschlossen werden, dass sich in dem Artikel Fremdkörper befinden.",
+   "lots": "gelber Clip und Kordel",
+   "bestBefore": "14.12.2026",
+   "action": "Wir bitten Sie, das Produkt mit dem oben genannten MHD nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die Märkte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261216_08_TH_Knackwurst_ohne_Kuemmel/261216_08_TH_Knackwurst_Meldung.html"
+  },
+  {
+   "id": "es-aesan-es2026-747",
+   "country": "ES",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "other",
+   "name": "Paté",
+   "reason": "Presencia de semillas de Abrus precatorius",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Cataluña, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la presencia de semillas de Abrus precatorius en patés de diferentes marcas. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Andalucía, Aragón, Asturias, Cantabria, Castilla y León, Castilla - La Mancha, Comunidad de Madrid, Comunidad Valenciana, Extremadura, Galicia, Islas Baleares, La Rioja, Navarra, País Vasco y Región de Murcia, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
+   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+   "url": "https://www.aesan.gob.es/alertas/2026_90"
+  },
+  {
+   "id": "ie-fsai-a-undeclared-milk-in-a-batch-of-mispacked-supervalu",
+   "country": "IE",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "SuperValu Signature Tastes Irish Hampshire Stuffed Pork Steak",
+   "reason": "Undeclared milk",
+   "details": "The above batch of SuperValu Signature Tastes Irish Hampshire Stuffed Pork Steak was mispacked with a sausage meat stuffing",
+   "bestBefore": "25/12/2026",
+   "action": "This may make the batch unsafe for consumers who are allergic to or intolerant of milk and therefore, these consumers should not eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/undeclared-milk-in-a-batch-of-mispacked-supervalu"
+  },
   {
    "id": "hr-hapih-33247",
    "country": "HR",
@@ -1487,6 +1606,18 @@
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/biller-i-groedris"
   },
   {
+   "id": "eu-rasff-bg-2026-10962",
+   "country": "BG",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "other",
+   "name": "Gelatina/jellies",
+   "reason": "Additivi alimentari non autorizzati E 425 in gelatina ///unauthorized additive E 425 (konjac) in jellies",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890381",
+   "group": "rasff-2026-10962"
+  },
+  {
    "id": "eu-rasff-cy-2026-10928",
    "country": "CY",
    "published": "2026-12-09",
@@ -1509,6 +1640,18 @@
    "action": "Seizure, recall from consumer",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890381"
+  },
+  {
+   "id": "eu-rasff-ro-2026-10962",
+   "country": "RO",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "other",
+   "name": "Gelatina/jellies",
+   "reason": "Additivi alimentari non autorizzati E 425 in gelatina ///unauthorized additive E 425 (konjac) in jellies",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890381",
+   "group": "rasff-2026-10962"
   },
   {
    "id": "fr-rc-2026-12-0038",
@@ -5884,60 +6027,6 @@
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező termékeket ne fogyasszák el!",
    "source": "Nébih",
    "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541759"
-  },
-  {
-   "id": "be-favv-terugroeping-van-ramaut",
-   "country": "BE",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pops de poulet panés",
-   "brand": "Délices & Snack",
-   "reason": "Mogelijke aanwezigheid van Salmonella",
-   "details": "Naam van het product: Pops de poulet panés (kip); Merk: Délices & Snack; Houdbaarheidsdatum (THT): 13/07/2028; Lotnummer: 19426; Periode van verkoop: vanaf 06/10/2026 tot 09/11/2026; Aard van de verpakking: zak; Gewicht: 1Kg",
-   "lots": "19426",
-   "bestBefore": "13/07/2028",
-   "action": "RAMAUT vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt, waar ze een terugbetaling zullen ontvangen .",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-ramaut"
-  },
-  {
-   "id": "eu-rasff-bg-2026-10141",
-   "country": "BG",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Yerba Mate Tea",
-   "reason": "Anthraquinone in yerba mate tea from Syria, via the Netherlands",
-   "details": "anthraquinone - pesticide residues",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/886687"
-  },
-  {
-   "id": "eu-rasff-it-2026-10164",
-   "country": "IT",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Chocolate cream",
-   "reason": "Undeclared allergen hazelnut in chocolate cream from Italy",
-   "details": "hazelnut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887091",
-   "group": "rasff-2026-10164"
-  },
-  {
-   "id": "eu-rasff-pt-2026-10164",
-   "country": "PT",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Chocolate cream",
-   "reason": "Undeclared allergen hazelnut in chocolate cream from Italy",
-   "details": "hazelnut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887091",
-   "group": "rasff-2026-10164"
   },
   {
    "id": "fr-rc-2026-09-0105",

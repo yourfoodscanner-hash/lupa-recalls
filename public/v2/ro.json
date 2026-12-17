@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-16T14:14:11Z",
+ "generated": "2026-12-17T09:40:47Z",
  "country": "RO",
  "recalls": [
   {
@@ -39,6 +39,18 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
    "group": "rasff-2026-11118"
+  },
+  {
+   "id": "eu-rasff-ro-2026-10962",
+   "country": "RO",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "other",
+   "name": "Gelatina/jellies",
+   "reason": "Additivi alimentari non autorizzati E 425 in gelatina ///unauthorized additive E 425 (konjac) in jellies",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890381",
+   "group": "rasff-2026-10962"
   },
   {
    "id": "eu-rasff-ro-2026-10808",
