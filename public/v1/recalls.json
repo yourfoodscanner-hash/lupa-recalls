@@ -1,7 +1,170 @@
 {
  "version": 1,
- "generated": "2026-12-17T09:40:47Z",
+ "generated": "2026-12-18T09:28:14Z",
  "recalls": [
+  {
+   "id": "cz-pranyr-202476",
+   "country": "CZ",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Jihočeský Eidam 30 %",
+   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní bílé a nazelenalé barvy viditelných pouhým okem přes obal potraviny",
+   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní bílé a nazelenalé barvy viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
+   "bestBefore": "17.01.2027",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202476"
+  },
+  {
+   "id": "cz-pranyr-202477",
+   "country": "CZ",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "other",
+   "name": "CBD COOKIES",
+   "reason": "V potravině byla prokázána přítomnost psychotropních látek tetrahydrocanabinol a ekvivalentů delta 9-THC",
+   "details": "V potravině byla prokázána přítomnost psychotropních látek tetrahydrocanabinol a ekvivalentů delta 9-THC. Použití omamných nebo psychotropních látek v potravinách je zakázáno.",
+   "lots": "Batch No. 10.12.27",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202477"
+  },
+  {
+   "id": "cz-pranyr-202478",
+   "country": "CZ",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Ranko Sýrové nitě neuzené, pařený sýr á 55 g",
+   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní modrošené, bílé oranžové a hnědé barvy viditelných pouhým okem přes obal potraviny",
+   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní modrošené, bílé oranžové a hnědé barvy viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
+   "lots": "04. 10. 2026",
+   "bestBefore": "04. 10. 2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202478"
+  },
+  {
+   "id": "cz-pranyr-202479",
+   "country": "CZ",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Ranko Sýrové nitě neuzené, pařený sýr á 55 g",
+   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní modrošené, bílé oranžové a hnědé barvy viditelných pouhým okem přes obal potraviny",
+   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní modrošené, bílé oranžové a hnědé barvy viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
+   "lots": "27. 09. 2026",
+   "bestBefore": "27. 09. 2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202479"
+  },
+  {
+   "id": "be-favv-terugroeping-door-messancydis",
+   "country": "BE",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Dattes branchées” dadels op tak",
+   "brand": "El Riad",
+   "reason": "Te hoog gehalte aan ochratoxine A",
+   "details": "Productnaam: “Dattes branchées” dadels op tak; Merk: El Riad; Datum van minimale houdbaarheid (THT): 24/04/2028; Lotnummer: 0263SED2026; Verkoopperiode: van 21/11/2026 tot 11/12/2026; Type verpakking: kartonnen doos; Gewicht: 1kg",
+   "lots": "0263SED2026",
+   "bestBefore": "24/04/2028",
+   "action": "Messancydis vraagt zijn klanten dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het werd gekocht.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-door-messancydis"
+  },
+  {
+   "id": "be-favv-terugroeping-van-scar-sc-3",
+   "country": "BE",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Legmeel",
+   "brand": "Aliments Vital®",
+   "reason": "Mogelijke aanwezigheid van Salmonella",
+   "details": "Naam van het product: Legmeel; Merk: Aliments Vital®; Minimale houdbaarheidsdatum (THT) (\"Ten minste houdbaar tot\"): 26/05/2027; Lotnummer: 190750; Periode van verkoop: vanaf 27/11/2026 tot 05/12/2026; Aard van de verpakking: papier zak; Gewicht: 25 kg",
+   "lots": "190750",
+   "bestBefore": "26/05/2027",
+   "action": "Scar sc vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is gekocht, waar ze een terugbetaling zullen ontvangen .",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-scar-sc-3"
+  },
+  {
+   "id": "dk-fvst-2026-dec-giftige-froe-i-andepate",
+   "country": "DK",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "other",
+   "name": "Risiko for forekomst af giftige frø",
+   "reason": "Da der er risiko for forekomst af frø fra planten Abrus precatorius* L",
+   "details": "Produkt: Andepaté med fire slags peberkorn; LOT: 480126133, 480126162, 450526338, 490626100, 480126162, 440526159; Vægt: 100 g og 125 g; Bedst før: 29/12/2026, 05/01/2027, 22/01/2027, 03/02/2027",
+   "lots": "480126133, 480126162, 450526338, 490626100, 440526159",
+   "bestBefore": "29/12/2026, 05/01/2027, 22/01/2027, 03/02/2027",
+   "action": "Har du produktet bør du levere det tilbage hvor det er købt, eller kassere det. Hvis man har spist produktet, og man oplever symptomer så som kraftig diarre, mavesmerter og kvalme, bør man kontakte egen læge.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/giftige-froe-i-andepate"
+  },
+  {
+   "id": "dk-fvst-2026-dec-tilbagekald-risiko-for-salmonella-i-peking-and",
+   "country": "DK",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Risiko for Salmonella i andebryst og lår",
+   "reason": "Symptomerne på infektion med Salmonella er diarré, mavesmerter, feber, hovedpine og eventuelt kvalme og opkast",
+   "details": "Pekingandelår og Pekingandebryst på frost; Mærket Culinea; Bedst før: 29.10.2028; Fersk Pekingand lår 225-275 g; Fersk Pekingand brystfilet med skind 225-275 g; Bedst før: 11.11-2026",
+   "bestBefore": "29.10.2028",
+   "action": "Har du produktet, bør du enten levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-salmonella-i-peking-and"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-coquillages-vendues-en-vrac",
+   "country": "LU",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Coquillages (Clams)",
+   "reason": "Présence possible de Salmonella",
+   "details": "Période de vente : 11/12/2026 - 17/12/2026. Vente confirmée au Luxembourg par: Auchan. Une vente par d'autres exploitants ne peut être exclue.",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-coquillages-vendues-en-vrac.html"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-dattes-branchees-algerie-de-la-marque-el-riad",
+   "country": "LU",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Dattes branchées Algérie",
+   "brand": "El Riad",
+   "reason": "Teneur trop élevée en ochratoxine A (mycotoxine)",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "0263SED2026",
+   "bestBefore": "24/04/2028",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-dattes-branchees-algerie-de-la-marque-el-riad.html",
+   "gtins": [
+    "3580281223390"
+   ]
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-stracciatella-de-la-marque-nonno-nanni",
+   "country": "LU",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Stracciatella",
+   "brand": "NONNO NANNI",
+   "reason": "Présence possible de corps étranger de type verre ou plastique",
+   "details": "Période de vente : 12/12/2026 - 16/12/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "934621",
+   "bestBefore": "21/12/2026",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-stracciatella-de-la-marque-nonno-nanni.html",
+   "gtins": [
+    "8007222205857"
+   ]
+  },
   {
    "id": "si-gov-gel-lak-st-312-red-shoto",
    "country": "SI",
@@ -30,6 +193,32 @@
    "action": "Potrošnikom svetujemo, da živila ne uporabijo, temveč ga vrnejo na mesto nakupa ali zavržejo.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/kakav-v-prahu-3/"
+  },
+  {
+   "id": "si-gov-kaki-vanilija",
+   "country": "SI",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "KAKI VANILIJA",
+   "reason": "Presežek ostanka pesticida acetamiprida",
+   "action": "Živilo ne predstavlja tveganja.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/kaki-vanilija/"
+  },
+  {
+   "id": "si-gov-lavish-skin-lux-face-cream-50ml",
+   "country": "SI",
+   "published": "2026-12-17",
+   "category": "cosmetic",
+   "hazard": "allergen",
+   "name": "Lavish skin lux face cream 50ml",
+   "reason": "V izdelku je bil določen alergen Linalool, ki na seznamu sestavin ni naveden",
+   "details": "V izdelku je bil določen alergen Linalool, ki na seznamu sestavin ni naveden. Uporaba izdelka lahko pri preobčutljivih osebah povzroči alergijsko reakcijo.",
+   "bestBefore": "12/2026",
+   "action": "Izdelka ne uporabljajte, vrnite ga na mesto nakupa.",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/lavish-skin-lux-face-cream-50ml/"
   },
   {
    "id": "si-gov-toaletna-voda-michela-valenti-deceive-self",
@@ -120,6 +309,17 @@
    "action": "This may make the batch unsafe for consumers who are allergic to or intolerant of milk and therefore, these consumers should not eat the implicated batch.",
    "source": "FSAI",
    "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/undeclared-milk-in-a-batch-of-mispacked-supervalu"
+  },
+  {
+   "id": "eu-rasff-pt-2026-11168",
+   "country": "PT",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "other",
+   "name": "Paté de pato / Fondant de foie",
+   "reason": "Presence of Abrus precatorius seeds in pâtés from Spain // Presencia de semillas de Abrus precatorius en patés procedentes de España",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893230"
   },
   {
    "id": "hr-hapih-33247",
@@ -490,17 +690,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892966",
    "group": "rasff-2026-11105"
-  },
-  {
-   "id": "eu-rasff-se-2026-11129",
-   "country": "SE",
-   "published": "2026-12-14",
-   "category": "food",
-   "hazard": "other",
-   "name": "Pudding rice",
-   "reason": "Rice weevils in pudding rice",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893215"
   },
   {
    "id": "eu-rasff-sk-2026-11105",
@@ -2727,21 +2916,6 @@
    "bestBefore": "10.11.2026",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202435"
-  },
-  {
-   "id": "de-lmw-261127-31-mv-gaensebrust",
-   "country": "DE",
-   "published": "2026-12-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Gänsebrust",
-   "reason": "Krankheitserreger",
-   "details": "In dem betroffenen Produkt wurden Salmonellen nachgewiesen.",
-   "lots": "Chargen unabhängig",
-   "bestBefore": "alle Mindesthaltbarkeitsdaten",
-   "action": "Bitte bringen Sie die Produkte zur jeweiliegn Verkaufsstelle zurück. Der Kaufpreis wird selbstverständlich erstattet. Sollten Ihnen Personen bekannt sein, die Produkte aus Gänse- und Entenbrust der Berschneider GmbH gekauft haben, geben Sie diese Information bitte weiter.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261127_31_MV_Gaensebrust/261126_31_MV_Gaensebrust.html"
   },
   {
    "id": "de-lmw-261127-34-by-entenbrust-gaensebrust",
@@ -5218,6 +5392,19 @@
    "group": "rasff-2026-10359"
   },
   {
+   "id": "eu-rasff-mt-2026-10332",
+   "country": "MT",
+   "published": "2026-11-20",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Lemon Pickle",
+   "reason": "Presence of Ethylene Oxide in Lemon Pickle imported from India",
+   "details": "2-chloroethanol - pesticide residues; allergen information - incorrect - faulty labelling or claims; allergen information - incorrect - faulty labelling or claims; allergen information - incorrect - faulty labelling or claims; faulty labelling or claims - faulty labelling or claims; faulty labelling or claims - faulty labelling or claims; faulty labelling or claims - faulty labelling or claims; faulty labelling or claims - faulty labelling or claims",
+   "action": "Product (to be) redispatched or destroyed",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/886988"
+  },
+  {
    "id": "eu-rasff-pt-2026-10360",
    "country": "PT",
    "published": "2026-11-20",
@@ -5582,19 +5769,6 @@
    ]
   },
   {
-   "id": "dk-fvst-2026-nov-tilbagekald-risiko-for-salmonella-i-peking-and",
-   "country": "DK",
-   "published": "2026-11-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Risiko for Salmonella i andebryst og lår",
-   "reason": "Produktet kan nedfryses, og der er påvist Salmonella i produktet",
-   "details": "Fersk Pekingand lår 225-275 g; Fersk Pekingand brystfilet med skind 225-275 g; Bedst før: 11.11-2026",
-   "action": "Har du produktet, bør du enten levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-risiko-for-salmonella-i-peking-and"
-  },
-  {
    "id": "eu-rasff-it-2026-10303",
    "country": "IT",
    "published": "2026-11-19",
@@ -5924,35 +6098,6 @@
    "action": "Nie należy spożywać wskazanych w komunikacie partii produktów",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-stwierdzenie-przekroczenia-najwyzszego-dopuszczalnego-poziomu-ochratoksyny-a-w-mielonej-kawie"
-  },
-  {
-   "id": "be-favv-terugroeping-van-carrefour-37",
-   "country": "BE",
-   "published": "2026-11-17",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Rode Kool met Appelen",
-   "brand": "Carrefour Classic",
-   "reason": "Mogelijke aanwezigheid van stukjes glas",
-   "details": "Naam: Rode Kool met Appelen; Merk: Carrefour Classic’; EAN: 3560071221058; Houdbaarheidsdatum (THT) : 01/10/2027; Lotnummer: LGK0002410156 RK; Inhoud: 720 ml",
-   "lots": "LGK0002410156 RK",
-   "bestBefore": "01/10/2027",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-carrefour-37",
-   "gtins": [
-    "3560071221058"
-   ]
-  },
-  {
-   "id": "eu-rasff-se-2026-10227",
-   "country": "SE",
-   "published": "2026-11-17",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Fine peas",
-   "reason": "Presence of beetles in frozen peas from Belgium",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887420"
   },
   {
    "id": "fr-rc-2026-11-0112",
@@ -8225,75 +8370,6 @@
    ]
   },
   {
-   "id": "cz-pranyr-202266",
-   "country": "CZ",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "EN: PIPER LALOT; DU: PIPER LOLOT",
-   "reason": "V potravině byl překročen maximální limit reziduí pesticidů chlorfluazuron téměř sedminásobně, clothianidin pětinásobně, dinotefuran více než šestinásobně…",
-   "details": "V potravině byl překročen maximální limit reziduí pesticidů chlorfluazuron téměř sedminásobně, clothianidin pětinásobně, dinotefuran více než šestinásobně, flubendiamid více než pětinásobně, fosthiazate více než trojnásobně, hexaconazole sedminásobně, imidacloprid více než dvojnásobně, paclobutrazol více než šestinásobně, thiametoxam devítinásobně a fenobucarb téměř čtyřnásobně.",
-   "lots": "LOT: 069",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202266"
-  },
-  {
-   "id": "cz-pranyr-202296",
-   "country": "CZ",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Drobenkový koláč",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní šedobílé a černé barvy viditelných pouhým okem",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní šedobílé a černé barvy viditelných pouhým okem. Potravina byla seschlá, okoralá a nepůsobila čerstvě. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "bestBefore": "neznámo",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202296"
-  },
-  {
-   "id": "cz-pranyr-202312",
-   "country": "CZ",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Secalo a.s. křupky Sýrovo - paprikové",
-   "reason": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti",
-   "details": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení. Potravina měla prošlé datum minimální trvanlivosti. Výskyt škůdců byl zjištěn i na provozovně.",
-   "bestBefore": "06.09.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202312"
-  },
-  {
-   "id": "cz-pranyr-202313",
-   "country": "CZ",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Vitana LOUPANÁ RÝŽE 8x VARNÝ SÁČEK",
-   "reason": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti",
-   "details": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení. Výskyt škůdců byl zjištěn i na provozovně.",
-   "lots": "L2500322",
-   "bestBefore": "22.03.2027",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202313"
-  },
-  {
-   "id": "de-lmw-261029-28-by-mini-brie",
-   "country": "DE",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Verschiedene Sorten MINI BRIE, 150 Gramm",
-   "brand": "Eberle Spezialitäten",
-   "reason": "Krankheitserreger",
-   "details": "Mikrobielle Kontamination mit Listeria monocytogenes",
-   "lots": "LOT: Mini Nuss: 145147, 145867, 146629 Mini Schnittlauch: 145148, 145868, 146630 Mini Trüffel: 145876, 146641 Mini Chili: 145146, 145866, 146628",
-   "bestBefore": "Mindesthaltbarkeitsdatum: Mini Nuss: 06.11.2026, 13.11.2026, 20.11.2026 Mini Schnittlauch: 06.11.2026, 13.11.2026…",
-   "action": "Empfehlung der Firma Heiderbeck GmbH: Kund:innen können das Produkt im jeweiligen Markt zurückgeben und der Kaufpreis wird selbstverständlich erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/10_Oktober/261029_28_BY_Mini_Brie/261029_28_BY_Mini_Brie.html"
-  },
-  {
    "id": "dk-fvst-2026-nov-tilbagekald-kikaerter",
    "country": "DK",
    "published": "2026-11-02",
@@ -8309,61 +8385,6 @@
    "gtins": [
     "7340191175181"
    ]
-  },
-  {
-   "id": "fr-rc-2026-10-0273",
-   "country": "FR",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Eminces de dinde marines a l'orientale",
-   "reason": "Présence de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23947/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0003",
-   "country": "FR",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Rillettes pur canard au magret fume 180g",
-   "brand": "Maison Dandieu",
-   "reason": "Présence de corps étranger (verre)",
-   "details": "Blessures",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23982/interne",
-   "gtins": [
-    "3760003150849"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0004",
-   "country": "FR",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Salade de museau préparée sur place",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23983/interne"
-  },
-  {
-   "id": "lu-alva-2026-11-rappel-chou-vert-frise-vendu-en-vrac",
-   "country": "LU",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Chou vert frisé",
-   "reason": "Teneur trop élevée en prothioconazole (résidu de pesticide)",
-   "details": "Période de vente : 14/10/2026 - 30/10/2026. Vente confirmée au Luxembourg par: La Grande Epicerie Massen. Une vente par d'autres exploitants ne peut être exclue.",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-chou-vert-frise-vendu-en-vrac.html"
   },
   {
    "id": "dk-fvst-2026-okt-tilbagekald-for-hoejt-indhold-af-cadmium-i-hakket-chili",

@@ -1,35 +1,35 @@
 {
- "generated": "2026-12-17T09:40:47Z",
- "total": 681,
+ "generated": "2026-12-18T09:28:14Z",
+ "total": 682,
  "curated": 0,
  "byCountry": {
+  "CZ": 47,
+  "BE": 12,
   "CH": 35,
-  "SI": 106,
-  "BE": 11,
-  "DE": 36,
+  "DK": 23,
+  "GB": 20,
+  "LU": 26,
+  "NO": 15,
+  "SI": 108,
+  "DE": 34,
   "ES": 8,
-  "GB": 18,
   "IE": 18,
-  "US": 70,
+  "US": 69,
+  "PT": 7,
   "HR": 32,
-  "LU": 24,
   "NL": 18,
-  "DK": 22,
   "BG": 6,
   "CY": 4,
   "EE": 2,
   "IT": 19,
   "LT": 4,
   "LV": 2,
-  "MT": 3,
-  "PT": 6,
+  "MT": 4,
   "RO": 10,
-  "SE": 8,
+  "SE": 6,
   "SK": 6,
-  "FR": 246,
+  "FR": 243,
   "IS": 11,
-  "NO": 14,
-  "CZ": 47,
   "FI": 7,
   "HU": 14,
   "AT": 8,
@@ -44,10 +44,10 @@
    "enabled": true,
    "ok": true,
    "seen": 19477,
-   "published": 246,
+   "published": 243,
    "dropped": {
     "kategorija koju LUPA ne prikazuje": 4969,
-    "starije od prozora": 14262
+    "starije od prozora": 14265
    },
    "carried": 0,
    "error": null
@@ -55,8 +55,8 @@
   "lebensmittelwarnung": {
    "enabled": true,
    "ok": true,
-   "seen": 238,
-   "published": 36,
+   "seen": 236,
+   "published": 34,
    "dropped": {
     "starije od prozora": 202
    },
@@ -66,8 +66,8 @@
   "govsi": {
    "enabled": true,
    "ok": true,
-   "seen": 1463,
-   "published": 106,
+   "seen": 1465,
+   "published": 108,
    "dropped": {
     "kategorija koju LUPA ne prikazuje": 683,
     "starije od prozora": 564,
@@ -92,16 +92,12 @@
   },
   "fsaba": {
    "enabled": true,
-   "ok": true,
-   "seen": 50,
+   "ok": false,
+   "seen": 0,
    "published": 1,
-   "dropped": {
-    "posuđe ili hrana za životinje (LUPA ne prikazuje)": 6,
-    "starije od prozora": 35,
-    "nije obavijest o povlačenju": 8
-   },
-   "carried": 0,
-   "error": null
+   "dropped": {},
+   "carried": 1,
+   "error": "fetch failed"
   },
   "ages": {
    "enabled": true,
@@ -117,8 +113,8 @@
   "fvst": {
    "enabled": true,
    "ok": true,
-   "seen": 509,
-   "published": 22,
+   "seen": 510,
+   "published": 23,
    "dropped": {
     "stavka nije obavijest o povlačenju": 2,
     "starije od prozora": 485
@@ -154,11 +150,10 @@
   "favv": {
    "enabled": true,
    "ok": true,
-   "seen": 19,
-   "published": 11,
+   "seen": 20,
+   "published": 12,
    "dropped": {
-    "starije od prozora": 7,
-    "nije hrana (hrana za životinje, posuđe)": 1
+    "starije od prozora": 8
    },
    "carried": 0,
    "error": null
@@ -226,7 +221,7 @@
    "enabled": true,
    "ok": true,
    "seen": 158,
-   "published": 70,
+   "published": 69,
    "dropped": {
     "nije hrana za ljude (FDA broj nije H-…)": 2,
     "isto saopćenje na španskom": 1,
@@ -238,8 +233,8 @@
   "fsa": {
    "enabled": true,
    "ok": true,
-   "seen": 18,
-   "published": 18,
+   "seen": 20,
+   "published": 20,
    "dropped": {},
    "carried": 0,
    "error": null
@@ -261,9 +256,9 @@
    "enabled": true,
    "ok": true,
    "seen": 30,
-   "published": 14,
+   "published": 15,
    "dropped": {
-    "starije od prozora": 16
+    "starije od prozora": 15
    },
    "carried": 0,
    "error": null
@@ -306,10 +301,10 @@
    "enabled": true,
    "ok": true,
    "seen": 48,
-   "published": 24,
+   "published": 26,
    "dropped": {
     "hrana za životinje": 2,
-    "starije od prozora": 22,
+    "starije od prozora": 20,
     "materijal u dodiru s hranom (posuđe)": 2
    },
    "carried": 0,
@@ -321,8 +316,8 @@
    "seen": 100,
    "published": 10,
    "dropped": {
-    "nije povlačenje proizvoda": 34,
-    "starije od prozora": 52,
+    "nije povlačenje proizvoda": 32,
+    "starije od prozora": 54,
     "bez naziva": 2,
     "hrana za životinje": 2
    },
@@ -332,16 +327,20 @@
   "rasff": {
    "enabled": true,
    "ok": true,
-   "seen": 140,
+   "seen": 137,
    "published": 70,
    "dropped": {
-    "starije od prozora": 64,
+    "starije od prozora": 61,
     "nije hrana (hrana za životinje, materijali u dodiru s hranom …)": 6
    },
    "carried": 0,
    "error": null
   }
  },
- "failing": {},
- "warnings": []
+ "failing": {
+  "fsaba": "2026-12-18"
+ },
+ "warnings": [
+  "Izvor „fsaba” nije pročitan (fetch failed). Zadržano 1 njegovih obavijesti iz prethodnog fajla."
+ ]
 }

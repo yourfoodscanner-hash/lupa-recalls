@@ -1,8 +1,23 @@
 {
  "version": 2,
- "generated": "2026-12-17T09:40:47Z",
+ "generated": "2026-12-18T09:28:14Z",
  "country": "NO",
  "recalls": [
+  {
+   "id": "no-mattilsynet-orkla-kaller-tilbake-nidar-smorbukk-sjokoladeplate-grunne-0e8ip5h",
+   "country": "NO",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Nidar smørbukk storplate",
+   "reason": "Fare for hardplast",
+   "details": "Orkla Snacks Norge. Orkla Snacks Norge kaller tilbake Nidar smørbukk sjokoladeplate på 155 gram, med best før-dato 8.10.2027 og lot-nummer 59150660 på grunn av mulighet for hardplast i produktet.",
+   "lots": "59150660",
+   "bestBefore": "08.10.2027",
+   "action": "Forbrukere bes om å ta bilde av best før-datoen på emballasjen og kontakte forbrukerservice via refusjonsskjema på Orklas nettside (orklasnacksnorge.no) dersom de ønsker refusjon, eller kaste produktet.",
+   "source": "Mattilsynet",
+   "url": "https://www.mattilsynet.no/tilbakekallinger/orkla-kaller-tilbake-nidar-smorbukk-sjokoladeplate-grunnet-fare-for-hardplast"
+  },
   {
    "id": "no-mattilsynet-thorbjornrud-brilliant-brie-250-gr-tilbakekalles-pa-grunn-1bbt9zd",
    "country": "NO",

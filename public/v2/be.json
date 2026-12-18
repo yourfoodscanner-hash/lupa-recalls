@@ -1,8 +1,40 @@
 {
  "version": 2,
- "generated": "2026-12-17T09:40:47Z",
+ "generated": "2026-12-18T09:28:14Z",
  "country": "BE",
  "recalls": [
+  {
+   "id": "be-favv-terugroeping-door-messancydis",
+   "country": "BE",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Dattes branchées” dadels op tak",
+   "brand": "El Riad",
+   "reason": "Te hoog gehalte aan ochratoxine A",
+   "details": "Productnaam: “Dattes branchées” dadels op tak; Merk: El Riad; Datum van minimale houdbaarheid (THT): 24/04/2028; Lotnummer: 0263SED2026; Verkoopperiode: van 21/11/2026 tot 11/12/2026; Type verpakking: kartonnen doos; Gewicht: 1kg",
+   "lots": "0263SED2026",
+   "bestBefore": "24/04/2028",
+   "action": "Messancydis vraagt zijn klanten dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het werd gekocht.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-door-messancydis"
+  },
+  {
+   "id": "be-favv-terugroeping-van-scar-sc-3",
+   "country": "BE",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Legmeel",
+   "brand": "Aliments Vital®",
+   "reason": "Mogelijke aanwezigheid van Salmonella",
+   "details": "Naam van het product: Legmeel; Merk: Aliments Vital®; Minimale houdbaarheidsdatum (THT) (\"Ten minste houdbaar tot\"): 26/05/2027; Lotnummer: 190750; Periode van verkoop: vanaf 27/11/2026 tot 05/12/2026; Aard van de verpakking: papier zak; Gewicht: 25 kg",
+   "lots": "190750",
+   "bestBefore": "26/05/2027",
+   "action": "Scar sc vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is gekocht, waar ze een terugbetaling zullen ontvangen .",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-scar-sc-3"
+  },
   {
    "id": "be-favv-terugroeping-van-biofresh-belgium-8",
    "country": "BE",
@@ -155,24 +187,6 @@
    "action": "Albert Heijn vraagt haar klanten om het product niet te consumeren en het terug te brengen naar de winkel waar het is gekocht, waar ze een terugbetaling zullen ontvangen.",
    "source": "FAVV",
    "url": "https://favv-afsca.be/nl/producten/terugroeping-van-albert-heijn-21"
-  },
-  {
-   "id": "be-favv-terugroeping-van-carrefour-37",
-   "country": "BE",
-   "published": "2026-11-17",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Rode Kool met Appelen",
-   "brand": "Carrefour Classic",
-   "reason": "Mogelijke aanwezigheid van stukjes glas",
-   "details": "Naam: Rode Kool met Appelen; Merk: Carrefour Classic’; EAN: 3560071221058; Houdbaarheidsdatum (THT) : 01/10/2027; Lotnummer: LGK0002410156 RK; Inhoud: 720 ml",
-   "lots": "LGK0002410156 RK",
-   "bestBefore": "01/10/2027",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-carrefour-37",
-   "gtins": [
-    "3560071221058"
-   ]
   }
  ]
 }

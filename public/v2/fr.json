@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-17T09:40:47Z",
+ "generated": "2026-12-18T09:28:14Z",
  "country": "FR",
  "recalls": [
   {
@@ -3770,49 +3770,6 @@
    "gtins": [
     "3350033827974"
    ]
-  },
-  {
-   "id": "fr-rc-2026-10-0273",
-   "country": "FR",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Eminces de dinde marines a l'orientale",
-   "reason": "Présence de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23947/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0003",
-   "country": "FR",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Rillettes pur canard au magret fume 180g",
-   "brand": "Maison Dandieu",
-   "reason": "Présence de corps étranger (verre)",
-   "details": "Blessures",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23982/interne",
-   "gtins": [
-    "3760003150849"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0004",
-   "country": "FR",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Salade de museau préparée sur place",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23983/interne"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-17T09:40:47Z",
+ "generated": "2026-12-18T09:28:14Z",
  "country": "US",
  "recalls": [
   {
@@ -1079,25 +1079,6 @@
     "813104021877",
     "813104020726",
     "854615002054"
-   ]
-  },
-  {
-   "id": "us-fda-once-upon-farm-recalls-all-lots-and-varieties-tractor-wheels-orga-0wes3go",
-   "country": "US",
-   "published": "2026-11-02",
-   "category": "baby",
-   "hazard": "other",
-   "name": "Once Upon a Farm Tractor Wheels Organic Toddler Soft-Baked Bars (all lots and varieties)",
-   "reason": "Potential choking hazard",
-   "details": "Once Upon a Farm. Once Upon a Farm (Berkeley, CA) is recalling all lots and varieties of fruit-flavored Tractor Wheel Organic Toddler Soft-Baked bars due to reports that the composition of the Tractor Wheel toddler snack can rapidly hydrate into a dense, dry, and sticky mass upon contact with saliva and during chewing, which can result in a potential choking hazard for toddlers for ages 1.5-2.5 years old.",
-   "action": "Consumers who have purchased this recalled Once Upon a Farm Tractor Wheels product should not open the package or consume the products.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/once-upon-farm-recalls-all-lots-and-varieties-tractor-wheels-organic-toddler-soft-baked-bars-due",
-   "gtins": [
-    "810003512932",
-    "810003512840",
-    "810003512918",
-    "810003512925"
    ]
   }
  ]

@@ -1,8 +1,19 @@
 {
  "version": 2,
- "generated": "2026-12-17T09:40:47Z",
+ "generated": "2026-12-18T09:28:14Z",
  "country": "PT",
  "recalls": [
+  {
+   "id": "eu-rasff-pt-2026-11168",
+   "country": "PT",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "other",
+   "name": "Paté de pato / Fondant de foie",
+   "reason": "Presence of Abrus precatorius seeds in pâtés from Spain // Presencia de semillas de Abrus precatorius en patés procedentes de España",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893230"
+  },
   {
    "id": "eu-rasff-pt-2026-11105",
    "country": "PT",

@@ -1,8 +1,35 @@
 {
  "version": 2,
- "generated": "2026-12-17T09:40:47Z",
+ "generated": "2026-12-18T09:28:14Z",
  "country": "GB",
  "recalls": [
+  {
+   "id": "gb-fsa-aa-61-2026",
+   "country": "GB",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Madam Hong Soft Dried Papaya",
+   "reason": "Undeclared sulphites",
+   "details": "TK Maxx. Madam Hong Soft Dried Papaya 300g. Sulphites This product contains sulphites making it a possible health risk for anyone with a sensitivity to sulphur dioxide or sulphites",
+   "bestBefore": "10 August 2027",
+   "action": "If you have bought the above product and have a sensitivity to sulphur dioxide or sulphites, do not consume it. Instead, return it to where you bought it from for a full refund or replacement. For further information please contact 01923 473561 or customerservice@tjxeurope.com",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-61-2026"
+  },
+  {
+   "id": "gb-fsa-aa-62-2026",
+   "country": "GB",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Krispy Kreme Cookies and Kreme Doughnuts",
+   "reason": "Undeclared milk",
+   "details": "Krispy Kreme. Krispy Kreme Cookies and Kreme Doughnuts Individual doughnut. Milk This product contains milk making them a possible health risk for anyone with an allergy or intolerance to milk or milk constituents",
+   "action": "If you have bought the above product and have an allergy or intolerance to milk or milk constituents, do not eat it. Instead, return it to the store from where it was bought for a full refund. For further information, including the locations of stores affected, please contact customercare@krispykreme.co.uk or 01276 601170.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-62-2026"
+  },
   {
    "id": "gb-fsa-aa-60-2026",
    "country": "GB",

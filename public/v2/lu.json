@@ -1,8 +1,56 @@
 {
  "version": 2,
- "generated": "2026-12-17T09:40:47Z",
+ "generated": "2026-12-18T09:28:14Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-rappel-coquillages-vendues-en-vrac",
+   "country": "LU",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Coquillages (Clams)",
+   "reason": "Présence possible de Salmonella",
+   "details": "Période de vente : 11/12/2026 - 17/12/2026. Vente confirmée au Luxembourg par: Auchan. Une vente par d'autres exploitants ne peut être exclue.",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-coquillages-vendues-en-vrac.html"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-dattes-branchees-algerie-de-la-marque-el-riad",
+   "country": "LU",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Dattes branchées Algérie",
+   "brand": "El Riad",
+   "reason": "Teneur trop élevée en ochratoxine A (mycotoxine)",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "0263SED2026",
+   "bestBefore": "24/04/2028",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-dattes-branchees-algerie-de-la-marque-el-riad.html",
+   "gtins": [
+    "3580281223390"
+   ]
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-stracciatella-de-la-marque-nonno-nanni",
+   "country": "LU",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Stracciatella",
+   "brand": "NONNO NANNI",
+   "reason": "Présence possible de corps étranger de type verre ou plastique",
+   "details": "Période de vente : 12/12/2026 - 16/12/2026. Distribution dans des points de vente au Luxembourg.",
+   "lots": "934621",
+   "bestBefore": "21/12/2026",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-stracciatella-de-la-marque-nonno-nanni.html",
+   "gtins": [
+    "8007222205857"
+   ]
+  },
   {
    "id": "lu-alva-2026-12-rappel-tortilla-de-patatas-con-chorizo-auchan",
    "country": "LU",
@@ -377,18 +425,6 @@
    "gtins": [
     "8717703617092"
    ]
-  },
-  {
-   "id": "lu-alva-2026-11-rappel-chou-vert-frise-vendu-en-vrac",
-   "country": "LU",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Chou vert frisé",
-   "reason": "Teneur trop élevée en prothioconazole (résidu de pesticide)",
-   "details": "Période de vente : 14/10/2026 - 30/10/2026. Vente confirmée au Luxembourg par: La Grande Epicerie Massen. Une vente par d'autres exploitants ne peut être exclue.",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-chou-vert-frise-vendu-en-vrac.html"
   }
  ]
 }

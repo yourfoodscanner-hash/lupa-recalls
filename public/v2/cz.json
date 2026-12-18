@@ -1,8 +1,62 @@
 {
  "version": 2,
- "generated": "2026-12-17T09:40:47Z",
+ "generated": "2026-12-18T09:28:14Z",
  "country": "CZ",
  "recalls": [
+  {
+   "id": "cz-pranyr-202476",
+   "country": "CZ",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Jihočeský Eidam 30 %",
+   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní bílé a nazelenalé barvy viditelných pouhým okem přes obal potraviny",
+   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní bílé a nazelenalé barvy viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
+   "bestBefore": "17.01.2027",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202476"
+  },
+  {
+   "id": "cz-pranyr-202477",
+   "country": "CZ",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "other",
+   "name": "CBD COOKIES",
+   "reason": "V potravině byla prokázána přítomnost psychotropních látek tetrahydrocanabinol a ekvivalentů delta 9-THC",
+   "details": "V potravině byla prokázána přítomnost psychotropních látek tetrahydrocanabinol a ekvivalentů delta 9-THC. Použití omamných nebo psychotropních látek v potravinách je zakázáno.",
+   "lots": "Batch No. 10.12.27",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202477"
+  },
+  {
+   "id": "cz-pranyr-202478",
+   "country": "CZ",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Ranko Sýrové nitě neuzené, pařený sýr á 55 g",
+   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní modrošené, bílé oranžové a hnědé barvy viditelných pouhým okem přes obal potraviny",
+   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní modrošené, bílé oranžové a hnědé barvy viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
+   "lots": "04. 10. 2026",
+   "bestBefore": "04. 10. 2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202478"
+  },
+  {
+   "id": "cz-pranyr-202479",
+   "country": "CZ",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Ranko Sýrové nitě neuzené, pařený sýr á 55 g",
+   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní modrošené, bílé oranžové a hnědé barvy viditelných pouhým okem přes obal potraviny",
+   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní modrošené, bílé oranžové a hnědé barvy viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
+   "lots": "27. 09. 2026",
+   "bestBefore": "27. 09. 2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202479"
+  },
   {
    "id": "cz-pranyr-202358",
    "country": "CZ",
@@ -578,59 +632,6 @@
    "bestBefore": "03.2028",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202300"
-  },
-  {
-   "id": "cz-pranyr-202266",
-   "country": "CZ",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "EN: PIPER LALOT; DU: PIPER LOLOT",
-   "reason": "V potravině byl překročen maximální limit reziduí pesticidů chlorfluazuron téměř sedminásobně, clothianidin pětinásobně, dinotefuran více než šestinásobně…",
-   "details": "V potravině byl překročen maximální limit reziduí pesticidů chlorfluazuron téměř sedminásobně, clothianidin pětinásobně, dinotefuran více než šestinásobně, flubendiamid více než pětinásobně, fosthiazate více než trojnásobně, hexaconazole sedminásobně, imidacloprid více než dvojnásobně, paclobutrazol více než šestinásobně, thiametoxam devítinásobně a fenobucarb téměř čtyřnásobně.",
-   "lots": "LOT: 069",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202266"
-  },
-  {
-   "id": "cz-pranyr-202296",
-   "country": "CZ",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Drobenkový koláč",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní šedobílé a černé barvy viditelných pouhým okem",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní šedobílé a černé barvy viditelných pouhým okem. Potravina byla seschlá, okoralá a nepůsobila čerstvě. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "bestBefore": "neznámo",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202296"
-  },
-  {
-   "id": "cz-pranyr-202312",
-   "country": "CZ",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Secalo a.s. křupky Sýrovo - paprikové",
-   "reason": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti",
-   "details": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení. Potravina měla prošlé datum minimální trvanlivosti. Výskyt škůdců byl zjištěn i na provozovně.",
-   "bestBefore": "06.09.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202312"
-  },
-  {
-   "id": "cz-pranyr-202313",
-   "country": "CZ",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Vitana LOUPANÁ RÝŽE 8x VARNÝ SÁČEK",
-   "reason": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti",
-   "details": "Uvnitř výrobku byl zjištěn výskyt škůdců a stopy po jejich činnosti. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení. Výskyt škůdců byl zjištěn i na provozovně.",
-   "lots": "L2500322",
-   "bestBefore": "22.03.2027",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202313"
   }
  ]
 }

@@ -1,8 +1,37 @@
 {
  "version": 2,
- "generated": "2026-12-17T09:40:47Z",
+ "generated": "2026-12-18T09:28:14Z",
  "country": "DK",
  "recalls": [
+  {
+   "id": "dk-fvst-2026-dec-giftige-froe-i-andepate",
+   "country": "DK",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "other",
+   "name": "Risiko for forekomst af giftige frø",
+   "reason": "Da der er risiko for forekomst af frø fra planten Abrus precatorius* L",
+   "details": "Produkt: Andepaté med fire slags peberkorn; LOT: 480126133, 480126162, 450526338, 490626100, 480126162, 440526159; Vægt: 100 g og 125 g; Bedst før: 29/12/2026, 05/01/2027, 22/01/2027, 03/02/2027",
+   "lots": "480126133, 480126162, 450526338, 490626100, 440526159",
+   "bestBefore": "29/12/2026, 05/01/2027, 22/01/2027, 03/02/2027",
+   "action": "Har du produktet bør du levere det tilbage hvor det er købt, eller kassere det. Hvis man har spist produktet, og man oplever symptomer så som kraftig diarre, mavesmerter og kvalme, bør man kontakte egen læge.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/giftige-froe-i-andepate"
+  },
+  {
+   "id": "dk-fvst-2026-dec-tilbagekald-risiko-for-salmonella-i-peking-and",
+   "country": "DK",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Risiko for Salmonella i andebryst og lår",
+   "reason": "Symptomerne på infektion med Salmonella er diarré, mavesmerter, feber, hovedpine og eventuelt kvalme og opkast",
+   "details": "Pekingandelår og Pekingandebryst på frost; Mærket Culinea; Bedst før: 29.10.2028; Fersk Pekingand lår 225-275 g; Fersk Pekingand brystfilet med skind 225-275 g; Bedst før: 11.11-2026",
+   "bestBefore": "29.10.2028",
+   "action": "Har du produktet, bør du enten levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-salmonella-i-peking-and"
+  },
   {
    "id": "dk-fvst-2026-dec-tilbagekald-risiko-for-rengoerningsrester-i-rugbroed",
    "country": "DK",
@@ -151,19 +180,6 @@
     "5712876523587",
     "5712871868133"
    ]
-  },
-  {
-   "id": "dk-fvst-2026-nov-tilbagekald-risiko-for-salmonella-i-peking-and",
-   "country": "DK",
-   "published": "2026-11-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Risiko for Salmonella i andebryst og lår",
-   "reason": "Produktet kan nedfryses, og der er påvist Salmonella i produktet",
-   "details": "Fersk Pekingand lår 225-275 g; Fersk Pekingand brystfilet med skind 225-275 g; Bedst før: 11.11-2026",
-   "action": "Har du produktet, bør du enten levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-risiko-for-salmonella-i-peking-and"
   },
   {
    "id": "dk-fvst-2026-nov-tilbagekald-fund-af-biller-i-fine-aerter",
