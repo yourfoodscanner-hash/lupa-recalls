@@ -1,8 +1,31 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0113",
+   "country": "FR",
+   "published": "2026-12-18",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Territoire eau de parfum",
+   "brand": "Territoire",
+   "reason": "Ingrédients dangereux ¤butylphenyl methylpropional / lilial¤hydroxyisohexyl 3-cyclohexene carboxaldéhyde",
+   "details": "Risque chimique",
+   "action": "Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24342/interne",
+   "gtins": [
+    "0752084306461",
+    "0752084307819",
+    "0752084308953",
+    "0752084309516",
+    "0752084311014",
+    "0752084311021",
+    "0752084311038"
+   ]
+  },
   {
    "id": "fr-rc-2026-12-0143",
    "country": "FR",
@@ -2307,8 +2330,7 @@
     "3760148070545",
     "3760148070569",
     "3760148070736"
-   ],
-   "group": "gtin-3760148070026"
+   ]
   },
   {
    "id": "fr-rc-2026-11-0129",
@@ -3685,91 +3707,6 @@
    "action": "Ne plus consommer. Rapporter le produit au point de vente.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24015/interne"
-  },
-  {
-   "id": "fr-rc-2026-10-0246",
-   "country": "FR",
-   "published": "2026-11-03",
-   "category": "cosmetic",
-   "hazard": "other",
-   "name": "Actif'volum - renforçateur capillaire-lotion sans rinçage - flacon de 150 ml",
-   "brand": "Orthemius",
-   "reason": "Contrôle qualité",
-   "details": "Brûlures",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23919/interne",
-   "gtins": [
-    "3700517810501"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0008",
-   "country": "FR",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Thon longe",
-   "reason": "Présence d'histamine",
-   "details": "Toxines endogènes : histamine",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23987/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0009",
-   "country": "FR",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Morteau cuite",
-   "brand": "Salaison Premier Plateau",
-   "reason": "Présence de listéria monocytogènes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23988/interne",
-   "gtins": [
-    "3760380442124",
-    "3760380442148"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0015",
-   "country": "FR",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "other",
-   "name": "Foie gras 150g - foie gras 50g - confit de foie de porc 180g",
-   "brand": "La Drosera Gourmande",
-   "reason": "Résultats d'analyse de stabilité non-conforme",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23994/interne",
-   "gtins": [
-    "3760148070026",
-    "3760148070439",
-    "3760148070736"
-   ],
-   "group": "gtin-3760148070026"
-  },
-  {
-   "id": "fr-rc-2026-11-0020",
-   "country": "FR",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Cheesecake framboise rose 125g",
-   "brand": "Daily Monop",
-   "reason": "Détection d’un défaut d’étiquetage ne mentionnant pas la présence de gluten. les informations de la contre étiquette sont erronées (mauvaise dénomination produ…",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24000/interne",
-   "gtins": [
-    "3350033827974"
-   ]
   }
  ]
 }

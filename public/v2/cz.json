@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "CZ",
  "recalls": [
   {
@@ -590,48 +590,6 @@
    "bestBefore": "10.08.2026",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202348"
-  },
-  {
-   "id": "cz-pranyr-202287",
-   "country": "CZ",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "KUŘECÍ ZADNÍ ČTVRTKY",
-   "reason": "V potravině byla zjištěna přítomnost patogenní bakterie Salmonella Infantis , která může způsobit onemocnění - salmonelózu",
-   "details": "V potravině byla zjištěna přítomnost patogenní bakterie Salmonella Infantis , která může způsobit onemocnění - salmonelózu.",
-   "lots": "0092111186",
-   "bestBefore": "09.08.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202287"
-  },
-  {
-   "id": "cz-pranyr-202299",
-   "country": "CZ",
-   "published": "2026-11-03",
-   "category": "baby",
-   "hazard": "toxin",
-   "name": "Allnature BIO Dětský čaj Průdušky se slézem. BIO Dětský čaj PRŮDUŠKOVÝ.",
-   "reason": "V potravině byl překročen legislativní limit pro obsah kontaminujících látek - pyrolizidinových alkaloidů",
-   "details": "V potravině byl překročen legislativní limit pro obsah kontaminujících látek - pyrolizidinových alkaloidů.",
-   "lots": "VPC002377A",
-   "bestBefore": "10.2027",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202299"
-  },
-  {
-   "id": "cz-pranyr-202300",
-   "country": "CZ",
-   "published": "2026-11-03",
-   "category": "baby",
-   "hazard": "toxin",
-   "name": "Allnature BIO Dětský čaj Průdušky se slézem. BIO Dětský čaj PRŮDUŠKOVÝ.",
-   "reason": "V potravině byl překročen legislativní limit pro obsah kontaminujících látek - pyrolizidinových alkaloidů",
-   "details": "V potravině byl překročen legislativní limit pro obsah kontaminujících látek - pyrolizidinových alkaloidů.",
-   "lots": "VPC003060C",
-   "bestBefore": "03.2028",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202300"
   }
  ]
 }

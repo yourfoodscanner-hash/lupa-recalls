@@ -1,8 +1,27 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-0t5pu4d",
+   "country": "US",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "other",
+   "name": "GoMacro Cherries + Berries MacroBar & Breakfast Variety Pack",
+   "reason": "May contain cherry pits or pit fragments, presenting a potential choking risk or cause a dental injury",
+   "details": "GoMacro. December 17, 2026 – GoMacro, Viola, WI is voluntarily recalling four lots of its Cherries + Berries MacroBar (2 oz) and five lots of its Breakfast Variety Packs because the recalled Cherries + Berries MacroBars (including those in the recalled Breakfast Variety Packs) may contain cherry pits or pit fragments and could present a choking risk or cause a dental injury. GoMacro is working with its retail partners to remove affected products from shelves.",
+   "lots": "7099, 1163, 7130, 7146, 7148, 7149, 7150, 7151, 7152",
+   "bestBefore": "June 5, 2027, June 12, 2027, July 9, 2027, July 29, 2027, March 6, 2027, June 3, 2027, June 13, 2027",
+   "action": "You should discard the product or you can return the product to the retailer where you purchased it for a full refund.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-and-breakfast-variety-pack-due",
+   "gtins": [
+    "181945000826",
+    "853555006382"
+   ]
+  },
   {
    "id": "us-fda-amys-kitchen-llc-recalls-gluten-free-breakfast-tofu-scramble-wrap-0re5vm7",
    "country": "US",
@@ -1059,27 +1078,6 @@
    "bestBefore": "04/15/2028, 04/16/2028, 04/17/2028, 04/28/2026, 04/30/2028, 05/08/2028",
    "source": "U.S. Food and Drug Administration (FDA)",
    "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99961&limit=100"
-  },
-  {
-   "id": "us-fda-snack-right-super-foods-inc-dba-brads-raw-chips-recalls-brads-cru-051t3cl",
-   "country": "US",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Brad’s Crunchy Kale and Veggie Chips Kale",
-   "reason": "Product may contain thallium",
-   "details": "Snack Right Super Foods dba Brad’s Raw Chips. Coral Gables, FL - Snack Right Super Foods, Inc., doing business as Brad's Raw Chips, is recalling certain Brad's Plant Based Crunchy Kale (2 oz) and Brad's Veggie Chips Kale (3 oz) products because they may contain thallium.",
-   "lots": "33525-1, 33525-2, 33525-3, 34525-1, 35125-2, 35025-3, 29425-1, 33225-3, 33325-2, 33425-1",
-   "bestBefore": "February 1, 2027, February 11, 2027, February 17, 2027, February 16, 2027, December 21, 2026, January 28, 2027…",
-   "action": "Consumers who have purchased any of the products listed above should stop consuming them immediately and discard the product.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/snack-right-super-foods-inc-dba-brads-raw-chips-recalls-brads-crunchy-kale-veggie-chips-due",
-   "gtins": [
-    "813104021679",
-    "813104021877",
-    "813104020726",
-    "854615002054"
-   ]
   }
  ]
 }

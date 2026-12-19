@@ -1,8 +1,37 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-rappel-confiture-nostalgie-figues-de-la-marque-materne",
+   "country": "LU",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Confiture Nostalgie Figues",
+   "brand": "Materne",
+   "reason": "Présence possible de corps étranger de type verre",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "2708260001",
+   "bestBefore": "26/08/2028",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-confiture-nostalgie-figues-de-la-marque-materne.html"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-fromage-brebis-piment-espelette-de-la-marque-la-leyenda",
+   "country": "LU",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Fromage Brebis Piment Espelette",
+   "brand": "La Leyenda",
+   "reason": "Présence possible de Listeria monocytogenes",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "bestBefore": "18/07/2027 - 25/07/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-fromage-brebis-piment-espelette-de-la-marque-la-leyenda.html"
+  },
   {
    "id": "lu-alva-2026-12-rappel-coquillages-vendues-en-vrac",
    "country": "LU",
@@ -407,24 +436,6 @@
    "bestBefore": "03/06/2027 - 13/07/2027",
    "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-salatkerne-mix-de-la-marque-alnatura.html"
-  },
-  {
-   "id": "lu-alva-2026-11-rappel-wasabi-rice-crackers-de-la-marque-golden-turtle",
-   "country": "LU",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi Rice Crackers",
-   "brand": "Golden Turtle",
-   "reason": "Teneur trop élevée en MCPDs, glycidol et leurs esters (Contaminants industriels)",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "04571",
-   "bestBefore": "02/02/2028 ; 24/02/2027 ; 19/03/2027 ; 18/05/2027 ; 05/06/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-wasabi-rice-crackers-de-la-marque-golden-turtle.html",
-   "gtins": [
-    "8717703617092"
-   ]
   }
  ]
 }

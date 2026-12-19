@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "GB",
  "recalls": [
+  {
+   "id": "gb-fsa-aa-56-2026-update-1",
+   "country": "GB",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Jacob’s Cracker Crisps Sea Salt & Balsamic Vinegar, Jacob's Bites Smoked Paprika, Jacob's Bites Salt & Vinegar, Jacob's Bites Frank's Red Hot, Penguin Bites…",
+   "reason": "Undeclared milk",
+   "details": "Update 1 - Pladis. Jacob’s Cracker Crisps Sea Salt & Balsamic Vinegar 150g; Jacob's Bites Smoked Paprika 125g; Jacob's Bites Salt & Vinegar 125g; Jacob's Bites Frank's Red Hot 125g; Penguin Bites Lightly Salted Flavour Baked Snack Crackers 125g; Penguin Bites Salt & Vinegar Flavour Baked Snack Crackers 125g. Allergens: Milk These products contain milk making them a possible health risk for anyone with an allergy or intolerance to milk or milk constituents",
+   "bestBefore": "1 May 2027 29 May 2027; 23 January 2027 13 February 2027 17 April 2027 08 May 2027 29 May 2027; 13 March 2027 24 April…",
+   "action": "If you have bought the above products and have an allergy or intolerance to milk or milk constituents do not eat them. Instead, return them to the store where you bought them from for a full refund or contact the Pladis Consumer Care team for support on UK 0800 456 7372, or consumerservices@pladisglobal.com.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-56-2026-update-1"
+  },
   {
    "id": "gb-fsa-aa-61-2026",
    "country": "GB",

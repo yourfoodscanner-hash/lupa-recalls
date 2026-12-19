@@ -1,8 +1,91 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-261218-09-sl-karlsberg-stubbi",
+   "country": "DE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "label",
+   "name": "Bier der Marke Karlsberg Urpils Stubbi",
+   "reason": "Sonstige Gründe",
+   "details": "Es kann nicht ausgeschlossen werden, dass Verbraucher aufgrund der fehlerhaften Kennzeichnung ungewollt ein alkoholhaltiges Bier zu sich nehmen.",
+   "lots": "L26 K7",
+   "bestBefore": "Mindestens haltbar bis Ende Mai 2027",
+   "action": "Kunden, die dieses Produkt erworben haben, können dieses an ihrer Einkaufsstelle zurückgeben. Der Kaufpreis ist auch ohne Vorlage des Kassenbons zu erstatten.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_09_SL_Karlsberg_Stubbi/261218_09_Karlsberg_Stubbi_Meldung.html",
+   "gtins": [
+    "4002631019037"
+   ]
+  },
+  {
+   "id": "de-lmw-261218-10-sh-mochi",
+   "country": "DE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "other",
+   "name": "Mochi mit Kokos-Pandan-Geschmack, 180 Gramm",
+   "reason": "Sonstige Gründe",
+   "details": "In dem Produkt wurden Lebensmittelzusatzstoffe (Sorbinsäure-Kaliumsorbat) und Farbstoffe (E102 sowie E133) festgestellt, die in dem Produkt unzulässig sind.",
+   "bestBefore": "10.10.2027",
+   "action": "Bitte bringen Sie das Produkt zurück. Der Verkaufspreis wird Ihnen erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_10_SH_Mochi/261218_10_SH_Mochi.html"
+  },
+  {
+   "id": "de-lmw-261218-11-ni-fenchelsalami-150-gramm",
+   "country": "DE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Fenchelsalami 150 Gramm",
+   "reason": "Fremdkörper",
+   "details": "Trotz aller Sorgfalt in der Produktion kann nicht vollständig ausgeschlossen werden, dass in einzelnen Packungen mit den betroffenen Produktdaten Fremdkörper (Metall) enthalten sein können. Von einem Verzehr des Produktes mit den Produktdaten wird daher dringend abgeraten.",
+   "lots": "3819988, 3819989, 3819990, 3819991, 3815793, 3825794, 3825795",
+   "bestBefore": "Betroffenes Mindesthaltbarkeitsdatum/Chargennummer: 25.12.2026 / 3819988 29.12.2026 / 3819989 01.01.2027 / 3819990…",
+   "action": "Verbraucherinnen und Verbraucher, die das Produkt mit einem der genannten Produktdaten gekauft haben, können dieses in ihrer Einkaufsstätte zurückgeben. Auch ohne Vorlage des Kassenbons erhalten sie den Kaufpreis erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_11_NI_Fenchelsalami_150_Gramm_/261218_11_NI_Fenchelsalami_150_Gramm_.html",
+   "gtins": [
+    "4031829235218"
+   ]
+  },
+  {
+   "id": "de-lmw-261218-12-bw-haselnuss-creme",
+   "country": "DE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Haselnuss Creme 220 Gramm",
+   "reason": "Allergene",
+   "details": "Das Produkt enthält das nicht deklarierte Allergen Erdnuss.",
+   "lots": "Chargennummern: 20052025, 03042025",
+   "bestBefore": "Mindesthaltbarkeitsdatum: 20.05.2027 und 03.04.2027",
+   "action": "Kundinnen und Kunden mit Erdnussallergie werden gebeten, das betroffene Produkt nicht zu verzehren. Bitte bringen Sie das Produkt zu der Verkaufsstelle zurück, bei der Sie es gekauft haben. Der Kaufpreis wird selbstverständlich erstattet, auch ohne Vorlage des Kassenbons.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_12_BW_Haselnuss_Creme/261218_12_BW_Haselnuss_Creme.html",
+   "gtins": [
+    "4251871711540"
+   ]
+  },
+  {
+   "id": "de-lmw-261218-13-bw-schweinesalami-mit-kaese",
+   "country": "DE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Mini-Schweinesalami",
+   "reason": "Krankheitserreger",
+   "details": "Nachweis von Listeria monocytogenes (im Käse)",
+   "lots": "L-41620; L-42620; L-44620",
+   "bestBefore": "L-41620 - mindestens haltbar bis 11.12.2026-15.12.2026 Los L-42620 - mindestens haltbar bis 14.12.2026-22.12.2026 Los…",
+   "action": "Das Produkt kann zurückgegeben werden, der Kaufpreis wird erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_13_BW_Schweinesalami_mit_Kaese/261218_13_BW_Schweineminisalami.html"
+  },
   {
    "id": "de-lmw-261216-08-th-knackwurst-ohne-kuemmel",
    "country": "DE",

@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "CH",
  "recalls": [
+  {
+   "id": "ch-recallswiss-1220",
+   "country": "CH",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Getrocknete Aprikosen",
+   "reason": "Nicht deklarierter Sulfite / Schwefeldioxid",
+   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Import Amiri GmbH das Produkt «Getrocknete Aprikosen (falsch etikettiert als Getrocknete Aprikosenblätter)» wegen nicht deklarierter Sulfite / Schwefeldioxid zurück.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1220"
+  },
   {
    "id": "ch-recallswiss-1219",
    "country": "CH",

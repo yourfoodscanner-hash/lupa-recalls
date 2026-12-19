@@ -1,8 +1,24 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "HU",
  "recalls": [
+  {
+   "id": "hu-nebih-2879602030",
+   "country": "HU",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "other",
+   "name": "Xi Zhi Lang márkájú zselés édesség, több ízben (narancs, őszibarack, szőlő, ananász, licsi)",
+   "brand": "jú zselés édesség",
+   "reason": "A termékben nem engedélyezett adalékanyag jelenléte (fulladásveszély kockázata)",
+   "lots": "C73",
+   "bestBefore": "08/05/2027",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el! A termék fogyasztása fulladást okozhat gyermekeknél.",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879602030",
+   "group": "rasff-2026-10962"
+  },
   {
    "id": "hu-nebih-2879560784",
    "country": "HU",

@@ -1,8 +1,38 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "DK",
  "recalls": [
+  {
+   "id": "dk-fvst-2026-dec-plastfragmenter-i-oksekoedsprodukter",
+   "country": "DK",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "other",
+   "name": "Risiko for plastfragmenter i oksekødsprodukter",
+   "reason": "Der er risiko for blå plastikstykker i produkterne, hvilket gør produktet uegnet som fødevare",
+   "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor det er købt, eller at kassere det.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/plastfragmenter-i-oksekoedsprodukter"
+  },
+  {
+   "id": "dk-fvst-2026-dec-tilbagekald-kamille-the",
+   "country": "DK",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "For højt indhold af pyrrolizidin alkaloider i kamille the",
+   "reason": "Fødevarer med et højt indhold af pyrrolizidin alkaloider kan være skadelige for dig, hvis du spiser eller drikker dem ofte",
+   "details": "Produktnavn: CT Chamomile 20est NRC; Størrelse: 20 breve; Stregkode: 5021991941726; Lotnummer: L14 135; Mindst holdbar til: 10.11.2028",
+   "lots": "L14 135",
+   "bestBefore": "10.11.2028",
+   "action": "Har du produktet, bør du kassere det, eller levere det tilbage hvor det er købt.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-kamille-the",
+   "gtins": [
+    "5021991941726"
+   ]
+  },
   {
    "id": "dk-fvst-2026-dec-giftige-froe-i-andepate",
    "country": "DK",

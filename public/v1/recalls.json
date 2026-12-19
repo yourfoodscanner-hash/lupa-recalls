@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "recalls": [
   {
    "id": "cz-pranyr-202476",
@@ -55,6 +55,285 @@
    "bestBefore": "27. 09. 2026",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202479"
+  },
+  {
+   "id": "de-lmw-261218-09-sl-karlsberg-stubbi",
+   "country": "DE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "label",
+   "name": "Bier der Marke Karlsberg Urpils Stubbi",
+   "reason": "Sonstige Gründe",
+   "details": "Es kann nicht ausgeschlossen werden, dass Verbraucher aufgrund der fehlerhaften Kennzeichnung ungewollt ein alkoholhaltiges Bier zu sich nehmen.",
+   "lots": "L26 K7",
+   "bestBefore": "Mindestens haltbar bis Ende Mai 2027",
+   "action": "Kunden, die dieses Produkt erworben haben, können dieses an ihrer Einkaufsstelle zurückgeben. Der Kaufpreis ist auch ohne Vorlage des Kassenbons zu erstatten.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_09_SL_Karlsberg_Stubbi/261218_09_Karlsberg_Stubbi_Meldung.html",
+   "gtins": [
+    "4002631019037"
+   ]
+  },
+  {
+   "id": "de-lmw-261218-10-sh-mochi",
+   "country": "DE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "other",
+   "name": "Mochi mit Kokos-Pandan-Geschmack, 180 Gramm",
+   "reason": "Sonstige Gründe",
+   "details": "In dem Produkt wurden Lebensmittelzusatzstoffe (Sorbinsäure-Kaliumsorbat) und Farbstoffe (E102 sowie E133) festgestellt, die in dem Produkt unzulässig sind.",
+   "bestBefore": "10.10.2027",
+   "action": "Bitte bringen Sie das Produkt zurück. Der Verkaufspreis wird Ihnen erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_10_SH_Mochi/261218_10_SH_Mochi.html"
+  },
+  {
+   "id": "de-lmw-261218-11-ni-fenchelsalami-150-gramm",
+   "country": "DE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Fenchelsalami 150 Gramm",
+   "reason": "Fremdkörper",
+   "details": "Trotz aller Sorgfalt in der Produktion kann nicht vollständig ausgeschlossen werden, dass in einzelnen Packungen mit den betroffenen Produktdaten Fremdkörper (Metall) enthalten sein können. Von einem Verzehr des Produktes mit den Produktdaten wird daher dringend abgeraten.",
+   "lots": "3819988, 3819989, 3819990, 3819991, 3815793, 3825794, 3825795",
+   "bestBefore": "Betroffenes Mindesthaltbarkeitsdatum/Chargennummer: 25.12.2026 / 3819988 29.12.2026 / 3819989 01.01.2027 / 3819990…",
+   "action": "Verbraucherinnen und Verbraucher, die das Produkt mit einem der genannten Produktdaten gekauft haben, können dieses in ihrer Einkaufsstätte zurückgeben. Auch ohne Vorlage des Kassenbons erhalten sie den Kaufpreis erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_11_NI_Fenchelsalami_150_Gramm_/261218_11_NI_Fenchelsalami_150_Gramm_.html",
+   "gtins": [
+    "4031829235218"
+   ]
+  },
+  {
+   "id": "de-lmw-261218-12-bw-haselnuss-creme",
+   "country": "DE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Haselnuss Creme 220 Gramm",
+   "reason": "Allergene",
+   "details": "Das Produkt enthält das nicht deklarierte Allergen Erdnuss.",
+   "lots": "Chargennummern: 20052025, 03042025",
+   "bestBefore": "Mindesthaltbarkeitsdatum: 20.05.2027 und 03.04.2027",
+   "action": "Kundinnen und Kunden mit Erdnussallergie werden gebeten, das betroffene Produkt nicht zu verzehren. Bitte bringen Sie das Produkt zu der Verkaufsstelle zurück, bei der Sie es gekauft haben. Der Kaufpreis wird selbstverständlich erstattet, auch ohne Vorlage des Kassenbons.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_12_BW_Haselnuss_Creme/261218_12_BW_Haselnuss_Creme.html",
+   "gtins": [
+    "4251871711540"
+   ]
+  },
+  {
+   "id": "de-lmw-261218-13-bw-schweinesalami-mit-kaese",
+   "country": "DE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Mini-Schweinesalami",
+   "reason": "Krankheitserreger",
+   "details": "Nachweis von Listeria monocytogenes (im Käse)",
+   "lots": "L-41620; L-42620; L-44620",
+   "bestBefore": "L-41620 - mindestens haltbar bis 11.12.2026-15.12.2026 Los L-42620 - mindestens haltbar bis 14.12.2026-22.12.2026 Los…",
+   "action": "Das Produkt kann zurückgegeben werden, der Kaufpreis wird erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_13_BW_Schweinesalami_mit_Kaese/261218_13_BW_Schweineminisalami.html"
+  },
+  {
+   "id": "dk-fvst-2026-dec-plastfragmenter-i-oksekoedsprodukter",
+   "country": "DK",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "other",
+   "name": "Risiko for plastfragmenter i oksekødsprodukter",
+   "reason": "Der er risiko for blå plastikstykker i produkterne, hvilket gør produktet uegnet som fødevare",
+   "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor det er købt, eller at kassere det.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/plastfragmenter-i-oksekoedsprodukter"
+  },
+  {
+   "id": "dk-fvst-2026-dec-tilbagekald-kamille-the",
+   "country": "DK",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "For højt indhold af pyrrolizidin alkaloider i kamille the",
+   "reason": "Fødevarer med et højt indhold af pyrrolizidin alkaloider kan være skadelige for dig, hvis du spiser eller drikker dem ofte",
+   "details": "Produktnavn: CT Chamomile 20est NRC; Størrelse: 20 breve; Stregkode: 5021991941726; Lotnummer: L14 135; Mindst holdbar til: 10.11.2028",
+   "lots": "L14 135",
+   "bestBefore": "10.11.2028",
+   "action": "Har du produktet, bør du kassere det, eller levere det tilbage hvor det er købt.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-kamille-the",
+   "gtins": [
+    "5021991941726"
+   ]
+  },
+  {
+   "id": "eu-rasff-bg-2026-11290",
+   "country": "BG",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Rice Cakes",
+   "reason": "Foreign bodies (worms) in rice cakes from Bulgaria",
+   "details": "worm (foreign body) - foreign bodies / physical danger",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893755"
+  },
+  {
+   "id": "fr-rc-2026-12-0113",
+   "country": "FR",
+   "published": "2026-12-18",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Territoire eau de parfum",
+   "brand": "Territoire",
+   "reason": "Ingrédients dangereux ¤butylphenyl methylpropional / lilial¤hydroxyisohexyl 3-cyclohexene carboxaldéhyde",
+   "details": "Risque chimique",
+   "action": "Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24342/interne",
+   "gtins": [
+    "0752084306461",
+    "0752084307819",
+    "0752084308953",
+    "0752084309516",
+    "0752084311014",
+    "0752084311021",
+    "0752084311038"
+   ]
+  },
+  {
+   "id": "hu-nebih-2879602030",
+   "country": "HU",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "other",
+   "name": "Xi Zhi Lang márkájú zselés édesség, több ízben (narancs, őszibarack, szőlő, ananász, licsi)",
+   "brand": "jú zselés édesség",
+   "reason": "A termékben nem engedélyezett adalékanyag jelenléte (fulladásveszély kockázata)",
+   "lots": "C73",
+   "bestBefore": "08/05/2027",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el! A termék fogyasztása fulladást okozhat gyermekeknél.",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879602030",
+   "group": "rasff-2026-10962"
+  },
+  {
+   "id": "ie-fsai-a-incorrectly-declared-allergens-in-specific-batches",
+   "country": "IE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Golden Bites Food Ham & Cheese Croquet, Golden Bites Food Chocolate Churros",
+   "reason": "Incorrectly declared allergens",
+   "details": "The above batches of Golden Bites Food Ham & Cheese Croquet and Golden Bites Food Chocolate Churros contain allergens which are not correctly emphasised in the lists of ingredients (please see table below for full details)",
+   "action": "This may make the batches unsafe for consumers who are allergic to or intolerant of cereals containing gluten (wheat), milk, soya and/or nuts (hazelnuts), and therefore, these consumers should not eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/incorrectly-declared-allergens-in-specific-batches"
+  },
+  {
+   "id": "ie-fsai-a-possible-presence-of-prawn-in-a-batch-of-dunnes-st",
+   "country": "IE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Dunnes Stores Crispy Battered Salt & Vinegar Irish Haddock Goujons",
+   "reason": "Possible presence of prawn",
+   "details": "The above batch of Dunnes Stores Crispy Battered Salt & Vinegar Irish Haddock Goujons may contain crustaceans (prawns) which are not declared on the list of ingredients",
+   "lots": "34309",
+   "bestBefore": "16/12/2026",
+   "action": "This may make the batch unsafe for consumers who are allergic to or intolerant of crustaceans (prawns) and therefore, these consumers should not eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/possible-presence-of-prawn-in-a-batch-of-dunnes-st"
+  },
+  {
+   "id": "ie-fsai-recall-of-a-specific-batch-of-higher-nature-red-st",
+   "country": "IE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "other",
+   "name": "Higher Nature Red Sterol Complex",
+   "reason": "Elevated level of monacolin K",
+   "details": "Monocolins, including monacolin K, are cholesterol-lowering compounds produced by Monascus fungi. People who consume monacolin K from supplements in an amount greater than 3 mg per day may experience several adverse effects. These adverse effects include gastrointestinal disorders e.g. diarrhoea, nausea and abdominal pain, musculoskeletal and connective tissue disorders e.g. myalgia, hepatobiliary disorders and skin and subcutaneous tissue disorders.",
+   "lots": "144293/1",
+   "bestBefore": "11/2028",
+   "action": "Consumers are advised not to eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-specific-batch-of-higher-nature-red-st"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-confiture-nostalgie-figues-de-la-marque-materne",
+   "country": "LU",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Confiture Nostalgie Figues",
+   "brand": "Materne",
+   "reason": "Présence possible de corps étranger de type verre",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "2708260001",
+   "bestBefore": "26/08/2028",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-confiture-nostalgie-figues-de-la-marque-materne.html"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-fromage-brebis-piment-espelette-de-la-marque-la-leyenda",
+   "country": "LU",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Fromage Brebis Piment Espelette",
+   "brand": "La Leyenda",
+   "reason": "Présence possible de Listeria monocytogenes",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "bestBefore": "18/07/2027 - 25/07/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-fromage-brebis-piment-espelette-de-la-marque-la-leyenda.html"
+  },
+  {
+   "id": "pl-gis-aktualizacja-ostrzezenia-publicznego-z-dnia-26112026-dotyczacego-0knu5zq",
+   "country": "PL",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "K-Classic a'la Matjas Filety śledziowe solone w oleju",
+   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w filetach śledziowych w oleju",
+   "details": "Główny Inspektorat Sanitarny został poinformowany o prowadzonym przez producenta SEKO S.A. oraz Kaufland Polska Markety sp. z o.o. sp. j. wycofaniu kolejnych partii filetów śledziowych w oleju ze względu na wykrycie Listeria monocytogenes w badaniach właścicielskich. Produkt objęty wycofaniem był sprzedawany w sklepach Kaufland. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
+   "action": "Nie należy spożywać partii produktu wskazanych w komunikacie",
+   "source": "Główny Inspektorat Sanitarny",
+   "url": "https://www.gov.pl/web/gis/aktualizacja-ostrzezenia-publicznego-z-dnia-26112026-dotyczacego-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-filetach-sledziowych-w-oleju"
+  },
+  {
+   "id": "pl-gis-stwierdzenie-tetrahydrokannabinolu-thc-i-kanabidiolu-cbd-w-suplem-0n0nx2x",
+   "country": "PL",
+   "published": "2026-12-18",
+   "category": "supplement",
+   "hazard": "other",
+   "name": "IN Żelki konopne | Ananas 140 g",
+   "reason": "Stwierdzenie tetrahydrokannabinolu (THC) i kanabidiolu (CBD) w suplementach diety",
+   "details": "W wyniku kontroli urzędowej Państwowej Inspekcji Sanitarnej wykryto THC i CBD we wskazanych poniżej partiach produktów. Zgodnie z oceną ryzyka opracowaną przez ekspertów Narodowego Instytutu Zdrowia Publicznego PZH – Państwowego Instytutu Badawczego wszystkie analizowane suplementy diety o podanych poniżej numerach partii stwarzają istotne zagrożenie dla zdrowia konsumentów.",
+   "bestBefore": "01.05.2027, 01.06.2027, 01.07.2027",
+   "action": "Nie należy spożywać partii produktów określonych w tym komunikacie",
+   "source": "Główny Inspektorat Sanitarny",
+   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-stwierdzenie-tetrahydrokannabinolu-thc-i-kanabidiolu-cbd-w-suplementach-diety"
+  },
+  {
+   "id": "si-gov-zitne-coko-kroglice",
+   "country": "SI",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "label",
+   "name": "Žitne čoko kroglice",
+   "brand": "Dolciando",
+   "reason": "Živilo vsebuje sojine beljakovine, ki niso navedene na deklaraciji",
+   "details": "Živilo vsebuje sojine beljakovine, ki niso navedene na deklaraciji. Ugotovljena vsebnost sojinih beljakovin predstavlja tveganje za potrošnike z alergijo na sojo.",
+   "lots": "44826",
+   "bestBefore": "26.11.2027",
+   "action": "Potrošnikom občutljivim na sojine beljakovine svetujemo, da živilo ne zaužijejo in ga vrnejo na mesto nakupa. Živilo ne predstavlja tveganja za običajnega potrošnika.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/zitne-coko-kroglice/"
   },
   {
    "id": "be-favv-terugroeping-door-messancydis",
@@ -116,6 +395,18 @@
    "action": "Har du produktet, bør du enten levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
    "source": "Fødevarestyrelsen",
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-salmonella-i-peking-and"
+  },
+  {
+   "id": "eu-rasff-it-2026-11272",
+   "country": "IT",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Organic almond butter",
+   "reason": "Aflatoxins in organic almond butter from France",
+   "details": "Aflatoxin B1 - mycotoxins; aflatoxin total - mycotoxins",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893962"
   },
   {
    "id": "lu-alva-2026-12-rappel-coquillages-vendues-en-vrac",
@@ -289,12 +580,12 @@
    "published": "2026-12-16",
    "category": "food",
    "hazard": "other",
-   "name": "Paté",
-   "reason": "Presencia de semillas de Abrus precatorius",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Cataluña, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la presencia de semillas de Abrus precatorius en patés de diferentes marcas. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Andalucía, Aragón, Asturias, Cantabria, Castilla y León, Castilla - La Mancha, Comunidad de Madrid, Comunidad Valenciana, Extremadura, Galicia, Islas Baleares, La Rioja, Navarra, País Vasco y Región de Murcia, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
+   "name": "Pimienta rosa y mezcla de pimientas",
+   "reason": "Presencia de semillas de Abrus precatorius, altamente tóxicas,",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Cataluña, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la presencia de semillas de Abrus precatorius, altamente tóxicas, en pimienta rosa y mezclas de pimientas de varias marcas. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Andalucía, Aragón, Cataluña y País Vasco, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
    "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_90"
+   "url": "https://www.aesan.gob.es/alertas/2026_94"
   },
   {
    "id": "ie-fsai-a-undeclared-milk-in-a-batch-of-mispacked-supervalu",
@@ -5532,8 +5823,7 @@
     "3760148070545",
     "3760148070569",
     "3760148070736"
-   ],
-   "group": "gtin-3760148070026"
+   ]
   },
   {
    "id": "fr-rc-2026-11-0129",
@@ -8225,151 +8515,6 @@
    ]
   },
   {
-   "id": "cz-pranyr-202287",
-   "country": "CZ",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "KUŘECÍ ZADNÍ ČTVRTKY",
-   "reason": "V potravině byla zjištěna přítomnost patogenní bakterie Salmonella Infantis , která může způsobit onemocnění - salmonelózu",
-   "details": "V potravině byla zjištěna přítomnost patogenní bakterie Salmonella Infantis , která může způsobit onemocnění - salmonelózu.",
-   "lots": "0092111186",
-   "bestBefore": "09.08.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202287"
-  },
-  {
-   "id": "cz-pranyr-202299",
-   "country": "CZ",
-   "published": "2026-11-03",
-   "category": "baby",
-   "hazard": "toxin",
-   "name": "Allnature BIO Dětský čaj Průdušky se slézem. BIO Dětský čaj PRŮDUŠKOVÝ.",
-   "reason": "V potravině byl překročen legislativní limit pro obsah kontaminujících látek - pyrolizidinových alkaloidů",
-   "details": "V potravině byl překročen legislativní limit pro obsah kontaminujících látek - pyrolizidinových alkaloidů.",
-   "lots": "VPC002377A",
-   "bestBefore": "10.2027",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202299"
-  },
-  {
-   "id": "cz-pranyr-202300",
-   "country": "CZ",
-   "published": "2026-11-03",
-   "category": "baby",
-   "hazard": "toxin",
-   "name": "Allnature BIO Dětský čaj Průdušky se slézem. BIO Dětský čaj PRŮDUŠKOVÝ.",
-   "reason": "V potravině byl překročen legislativní limit pro obsah kontaminujících látek - pyrolizidinových alkaloidů",
-   "details": "V potravině byl překročen legislativní limit pro obsah kontaminujících látek - pyrolizidinových alkaloidů.",
-   "lots": "VPC003060C",
-   "bestBefore": "03.2028",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202300"
-  },
-  {
-   "id": "fr-rc-2026-10-0246",
-   "country": "FR",
-   "published": "2026-11-03",
-   "category": "cosmetic",
-   "hazard": "other",
-   "name": "Actif'volum - renforçateur capillaire-lotion sans rinçage - flacon de 150 ml",
-   "brand": "Orthemius",
-   "reason": "Contrôle qualité",
-   "details": "Brûlures",
-   "action": "Ne plus utiliser le produit. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23919/interne",
-   "gtins": [
-    "3700517810501"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0008",
-   "country": "FR",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Thon longe",
-   "reason": "Présence d'histamine",
-   "details": "Toxines endogènes : histamine",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23987/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0009",
-   "country": "FR",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Morteau cuite",
-   "brand": "Salaison Premier Plateau",
-   "reason": "Présence de listéria monocytogènes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23988/interne",
-   "gtins": [
-    "3760380442124",
-    "3760380442148"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0015",
-   "country": "FR",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "other",
-   "name": "Foie gras 150g - foie gras 50g - confit de foie de porc 180g",
-   "brand": "La Drosera Gourmande",
-   "reason": "Résultats d'analyse de stabilité non-conforme",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23994/interne",
-   "gtins": [
-    "3760148070026",
-    "3760148070439",
-    "3760148070736"
-   ],
-   "group": "gtin-3760148070026"
-  },
-  {
-   "id": "fr-rc-2026-11-0020",
-   "country": "FR",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Cheesecake framboise rose 125g",
-   "brand": "Daily Monop",
-   "reason": "Détection d’un défaut d’étiquetage ne mentionnant pas la présence de gluten. les informations de la contre étiquette sont erronées (mauvaise dénomination produ…",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24000/interne",
-   "gtins": [
-    "3350033827974"
-   ]
-  },
-  {
-   "id": "lu-alva-2026-11-rappel-wasabi-rice-crackers-de-la-marque-golden-turtle",
-   "country": "LU",
-   "published": "2026-11-03",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi Rice Crackers",
-   "brand": "Golden Turtle",
-   "reason": "Teneur trop élevée en MCPDs, glycidol et leurs esters (Contaminants industriels)",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "04571",
-   "bestBefore": "02/02/2028 ; 24/02/2027 ; 19/03/2027 ; 18/05/2027 ; 05/06/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-wasabi-rice-crackers-de-la-marque-golden-turtle.html",
-   "gtins": [
-    "8717703617092"
-   ]
-  },
-  {
    "id": "dk-fvst-2026-nov-tilbagekald-kikaerter",
    "country": "DK",
    "published": "2026-11-02",
@@ -8864,21 +9009,6 @@
    "action": "Potrošnikom svetujemo, da živilo ne zaužijejo, temveč ga zavržejo.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/mleta-kava/"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-salami",
-   "country": "PL",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Salami musli 250 g",
-   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w jednej partii salami",
-   "details": "W wyniku działań urzędowych Inspekcji Weterynaryjnej wykryto obecność Listeria monocytogenes w 3 z 5 próbek w jednej partii produktu pn. Salami musli 250 g. Wycofaniem zostały objęte również Salami z pieprzem 250 g oraz Salami meksykańskie 250 g wyprodukowane w tym samym dniu co wskazany produkt. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
-   "lots": "11061",
-   "bestBefore": "03.01.2027, 01.01.2027",
-   "action": "Nie należy spożywać produktów wskazanych w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-salami"
   },
   {
    "id": "si-gov-mleto-mesano-meso-7",

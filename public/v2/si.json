@@ -1,8 +1,24 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "SI",
  "recalls": [
+  {
+   "id": "si-gov-zitne-coko-kroglice",
+   "country": "SI",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "label",
+   "name": "Žitne čoko kroglice",
+   "brand": "Dolciando",
+   "reason": "Živilo vsebuje sojine beljakovine, ki niso navedene na deklaraciji",
+   "details": "Živilo vsebuje sojine beljakovine, ki niso navedene na deklaraciji. Ugotovljena vsebnost sojinih beljakovin predstavlja tveganje za potrošnike z alergijo na sojo.",
+   "lots": "44826",
+   "bestBefore": "26.11.2027",
+   "action": "Potrošnikom občutljivim na sojine beljakovine svetujemo, da živilo ne zaužijejo in ga vrnejo na mesto nakupa. Živilo ne predstavlja tveganja za običajnega potrošnika.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/zitne-coko-kroglice/"
+  },
   {
    "id": "si-gov-gel-lak-st-312-red-shoto",
    "country": "SI",

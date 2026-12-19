@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "BG",
  "recalls": [
+  {
+   "id": "eu-rasff-bg-2026-11290",
+   "country": "BG",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Rice Cakes",
+   "reason": "Foreign bodies (worms) in rice cakes from Bulgaria",
+   "details": "worm (foreign body) - foreign bodies / physical danger",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893755"
+  },
   {
    "id": "eu-rasff-bg-2026-11105",
    "country": "BG",

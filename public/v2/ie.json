@@ -1,8 +1,51 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "IE",
  "recalls": [
+  {
+   "id": "ie-fsai-a-incorrectly-declared-allergens-in-specific-batches",
+   "country": "IE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Golden Bites Food Ham & Cheese Croquet, Golden Bites Food Chocolate Churros",
+   "reason": "Incorrectly declared allergens",
+   "details": "The above batches of Golden Bites Food Ham & Cheese Croquet and Golden Bites Food Chocolate Churros contain allergens which are not correctly emphasised in the lists of ingredients (please see table below for full details)",
+   "action": "This may make the batches unsafe for consumers who are allergic to or intolerant of cereals containing gluten (wheat), milk, soya and/or nuts (hazelnuts), and therefore, these consumers should not eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/incorrectly-declared-allergens-in-specific-batches"
+  },
+  {
+   "id": "ie-fsai-a-possible-presence-of-prawn-in-a-batch-of-dunnes-st",
+   "country": "IE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Dunnes Stores Crispy Battered Salt & Vinegar Irish Haddock Goujons",
+   "reason": "Possible presence of prawn",
+   "details": "The above batch of Dunnes Stores Crispy Battered Salt & Vinegar Irish Haddock Goujons may contain crustaceans (prawns) which are not declared on the list of ingredients",
+   "lots": "34309",
+   "bestBefore": "16/12/2026",
+   "action": "This may make the batch unsafe for consumers who are allergic to or intolerant of crustaceans (prawns) and therefore, these consumers should not eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/possible-presence-of-prawn-in-a-batch-of-dunnes-st"
+  },
+  {
+   "id": "ie-fsai-recall-of-a-specific-batch-of-higher-nature-red-st",
+   "country": "IE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "other",
+   "name": "Higher Nature Red Sterol Complex",
+   "reason": "Elevated level of monacolin K",
+   "details": "Monocolins, including monacolin K, are cholesterol-lowering compounds produced by Monascus fungi. People who consume monacolin K from supplements in an amount greater than 3 mg per day may experience several adverse effects. These adverse effects include gastrointestinal disorders e.g. diarrhoea, nausea and abdominal pain, musculoskeletal and connective tissue disorders e.g. myalgia, hepatobiliary disorders and skin and subcutaneous tissue disorders.",
+   "lots": "144293/1",
+   "bestBefore": "11/2028",
+   "action": "Consumers are advised not to eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-specific-batch-of-higher-nature-red-st"
+  },
   {
    "id": "ie-fsai-a-undeclared-milk-in-a-batch-of-mispacked-supervalu",
    "country": "IE",

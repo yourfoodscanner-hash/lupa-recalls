@@ -1,8 +1,35 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "PL",
  "recalls": [
+  {
+   "id": "pl-gis-aktualizacja-ostrzezenia-publicznego-z-dnia-26112026-dotyczacego-0knu5zq",
+   "country": "PL",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "K-Classic a'la Matjas Filety śledziowe solone w oleju",
+   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w filetach śledziowych w oleju",
+   "details": "Główny Inspektorat Sanitarny został poinformowany o prowadzonym przez producenta SEKO S.A. oraz Kaufland Polska Markety sp. z o.o. sp. j. wycofaniu kolejnych partii filetów śledziowych w oleju ze względu na wykrycie Listeria monocytogenes w badaniach właścicielskich. Produkt objęty wycofaniem był sprzedawany w sklepach Kaufland. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
+   "action": "Nie należy spożywać partii produktu wskazanych w komunikacie",
+   "source": "Główny Inspektorat Sanitarny",
+   "url": "https://www.gov.pl/web/gis/aktualizacja-ostrzezenia-publicznego-z-dnia-26112026-dotyczacego-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-filetach-sledziowych-w-oleju"
+  },
+  {
+   "id": "pl-gis-stwierdzenie-tetrahydrokannabinolu-thc-i-kanabidiolu-cbd-w-suplem-0n0nx2x",
+   "country": "PL",
+   "published": "2026-12-18",
+   "category": "supplement",
+   "hazard": "other",
+   "name": "IN Żelki konopne | Ananas 140 g",
+   "reason": "Stwierdzenie tetrahydrokannabinolu (THC) i kanabidiolu (CBD) w suplementach diety",
+   "details": "W wyniku kontroli urzędowej Państwowej Inspekcji Sanitarnej wykryto THC i CBD we wskazanych poniżej partiach produktów. Zgodnie z oceną ryzyka opracowaną przez ekspertów Narodowego Instytutu Zdrowia Publicznego PZH – Państwowego Instytutu Badawczego wszystkie analizowane suplementy diety o podanych poniżej numerach partii stwarzają istotne zagrożenie dla zdrowia konsumentów.",
+   "bestBefore": "01.05.2027, 01.06.2027, 01.07.2027",
+   "action": "Nie należy spożywać partii produktów określonych w tym komunikacie",
+   "source": "Główny Inspektorat Sanitarny",
+   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-stwierdzenie-tetrahydrokannabinolu-thc-i-kanabidiolu-cbd-w-suplementach-diety"
+  },
   {
    "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-filetach-sle-0ewgcgs",
    "country": "PL",
@@ -90,21 +117,6 @@
    "action": "Nie należy spożywać partii produktu określonej w tym komunikacie",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-stwierdzenie-substancji-psychoaktywnej-w-suplemencie-diety"
-  },
-  {
-   "id": "pl-gis-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-salami",
-   "country": "PL",
-   "published": "2026-10-19",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Salami musli 250 g",
-   "reason": "Wykrycie obecności bakterii Listeria monocytogenes w jednej partii salami",
-   "details": "W wyniku działań urzędowych Inspekcji Weterynaryjnej wykryto obecność Listeria monocytogenes w 3 z 5 próbek w jednej partii produktu pn. Salami musli 250 g. Wycofaniem zostały objęte również Salami z pieprzem 250 g oraz Salami meksykańskie 250 g wyprodukowane w tym samym dniu co wskazany produkt. Spożycie żywności zanieczyszczonej Listeria monocytogenes może prowadzić do choroby zwanej listeriozą.",
-   "lots": "11061",
-   "bestBefore": "03.01.2027, 01.01.2027",
-   "action": "Nie należy spożywać produktów wskazanych w komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wykrycie-obecnosci-bakterii-listeria-monocytogenes-w-jednej-partii-salami"
   }
  ]
 }

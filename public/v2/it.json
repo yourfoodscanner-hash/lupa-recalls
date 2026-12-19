@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-18T09:28:14Z",
+ "generated": "2026-12-19T09:04:44Z",
  "country": "IT",
  "recalls": [
+  {
+   "id": "eu-rasff-it-2026-11272",
+   "country": "IT",
+   "published": "2026-12-17",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Organic almond butter",
+   "reason": "Aflatoxins in organic almond butter from France",
+   "details": "Aflatoxin B1 - mycotoxins; aflatoxin total - mycotoxins",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893962"
+  },
   {
    "id": "eu-rasff-it-2026-11105",
    "country": "IT",
