@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-19T09:04:44Z",
+ "generated": "2026-12-20T09:15:21Z",
  "country": "IE",
  "recalls": [
   {
@@ -252,47 +252,6 @@
    "action": "Consumers are advised not to eat the implicated batch.",
    "source": "FSAI",
    "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-card-factory-candy-canes"
-  },
-  {
-   "id": "ie-fsai-a-incorrectly-declared-peanuts-in-various-tobby-food",
-   "country": "IE",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Tobby Foods Kuli Kuli, Tobby Foods Suya Spice",
-   "reason": "Undeclared peanuts",
-   "details": "Tobby Foods Kuli Kuli and Tobby Foods Suya Spice contain peanuts which are not declared in the list of ingredients",
-   "action": "This may make the products unsafe for consumers who are allergic to or intolerant of peanuts and therefore, these consumers should not eat the implicated products.",
-   "source": "FSAI",
-   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/incorrectly-declared-peanuts-in-various-tobby-food"
-  },
-  {
-   "id": "ie-fsai-a-undeclared-allergen-sulphur-dioxide-in-specific-ba",
-   "country": "IE",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Rubicon Still Blends Yuzu Pink Grapefruit",
-   "reason": "Possible presence of sulphur dioxide",
-   "details": "The below batches of Rubicon Still Blends Yuzu Pink Grapefruit may contain sulphur dioxide which is not mentioned on the label",
-   "lots": "6160",
-   "action": "This may make the batches unsafe for consumers who are allergic to or intolerant of sulphur dioxide and sulphites and therefore, these consumers should not drink the implicated batches.",
-   "source": "FSAI",
-   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/undeclared-allergen-sulphur-dioxide-in-specific-ba"
-  },
-  {
-   "id": "ie-fsai-a-undeclared-egg-and-milk-in-a-batch-of-mispacked-du",
-   "country": "IE",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Dunnes Stores 8 Southern Fried Chicken Sliders",
-   "reason": "Undeclared egg and milk",
-   "details": "The above batch of Dunnes Stores 8 Southern Fried Chicken Sliders was mispacked with Dunnes Stores Cheddar & Pulled Ham Scones",
-   "bestBefore": "08/11/2026",
-   "action": "This may make the batch unsafe for consumers who are allergic to or intolerant to egg and milk and therefore, these consumers should not eat the implicated batch.",
-   "source": "FSAI",
-   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/undeclared-egg-and-milk-in-a-batch-of-mispacked-du"
   }
  ]
 }

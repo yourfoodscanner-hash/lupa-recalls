@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-19T09:04:44Z",
+ "generated": "2026-12-20T09:15:21Z",
  "country": "SI",
  "recalls": [
   {
@@ -1584,19 +1584,6 @@
    "action": "Živilo je bilo prodaji v obdobju od 17.05.2026 do 23.06.2026, Potrošnikom svetujemo, da živila ne uporabijo in zaužijejo, temveč vrnejo na mesto nakupa ali zavržejo.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/tapiokine-kroglice/"
-  },
-  {
-   "id": "si-gov-lanena-semena",
-   "country": "SI",
-   "published": "2026-06-22",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Lanena semena",
-   "reason": "presežena mejna vrednost za cianovodikovo kislino",
-   "bestBefore": "20.11.2026",
-   "action": "Potrošnikom svetujemo, da živila ne zaužijejo termično neobdelanega. Lahko ga tudi vrnejo na mesto nakupa ali zavržejo.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/lanena-semena/"
   }
  ]
 }

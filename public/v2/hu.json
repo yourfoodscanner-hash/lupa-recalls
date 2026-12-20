@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-19T09:04:44Z",
+ "generated": "2026-12-20T09:15:21Z",
  "country": "HU",
  "recalls": [
   {
@@ -206,21 +206,6 @@
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező termékeket ne fogyasszák el!",
    "source": "Nébih",
    "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541759"
-  },
-  {
-   "id": "hu-nebih-2735471721",
-   "country": "HU",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Auchan darált mák 200 g",
-   "brand": "Auchan",
-   "reason": "Határérték feletti alkaloidtartalom",
-   "details": "• 2027.02.19 • 2027.03.12 • 2027.04.14 A probléma jellegéről bővebben itt olvashat.",
-   "lots": "L49",
-   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
-   "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541743"
   }
  ]
 }

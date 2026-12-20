@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-19T09:04:44Z",
+ "generated": "2026-12-20T09:15:21Z",
  "country": "US",
  "recalls": [
   {
@@ -1011,73 +1011,6 @@
     "840549301684"
    ],
    "group": "gtin-840549301684"
-  },
-  {
-   "id": "us-fda-100118",
-   "country": "US",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "ZestiGreens Broccoli Seeds for Sprouting & Microgreens",
-   "reason": "Broccoli seeds potentially contaminated with Salmonella",
-   "details": "FORTUNA MARKETING, INC (Poway, CA). FDA Class I. Product was primarily distributed to Amazon fulfillment center. Customers were notified directly by the recalling firm. Amazon was notified and placed a stop on the product SKU. Additional product was sold and shipped to a co-packer. That product was never repackaged and was destroyed.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100118&limit=100"
-  },
-  {
-   "id": "us-fda-99495",
-   "country": "US",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "other",
-   "name": "Boner Bears CHOCOLATE, 3 DOSES PER BAR",
-   "reason": "JXK Enterprises, Inc is voluntarily recalling Boner Bears Chocolate, Lot #BB21125, after being notified that FDA laboratory analysis confirmed the presence of…",
-   "details": "JXK Enterprises, Inc. (Miami, FL). FDA Class I. Boner Bears Chocolate is marketed as a sexual enhancement product and was distributed nationwide via online sales through www.elyxr.com.",
-   "lots": "BB21125",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99495&limit=100"
-  },
-  {
-   "id": "us-fda-99871",
-   "country": "US",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Miyoko's Creamery European Style Salted Plant Milk Butter",
-   "reason": "Product recalled due to yeast, mold, and E. coli.",
-   "details": "Prosperity Organic Foods Inc (Boise, ID). FDA Class II. Distributed in CT, FL, GA, IA, IL, IN, MD, NJ, NH, and WI.",
-   "lots": "07871",
-   "bestBefore": "11/5/26",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99871&limit=100",
-   "gtins": [
-    "857554005773"
-   ]
-  },
-  {
-   "id": "us-fda-99881",
-   "country": "US",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "other",
-   "name": "Sunny Sky Non-Dairy French Vanilla Creamer, 96oz , bag in box, 3 per case, refrigerate after opening",
-   "reason": "Product sterility was potentially compromised.",
-   "details": "Sunny Sky Products, LLC (Douglassville, PA). FDA Class II. The adulterated product was distributed to the following States: GA, TX, UT, MN, NM, OH, NC, CA, KY, AR, NV,",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99881&limit=100"
-  },
-  {
-   "id": "us-fda-99961",
-   "country": "US",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Blue Bottle Coffee 4oz Sweet Blossom Simple Syrup in a glass boston round bottle with metal and plastisol cap",
-   "reason": "Potential contamination with mold (Aspergillus niger)",
-   "details": "Pink House Alchemy, LLC (Fayetteville, AR). FDA Class II. Sole consignee: Blue Bottle Coffee LLC, 476 9th Steet Oakland, CA 94607",
-   "bestBefore": "04/15/2028, 04/16/2028, 04/17/2028, 04/28/2026, 04/30/2028, 05/08/2028",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99961&limit=100"
   }
  ]
 }

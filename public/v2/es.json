@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-19T09:04:44Z",
+ "generated": "2026-12-20T09:15:21Z",
  "country": "ES",
  "recalls": [
   {
@@ -92,36 +92,6 @@
    "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
    "url": "https://www.aesan.gob.es/alertas/2026_81"
-  },
-  {
-   "id": "es-aesan-es2026-659",
-   "country": "ES",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "La Pardina Kéfir de cabra con probióticos",
-   "reason": "Presencia de Salmonella",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Aragón, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la presencia de Salmonella en kéfir de cabra de la marca La Pardina con fechas de caducidad 14/11/26 y 25/11/2026 Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos. Según la información disponible, la distribución inicial ha sido a la comunidad autónoma de Aragón, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
-   "lots": "62100902, 62102102",
-   "bestBefore": "14/11/2026, 25/11/2026",
-   "action": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Aragón, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la presencia de Salmonella en kéfir de cabra de la marca La Pardina con fechas de caducidad 14/11/26 y 25/11/2026 Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_79"
-  },
-  {
-   "id": "es-aesan-es2026-665",
-   "country": "ES",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "URKABE Jamón cocido",
-   "reason": "Presencia de Listeria monocytogenes",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por las autoridades competentes del País Vasco a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la presencia de Listeria monocytogenes en jamón cocido de la marca Urkabe, con fecha de caducidad 26/11/2026. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Castilla y León, Madrid, Navarra y País Vasco, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
-   "lots": "61027",
-   "bestBefore": "26/11/2026",
-   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_80"
   }
  ]
 }

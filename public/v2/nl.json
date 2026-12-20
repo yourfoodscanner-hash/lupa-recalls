@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-19T09:04:44Z",
+ "generated": "2026-12-20T09:15:21Z",
  "country": "NL",
  "recalls": [
   {
@@ -303,24 +303,6 @@
     "8726900070531",
     "8726900019455",
     "8726900019448"
-   ]
-  },
-  {
-   "id": "nl-nvwa-granditalia-gnocchi-di-patate-500-gram",
-   "country": "NL",
-   "published": "2026-11-04",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Grand’Italia Gnocchi di Patate 500 gram",
-   "reason": "Het product kan mogelijk brokken blauw hard plastic bevatten",
-   "details": "Product: Grand’Italia Gnocchi di Patate 500 gram, Streepjescode: 8000050217221, Productiecode: 6218 (houdbaarheidsdatum 6-8-2027 en 7-8-2027), Productiecode: 6243 (houdbaarheidsdatum 31-8-2027); Dit product is onder andere verkocht bij::",
-   "lots": "6218, 6243",
-   "bestBefore": "6-8-2027, 7-8-2027, 31-8-2027",
-   "action": "Eet de gnocchi niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/04/veiligheidswaarschuwing-granditalia-gnocchi-di-patate-500-gram",
-   "gtins": [
-    "8000050217221"
    ]
   }
  ]

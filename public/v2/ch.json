@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-19T09:04:44Z",
+ "generated": "2026-12-20T09:15:21Z",
  "country": "CH",
  "recalls": [
   {
@@ -404,43 +404,6 @@
    "bestBefore": "01.11.2026",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1168"
-  },
-  {
-   "id": "ch-recallswiss-1164",
-   "country": "CH",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Chrysanthemum Bud 50g",
-   "reason": "Rückständen von Pflanzenschutzmitteln",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft New Asia Market AG das Produkt «Chrysanthemum Bud 50g» wegen Rückständen von Pflanzenschutzmitteln zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1164"
-  },
-  {
-   "id": "ch-recallswiss-1165",
-   "country": "CH",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "other",
-   "name": "Sator geschält",
-   "reason": "Zu hohen Bromidgehalts",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Asia Store das Produkt «Sator geschält» aufgrund eines zu hohen Bromidgehalts zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1165"
-  },
-  {
-   "id": "ch-recallswiss-1166",
-   "country": "CH",
-   "published": "2026-10-20",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Bohnenkraut",
-   "reason": "Zu hoher Gehalt an Pyrrolizidinalkaloiden in Bohnenkraut der Marke Natur und Mensch Lebensbaum",
-   "details": "In Bohnenkraut gerebelt und getrocknet der Marke Natur und Mensch Lebensbaum wurde ein zu hoher Gehalt an Pyrrolizidinalkaloiden nachgewiesen. Eine Gesundheitsgefährdung kann nicht ausgeschlossen werden. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) empfiehlt, das betroffene Produkt nicht zu konsumieren. Bio Partner Schweiz AG hat das Produkt umgehend aus dem Verkauf genommen und einen Rückruf gestartet.",
-   "action": "Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) empfiehlt, das betroffene Produkt nicht zu konsumieren.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1166"
   }
  ]
 }

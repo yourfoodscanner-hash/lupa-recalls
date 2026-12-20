@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-19T09:04:44Z",
+ "generated": "2026-12-20T09:15:21Z",
  "country": "SE",
  "recalls": [
+  {
+   "id": "eu-rasff-se-2026-11343",
+   "country": "SE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Beef and veal products",
+   "reason": "Risk of blueplastic in various beef and veal products",
+   "details": "fragments plastic - foreign bodies / physical danger",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894453",
+   "group": "rasff-2026-11343"
+  },
   {
    "id": "eu-rasff-se-2026-11105",
    "country": "SE",
