@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-20T09:15:21Z",
+ "generated": "2026-12-21T10:24:47Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-1ma9fnd",
+   "country": "US",
+   "published": "2026-12-19",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "organicgirl Baby Spring Mix",
+   "reason": "Potential contamination with Listeria monocytogenes",
+   "details": "Organicgirl. SALINAS, Calif., Dec. 19, 2026 /PRNewswire/ -- Out of an abundance of caution, organicgirl is recalling 400 cases of organicgirl 16 oz. Baby Spring Mix due to the potential for adulteration by Listeria monocytogenes , an organism that can cause serious and sometimes fatal infections in young children, frail or elderly people and others with weakened immune systems. Healthy individuals may suffer only short-term symptoms such as high fever, severe headache, stiffness, nausea, abdominal pain and diarrhea. Listeria infection can cause miscarriages and stillbirths among pregnant women.",
+   "action": "Consumers who have the recalled salad with this specific product code and use-by-date should immediately discard and not eat it.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-possible-health-risk"
+  },
   {
    "id": "us-fda-gomacro-voluntarily-recalls-select-lots-cherries-berries-macrobar-0t5pu4d",
    "country": "US",
@@ -20,6 +33,24 @@
    "gtins": [
     "181945000826",
     "853555006382"
+   ]
+  },
+  {
+   "id": "us-fda-raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-j-1uduysr",
+   "country": "US",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Raley's Fruit Cocktail in peach and pear juice from concentrate",
+   "reason": "Elevated levels of lead detected in the product",
+   "details": "Raley's. Raley’s is voluntarily recalling Raley’s Fruit Cocktail in Peach and Pear Juice from Concentrate, 15 oz, from one lot because it may contain elevated levels of lead.",
+   "lots": "6FCB 04 D2215",
+   "bestBefore": "SEP 01 2028",
+   "action": "Return it to any Raley’s, Bel Air or Nob Hill store for a full refund, or throw it away.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
+   "gtins": [
+    "046567015859"
    ]
   },
   {

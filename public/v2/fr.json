@@ -1,8 +1,160 @@
 {
  "version": 2,
- "generated": "2026-12-20T09:15:21Z",
+ "generated": "2026-12-21T10:24:47Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0170",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "other",
+   "name": "Confit de foie de porc 180g - gésiers émincés de dinde en 190 g - gésiers de canard en 380 gr - galantine de chataîgnes en 400 gr - confit de canard 2 cuisse e…",
+   "brand": "La Drosera Gourmande",
+   "reason": "Résultats d'analyse de stabilité non-conforme",
+   "details": "Autres contaminants biologiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24402/interne",
+   "gtins": [
+    "3760148070163",
+    "3760148070293",
+    "3760148070354",
+    "3760148070439",
+    "3760148070460"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0171",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pâté de caille au sauternes-pâté foie canard 20% fg-caille fourrée au foie-gras-magrets fourrés-jambonneau-confit de canard-pâté foie canard 50% fg-galantine d…",
+   "brand": "La Drosera Gourmande",
+   "reason": "Valeurs stérilisatrices non validées",
+   "details": "Autres contaminants biologiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24403/interne",
+   "gtins": [
+    "3760148070057",
+    "3760148070071",
+    "3760148070132",
+    "3760148070149",
+    "3760148070156",
+    "3760148070170",
+    "3760148070194",
+    "3760148070200",
+    "3760148070224",
+    "3760148070231",
+    "3760148070248",
+    "3760148070255",
+    "3760148070309",
+    "3760148070392"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0172",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "other",
+   "name": "Bloc fg canard morceaux bourguignon cou farci foie gras canard entier friton de canard friton de porc galantine de canard 25% bloc fg pâté de tête pâté faisan…",
+   "brand": "La Drosera Gourmande",
+   "reason": "Absence d'éléments permettant d'attester de la sécurité des produits.",
+   "details": "Autres contaminants biologiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24404/interne",
+   "gtins": [
+    "3760148070019",
+    "3760148070026",
+    "3760148070088",
+    "3760148070095",
+    "3760148070101",
+    "3760148070125",
+    "3760148070187",
+    "3760148070217",
+    "3760148070262",
+    "3760148070361",
+    "3760148070378",
+    "3760148070385",
+    "3760148070408",
+    "3760148070415",
+    "3760148070422",
+    "3760148070545",
+    "3760148070569",
+    "3760148070736"
+   ],
+   "group": "gtin-3760148070019"
+  },
+  {
+   "id": "fr-rc-2026-12-0173",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "other",
+   "name": "Bloc fg canard morceaux bourguignon cou farci foie gras canard entier friton de canard friton de porc galantine de canard 25% bloc fg pâté de tête pâté faisan…",
+   "brand": "La Drosera Gourmande",
+   "reason": "Absence d'éléments permettant d'attester de la sécurité des produits.",
+   "details": "Autres contaminants biologiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24405/interne",
+   "gtins": [
+    "3760148070019",
+    "3760148070026",
+    "3760148070088",
+    "3760148070095",
+    "3760148070101",
+    "3760148070125",
+    "3760148070187",
+    "3760148070217",
+    "3760148070262",
+    "3760148070361",
+    "3760148070378",
+    "3760148070385",
+    "3760148070408",
+    "3760148070415",
+    "3760148070422",
+    "3760148070545",
+    "3760148070569",
+    "3760148070736"
+   ],
+   "group": "gtin-3760148070019"
+  },
+  {
+   "id": "fr-rc-2026-12-0201",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Camembert fermier au lait cru",
+   "brand": "5 Frères",
+   "reason": "Présence de listeria",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24433/interne",
+   "gtins": [
+    "3770008396005"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0205",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Boudin galabart",
+   "brand": "Sans Marque - Fabrication Maison",
+   "reason": "Suite à une analyse non-conforme sur un produit manipulé en magasin (boudin galabart) , la présence de listeria a été détectée sur le produit mis sous-vide",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24437/interne"
+  },
   {
    "id": "fr-rc-2026-12-0113",
    "country": "FR",
@@ -2330,7 +2482,8 @@
     "3760148070545",
     "3760148070569",
     "3760148070736"
-   ]
+   ],
+   "group": "gtin-3760148070019"
   },
   {
    "id": "fr-rc-2026-11-0129",
@@ -3358,8 +3511,7 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24047/interne",
    "gtins": [
     "3760201600023"
-   ],
-   "group": "gtin-3760201600023"
+   ]
   },
   {
    "id": "fr-rc-2026-11-0038",
@@ -3491,87 +3643,6 @@
     "3273620823268",
     "3700133918872",
     "3700133918889"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0032",
-   "country": "FR",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisse de montbéliard",
-   "reason": "Présence de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24013/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0035",
-   "country": "FR",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Champignons morilles sechees",
-   "brand": "Champibon",
-   "reason": "Probable contamination d'un lot de morilles par une toxine susceptible d'être à l'origine d'intoxication alimentaire",
-   "details": "Autre risque",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24016/interne",
-   "gtins": [
-    "3760201600023"
-   ],
-   "group": "gtin-3760201600023"
-  },
-  {
-   "id": "fr-rc-2026-11-0037",
-   "country": "FR",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Merguez de boeuf origine france",
-   "reason": "Non conformité microbiologique",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24019/interne",
-   "gtins": [
-    "3467980036813"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0039",
-   "country": "FR",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Jus de pomme cerise 1l",
-   "brand": "La Cabane à Jus",
-   "reason": "Jus présentant un taux de patuline supérieur aux normes autorisées.",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24022/interne",
-   "gtins": [
-    "3770009509251"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0041",
-   "country": "FR",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Jus de pomme framboise 1l",
-   "brand": "La Cabane à Jus",
-   "reason": "Jus présentant un taux de patuline supérieur aux normes autorisées.",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24024/interne",
-   "gtins": [
-    "3770009509152"
    ]
   }
  ]

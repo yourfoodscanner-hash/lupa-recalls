@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-20T09:15:21Z",
+ "generated": "2026-12-21T10:24:47Z",
  "country": "HU",
  "recalls": [
   {
@@ -90,8 +90,7 @@
    "bestBefore": "02-07-2028",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879559927",
-   "group": "rasff-2026-10360"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879559927"
   },
   {
    "id": "hu-nebih-2854613852",
@@ -134,8 +133,7 @@
    "bestBefore": "05.2027",
    "action": "A Nébih kéri a mandulára érzékeny vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541775",
-   "group": "rasff-2026-10359"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541775"
   },
   {
    "id": "hu-nebih-2813979324",

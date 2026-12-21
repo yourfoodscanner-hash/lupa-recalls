@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-20T09:15:21Z",
+ "generated": "2026-12-21T10:24:47Z",
  "country": "NL",
  "recalls": [
   {
@@ -284,25 +284,6 @@
    "gtins": [
     "8714108860108",
     "8714108005028"
-   ]
-  },
-  {
-   "id": "nl-nvwa-jumbo-red-velvet-punten-appel-victoria-vlaaitjes-en-aardbeienslofjes",
-   "country": "NL",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Jumbo Red velvet punten, Jumbo Appel Victoria vlaaitjes, Jumbo aardbei slofjes",
-   "reason": "Op de verpakking staat het glutenvrij logo afgebeeld, terwijl het product wel gluten bevat",
-   "details": "Jumbo Red velvet punten: Streepjescode: 8726900070531, Te gebruiken tot (TGT): 05-11-2026; Jumbo Appel Victoria vlaaitjes: Streepjescode: 8726900019455, Te gebruiken tot (TGT): 05-11-2026; Jumbo aardbei slofjes: Streepjescode: 8726900019448, Te gebruiken tot (TGT): 05-11-2026",
-   "bestBefore": "05-11-2026",
-   "action": "Eet het product niet als u glutenintolerant of glutensensitief bent.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/05/veiligheidswaarschuwing-jumbo-red-velvet-punten-appel-victoria-vlaaitjes-en-aardbeienslofjes",
-   "gtins": [
-    "8726900070531",
-    "8726900019455",
-    "8726900019448"
    ]
   }
  ]

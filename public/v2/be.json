@@ -1,8 +1,37 @@
 {
  "version": 2,
- "generated": "2026-12-20T09:15:21Z",
+ "generated": "2026-12-21T10:24:47Z",
  "country": "BE",
  "recalls": [
+  {
+   "id": "be-favv-terugroeping-van-aventure-bio-belux",
+   "country": "BE",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Cacao - Rauw cacaopoeder",
+   "brand": "ISWARI",
+   "reason": "Te hoog gehalte aan ochratoxine A.",
+   "details": "Naam: Cacao - Rauw cacaopoeder; Merk: ISWARI; EANCode: IS3669 / 5600872803669; Nettogewicht: 125 g; Verpakking: Doypack; Verkoopperiode: van 25/06/2025 tot 26/05/2026; L1609PA2504, THT (ten minste houdbaar tot): 31/08/2026; L2865PA2507, THT (ten minste houdbaar tot): 31/10/2026; L3395PA2508, THT(ten minste houdbaar tot): 31/12/2026; L3598PA2509, THT (ten minste houdbaar tot): 31/12/2026",
+   "bestBefore": "31/08/2026, 31/10/2026, 31/12/2026",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-aventure-bio-belux"
+  },
+  {
+   "id": "be-favv-terugroeping-van-het-favv-161",
+   "country": "BE",
+   "published": "2026-12-18",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "p'tit baptiste à la fourme d'Ambert",
+   "brand": "Le Batistou",
+   "reason": "Mogelijke aanwezigheid van Listeria monocytogenes",
+   "details": "Naam van het product: p'tit baptiste à la fourme d'Ambert (droge worstjes); Merk: Le Batistou; Houdbaarheidsdata “ten minste houdbaar tot” (THT): 19-21-26-28/12/2026 & 2/01/2027; Loten: 42620, 41620 & 44620",
+   "bestBefore": "19-21-26",
+   "action": "Het FAVV vraagt om het product niet te consumeren en het terug te brengen naar het verkooppunt.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-161"
+  },
   {
    "id": "be-favv-terugroeping-door-messancydis",
    "country": "BE",

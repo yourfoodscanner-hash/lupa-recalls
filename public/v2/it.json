@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-20T09:15:21Z",
+ "generated": "2026-12-21T10:24:47Z",
  "country": "IT",
  "recalls": [
   {
@@ -201,45 +201,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
    "group": "rasff-2026-10406"
-  },
-  {
-   "id": "eu-rasff-it-2026-10329",
-   "country": "IT",
-   "published": "2026-11-20",
-   "category": "food",
-   "hazard": "other",
-   "name": "Portunus",
-   "reason": "CONTROLLO IDENTITA' sfavorevole/Unfavorable identity check of crabs (Portunus) from Tunisia",
-   "details": "checks - insufficient - lacking or improper documentation or controls",
-   "action": "Official detention",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888243"
-  },
-  {
-   "id": "eu-rasff-it-2026-10351",
-   "country": "IT",
-   "published": "2026-11-20",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Live mussels (Mytilus edulis)",
-   "reason": "Detection of E.coli in live mussels (Mytilus edulis)",
-   "details": "Escherichia coli - pathogenic micro-organisms",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888433"
-  },
-  {
-   "id": "eu-rasff-it-2026-10359",
-   "country": "IT",
-   "published": "2026-11-20",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Biscotti senza glutine confezionati/Packaged gluten-free cookies",
-   "reason": "Proteine di mandorle (allergeni) non dichiarate in etichetta in biscotti senza glutine dall'Italia/Almond proteins (allergens) not declared on the label in…",
-   "details": "almond - undeclared - allergens - faulty labelling or claims",
-   "action": "Recall from consumer, detained by operator",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887984",
-   "group": "rasff-2026-10359"
   }
  ]
 }

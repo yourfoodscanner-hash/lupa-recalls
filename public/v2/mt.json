@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-20T09:15:21Z",
+ "generated": "2026-12-21T10:24:47Z",
  "country": "MT",
  "recalls": [
   {
@@ -40,19 +40,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
    "group": "rasff-2026-10406"
-  },
-  {
-   "id": "eu-rasff-mt-2026-10332",
-   "country": "MT",
-   "published": "2026-11-20",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Lemon Pickle",
-   "reason": "Presence of Ethylene Oxide in Lemon Pickle imported from India",
-   "details": "2-chloroethanol - pesticide residues; allergen information - incorrect - faulty labelling or claims; allergen information - incorrect - faulty labelling or claims; allergen information - incorrect - faulty labelling or claims; faulty labelling or claims - faulty labelling or claims; faulty labelling or claims - faulty labelling or claims; faulty labelling or claims - faulty labelling or claims; faulty labelling or claims - faulty labelling or claims",
-   "action": "Product (to be) redispatched or destroyed",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/886988"
   }
  ]
 }

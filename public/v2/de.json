@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-20T09:15:21Z",
+ "generated": "2026-12-21T10:24:47Z",
  "country": "DE",
  "recalls": [
   {
@@ -568,35 +568,6 @@
    "action": "Im Rahmen einer Untersuchung wurde eine Überschreitung des Höchstgehalts des Mykotoxins Ochratoxin A festgestellt, das bei regelmäßigem Verzehr gesundheitsschädlich sein kann. Aus vorsorgenden Verbraucherschutzgründen raten wir daher vom Verzehr des Produktes ab.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261106_08_HH_Soft_Aprikosen/261106_08_HH_Soft_Aprikosen.html"
-  },
-  {
-   "id": "de-lmw-261105-02-by-pinienkerne",
-   "country": "DE",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "dennree Pinienkerne, 60 Gramm",
-   "reason": "Krankheitserreger",
-   "details": "Bei dem betroffenen Produkt kann eine Belastung mit Salmonellen nicht ausgeschlossen werden.",
-   "lots": "03.06.2027 (Chargennummer L CA09036) und 16.06.2027 (Chargennummer L CA09162)",
-   "bestBefore": "Mindesthaltbarkeitsdatum 03.06.2027 und 16.06.2027",
-   "action": "Empfehlung der Firma dennree GmbH: Bitte verzehren Sie das Produkt nicht und bringen Sie es in die Verkaufsstelle zurück, in der Sie es erworben haben. Der Kaufbetrag wird Ihnen bei Vorlage des Produkts auch ohne Kassenbeleg zurückerstattet. Hinweis: Sollten Sie das Produkt verzehrt haben und Symptome wie Durchfall, Fieber oder Erbrechen entwickeln, holen Sie bitte ärztlichen Rat ein und weisen Sie auf den Verzehr des betroffenen Produkts hin.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261105_02_BY_Pinienkerne/261105_02_BY_Pinienkerne.html"
-  },
-  {
-   "id": "de-lmw-261105-03-he-pinien-salatkerne",
-   "country": "DE",
-   "published": "2026-11-05",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Alnatura Pinienkerne und Alnatura Salatkerne-Mix",
-   "reason": "Krankheitserreger",
-   "details": "Es wurden Salmonellen in Pinienkernen nachgewiesen, die in beide Produkte eingeflossen sind.",
-   "bestBefore": "Mindesthaltbarkeitsdaten der Alnatura Pinienkerne: 31.05.2027 bis 02.07.2027 Mindesthaltbarkeitsdaten des Alnatura…",
-   "action": "Empfehlung der Alnatura Produktions- und Handels GmbH: Kundinnen und Kunden, die die Alnatura Pinienkerne oder den Alnatura Salatkerne-Mix mit den oben genannten Mindesthaltbarkeitsdaten (MHD) zu Hause haben, sollten diese nicht mehr verzehren. Sie können die Packungen zurückbringen und erhalten selbstverständlich Ersatz.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261105_03_HE_Pinien_Salatkerne/261105_03_HE_Pinien_Salatkerne.html"
   }
  ]
 }
