@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-21T10:24:47Z",
+ "generated": "2026-12-22T10:03:34Z",
  "country": "BE",
  "recalls": [
   {
@@ -16,6 +16,68 @@
    "bestBefore": "31/08/2026, 31/10/2026, 31/12/2026",
    "source": "FAVV",
    "url": "https://favv-afsca.be/nl/producten/terugroeping-van-aventure-bio-belux"
+  },
+  {
+   "id": "be-favv-terugroeping-van-het-favv-162",
+   "country": "BE",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "other",
+   "name": "Konnyaku Jelly met verschillende fruitsmaken",
+   "brand": "OIZUMI",
+   "reason": "Aanwezigheid niet-toegelaten additief E425 - Mogelijk risico op verstikking - vooral bij jonge kinderen",
+   "details": "Naam van het product: Konnyaku Jelly met verschillende fruitsmaken (snoep); Merk: OIZUMI; Aard van de verpakking: plastic zak met 6 stuks",
+   "action": "Het FAVV vraagt om het product niet te consumeren en het terug te brengen naar het verkooppunt.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-162"
+  },
+  {
+   "id": "be-favv-terugroeping-van-jumbo-18",
+   "country": "BE",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Paneermeel kruiden",
+   "brand": "Jumbo",
+   "reason": "Te hoog gehalte aan minerale oliën MOAH",
+   "details": "Jumbo Supermarkten haalt in overleg met FAVV “Paneermeel kruiden” van het merk Jumbo uit de verkoop wegens een te hoog gehalte aan minerale oliën MOAH en waarschuwt om dit product niet te eten",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-jumbo-18"
+  },
+  {
+   "id": "be-favv-terugroeping-van-sita-gastronomia-italiana",
+   "country": "BE",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Stracciatella",
+   "brand": "Nonno Nanni",
+   "reason": "Mogelijke aanwezigheid van stukjes glas of hard, scherp plastic",
+   "details": "Naam van het product: Stracciatella; Merk: Nonno Nanni; Houdbaarheidsdatum (TGT): 21/12/2026; Lotnummer: 934621; Verkoopperiode: van 07/12/2026 tot 16/12/2026; Aard van de verpakking: schaaltje onder beschermende atmosfeer met kartonnen wikkel; Nettogewicht: 150 g; EAN-code: 8007222205857",
+   "lots": "934621",
+   "bestBefore": "21/12/2026",
+   "action": "SITA Gastronomia Italiana vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het werd gekocht.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-sita-gastronomia-italiana",
+   "gtins": [
+    "8007222205857"
+   ],
+   "group": "gtin-8007222205857"
+  },
+  {
+   "id": "be-favv-terugroeping-van-vander-zijpen-nv-0",
+   "country": "BE",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Wokgroenten",
+   "brand": "Le Panier Malin",
+   "reason": "Mogelijke aanwezigheid van Listeria monocytogenes",
+   "details": "Naam van het product: Wokgroenten; Merk: Le Panier Malin; Uiterste consumptiedata (TGT) (“Te gebruiken tot”): 21/12/2026 of 22/12/2026; Periode van verkoop: vanaf 15/12/2026 tot 22/12/2026; Aard van de verpakking: flowpack onder beschermende atmosfeer; Gewicht: 400g",
+   "bestBefore": "21/12/2026",
+   "action": "VANDER ZIJPEN NV vraagt haar klanten om de producten niet te consumeren en ze terug te brengen naar het verkooppunt waar ze een terugbetaling zullen ontvangen.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-vander-zijpen-nv-0"
   },
   {
    "id": "be-favv-terugroeping-van-het-favv-161",

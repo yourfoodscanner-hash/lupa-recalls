@@ -1,8 +1,69 @@
 {
  "version": 2,
- "generated": "2026-12-21T10:24:47Z",
+ "generated": "2026-12-22T10:03:34Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0177",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "label",
+   "name": "Saumon fumé",
+   "reason": "- défaut d'étiquetage avec indication des mentions réglementaires¤- absence de pms (plan de maîtrise sanitaire)¤",
+   "details": "Anomalie d'étiquetage",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24409/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0219",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Ballottine volaille fine champagne",
+   "brand": "Brient",
+   "reason": "Présence de listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24452/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0222",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Mini saucissons secs nature 75g leader price",
+   "brand": "Leader Price",
+   "reason": "Salmonelles",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24455/interne",
+   "gtins": [
+    "3263859453428"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0223",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Filet de maquereau 80/100",
+   "brand": "Produits Cotier",
+   "reason": "La société isere ditribution procède à un rappel de filets de maquereau vendus au rayon marée traditionnel de la marque produits cotiers suite à la mise en évi…",
+   "details": "Toxines endogènes : histamine",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24456/interne",
+   "gtins": [
+    "3663515866232"
+   ]
+  },
   {
    "id": "fr-rc-2026-12-0170",
    "country": "FR",
@@ -125,6 +186,23 @@
    "group": "gtin-3760148070019"
   },
   {
+   "id": "fr-rc-2026-12-0176",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Lentilles blondes biologiques",
+   "brand": "Actibio",
+   "reason": "En raison d’une erreur d’étiquetage : les traces possibles d’allergènes soja, moutarde et lupin ne sont pas étiquetées.",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24408/interne",
+   "gtins": [
+    "3701430915915"
+   ]
+  },
+  {
    "id": "fr-rc-2026-12-0201",
    "country": "FR",
    "published": "2026-12-21",
@@ -142,6 +220,19 @@
    ]
   },
   {
+   "id": "fr-rc-2026-12-0204",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Thon",
+   "reason": "Présence d'histamine",
+   "details": "Toxines endogènes : histamine",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24436/interne"
+  },
+  {
    "id": "fr-rc-2026-12-0205",
    "country": "FR",
    "published": "2026-12-21",
@@ -154,6 +245,100 @@
    "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24437/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0207",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Magret de canard séché tranché plaque traiteur 90g origine france",
+   "brand": "Les Treilles Gourmandes",
+   "reason": "Présence de listéria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24448/interne",
+   "gtins": [
+    "3760404180261"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0208",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Boudin blancs forestier",
+   "brand": "La Montlouisienne",
+   "reason": "Corps étranger",
+   "details": "Inertes (verre, métal, plastique, papier, textile…). Étouffement",
+   "action": "Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24440/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0210",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Le palais (crottin de brebis fermier)",
+   "brand": "Scea le Brebis du Berry",
+   "reason": "Présence de salmonella spp.",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24442/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0212",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Chiffonnade de poulet - l'original - casher",
+   "brand": "Beneli",
+   "reason": "Présence de listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24444/interne",
+   "gtins": [
+    "3760454240137"
+   ],
+   "group": "gtin-3760454240137"
+  },
+  {
+   "id": "fr-rc-2026-12-0213",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Curry vert poulet 300g",
+   "brand": "Marcel & Fils",
+   "reason": "Présence corps étranger (éclat de métal)",
+   "details": "Inertes (verre, métal, plastique, papier, textile…). Blessures",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24445/interne",
+   "gtins": [
+    "3010000574927"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0215",
+   "country": "FR",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Crème de noisettes",
+   "brand": "Yorem",
+   "reason": "Présence d'allergène cacahuète non déclaré sur l'étiquette",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24447/interne"
   },
   {
    "id": "fr-rc-2026-12-0113",
@@ -269,7 +454,8 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24394/interne",
    "gtins": [
     "3760454240137"
-   ]
+   ],
+   "group": "gtin-3760454240137"
   },
   {
    "id": "fr-rc-2026-12-0157",
@@ -3511,138 +3697,6 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24047/interne",
    "gtins": [
     "3760201600023"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0038",
-   "country": "FR",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Moules de bouchot",
-   "brand": "Monbrun",
-   "reason": "Presence e-coli",
-   "details": "Escherichia coli",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24031/interne",
-   "gtins": [
-    "3370410150013"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0040",
-   "country": "FR",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Jus de pomme cassis 1l",
-   "brand": "La Cabane à Jus",
-   "reason": "Jus présentant un taux de patuline supérieur aux normes autorisées.",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24030/interne",
-   "gtins": [
-    "3770009509107"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0042",
-   "country": "FR",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Jus de pomme poire 1l",
-   "brand": "La Cabane à Jus",
-   "reason": "Jus de fruit présentant un taux de patuline supérieur à la norme autorisée.",
-   "details": "Autres contaminants biologiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24029/interne",
-   "gtins": [
-    "3770009509015"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0043",
-   "country": "FR",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Lime variété : tahiti origine: bresil calibre 48",
-   "brand": "Itafrut",
-   "reason": "Dépassement des limites autorisées de pesticides",
-   "details": "Dépassement des limites autorisées de pesticides",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24026/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0044",
-   "country": "FR",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisson à l'ail",
-   "brand": "Loussouarn",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24027/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0045",
-   "country": "FR",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Mélange de graines pour salade 100g",
-   "brand": "Alnatura",
-   "reason": "Présence de salmonelle détectée dans des pignons de pin.",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24032/interne",
-   "gtins": [
-    "4104420230538"
-   ],
-   "group": "gtin-4104420230538"
-  },
-  {
-   "id": "fr-rc-2026-11-0046",
-   "country": "FR",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "other",
-   "name": "Haricots verts extra-fins bio",
-   "brand": "Carrefour Bio",
-   "reason": "Suspicion présence morceau de verre",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24033/interne",
-   "gtins": [
-    "3560071413460"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0053",
-   "country": "FR",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Oeufs label rouge",
-   "reason": "Présence salmonelle enteritidis",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24040/interne",
-   "gtins": [
-    "3273620823268",
-    "3700133918872",
-    "3700133918889"
    ]
   }
  ]

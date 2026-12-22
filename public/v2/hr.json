@@ -1,8 +1,26 @@
 {
  "version": 2,
- "generated": "2026-12-21T10:24:47Z",
+ "generated": "2026-12-22T10:03:34Z",
  "country": "HR",
  "recalls": [
+  {
+   "id": "hr-hapih-33280",
+   "country": "HR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "label",
+   "name": "Yörem Haselnuss Creme (krema od lješnjaka), 220 g",
+   "reason": "utvrđene prisutnosti kikirikija koji nije označen na deklaraciji",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da subjekt u poslovanju s hranom LEMON TREE d.o.o. (Istanbul Market), Dubrava 26, Zagreb opoziva proizvod Yörem Haselnuss Creme (krema od lješnjaka), 220g, sljedećih oznaka:",
+   "lots": "20052025, 03042025",
+   "bestBefore": "20. 05. 2027, 03. 04. 2027",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-yorem-haselnuss-creme-krema-od-ljesnjaka-220-g/",
+   "gtins": [
+    "4251871711540"
+   ],
+   "group": "gtin-4251871711540"
+  },
   {
    "id": "hr-hapih-33247",
    "country": "HR",
@@ -424,32 +442,6 @@
    "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda BAPAO beef Tjendrawasih 120 g (4212 Bapao govedina 120 g) svih rokova trajanja, zbog upitnog mikrobiološkog statusa sirovine korištene u proizvodnji.",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-bapao-beef-tjendrawasih-120-g-bapao-govedina-120-g/"
-  },
-  {
-   "id": "hr-hapih-31050",
-   "country": "HR",
-   "published": "2026-06-24",
-   "category": "food",
-   "hazard": "other",
-   "name": "Babylove žlica za učiti jesti od silikona, 2 kom.",
-   "reason": "tih malih dijelova postoji opasnost od gušenja",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda Babylove žlica za učiti jesti od silikon 2 kom., sve šarže, jer se ne može isključiti mogućnost da prilikom korištenja dođe do odvajanja malih dijelova žlice. Zbog tih malih dijelova postoji opasnost od gušenja.",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-babylove-zlica-za-uciti-jesti-od-silikona-2-kom/"
-  },
-  {
-   "id": "hr-hapih-31055",
-   "country": "HR",
-   "published": "2026-06-24",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Riža basmati integralna Soul Food BIO, 500 g",
-   "reason": "prisustva etilen-oksida u proizvodu",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda Riža basmati integralna Soul Food BIO, 500 g, lot LT255768, najbolje upotrijebiti do 28.09.2027., zbog prisustva etilen-oksida u proizvodu.",
-   "lots": "LT255768",
-   "bestBefore": "28.09.2027",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-riza-basmati-integralna-soul-food-bio-500-g/"
   }
  ]
 }

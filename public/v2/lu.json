@@ -1,8 +1,26 @@
 {
  "version": 2,
- "generated": "2026-12-21T10:24:47Z",
+ "generated": "2026-12-22T10:03:34Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-rappel-fenchelsalami-de-la-marque-oekoland",
+   "country": "LU",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Fenchelsalami",
+   "brand": "Ökoland",
+   "reason": "Présence possible de corps étranger de type métallique",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "3819988 - 25/12/2026 ; 3819989 - 29/12/2026 ; 3825793 - 12/01/2027 ; 3825794 - 15/01/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-fenchelsalami-de-la-marque-oekoland.html",
+   "gtins": [
+    "4031829235218"
+   ],
+   "group": "gtin-4031829235218"
+  },
   {
    "id": "lu-alva-2026-12-rappel-confiture-nostalgie-figues-de-la-marque-materne",
    "country": "LU",
@@ -78,7 +96,8 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-stracciatella-de-la-marque-nonno-nanni.html",
    "gtins": [
     "8007222205857"
-   ]
+   ],
+   "group": "gtin-8007222205857"
   },
   {
    "id": "lu-alva-2026-12-rappel-tortilla-de-patatas-con-chorizo-auchan",
@@ -422,20 +441,6 @@
    "gtins": [
     "05450001110102"
    ]
-  },
-  {
-   "id": "lu-alva-2026-11-rappel-salatkerne-mix-de-la-marque-alnatura",
-   "country": "LU",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Salatkerne Mix",
-   "brand": "ALNATURA",
-   "reason": "Présence possible de Salmonella",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "bestBefore": "03/06/2027 - 13/07/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-salatkerne-mix-de-la-marque-alnatura.html"
   }
  ]
 }

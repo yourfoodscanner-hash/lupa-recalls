@@ -1,8 +1,26 @@
 {
  "version": 2,
- "generated": "2026-12-21T10:24:47Z",
+ "generated": "2026-12-22T10:03:34Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-261222-14-by-pinienkerne",
+   "country": "DE",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Rapunzel Pinienkerne, 75 Gramm",
+   "reason": "Krankheitserreger",
+   "details": "Information der Firma Rapunzel Naturkost GmbH & Co. KG: Im Rahmen einer Probenahme wurden in Rapunzel Pinienkernen Salmonellen nachgewiesen.",
+   "lots": "Charge 4000033096, Mindesthaltbarkeitsdatum 15.09.2027 Charge 4000034052, Mindeshaltbarkeitsdatum 08.12.2027 Charge und Mindesthatlbarkeitsdatum stehen auf der Rückseite der Verpackung.",
+   "bestBefore": "Mindesthaltbarkeitsdatum: 15.09.2027, 08.12.2027",
+   "action": "Empfehlung der Firma Rapunzel Naturkost GmbH & Co. KG: Was Kundinnen und Kunden jetzt tun sollten Bitte verzehren Sie die Pinienkerne der genannten Chargen nicht. Sie können die betroffenen Packungen in Ihrem Fachgeschäft vor Ort zurückgeben. Sie erhalten den Kaufpreis erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261222_14_BY_Pinienkerne/261222_14_BY_Pinienkerne.html",
+   "gtins": [
+    "4006040035589"
+   ]
+  },
   {
    "id": "de-lmw-261218-09-sl-karlsberg-stubbi",
    "country": "DE",
@@ -51,7 +69,8 @@
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_11_NI_Fenchelsalami_150_Gramm_/261218_11_NI_Fenchelsalami_150_Gramm_.html",
    "gtins": [
     "4031829235218"
-   ]
+   ],
+   "group": "gtin-4031829235218"
   },
   {
    "id": "de-lmw-261218-12-bw-haselnuss-creme",
@@ -69,7 +88,8 @@
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261218_12_BW_Haselnuss_Creme/261218_12_BW_Haselnuss_Creme.html",
    "gtins": [
     "4251871711540"
-   ]
+   ],
+   "group": "gtin-4251871711540"
   },
   {
    "id": "de-lmw-261218-13-bw-schweinesalami-mit-kaese",
@@ -540,34 +560,6 @@
    "action": "Das Produkt kann in allen „Go Asia“-Filialen zurückgegeben werden. Der Kaufpreis wird erstattet",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261109_10_BE_Wasabi_rice_crackers/261109_10_BE_Wasabi_rice_crackers.html"
-  },
-  {
-   "id": "de-lmw-261106-04-bw-pinienkerne",
-   "country": "DE",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "dmBio Pinienkerne, 60 Gramm",
-   "reason": "Krankheitserreger",
-   "details": "Es kann nicht ausgeschlossen werden, dass im oben genannten Artikel Salmonellen auftreten können.",
-   "bestBefore": "Mindeshaltbarkeitsdatum: zwischen 31.05.2027 bis einschließlich 02.07.2027",
-   "action": "Wir bitten Sie das Produkt mit oben genannten Mindesthaltbarkeitsdatum nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die dm-Märkte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261106_04_BW_Pinienkerne/261106_04_BW_Pinienkerne_Meldung.html"
-  },
-  {
-   "id": "de-lmw-261106-08-hh-soft-aprikosen",
-   "country": "DE",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "EDEKA Bio Soft-Aprikosen",
-   "reason": "Rückstände und Kontaminanten",
-   "details": "Es wurden erhöhte Werte an Ochratoxin A festgestellt.",
-   "bestBefore": "Mindesthaltbarkeitsdatum 09.06.2027",
-   "action": "Im Rahmen einer Untersuchung wurde eine Überschreitung des Höchstgehalts des Mykotoxins Ochratoxin A festgestellt, das bei regelmäßigem Verzehr gesundheitsschädlich sein kann. Aus vorsorgenden Verbraucherschutzgründen raten wir daher vom Verzehr des Produktes ab.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261106_08_HH_Soft_Aprikosen/261106_08_HH_Soft_Aprikosen.html"
   }
  ]
 }

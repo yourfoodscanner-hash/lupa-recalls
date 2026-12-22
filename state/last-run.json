@@ -1,53 +1,52 @@
 {
- "generated": "2026-12-21T10:24:47Z",
- "total": 669,
+ "generated": "2026-12-22T10:03:34Z",
+ "total": 671,
  "curated": 0,
  "byCountry": {
-  "BE": 13,
-  "FR": 231,
+  "DE": 36,
+  "FR": 235,
+  "HR": 31,
+  "HU": 15,
+  "BE": 17,
+  "ES": 7,
+  "IS": 12,
+  "LU": 27,
   "US": 66,
   "CH": 33,
   "CZ": 44,
-  "DE": 37,
   "DK": 25,
   "BG": 8,
   "LT": 5,
   "PT": 7,
   "SE": 6,
-  "GB": 20,
-  "HU": 14,
+  "GB": 19,
   "IE": 18,
-  "LU": 27,
   "PL": 8,
-  "SI": 108,
+  "SI": 104,
   "IT": 16,
   "SK": 7,
   "NO": 15,
-  "ES": 6,
-  "HR": 32,
-  "NL": 16,
+  "NL": 15,
   "CY": 4,
   "EE": 2,
   "LV": 2,
   "MT": 3,
   "RO": 8,
-  "IS": 11,
   "FI": 7,
   "AT": 8,
   "GR": 6,
   "XK": 10,
-  "BA": 1,
   "MK": 1
  },
  "sources": {
   "rappelconso": {
    "enabled": true,
    "ok": true,
-   "seen": 19497,
-   "published": 231,
+   "seen": 19511,
+   "published": 235,
    "dropped": {
-    "kategorija koju LUPA ne prikazuje": 4982,
-    "starije od prozora": 14284
+    "kategorija koju LUPA ne prikazuje": 4984,
+    "starije od prozora": 14292
    },
    "carried": 0,
    "error": null
@@ -55,10 +54,10 @@
   "lebensmittelwarnung": {
    "enabled": true,
    "ok": true,
-   "seen": 238,
-   "published": 37,
+   "seen": 239,
+   "published": 36,
    "dropped": {
-    "starije od prozora": 201
+    "starije od prozora": 203
    },
    "carried": 0,
    "error": null
@@ -66,12 +65,12 @@
   "govsi": {
    "enabled": true,
    "ok": true,
-   "seen": 1466,
-   "published": 108,
+   "seen": 1467,
+   "published": 104,
    "dropped": {
     "kategorija koju LUPA ne prikazuje": 683,
-    "starije od prozora": 565,
-    "nije stiglo do potrošača u Sloveniji": 109,
+    "starije od prozora": 569,
+    "nije stiglo do potrošača u Sloveniji": 110,
     "bez razloga": 1
    },
    "carried": 0,
@@ -81,10 +80,10 @@
    "enabled": true,
    "ok": true,
    "seen": 40,
-   "published": 32,
+   "published": 31,
    "dropped": {
     "hrana za životinje ili posuđe (LUPA ne prikazuje)": 7,
-    "povlačenje ranije obavijesti": 1
+    "starije od prozora": 2
    },
    "carried": 0,
    "error": null
@@ -93,10 +92,10 @@
    "enabled": true,
    "ok": true,
    "seen": 50,
-   "published": 1,
+   "published": 0,
    "dropped": {
     "posuđe ili hrana za životinje (LUPA ne prikazuje)": 6,
-    "starije od prozora": 35,
+    "starije od prozora": 36,
     "nije obavijest o povlačenju": 8
    },
    "carried": 0,
@@ -154,9 +153,9 @@
    "enabled": true,
    "ok": true,
    "seen": 20,
-   "published": 13,
+   "published": 17,
    "dropped": {
-    "starije od prozora": 7
+    "starije od prozora": 3
    },
    "carried": 0,
    "error": null
@@ -187,8 +186,8 @@
   "nebih": {
    "enabled": true,
    "ok": true,
-   "seen": 37,
-   "published": 14,
+   "seen": 38,
+   "published": 15,
    "dropped": {
     "nije hrana (hrana za životinje, posuđe)": 6,
     "starije od prozora": 17
@@ -211,10 +210,10 @@
   "nvwa": {
    "enabled": true,
    "ok": true,
-   "seen": 33,
-   "published": 16,
+   "seen": 34,
+   "published": 15,
    "dropped": {
-    "starije od prozora": 4,
+    "starije od prozora": 6,
     "nije hrana (consumentenartikelen)": 12
    },
    "carried": 0,
@@ -222,23 +221,21 @@
   },
   "fda": {
    "enabled": true,
-   "ok": true,
-   "seen": 148,
+   "ok": false,
+   "seen": 0,
    "published": 66,
-   "dropped": {
-    "nije hrana za ljude (FDA broj nije H-…)": 2,
-    "isto saopćenje na španskom": 1,
-    "isti opoziv kao saopćenje firme": 18
-   },
-   "carried": 0,
-   "error": null
+   "dropped": {},
+   "carried": 66,
+   "error": "HTTP 404 (fda.gov/datatables/views/ajax?search_api_fulltext=&field_regulated_product_field=All&field)"
   },
   "fsa": {
    "enabled": true,
    "ok": true,
    "seen": 20,
-   "published": 20,
-   "dropped": {},
+   "published": 19,
+   "dropped": {
+    "starije od prozora": 1
+   },
    "carried": 0,
    "error": null
   },
@@ -270,9 +267,9 @@
    "enabled": true,
    "ok": true,
    "seen": 220,
-   "published": 11,
+   "published": 12,
    "dropped": {
-    "starije od prozora": 209
+    "starije od prozora": 208
    },
    "carried": 0,
    "error": null
@@ -291,8 +288,8 @@
   "aesan": {
    "enabled": true,
    "ok": true,
-   "seen": 35,
-   "published": 6,
+   "seen": 36,
+   "published": 7,
    "dropped": {
     "upozorenje povučeno (retirada)": 1,
     "starije od prozora": 25
@@ -303,11 +300,11 @@
   "alva": {
    "enabled": true,
    "ok": true,
-   "seen": 48,
+   "seen": 47,
    "published": 27,
    "dropped": {
-    "hrana za životinje": 2,
-    "starije od prozora": 19,
+    "hrana za životinje": 3,
+    "starije od prozora": 18,
     "materijal u dodiru s hranom (posuđe)": 2
    },
    "carried": 0,
@@ -330,16 +327,20 @@
   "rasff": {
    "enabled": true,
    "ok": true,
-   "seen": 121,
+   "seen": 125,
    "published": 68,
    "dropped": {
-    "starije od prozora": 50,
+    "starije od prozora": 54,
     "nije hrana (hrana za životinje, materijali u dodiru s hranom …)": 3
    },
    "carried": 0,
    "error": null
   }
  },
- "failing": {},
- "warnings": []
+ "failing": {
+  "fda": "2026-12-22"
+ },
+ "warnings": [
+  "Izvor „fda” nije pročitan (HTTP 404 (fda.gov/datatables/views/ajax?search_api_fulltext=&field_regulated_product_field=All&field)). Zadržano 66 njegovih obavijesti iz prethodnog fajla."
+ ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-21T10:24:47Z",
+ "generated": "2026-12-22T10:03:34Z",
  "country": "SI",
  "recalls": [
   {
@@ -1525,65 +1525,6 @@
    "action": "Potrošnikom svetujemo, da živila ne zaužijejo, temveč vrnejo na mesto nakupa ali zavržejo.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/rizevi-svaljki-topoki-z-omako-carbonara/"
-  },
-  {
-   "id": "si-gov-krompir-kuhan-rezine",
-   "country": "SI",
-   "published": "2026-06-24",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Krompir Kuhan Rezine- dopolnjena informacija",
-   "reason": "Analitsko izmerjena vsebnost žveplovega dioksida predstavlja tveganje za zdravje odraslih in otrok, še posebej za osebe s preobčutljivostjo oziroma alergijo…",
-   "details": "Analitsko izmerjena vsebnost žveplovega dioksida predstavlja tveganje za zdravje odraslih in otrok, še posebej za osebe s preobčutljivostjo oziroma alergijo na sulfite ali žveplov dioksid.",
-   "lots": "26165, 26215",
-   "bestBefore": "17.08.2026, 22.09.2026",
-   "action": "Potrošnikom svetujemo, da živil ne uporabijo/zaužijejo. Za vračilo izdelka se naj obrnejo na mesto nakupa.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/krompir-kuhan-rezine/"
-  },
-  {
-   "id": "si-gov-pariski-kuhan-krompir",
-   "country": "SI",
-   "published": "2026-06-24",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Pariški kuhan krompir",
-   "reason": "Analitsko izmerjena vsebnost žveplovega dioksida predstavlja tveganje za zdravje odraslih in otrok, še posebej za osebe s preobčutljivostjo oziroma alergijo…",
-   "details": "Analitsko izmerjena vsebnost žveplovega dioksida predstavlja tveganje za zdravje odraslih in otrok, še posebej za osebe s preobčutljivostjo oziroma alergijo na sulfite ali žveplov dioksid.",
-   "lots": "26183",
-   "bestBefore": "29.08.2026",
-   "action": "Potrošnikom svetujemo, da živil ne uporabijo/zaužijejo. Za vračilo izdelka se naj obrnejo na mesto nakupa.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/pariski-kuhan-krompir/"
-  },
-  {
-   "id": "si-gov-sveze-mleto-puranje-meso-2",
-   "country": "SI",
-   "published": "2026-06-24",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Sveže mleto puranje meso",
-   "brand": "Naše nam paše",
-   "reason": "Salmonella spp",
-   "lots": "105766",
-   "bestBefore": "19.6.2026",
-   "action": "Živilu je rok uporabe potekel. V primeru, da so potrošniki živilo doma zamrznili, naj ga ne uporabijo - zaužijejo, temveč zavržejo ali vrnejo na mesto prodaje.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/sveze-mleto-puranje-meso-2/"
-  },
-  {
-   "id": "si-gov-tapiokine-kroglice",
-   "country": "SI",
-   "published": "2026-06-24",
-   "category": "food",
-   "hazard": "other",
-   "name": "Tapiokine kroglice",
-   "brand": "WEJEE",
-   "reason": "Izdelek ima po odprtju neznačilen vonj po plastiki in/ali kemikalijah, ki ostane prisoten tudi po pripravi v skladu z navodili za uporabo",
-   "bestBefore": "01.12.2026",
-   "action": "Živilo je bilo prodaji v obdobju od 17.05.2026 do 23.06.2026, Potrošnikom svetujemo, da živila ne uporabijo in zaužijejo, temveč vrnejo na mesto nakupa ali zavržejo.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/tapiokine-kroglice/"
   }
  ]
 }

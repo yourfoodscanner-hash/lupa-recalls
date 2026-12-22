@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-21T10:24:47Z",
+ "generated": "2026-12-22T10:03:34Z",
  "country": "GB",
  "recalls": [
   {
@@ -270,21 +270,6 @@
    "action": "If you have bought the above products and have an allergy to soya do not eat them. Instead return them to the store from where they were bought for a full refund. No receipt required. For more information, please contact: Waitrose Customer Care 0800 188 884, option 4.",
    "source": "Food Standards Agency (FSA)",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026"
-  },
-  {
-   "id": "gb-fsa-prin-52-2026",
-   "country": "GB",
-   "published": "2026-11-06",
-   "category": "food",
-   "hazard": "other",
-   "name": "Baxters Chef Selections Cullen Skink soup",
-   "reason": "Manufacturing fault which may cause spoilage and cans to rupture",
-   "details": "Baxters. Baxters Chef Selections Cullen Skink soup 400g can. A manufacturing fault has occurred which may result in spoilage causing unpleasant odour and flavour, swelling and possible rupture of the can",
-   "lots": "L07XC",
-   "bestBefore": "April 2029",
-   "action": "If you have bought the above product, do not eat it. Instead, dispose of the full can and product without opening. Carefully place the full can in a bag and dispose of it in an external bin. Contact Baxters Customer Care team via the details below for a replacement. For further information, please contact Baxters on 0800 389 8389 or e-mail CCUK@baxters.com",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-52-2026"
   }
  ]
 }

@@ -1,8 +1,26 @@
 {
  "version": 2,
- "generated": "2026-12-21T10:24:47Z",
+ "generated": "2026-12-22T10:03:34Z",
  "country": "IS",
  "recalls": [
+  {
+   "id": "is-mast-adskotahlutur-fannst-i-flatbraudi",
+   "country": "IS",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Ömmubakstur 5 flatkökur",
+   "brand": "Ömmubakstur",
+   "reason": "Aðskotahlutur fannst í flatbrauði",
+   "details": "Matvælastofnun varar við neyslu á einni framleiðslulotu af Ömmubakstri flatbrauði frá Gæðabakstri ehf. vegna aðskotahlutar (skrúfu) sem fannst í einni köku. Fyrirtækið hefur í samráði við Heilbrigðiseftirlit Reykjavíkur innkalla vöruna af markaði.",
+   "bestBefore": "22.12.2026",
+   "action": "Neytendur sem eiga umrædda vöru eru beðnir um að neyta hennar ekki heldur farga henni. Einnig er hægt að skila henni í versluninni þar sem hún var keypt gegn endurgreiðslu eða hjá Gæðabakstri.",
+   "source": "Matvælastofnun (MAST)",
+   "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/adskotahlutur-fannst-i-flatbraudi",
+   "gtins": [
+    "5690608091132"
+   ]
+  },
   {
    "id": "is-mast-adskotahlutur-i-gosblondu",
    "country": "IS",
