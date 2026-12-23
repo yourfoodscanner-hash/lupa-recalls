@@ -1,8 +1,45 @@
 {
  "version": 2,
- "generated": "2026-12-22T10:03:34Z",
+ "generated": "2026-12-23T09:51:51Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-rappel-bio-pinienkerne-de-la-marque-rapunzel",
+   "country": "LU",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Bio-Pinienkerne",
+   "brand": "Rapunzel",
+   "reason": "Présence possible de Salmonella",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "4000033096; 4000034052",
+   "bestBefore": "15/09/2027; 08/12/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-bio-pinienkerne-de-la-marque-rapunzel.html",
+   "gtins": [
+    "4006040035589"
+   ],
+   "group": "gtin-4006040035589"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-poivre-rose-de-la-marque-regional",
+   "country": "LU",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "other",
+   "name": "Poivre rose",
+   "brand": "Regional",
+   "reason": "Présence possible d'Abrus precatorius (pois rouge toxiques)",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "6040301, 6290501, 6021101",
+   "bestBefore": "12/2029",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-poivre-rose-de-la-marque-regional.html",
+   "gtins": [
+    "8436549300462"
+   ]
+  },
   {
    "id": "lu-alva-2026-12-rappel-fenchelsalami-de-la-marque-oekoland",
    "country": "LU",
@@ -78,7 +115,8 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-dattes-branchees-algerie-de-la-marque-el-riad.html",
    "gtins": [
     "3580281223390"
-   ]
+   ],
+   "group": "gtin-3580281223390"
   },
   {
    "id": "lu-alva-2026-12-rappel-stracciatella-de-la-marque-nonno-nanni",

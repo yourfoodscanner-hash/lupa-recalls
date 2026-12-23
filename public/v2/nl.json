@@ -1,8 +1,26 @@
 {
  "version": 2,
- "generated": "2026-12-22T10:03:34Z",
+ "generated": "2026-12-23T09:51:51Z",
  "country": "NL",
  "recalls": [
+  {
+   "id": "nl-nvwa-calve-pindakaas-650-gram-met-stukjes-pinda",
+   "country": "NL",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Calvé pindakaas 650 gram met stukjes pinda",
+   "reason": "In het product is een afwijking in smaak en textuur vastgesteld. Hierdoor is de pindakaas niet geschikt voor consumptie",
+   "details": "Product: Calvé pindakaas 650 gram met stukjes pinda, Streepjescode: 8711200431571, Batchnummer: L610700A69, Ten minste houdbaar tot (THT): 12/01/2027, Verkooppunten: Diverse supermarkten",
+   "lots": "L610700A69",
+   "bestBefore": "12/01/2027",
+   "action": "Eet de pindakaas niet.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/23/veiligheidswaarschuwing-calve-pindakaas-650-gram-met-stukjes-pinda",
+   "gtins": [
+    "8711200431571"
+   ]
+  },
   {
    "id": "nl-nvwa-clean-nutrition-proteinereep-salty-peanut",
    "country": "NL",

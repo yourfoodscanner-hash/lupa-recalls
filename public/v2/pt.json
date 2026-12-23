@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-22T10:03:34Z",
+ "generated": "2026-12-23T09:51:51Z",
  "country": "PT",
  "recalls": [
+  {
+   "id": "eu-rasff-pt-2026-11404",
+   "country": "PT",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "other",
+   "name": "Seasoning mixes",
+   "reason": "Possible presence of Abrus precatorius seeds in seasoning mixes containing pink pepper from Spain made with raw materials from Brazil/////Posible presencia de…",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894577",
+   "group": "rasff-2026-11404"
+  },
   {
    "id": "eu-rasff-pt-2026-11343",
    "country": "PT",

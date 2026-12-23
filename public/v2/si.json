@@ -1,8 +1,59 @@
 {
  "version": 2,
- "generated": "2026-12-22T10:03:34Z",
+ "generated": "2026-12-23T09:51:51Z",
  "country": "SI",
  "recalls": [
+  {
+   "id": "si-gov-gel-lak-za-nohte-yoshi-uv-hybrid-busy-signal-283",
+   "country": "SI",
+   "published": "2026-12-23",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Gel lak za nohte Yoshi UV Hybrid Busy Signal 283",
+   "reason": "V izdelku je bila potrjena prisotnost snovi trimetilbenzoil difenilfosfin oksid (TPO), katere uporaba v kozmetičnih izdelkih je prepovedana",
+   "details": "V izdelku je bila potrjena prisotnost snovi trimetilbenzoil difenilfosfin oksid (TPO), katere uporaba v kozmetičnih izdelkih je prepovedana. Ugotovljena je bila tudi prisotnost barvil C.I. 12475, C.I. 45160 in C.I. 45174, ki niso dovoljena za uporabo v kozmetičnih izdelkih. Poleg tega je seznam sestavin na embalaži nepopoln, saj ne vključuje vseh snovi, ki jih je pokazala analiza.",
+   "lots": "0426",
+   "bestBefore": "08.2028",
+   "action": "Izdelka ne uporabljajte, vrnite ga na mesto nakupa.",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/gel-lak-za-nohte-yoshi-uv-hybrid-busy-signal-283/",
+   "gtins": [
+    "5905832856069"
+   ]
+  },
+  {
+   "id": "si-gov-gel-za-nohte-allepaznokcie-perfect-french-casual-white-builder-ge-0e07shq",
+   "country": "SI",
+   "published": "2026-12-23",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Gel lak za nohte Allepaznokcie perfect french casual white, Builder Gel Self-leveling LED/UV",
+   "reason": "V izdelku je bila potrjena prisotnost snovi trimetilbenzoil difenilfosfin oksid (TPO), katere uporaba je v kozmetičnih izdelkih prepovedana",
+   "details": "V izdelku je bila potrjena prisotnost snovi trimetilbenzoil difenilfosfin oksid (TPO), katere uporaba je v kozmetičnih izdelkih prepovedana. Poleg tega seznam sestavin na embalaži ni popoln, saj ne navaja vseh snovi, ki jih je pokazala analiza. Izdelek je prav tako zavajajoče označen z navedbo, da ne vsebuje sestavine HEMA, čeprav je bila njena prisotnost v vzorcu dokazana. Poleg tega na izdelku niso navedena nekatera varnostna opozorila v slovenskem jeziku.",
+   "action": "Izdelka ne uporabljajte, vrnite ga na mesto nakupa.",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/gel-za-nohte-allepaznokcie-perfect-french-casual-white-builder-gel-self-leveling-leduv/",
+   "gtins": [
+    "5903990547959"
+   ]
+  },
+  {
+   "id": "si-gov-trajni-lak-za-nohte-crystal-nails-3-step-crystalac-3s16",
+   "country": "SI",
+   "published": "2026-12-23",
+   "category": "cosmetic",
+   "hazard": "chemical",
+   "name": "Trajni lak za nohte Crystal Nails 3 Step, Crystalac, 3S16",
+   "reason": "V izdelku je bila ugotovljena prisotnost barvil C.I. 73900 in C.I. 73915, ki nista dovoljeni za uporabo v kozmetičnih izdelkih, ki se ne izperejo",
+   "details": "V izdelku je bila ugotovljena prisotnost barvil C.I. 73900 in C.I. 73915, ki nista dovoljeni za uporabo v kozmetičnih izdelkih, ki se ne izperejo. Izdelek je tudi neustrezno označen, saj na seznamu sestavin niso navedeni p-hidroksianizol ter barvila C.I. 73900, C.I. 73915 in C.I. 12490, katerih prisotnost je bila potrjena z analizo vzorca.",
+   "action": "Izdelka ne uporabljajte, vrnite ga na mesto nakupa.",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/trajni-lak-za-nohte-crystal-nails-3-step-crystalac-3s16/",
+   "gtins": [
+    "5996487110606",
+    "5996487110613"
+   ]
+  },
   {
    "id": "si-gov-zitne-coko-kroglice",
    "country": "SI",

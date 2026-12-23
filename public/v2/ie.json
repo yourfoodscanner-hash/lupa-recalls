@@ -1,8 +1,48 @@
 {
  "version": 2,
- "generated": "2026-12-22T10:03:34Z",
+ "generated": "2026-12-23T09:51:51Z",
  "country": "IE",
  "recalls": [
+  {
+   "id": "ie-fsai-a-incorrectly-declared-egg-in-batches-of-nestle-waln",
+   "country": "IE",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Nestlé Walnut Whip",
+   "reason": "Undeclared egg",
+   "details": "Nestlé Walnut Whip contains egg, which is declared on the outer multipack packaging but not on the individual wrappers",
+   "action": "This may make the product unsafe for consumers who are allergic to or intolerant of egg and therefore, these consumers should not eat the implicated product.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/incorrectly-declared-egg-in-batches-of-nestle-waln"
+  },
+  {
+   "id": "ie-fsai-a-incorrectly-declared-egg-in-specific-batches-of-pr",
+   "country": "IE",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Pret Brownie Bar",
+   "reason": "Incorrectly declared egg",
+   "details": "Pret Brownie Bar contains egg which is not correctly emphasised in the list of ingredients",
+   "action": "This may make the implicated batches unsafe for consumers who are allergic to or intolerant of egg and therefore, these consumers should not eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/incorrectly-declared-egg-in-specific-batches-of-pr"
+  },
+  {
+   "id": "ie-fsai-recall-of-specific-batches-of-total-fitness-and-fr",
+   "country": "IE",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "other",
+   "name": "Total Fitness Max’d Meatballs, Total Fitness Clean Chicken Curry, Total Fitness Energetic Egg Fried Rice, Total Fitness Loaded Chicken Burrito Bowl, Fresh…",
+   "reason": "Incorrect use-by dates",
+   "lots": "26350",
+   "bestBefore": "02/02/2027",
+   "action": "Consumers are advised not to eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-specific-batches-of-total-fitness-and-fr"
+  },
   {
    "id": "ie-fsai-a-incorrectly-declared-allergens-in-specific-batches",
    "country": "IE",

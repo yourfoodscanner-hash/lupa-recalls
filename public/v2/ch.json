@@ -1,8 +1,56 @@
 {
  "version": 2,
- "generated": "2026-12-22T10:03:34Z",
+ "generated": "2026-12-23T09:51:51Z",
  "country": "CH",
  "recalls": [
+  {
+   "id": "ch-recallswiss-1222",
+   "country": "CH",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "other",
+   "name": "BergBlüten Ursprung CBD Full Spectrum",
+   "reason": "Zusammensetzung",
+   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft BergBlüten AG die Produkte «BergBlüten Ursprung CBD Full Spectrum 20 % (10 ml), 10 % (10 ml) und 10 % (3 ml)» wegen Zusammensetzung zurück.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1222"
+  },
+  {
+   "id": "ch-recallswiss-1223",
+   "country": "CH",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pinienkerne Beutel 75 g",
+   "reason": "Nachweis von Salmonellen",
+   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Bio Partner Schweiz AG das Produkt «Pinienkerne Beutel 75 g» wegen Nachweis von Salmonellen zurück.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1223"
+  },
+  {
+   "id": "ch-recallswiss-1224",
+   "country": "CH",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Jacob’s Cracker Crisps Salt & Balsamic Vinegar 150 g",
+   "reason": "Nicht deklariertem Allergen (Milch)",
+   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft pladis das Produkt «Jacob’s Cracker Crisps Salt & Balsamic Vinegar 150 g» wegen nicht deklariertem Allergen (Milch) zurück.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1224"
+  },
+  {
+   "id": "ch-recallswiss-1225",
+   "country": "CH",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "other",
+   "name": "Cinnamon Powder der Marke TRS",
+   "reason": "Eines erhöhten Blei-Gehalts über dem gesetzlichen Höchstgehalt",
+   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft BARKAT CASH + CARRY GmbH das Produkt «Cinnamon Powder der Marke TRS» wegen eines erhöhten Blei-Gehalts über dem gesetzlichen Höchstgehalt zurück.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1225"
+  },
   {
    "id": "ch-recallswiss-1220",
    "country": "CH",
@@ -379,31 +427,6 @@
    "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde rufen Migros und Eberle Spezialitäten AG die Produkte «Minibrie-Knoblauch, Steinpilz und Chili» wegen Listerien zurück.",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1171"
-  },
-  {
-   "id": "ch-recallswiss-1167",
-   "country": "CH",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Bohnenkraut, gerebelt und getrocknet",
-   "reason": "Erhöhtem Gehalt an Pyrrolizidinalkaloiden (PA)",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Phag GmbH das Produkt «Bohnenkraut, gerebelt und getrocknet» wegen erhöhtem Gehalt an Pyrrolizidinalkaloiden (PA) zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1167"
-  },
-  {
-   "id": "ch-recallswiss-1168",
-   "country": "CH",
-   "published": "2026-10-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Forellenfilets geräuchert - Nature",
-   "reason": "Listerien",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft DANFOREL A/S das Produkt «Forellenfilets geräuchert - Nature» mit dem Mindesthaltbarkeitsdatum 01.11.2026» wegen Listerien zurück.",
-   "bestBefore": "01.11.2026",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1168"
   }
  ]
 }

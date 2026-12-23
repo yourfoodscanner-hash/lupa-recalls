@@ -1,8 +1,120 @@
 {
  "version": 2,
- "generated": "2026-12-22T10:03:34Z",
+ "generated": "2026-12-23T09:51:51Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0229",
+   "country": "FR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Soupe",
+   "brand": "Les Conserves de Pauline",
+   "reason": "Non maîtrise des barèmes de stérilisation",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24462/interne",
+   "gtins": [
+    "3770003682028",
+    "3770003682035",
+    "3770003682516",
+    "3770003682608",
+    "3770003682639",
+    "3770003682646",
+    "3770003682837",
+    "3770003682851",
+    "3770003682912",
+    "3770003682950"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0230",
+   "country": "FR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "label",
+   "name": "Gommes au thc 30 mg – usa – saveur fraise (strawberry), vendues en vrac",
+   "reason": "Présence de thc à forte teneur (30 mg par gomme) : denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente, vendue sans étiquetage.",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24463/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0231",
+   "country": "FR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Bonbons gélifiés au thc « black cherry soda » (lemonade 10 mg d9 souvenir gummies)",
+   "brand": "Lemonnade",
+   "reason": "Présence de thc (delta-9-tétrahydrocannabinol) : denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente.",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24464/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0232",
+   "country": "FR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Bonbons gélifiés au thc « sherbert swirl » (lemonade 10 mg d9 souvenir gummies)",
+   "brand": "Lemonnade",
+   "reason": "Présence de thc (delta-9-tétrahydrocannabinol) : denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente.",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24465/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0233",
+   "country": "FR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Dattes d'algerie 1kg cat 1 - el riad",
+   "brand": "El Riad",
+   "reason": "Teneur trop élevée en ochratoxine a",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24466/interne",
+   "gtins": [
+    "3580281223390"
+   ],
+   "group": "gtin-3580281223390"
+  },
+  {
+   "id": "fr-rc-2026-12-0166",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "other",
+   "name": "Foie gras canard entier 190 gr et 350 gr, terrine au roquefort, terrine de canard, terrine de chevreuil, terrine de lapin, terrine de lièvre, terrine de porc a…",
+   "brand": "La Drosera Gourmande",
+   "reason": "Produits consignés",
+   "details": "Autres contaminants biologiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24398/interne",
+   "gtins": [
+    "3760148070033",
+    "3760148070040",
+    "3760148070446",
+    "3760148070453",
+    "3760148070477",
+    "3760148070484",
+    "3760148070491",
+    "3760148070507",
+    "3760148070514",
+    "3760148070576"
+   ],
+   "group": "gtin-3760148070033"
+  },
   {
    "id": "fr-rc-2026-12-0177",
    "country": "FR",
@@ -15,6 +127,86 @@
    "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24409/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0196",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "other",
+   "name": "Rillettes",
+   "brand": "Le Fumoir de la Guib'",
+   "reason": "Absence validation de barème de stérilisation",
+   "details": "Autre risque",
+   "action": "Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24428/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0197",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "other",
+   "name": "Emietté",
+   "brand": "Le Fumoir de la Guib'",
+   "reason": "Absence validation de barème de stérilisation",
+   "details": "Autre risque",
+   "action": "Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24429/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0200",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Cochonette en gelee",
+   "brand": "Charculor",
+   "reason": "Détection de listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24432/interne",
+   "gtins": [
+    "3327511642992",
+    "3327512642373",
+    "3327516393332",
+    "3327519031118",
+    "3327519034447"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0209",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Fromage de tête conditionné en 1/2",
+   "brand": "La Salaison du Champsaur",
+   "reason": "Listeria",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24441/interne",
+   "gtins": [
+    "3468310000559"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0218",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Creste rigate",
+   "brand": "Le Grain A Table",
+   "reason": "Moisissures",
+   "details": "Risque microbiologique",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24451/interne"
   },
   {
    "id": "fr-rc-2026-12-0219",
@@ -62,6 +254,37 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24456/interne",
    "gtins": [
     "3663515866232"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0225",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Rôti de porc orloff",
+   "brand": "Auchan",
+   "reason": "Suite à présence de salmonella spp",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24458/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0228",
+   "country": "FR",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Parepous 180g et 200g",
+   "brand": "Delices de Guyane",
+   "reason": "Barème de stérilisation non validé",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24461/interne",
+   "gtins": [
+    "3760033990064"
    ]
   },
   {
@@ -2789,7 +3012,8 @@
     "3760148070507",
     "3760148070514",
     "3760148070576"
-   ]
+   ],
+   "group": "gtin-3760148070033"
   },
   {
    "id": "fr-rc-2026-11-0145",

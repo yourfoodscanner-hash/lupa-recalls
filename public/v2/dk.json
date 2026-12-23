@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-22T10:03:34Z",
+ "generated": "2026-12-23T09:51:51Z",
  "country": "DK",
  "recalls": [
+  {
+   "id": "dk-fvst-2026-dec-tilbagekald-risiko-for-kontaminering-fra-mus",
+   "country": "DK",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "other",
+   "name": "Tortilla hvede durum 25 cm",
+   "reason": "Der er fundet spor efter mus i virksomheden",
+   "details": "Der er fundet spor efter mus i virksomheden. Produktet er derfor uegnet til konsum .",
+   "lots": "36251-1411",
+   "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor de er købt, eller at kassere dem.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-kontaminering-fra-mus"
+  },
   {
    "id": "dk-fvst-2026-dec-plastfragmenter-i-oksekoedsprodukter",
    "country": "DK",

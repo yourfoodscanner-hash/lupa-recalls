@@ -1,8 +1,53 @@
 {
  "version": 2,
- "generated": "2026-12-22T10:03:34Z",
+ "generated": "2026-12-23T09:51:51Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-california-snax-issues-allergy-alert-undeclared-sesame-raw-sprout-027ptzf",
+   "country": "US",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "California Snax Organic Hummus, Organic Kalamata Olive Hummus, Organic Cilantro Jalapeno Hummus",
+   "reason": "Undeclared sesame allergen",
+   "details": "California Snax. December 22, 2026, Calif Snax of Pacific Palisades, CA is recalling their Original Raw Sprouted Hummus, Kalamata Olive Hummus, Zattar Hummus, and Cilantro Jalapeno Hummus, because they may contain undeclared sesame. People who have an allergy or severe sensitivity to sesame run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "bestBefore": "1/10/2027",
+   "action": "Consumers with an allergy to sesame should not consume any of the products and to return them to the place of purchase for a full refund.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/california-snax-issues-allergy-alert-undeclared-sesame-raw-sprouted-organic-hummus-and-flavor",
+   "gtins": [
+    "894579002899"
+   ]
+  },
+  {
+   "id": "us-fda-church-brothers-farms-recalls-limited-quantity-little-gems-salad-0jcxxhr",
+   "country": "US",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Church Brothers Farms Little Gems Salad Kit, Champagne",
+   "reason": "Undeclared Allergen –eggs",
+   "details": "Church Brothers Farms. Church Brothers Farms of Salinas, California is voluntarily recalling 295 cases of Little Gems Salad Kit, Champagne because it may contain undeclared egg. People who have an allergy or severe sensitivity to eggs run the risk of serious or life-threatening allergic reaction if they consume this product.",
+   "lots": "N345-CB17262-16A-G*, N345-CB17262-16B-G*",
+   "action": "Consumers who have purchased the recalled product should not consume it.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/church-brothers-farms-recalls-limited-quantity-little-gems-salad-kit-champagne-due-undeclared-egg"
+  },
+  {
+   "id": "us-fda-kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dai-1ttqe68",
+   "country": "US",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Klein’s Chocolate Lentils",
+   "reason": "Contains undeclared milk",
+   "details": "Klein’s Naturals. Kleins Naturals in Brooklyn, NY is recalling their Chocolate Lentil Line because it may contain traces of milk. People who have an allergy or severe sensitivity to milk run the risk of serious or life-threatening allergic reaction if they consume these products.",
+   "lots": "17526, 17426, 15525, 17326",
+   "bestBefore": "01/02/28, 07/01/27, 05/14/27",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/kleins-naturals-issues-allergy-alert-traces-milk-allergen-non-dairy-chocolate-lentils"
+  },
   {
    "id": "us-fda-organicgirl-recalls-limited-quantity-16-ounce-baby-spring-mix-due-1ma9fnd",
    "country": "US",
@@ -51,6 +96,133 @@
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/raleys-voluntarily-recalls-raleys-fruit-cocktail-peach-and-pear-juice-because-possible-health-risk",
    "gtins": [
     "046567015859"
+   ]
+  },
+  {
+   "id": "us-fda-100244",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Yakiniku Marinade Sauce packaged in 1-gal jugs, keep refrigerated, Albacore Sauce packaged in 0.5 gallon jugs, keep refrigerated, Yakisoba Sauce packaged in…",
+   "reason": "Undeclared Wheat. Contains statement does not declare soy.",
+   "details": "Joonsung Trading, Inc. (Portland, OR). FDA Class II, Class III. Distributed in OR and WA.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100244&limit=100"
+  },
+  {
+   "id": "us-fda-100291",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "other",
+   "name": "Spicy Chicken with American cheese (sandwich on a bun), label reads in part as \"On the Way Cafe SPICY CHICKEN WITH CHEESE Keep Refrigerated CRAFT KITCHENS…",
+   "reason": "Ready to Eat spicy chicken sandwiches may contain raw/ uncooked chicken.",
+   "details": "Craft Kitchen, LLC (Maryland Heights, MO). FDA Class II. 57 locations nationwide via wholesale in MO and IL.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100291&limit=100",
+   "gtins": [
+    "797734418170"
+   ]
+  },
+  {
+   "id": "us-fda-100353",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Veselka Classic Potato and Cheese Pierogies",
+   "reason": "Contains undeclared beef and celery",
+   "details": "VESELKA LORIMER COMMISSARY LLC (Brooklyn, NY). FDA Class II. NY, NJ, CT",
+   "lots": "72-091226",
+   "bestBefore": "09/12/2027",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100353&limit=100"
+  },
+  {
+   "id": "us-fda-100368",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "supplement",
+   "hazard": "other",
+   "name": "Energy & Focus Peppermint Mints, 90-count pouch (Item code NM_EF_MTB90)",
+   "reason": "Calcium stearate and sucralose are not listed in the ingredients statement.",
+   "details": "Neurogum, Inc. (Las Vegas, NV). FDA Class III. Recalled product was shipped nationwide and in the following countries: Canada, Australia, United Kingdom, South Korea, Italy, Norway, Switzerland, and Saudi Arabia",
+   "lots": "L14985, L15265, L15436",
+   "bestBefore": "11/2027, 04/2028, 06/2028",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100368&limit=100",
+   "gtins": [
+    "850008160790"
+   ]
+  },
+  {
+   "id": "us-fda-100424",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Item # 010851, 1/40 CT Created Fresh, Bulk 40 CT Breakfast Sandwich Sausage Egg Best by Date 03/25, Item # 010852, 1/40 CT Created Fresh, Bulk 40 CT Breakfast…",
+   "reason": "Breakfast Sandwiches were produced using recalled biscuits from biscuits recalled due to possible contamination with Listeria monocytogenes)",
+   "details": "FRESHPOINT CENTRAL FLORIDA, INC. (Orlando, FL). FDA Class I. Florida, Tennessee and Georgia",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100424&limit=100"
+  },
+  {
+   "id": "us-fda-100463",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Gazab Sago Fryums, 14oz bag",
+   "reason": "Product contains undeclared nonpermitted color additive Carmoisine (CI 14720, formerly certifiable as Ext D&C Red 10) also known as Acid Red 14",
+   "details": "United Trading Inc. (Des Plaines, IL). FDA Class II. AZ CA CO IA IL IN MI MN MO NY OH PA WI",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100463&limit=100",
+   "gtins": [
+    "841970020267"
+   ]
+  },
+  {
+   "id": "us-fda-100482",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "other",
+   "name": "Huel Unflavored and Unsweetened nutritionally complete powdered food, 60oz bag containing 17 servings, Huel Salted Caramel Flavor nutritionally complete…",
+   "reason": "wheat cross-contact contamination",
+   "details": "HUEL INC (Brooklyn, NY). FDA Class II. US only via website",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100482&limit=100",
+   "gtins": [
+    "5060925298123",
+    "5060925298130",
+    "5060925290455",
+    "5060925290479",
+    "5060925298093",
+    "5060925298116",
+    "5060925298086",
+    "5060925298109",
+    "5060925298055",
+    "5060925298147",
+    "5060925298079",
+    "5060925298062"
+   ]
+  },
+  {
+   "id": "us-fda-98511",
+   "country": "US",
+   "published": "2026-12-16",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Original Rhino Choco VIP 10X Sexual Enhancement Chocolate for Men, NET WEIGHT 10g, 12 pc packages",
+   "reason": "Presence of undeclared drug ingredient Tadalafil.",
+   "details": "USA LESS Inc. (Brooklyn, NY). FDA Class I. The product is promoted and sold for sexual enhancement on the website usaless.com and possibly other websites.",
+   "bestBefore": "10/2027",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:98511&limit=100",
+   "gtins": [
+    "724087947668"
    ]
   },
   {
@@ -193,6 +365,24 @@
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/zenith-foods-llc-issues-alert-uneviscerated-bakreu-dried-taranka-caviar"
   },
   {
+   "id": "us-fda-iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-0i495ld",
+   "country": "US",
+   "published": "2026-12-10",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Iyasa Holistics Organic Neem Leaf Powder",
+   "reason": "Potential to be contaminated with Salmonella",
+   "details": "Iyasa Holistics, LLC.. Product (EAN 7426966819082, Exp. 10/31/2027) was sold nationwide online and in retail stores. Consumers urged not to consume/use or feed to pets.",
+   "lots": "25247",
+   "bestBefore": "10/31/2027",
+   "action": "Consumers who have purchased Iyasa Holistics LLC Organic Neem Leaf Powder Pack of 8 oz, lot No: 25247 are urged not to consume it.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/iyasa-holistics-llc-recalls-8-oz-organic-neem-leaf-powder-lot-no-25247-due-possible-salmonella",
+   "gtins": [
+    "7426966819082"
+   ]
+  },
+  {
    "id": "us-fda-nuwati-herbals-recalls-toxaway-tea-because-possible-health-risk",
    "country": "US",
    "published": "2026-12-10",
@@ -208,6 +398,18 @@
     "859254000751",
     "859254000768"
    ]
+  },
+  {
+   "id": "us-fda-100259",
+   "country": "US",
+   "published": "2026-12-09",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Community Foods, WHITE SPELT FLOUR, JOURNEY END'S FARM, Community Foods brand SESAME STICKS, SALTED, 2 LBS, a.) Uchovane Seminko FARMA, Organic, PASTA…",
+   "reason": "Undeclared wheat.",
+   "details": "YEHUDA DISTRIBUTION LLC (Cambridge, NY). FDA Class II. VT, CA, NY, NC, MA, NH",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100259&limit=100"
   },
   {
    "id": "us-fda-100288",
@@ -861,7 +1063,10 @@
    "bestBefore": "Oct/05/2027, Oct/06/2027, Oct/07/2027, Oct/08/2027",
    "action": "Consumers should check the date codes of any sorbetto bars labeled Chocolate Banana in their freezer.",
    "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-nuts"
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-nuts",
+   "gtins": [
+    "853900003288"
+   ]
   },
   {
    "id": "us-fda-bioquad-life-sciences-issues-allergy-alert-undeclared-milk-osteod-0ttv8jf",
