@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "XK",
  "recalls": [
   {
@@ -121,19 +121,6 @@
    "lots": "52860346BB",
    "source": "Agjencia e Ushqimit dhe Veterinarisë (AUV)",
    "url": "https://auvk.rks-gov.net/auv-njofton-opinionin-publik-per-qumeshtin-per-foshnje-nestle-nidina-optipro-1-600g/"
-  },
-  {
-   "id": "xk-auv-4133",
-   "country": "XK",
-   "published": "2025-12-23",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Qumështin APTAMIL",
-   "reason": "Prania e bakteries Bacillus cereus",
-   "details": "Agjencia e Ushqimit dhe Veterinarisë e Kosovës njofton opinionin publik se, përmes Komisionit Evropian – Sistemit të Alarmimit të Shpejtë për Ushqim dhe Ushqim për Kafshë (RASFF), ka pranuar një njoftim lidhur me produktin ushqimor qumësht APTAMIL, në të cilin është identifikuar prania e bakteries Bacillus cereus, si dhe është kërkuar tërheqja e këtij produkti nga tregu",
-   "lots": "111444865",
-   "source": "Agjencia e Ushqimit dhe Veterinarisë (AUV)",
-   "url": "https://auvk.rks-gov.net/auv-njofton-opinionin-publik/"
   }
  ]
 }

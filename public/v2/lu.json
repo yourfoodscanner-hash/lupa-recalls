@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "LU",
  "recalls": [
   {
@@ -21,6 +21,24 @@
     "4006040035589"
    ],
    "group": "gtin-4006040035589"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-pate-a-pizza-de-la-marque-biologik",
+   "country": "LU",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pâte à pizza BIO",
+   "brand": "BIOLOGIK",
+   "reason": "Présence possible de Salmonella spp.",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "L1348",
+   "bestBefore": "09/01/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-pate-a-pizza-de-la-marque-biologik.html",
+   "gtins": [
+    "3531150000635"
+   ]
   },
   {
    "id": "lu-alva-2026-12-rappel-poivre-rose-de-la-marque-regional",

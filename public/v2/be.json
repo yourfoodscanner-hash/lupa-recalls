@@ -1,8 +1,39 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "BE",
  "recalls": [
+  {
+   "id": "be-favv-terugroeping-van-maxizoo-belgie",
+   "country": "BE",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "Vogelvoer “Streufutter",
+   "brand": "MultiFit",
+   "reason": "Aanwezigheid van ambrosiazaden",
+   "details": "Naam : Streufutter (wildvogelvoer); Merk : MultiFit; Minimale houdbaarheidsdatum (THT ): 31/08/2028; Lotnummer : 9034521; Gewicht: 1 kg; Verpakking: plastic zak",
+   "lots": "9034521",
+   "bestBefore": "31/08/2028",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-maxizoo-belgie"
+  },
+  {
+   "id": "be-favv-terugroeping-van-partner-spirits",
+   "country": "BE",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "Roze Peper",
+   "brand": "Regional Co",
+   "reason": "Mogelijke aanwezigheid van toxische zaden van de niet toegelaten plant Abrus precatorius",
+   "details": "Naam van het product: Roze Peper; Merk : Regional Co; Lotnummer : 6040301 – THT 10/2029; Lotnummer : 6021101– THT 12/2029; Lotnummer : 6290501 – THT 12/2029; Periode van verkoop : vanaf 10/02/2026 tot 22/12/2026; Aard van de verpakking : Glazen flesje; Gewicht: 50 gr",
+   "lots": "6040301, 6021101, 6290501",
+   "bestBefore": "10/2029, 12/2029",
+   "action": "Partner Spirits vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is aangekocht, waar ze een terugbetaling zullen ontvangen.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-partner-spirits"
+  },
   {
    "id": "be-favv-terugroeping-van-het-natuurhuis-nv",
    "country": "BE",

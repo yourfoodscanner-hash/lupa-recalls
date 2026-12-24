@@ -1,8 +1,37 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "IE",
  "recalls": [
+  {
+   "id": "ie-fsai-recall-of-a-batch-of-marca-regional-co-pimienta-ro",
+   "country": "IE",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Marca Regional CO Pimienta Rosa",
+   "reason": "Possible presence of Abrus precatorius seeds",
+   "details": "The seeds of Abrus precatorius contain a naturally occurring toxin called abrin, which is highly toxic. Consumption of these seeds may cause serious illness. Symptoms typically include abdominal pain, vomiting and diarrhoea. In severe cases, neurological symptoms may also occur. Symptoms may be delayed for up to several days following consumption.",
+   "lots": "6291001",
+   "bestBefore": "12/2029",
+   "action": "Consumers are advised not to eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-marca-regional-co-pimienta-ro"
+  },
+  {
+   "id": "ie-fsai-recall-of-el-avion-pink-pepper-botes-gigantes-pim",
+   "country": "IE",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "EL AVION Pink Pepper (Botes gigantes pimienta rosa)",
+   "reason": "Possible presence of Abrus precatorius seeds",
+   "details": "The seeds of Abrus precatorius contain a naturally occurring toxin called abrin, which is highly toxic. Consumption of these seeds may cause serious illness. Symptoms typically include abdominal pain, vomiting and diarrhoea. In severe cases, neurological symptoms may also occur. Symptoms may be delayed for up to several days following consumption.",
+   "lots": "7426, 151026",
+   "action": "Consumers are advised not to eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-el-avion-pink-pepper-(botes-gigantes-pim"
+  },
   {
    "id": "ie-fsai-a-incorrectly-declared-egg-in-batches-of-nestle-waln",
    "country": "IE",

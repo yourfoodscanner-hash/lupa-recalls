@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "SK",
  "recalls": [
   {
@@ -75,32 +75,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889185",
    "group": "rasff-2026-10469"
-  },
-  {
-   "id": "eu-rasff-sk-2026-10368",
-   "country": "SK",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Vegan protein bar",
-   "reason": "Presence of peanut allergen in a vegan protein bar, from the Netherlands",
-   "details": "peanut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
-   "group": "rasff-2026-10368"
-  },
-  {
-   "id": "eu-rasff-sk-2026-10406",
-   "country": "SK",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Noodles",
-   "reason": "Undeclared allergen mustard in soba noodles, from Australia via the Netherlands",
-   "details": "mustard - traces - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
-   "group": "rasff-2026-10406"
   }
  ]
 }

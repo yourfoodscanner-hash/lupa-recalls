@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "AT",
  "recalls": [
+  {
+   "id": "at-ages-sizin-barbunya-kidneybohnen-800-g",
+   "country": "AT",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Sizin BARBUNYA (Kidneybohnen) 800 g",
+   "reason": "Fremdkörper (Steine)",
+   "details": "In Verkehr gebracht von: Sizin Foods GmbH. Hersteller: Sizin Foods GmbH",
+   "lots": "B0003",
+   "bestBefore": "15.10.2027",
+   "source": "AGES",
+   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/sizin-barbunya-kidneybohnen-800-g"
+  },
   {
    "id": "at-ages-fair-zum-tier-polnische-spezial-in-scheiben-100g",
    "country": "AT",

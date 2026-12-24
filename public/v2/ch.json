@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "CH",
  "recalls": [
+  {
+   "id": "ch-recallswiss-1226",
+   "country": "CH",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "Zimt",
+   "reason": "Blei in «Cinnamon Powder» (Zimtpulver) der Marke TRS",
+   "details": "Im «Cinnamon Powder» (Zimtpulver) der Marke TRS wurde ein zu hoher Bleigehalt nachgewiesen. Eine Gesundheitsgefährdung kann nicht ausgeschlossen werden. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) empfiehlt, das betroffene Produkt nicht zu konsumieren. Der Importeur Barkat Cash & Carry GmbH hat es umgehend aus dem Verkauf genommen und einen Rückruf gestartet.",
+   "action": "Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) empfiehlt, das betroffene Produkt nicht zu konsumieren.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1226"
+  },
   {
    "id": "ch-recallswiss-1222",
    "country": "CH",

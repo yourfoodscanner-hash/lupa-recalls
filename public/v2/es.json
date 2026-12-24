@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "ES",
  "recalls": [
+  {
+   "id": "es-aesan-es2026-753",
+   "country": "ES",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "CAP D'URDET Aceite de oliva virgen extra y GUINDILLA, LAUREL Y PIMIENTA",
+   "reason": "Posible presencia de semillas de Abrus precatorius, altamente tóxicas,",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Cataluña, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius, altamente tóxicas, en acete picante de la marca CAP D'URDET. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Islas Baleares, Canarias, Cantabria, Cataluña, Galicia y Comunidad Valenciana, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
+   "lots": "Q0721A, Q0723A, Q0807A, Q0901A, Q0921A, Q0929A, Q1008A, Q1021A, Q1116A, Q1123A",
+   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+   "url": "https://www.aesan.gob.es/alertas/2026_97"
+  },
   {
    "id": "es-aesan-es2026-756",
    "country": "ES",
@@ -23,12 +37,12 @@
    "published": "2026-12-16",
    "category": "food",
    "hazard": "other",
-   "name": "Pollo 5 pimientas",
-   "reason": "Sospecha de semillas de Abrus precatorius, altamente tóxicas,",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Aragón, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la sospecha de semillas de Abrus precatorius, altamente tóxicas en pollo a las 5 Pimientas.",
+   "name": "Pimienta rosa, pimienta multicolor y pimientas exóticas",
+   "reason": "Posible presencia de semillas de Abrus precatorius, altamente tóxicas,",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Murcia, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius, altamente tóxicas, en pimienta rosa, pimienta multicolor y pimientas exóticas de varias marcas. Según la información disponible, la distribución ha sido a casi todo el territorio nacional.",
    "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_91"
+   "url": "https://www.aesan.gob.es/alertas/2026_96"
   },
   {
    "id": "es-aesan-es2026-716",

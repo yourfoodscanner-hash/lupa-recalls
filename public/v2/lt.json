@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "LT",
  "recalls": [
   {
@@ -15,6 +15,18 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894323",
    "group": "rasff-2026-11341"
+  },
+  {
+   "id": "eu-rasff-lt-2026-11168",
+   "country": "LT",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "other",
+   "name": "Paté de pato / Fondant de foie",
+   "reason": "Presence of Abrus precatorius seeds in pâtés and pink pepper from Spain, with raw materials from Brazil // Presencia de semillas de Abrus precatorius en patés…",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893230",
+   "group": "rasff-2026-11168"
   },
   {
    "id": "eu-rasff-lt-2026-11101",

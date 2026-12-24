@@ -1,8 +1,38 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
+   "country": "US",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Cub Chocolate Hazelnut Filled Croissants",
+   "reason": "Undeclared hazelnut",
+   "details": "Cub Foods. EDINA, Minn. (December 22, 2026) – Cub Foods recently became aware of a labeling issue involving a limited number of two-count filled chocolate croissants sold at three Cub locations. The product labels did not identify the product as two count Chocolate Hazelnut Filled Croissants and hazelnuts were not listed as an ingredient. People who have an allergy or severe sensitivity to hazelnuts or other tree nuts run the risk of a serious or life-threatening allergic reaction if they consume the product.",
+   "action": "Customers who purchased the product between December 11, 2026 and December 18, 2026 should not consume and discard it if they or anyone in their household has a hazelnut or tree nut allergy.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants"
+  },
+  {
+   "id": "us-fda-rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-pos-0hrqtj6",
+   "country": "US",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "RAWR Chicken Eats frozen raw cat food",
+   "reason": "Salmonella contamination",
+   "details": "Like A Lion LLC dba RAWR. Like A Lion LLC DBA RAWR of Grass Valley, California, is voluntarily recalling one lot of its Chicken Eats frozen raw cat food because it has the potential to be contaminated with Salmonella , based on a test result from the U.S. Food and Drug Administration (FDA).",
+   "lots": "CCS26229",
+   "action": "Consumers should discontinue feeding the affected product.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rawr-recalls-one-lot-chicken-eats-frozen-raw-cat-food-because-possible-salmonella-health-risk",
+   "gtins": [
+    "617390742863"
+   ]
+  },
   {
    "id": "us-fda-california-snax-issues-allergy-alert-undeclared-sesame-raw-sprout-027ptzf",
    "country": "US",
@@ -1001,8 +1031,7 @@
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-expands-recall-include-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-and",
    "gtins": [
     "840549301684"
-   ],
-   "group": "gtin-840549301684"
+   ]
   },
   {
    "id": "us-fda-rocky-mountain-nutrition-issues-allergy-alert-undeclared-milk-cer-15m4vet",
@@ -1229,24 +1258,6 @@
    "action": "Consumer Information Consumers who have purchased affected cheddar products may return them to the place of purchase or contact Family Farmstead Dairy directly for assistance.",
    "source": "U.S. Food and Drug Administration (FDA)",
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-all-cheddar-cheese-products-because-possible-health-risk"
-  },
-  {
-   "id": "us-fda-fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-01vzdbe",
-   "country": "US",
-   "published": "2026-11-08",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Fresh to You Sausage, Egg & Cheese Biscuit Sandwich",
-   "reason": "Potential to be contaminated with Listeria monocytogenes",
-   "details": "Fresh & Ready Foods LLC. November 7, 2026, Fresh & Ready Foods LLC of Renton, WA is recalling 2,414 of Fresh To You Sausage, Egg & Cheese Biscuit Sandwiches (4.6 oz) because it has the potential to be contaminated with Listeria monocytogenes , an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Although healthy individuals may suffer only short-term symptoms such as high fever, severe headache, stiffness, nausea, abdominal pain and diarrhea. Listeria monocytogenes infection can cause miscarriages and stillbirths among pregnant women.",
-   "bestBefore": "Fresh Thru: 11/07-11/19",
-   "action": "Consumers who have purchased the affected product are urged not to consume the product and discard any remaining product immediately.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/fresh-ready-foods-llc-recalls-fresh-you-brand-sausage-egg-cheese-biscuit-sandwich-due-possible",
-   "gtins": [
-    "840549301684"
-   ],
-   "group": "gtin-840549301684"
   }
  ]
 }

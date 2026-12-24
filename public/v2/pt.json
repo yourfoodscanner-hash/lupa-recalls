@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "PT",
  "recalls": [
+  {
+   "id": "eu-rasff-pt-2026-11457",
+   "country": "PT",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Organic pine nuts",
+   "reason": "Salmonella spp. in organic pine nuts from Germany, with raw material from Italy",
+   "details": "Salmonella spp. - pathogenic micro-organisms",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895078",
+   "group": "rasff-2026-11457"
+  },
   {
    "id": "eu-rasff-pt-2026-11404",
    "country": "PT",
@@ -75,32 +88,6 @@
    "details": "fragments metal - foreign bodies / physical danger",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889186"
-  },
-  {
-   "id": "eu-rasff-pt-2026-10368",
-   "country": "PT",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Vegan protein bar",
-   "reason": "Undeclared allergen peanut (label includes may contain nuts) in various protein bars, from the Netherlands",
-   "details": "peanut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
-   "group": "rasff-2026-10368"
-  },
-  {
-   "id": "eu-rasff-pt-2026-10406",
-   "country": "PT",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Noodles",
-   "reason": "Undeclared allergen mustard in soba noodles, from Australia via the Netherlands",
-   "details": "mustard - traces - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
-   "group": "rasff-2026-10406"
   }
  ]
 }

@@ -1,8 +1,24 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-261223-16-be-gelee-konfekt",
+   "country": "DE",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Gelee Konfekt, 210 Gramm",
+   "reason": "Allergene",
+   "details": "Das Erdbeer-Sahne-Konfekt enthält laut Rezeptur gezuckerte Kondensmilch. Das schokolierte Gelee-Konfekt mit Erdbeer-Sahne-Geschmack (Uniconf Jelly Candies with Strawberry & Cream Flavor) wurden mit falschen Umverpackungen versehen. Auf den betroffenen Beuteln wird Milch nur als mögliche Spur genannt. Bei Menschen mit einer Milchallergie kann der Verzehr schwere allergische Reaktionen auslösen.",
+   "action": "Hinweis des Unternehmens: Bei unklarer Kennzeichnung verzehren Sie das Produkt vorsorglich nicht. Bitte wenden Sie sich bei Fragen oder zur Rückgabe an Ihre Verkaufsstelle oder an uns.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261223_16_BE_Gelee_Konfekt/261223_16_BE_Gelee_Konfekt.html",
+   "gtins": [
+    "8436610421430"
+   ]
+  },
   {
    "id": "de-lmw-261222-14-by-pinienkerne",
    "country": "DE",

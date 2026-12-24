@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "HU",
  "recalls": [
+  {
+   "id": "hu-nebih-2879620512",
+   "country": "HU",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Zagyvaparti füstölt csípős húskészítmény",
+   "brand": "Zagyvaparti",
+   "reason": "Mikrobiológiai eltérés",
+   "bestBefore": "13.01.2027",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879620512"
+  },
   {
    "id": "hu-nebih-2879614780",
    "country": "HU",

@@ -1,40 +1,40 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "countries": [
   {
    "country": "AT",
    "file": "at.json",
-   "recalls": 8,
-   "chars": 4352,
-   "newest": "2026-12-22"
+   "recalls": 9,
+   "chars": 4875,
+   "newest": "2026-12-23"
   },
   {
    "country": "BE",
    "file": "be.json",
-   "recalls": 21,
-   "chars": 17289,
-   "newest": "2026-12-22"
+   "recalls": 23,
+   "chars": 18860,
+   "newest": "2026-12-23"
   },
   {
    "country": "BG",
    "file": "bg.json",
-   "recalls": 8,
-   "chars": 3736,
+   "recalls": 7,
+   "chars": 3269,
    "newest": "2026-12-18"
   },
   {
    "country": "CH",
    "file": "ch.json",
-   "recalls": 35,
-   "chars": 20616,
-   "newest": "2026-12-22"
+   "recalls": 36,
+   "chars": 21488,
+   "newest": "2026-12-23"
   },
   {
    "country": "CY",
    "file": "cy.json",
-   "recalls": 4,
-   "chars": 1879,
+   "recalls": 2,
+   "chars": 949,
    "newest": "2026-12-14"
   },
   {
@@ -47,9 +47,9 @@
   {
    "country": "DE",
    "file": "de.json",
-   "recalls": 36,
-   "chars": 36177,
-   "newest": "2026-12-22"
+   "recalls": 37,
+   "chars": 37248,
+   "newest": "2026-12-23"
   },
   {
    "country": "DK",
@@ -68,9 +68,9 @@
   {
    "country": "ES",
    "file": "es.json",
-   "recalls": 7,
-   "chars": 7966,
-   "newest": "2026-12-21"
+   "recalls": 8,
+   "chars": 9442,
+   "newest": "2026-12-23"
   },
   {
    "country": "FI",
@@ -82,9 +82,9 @@
   {
    "country": "FR",
    "file": "fr.json",
-   "recalls": 248,
-   "chars": 144752,
-   "newest": "2026-12-23"
+   "recalls": 261,
+   "chars": 152066,
+   "newest": "2026-12-24"
   },
   {
    "country": "GB",
@@ -103,23 +103,23 @@
   {
    "country": "HR",
    "file": "hr.json",
-   "recalls": 31,
-   "chars": 22589,
-   "newest": "2026-12-22"
+   "recalls": 33,
+   "chars": 23958,
+   "newest": "2026-12-23"
   },
   {
    "country": "HU",
    "file": "hu.json",
-   "recalls": 15,
-   "chars": 8888,
-   "newest": "2026-12-22"
+   "recalls": 16,
+   "chars": 9399,
+   "newest": "2026-12-23"
   },
   {
    "country": "IE",
    "file": "ie.json",
-   "recalls": 21,
-   "chars": 16828,
-   "newest": "2026-12-22"
+   "recalls": 23,
+   "chars": 18630,
+   "newest": "2026-12-23"
   },
   {
    "country": "IS",
@@ -132,21 +132,21 @@
    "country": "IT",
    "file": "it.json",
    "recalls": 16,
-   "chars": 7735,
-   "newest": "2026-12-17"
+   "chars": 7810,
+   "newest": "2026-12-22"
   },
   {
    "country": "LT",
    "file": "lt.json",
-   "recalls": 5,
-   "chars": 2702,
+   "recalls": 6,
+   "chars": 3219,
    "newest": "2026-12-18"
   },
   {
    "country": "LU",
    "file": "lu.json",
-   "recalls": 29,
-   "chars": 21943,
+   "recalls": 30,
+   "chars": 22597,
    "newest": "2026-12-23"
   },
   {
@@ -166,8 +166,8 @@
   {
    "country": "MT",
    "file": "mt.json",
-   "recalls": 3,
-   "chars": 1520,
+   "recalls": 2,
+   "chars": 1057,
    "newest": "2026-12-14"
   },
   {
@@ -194,50 +194,50 @@
   {
    "country": "PT",
    "file": "pt.json",
-   "recalls": 8,
-   "chars": 3885,
-   "newest": "2026-12-21"
+   "recalls": 7,
+   "chars": 3409,
+   "newest": "2026-12-22"
   },
   {
    "country": "RO",
    "file": "ro.json",
-   "recalls": 8,
-   "chars": 3927,
-   "newest": "2026-12-14"
+   "recalls": 7,
+   "chars": 3485,
+   "newest": "2026-12-22"
   },
   {
    "country": "SE",
    "file": "se.json",
-   "recalls": 6,
-   "chars": 2922,
+   "recalls": 5,
+   "chars": 2541,
    "newest": "2026-12-18"
   },
   {
    "country": "SI",
    "file": "si.json",
-   "recalls": 107,
-   "chars": 81552,
-   "newest": "2026-12-23"
+   "recalls": 109,
+   "chars": 82821,
+   "newest": "2026-12-24"
   },
   {
    "country": "SK",
    "file": "sk.json",
-   "recalls": 8,
-   "chars": 4001,
+   "recalls": 6,
+   "chars": 3071,
    "newest": "2026-12-17"
   },
   {
    "country": "US",
    "file": "us.json",
-   "recalls": 79,
-   "chars": 73548,
-   "newest": "2026-12-22"
+   "recalls": 80,
+   "chars": 74222,
+   "newest": "2026-12-23"
   },
   {
    "country": "XK",
    "file": "xk.json",
-   "recalls": 10,
-   "chars": 9201,
+   "recalls": 9,
+   "chars": 8448,
    "newest": "2026-09-28"
   }
  ]

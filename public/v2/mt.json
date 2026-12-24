@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "MT",
  "recalls": [
   {
@@ -27,19 +27,6 @@
    "action": "Public warning - press release",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890243"
-  },
-  {
-   "id": "eu-rasff-mt-2026-10406",
-   "country": "MT",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Noodles",
-   "reason": "Undeclared allergen mustard in soba noodles, from Australia via the Netherlands",
-   "details": "mustard - traces - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
-   "group": "rasff-2026-10406"
   }
  ]
 }

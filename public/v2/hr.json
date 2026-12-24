@@ -1,8 +1,36 @@
 {
  "version": 2,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "country": "HR",
  "recalls": [
+  {
+   "id": "hr-hapih-33305",
+   "country": "HR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Svježa mlada purica (cijela cca 3,5 kg)",
+   "reason": "moguće prisutnosti virusa influence ptica u proizvodu",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda, Svježa mlada purica (cijela cca 3,5 kg), LOT: 4026122900, rok trajanja 29.12.2026., proizvođača VINDON d.o.o., iz preventivnih razloga, zbog moguće prisutnosti virusa influence ptica u proizvodu.",
+   "lots": "4026122900",
+   "bestBefore": "29.12.2026",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-svjeza-mlada-purica-cijela-cca-35-kg/"
+  },
+  {
+   "id": "hr-hapih-33307",
+   "country": "HR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Svježa mlada purica (cijela cca 3,5 kg)",
+   "reason": "moguće prisutnosti virusa influence ptica u proizvodu",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda, Svježa mlada purica (cijela cca 3,5 kg) i to oznaka:",
+   "lots": "4026122800, 5026122900",
+   "bestBefore": "28.12.2026, 29.12.2026",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-svjeza-mlada-purica-cijela-cca-35-kg-2/"
+  },
   {
    "id": "hr-hapih-33280",
    "country": "HR",

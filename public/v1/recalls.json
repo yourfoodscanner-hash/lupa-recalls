@@ -1,7 +1,251 @@
 {
  "version": 1,
- "generated": "2026-12-23T09:51:51Z",
+ "generated": "2026-12-24T10:11:08Z",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0235",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Rotis de canard / chapon / pintade - farce de volaille forestiere / foie gras / miel agrumes",
+   "reason": "Suspicion présence salmonella spp (présence établie sur matière première par fournisseur)",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24468/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0253",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Terrine de chevreuil aux cepes",
+   "reason": "Erreur étiquetage : absence de la mention de l'allergène lait sur l'étiquette produit",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24486/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0255",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Croissants rolls frais emballes",
+   "reason": "Défaut étiquetage mention allergène oeuf",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24488/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0256",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Blanquette de veau",
+   "brand": "L'autrefois",
+   "reason": "Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de clostridium botul…",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24489/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0257",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Joue de porc à la basquaise",
+   "brand": "L'autrefois",
+   "reason": "Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de clostridium botul…",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24490/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0258",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Gardianne de taureau",
+   "brand": "L'autrefois",
+   "reason": "Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de clostridium botul…",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24491/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0259",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Daube de boeuf à la provençale",
+   "brand": "L'autrefois",
+   "reason": "Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de clostridium botul…",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24492/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0260",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pieds paquets",
+   "brand": "L'autrefois",
+   "reason": "Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de clostridium botul…",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24493/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0261",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Poulpe à la provençale",
+   "brand": "L'autrefois",
+   "reason": "Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de clostridium botul…",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24494/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0262",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Filets de maquereaux",
+   "brand": "Super U Carpentras",
+   "reason": "Critère histamine supérieur au seuil règlementaire.",
+   "details": "Toxines endogènes : histamine",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24495/interne"
+  },
+  {
+   "id": "si-gov-psenicna-moka-2",
+   "country": "SI",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pšenična moka",
+   "brand": "intes",
+   "reason": "Prisotnost živih in mrtvih skladiščnih škodljivcev",
+   "lots": "1002262",
+   "bestBefore": "10.02.2028",
+   "action": "Potrošniki lahko živilo vrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/psenicna-moka-2/",
+   "gtins": [
+    "3838949116110"
+   ]
+  },
+  {
+   "id": "at-ages-sizin-barbunya-kidneybohnen-800-g",
+   "country": "AT",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "Sizin BARBUNYA (Kidneybohnen) 800 g",
+   "reason": "Fremdkörper (Steine)",
+   "details": "In Verkehr gebracht von: Sizin Foods GmbH. Hersteller: Sizin Foods GmbH",
+   "lots": "B0003",
+   "bestBefore": "15.10.2027",
+   "source": "AGES",
+   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/sizin-barbunya-kidneybohnen-800-g"
+  },
+  {
+   "id": "be-favv-terugroeping-van-maxizoo-belgie",
+   "country": "BE",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "Vogelvoer “Streufutter",
+   "brand": "MultiFit",
+   "reason": "Aanwezigheid van ambrosiazaden",
+   "details": "Naam : Streufutter (wildvogelvoer); Merk : MultiFit; Minimale houdbaarheidsdatum (THT ): 31/08/2028; Lotnummer : 9034521; Gewicht: 1 kg; Verpakking: plastic zak",
+   "lots": "9034521",
+   "bestBefore": "31/08/2028",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-maxizoo-belgie"
+  },
+  {
+   "id": "be-favv-terugroeping-van-partner-spirits",
+   "country": "BE",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "Roze Peper",
+   "brand": "Regional Co",
+   "reason": "Mogelijke aanwezigheid van toxische zaden van de niet toegelaten plant Abrus precatorius",
+   "details": "Naam van het product: Roze Peper; Merk : Regional Co; Lotnummer : 6040301 – THT 10/2029; Lotnummer : 6021101– THT 12/2029; Lotnummer : 6290501 – THT 12/2029; Periode van verkoop : vanaf 10/02/2026 tot 22/12/2026; Aard van de verpakking : Glazen flesje; Gewicht: 50 gr",
+   "lots": "6040301, 6021101, 6290501",
+   "bestBefore": "10/2029, 12/2029",
+   "action": "Partner Spirits vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is aangekocht, waar ze een terugbetaling zullen ontvangen.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-partner-spirits"
+  },
+  {
+   "id": "de-lmw-261223-16-be-gelee-konfekt",
+   "country": "DE",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Gelee Konfekt, 210 Gramm",
+   "reason": "Allergene",
+   "details": "Das Erdbeer-Sahne-Konfekt enthält laut Rezeptur gezuckerte Kondensmilch. Das schokolierte Gelee-Konfekt mit Erdbeer-Sahne-Geschmack (Uniconf Jelly Candies with Strawberry & Cream Flavor) wurden mit falschen Umverpackungen versehen. Auf den betroffenen Beuteln wird Milch nur als mögliche Spur genannt. Bei Menschen mit einer Milchallergie kann der Verzehr schwere allergische Reaktionen auslösen.",
+   "action": "Hinweis des Unternehmens: Bei unklarer Kennzeichnung verzehren Sie das Produkt vorsorglich nicht. Bitte wenden Sie sich bei Fragen oder zur Rückgabe an Ihre Verkaufsstelle oder an uns.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261223_16_BE_Gelee_Konfekt/261223_16_BE_Gelee_Konfekt.html",
+   "gtins": [
+    "8436610421430"
+   ]
+  },
+  {
+   "id": "es-aesan-es2026-753",
+   "country": "ES",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "CAP D'URDET Aceite de oliva virgen extra y GUINDILLA, LAUREL Y PIMIENTA",
+   "reason": "Posible presencia de semillas de Abrus precatorius, altamente tóxicas,",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Cataluña, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius, altamente tóxicas, en acete picante de la marca CAP D'URDET. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Islas Baleares, Canarias, Cantabria, Cataluña, Galicia y Comunidad Valenciana, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
+   "lots": "Q0721A, Q0723A, Q0807A, Q0901A, Q0921A, Q0929A, Q1008A, Q1021A, Q1116A, Q1123A",
+   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+   "url": "https://www.aesan.gob.es/alertas/2026_97"
+  },
+  {
+   "id": "fr-rc-2026-12-0227",
+   "country": "FR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Saucisse de foie fraîche",
+   "brand": "Maison Bertrand",
+   "reason": "Non-conformité microbiologique détectée dans le cadre de nos autocontrôles.",
+   "details": "Escherichia coli. Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24460/interne"
+  },
   {
    "id": "fr-rc-2026-12-0229",
    "country": "FR",
@@ -88,6 +332,121 @@
    "group": "gtin-3580281223390"
   },
   {
+   "id": "fr-rc-2026-12-0234",
+   "country": "FR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Confiserie à la noix de coco",
+   "brand": "Disneyland Paris",
+   "reason": "Présence de moisissures",
+   "details": "Autres contaminants biologiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24467/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0249",
+   "country": "FR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Bacon",
+   "reason": "Présence de listeria",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24482/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0250",
+   "country": "FR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "Parepous 180g et 200g",
+   "brand": "Delices de Guyane",
+   "reason": "Défaut de stérilisation des produits",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24483/interne",
+   "gtins": [
+    "3760033990064"
+   ]
+  },
+  {
+   "id": "hr-hapih-33305",
+   "country": "HR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Svježa mlada purica (cijela cca 3,5 kg)",
+   "reason": "moguće prisutnosti virusa influence ptica u proizvodu",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda, Svježa mlada purica (cijela cca 3,5 kg), LOT: 4026122900, rok trajanja 29.12.2026., proizvođača VINDON d.o.o., iz preventivnih razloga, zbog moguće prisutnosti virusa influence ptica u proizvodu.",
+   "lots": "4026122900",
+   "bestBefore": "29.12.2026",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-svjeza-mlada-purica-cijela-cca-35-kg/"
+  },
+  {
+   "id": "hr-hapih-33307",
+   "country": "HR",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Svježa mlada purica (cijela cca 3,5 kg)",
+   "reason": "moguće prisutnosti virusa influence ptica u proizvodu",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda, Svježa mlada purica (cijela cca 3,5 kg) i to oznaka:",
+   "lots": "4026122800, 5026122900",
+   "bestBefore": "28.12.2026, 29.12.2026",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-svjeza-mlada-purica-cijela-cca-35-kg-2/"
+  },
+  {
+   "id": "hu-nebih-2879620512",
+   "country": "HU",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Zagyvaparti füstölt csípős húskészítmény",
+   "brand": "Zagyvaparti",
+   "reason": "Mikrobiológiai eltérés",
+   "bestBefore": "13.01.2027",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879620512"
+  },
+  {
+   "id": "ie-fsai-recall-of-a-batch-of-marca-regional-co-pimienta-ro",
+   "country": "IE",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Marca Regional CO Pimienta Rosa",
+   "reason": "Possible presence of Abrus precatorius seeds",
+   "details": "The seeds of Abrus precatorius contain a naturally occurring toxin called abrin, which is highly toxic. Consumption of these seeds may cause serious illness. Symptoms typically include abdominal pain, vomiting and diarrhoea. In severe cases, neurological symptoms may also occur. Symptoms may be delayed for up to several days following consumption.",
+   "lots": "6291001",
+   "bestBefore": "12/2029",
+   "action": "Consumers are advised not to eat the implicated batch.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-a-batch-of-marca-regional-co-pimienta-ro"
+  },
+  {
+   "id": "ie-fsai-recall-of-el-avion-pink-pepper-botes-gigantes-pim",
+   "country": "IE",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "EL AVION Pink Pepper (Botes gigantes pimienta rosa)",
+   "reason": "Possible presence of Abrus precatorius seeds",
+   "details": "The seeds of Abrus precatorius contain a naturally occurring toxin called abrin, which is highly toxic. Consumption of these seeds may cause serious illness. Symptoms typically include abdominal pain, vomiting and diarrhoea. In severe cases, neurological symptoms may also occur. Symptoms may be delayed for up to several days following consumption.",
+   "lots": "7426, 151026",
+   "action": "Consumers are advised not to eat the implicated batches.",
+   "source": "FSAI",
+   "url": "https://www.fsai.ie/news-and-alerts/food-alerts/recall-of-el-avion-pink-pepper-(botes-gigantes-pim"
+  },
+  {
    "id": "lu-alva-2026-12-rappel-bio-pinienkerne-de-la-marque-rapunzel",
    "country": "LU",
    "published": "2026-12-23",
@@ -105,6 +464,24 @@
     "4006040035589"
    ],
    "group": "gtin-4006040035589"
+  },
+  {
+   "id": "lu-alva-2026-12-rappel-pate-a-pizza-de-la-marque-biologik",
+   "country": "LU",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pâte à pizza BIO",
+   "brand": "BIOLOGIK",
+   "reason": "Présence possible de Salmonella spp.",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "L1348",
+   "bestBefore": "09/01/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-pate-a-pizza-de-la-marque-biologik.html",
+   "gtins": [
+    "3531150000635"
+   ]
   },
   {
    "id": "nl-nvwa-calve-pindakaas-650-gram-met-stukjes-pinda",
@@ -157,6 +534,21 @@
    "gtins": [
     "5903990547959"
    ]
+  },
+  {
+   "id": "si-gov-manioka-kasava",
+   "country": "SI",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Manioka / Kasava",
+   "brand": "JENNY S",
+   "reason": "Previsoka vsebnost svinca",
+   "lots": "12095",
+   "bestBefore": "24.11.2027",
+   "action": "Potrošnikom svetujemo, da živilo ne uporabijo / zaužijejo. Za vračilo izdelka se naj obrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/manioka-kasava/"
   },
   {
    "id": "si-gov-trajni-lak-za-nohte-crystal-nails-3-step-crystalac-3s16",
@@ -285,6 +677,45 @@
    "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor de er købt, eller at kassere dem.",
    "source": "Fødevarestyrelsen",
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-kontaminering-fra-mus"
+  },
+  {
+   "id": "eu-rasff-it-2026-11457",
+   "country": "IT",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Organic pine nuts",
+   "reason": "Salmonella spp. in organic pine nuts from Germany, with raw material from Italy",
+   "details": "Salmonella spp. - pathogenic micro-organisms",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895078",
+   "group": "rasff-2026-11457"
+  },
+  {
+   "id": "eu-rasff-pt-2026-11457",
+   "country": "PT",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Organic pine nuts",
+   "reason": "Salmonella spp. in organic pine nuts from Germany, with raw material from Italy",
+   "details": "Salmonella spp. - pathogenic micro-organisms",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895078",
+   "group": "rasff-2026-11457"
+  },
+  {
+   "id": "eu-rasff-ro-2026-11457",
+   "country": "RO",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Organic pine nuts",
+   "reason": "Salmonella spp. in organic pine nuts from Germany, with raw material from Italy",
+   "details": "Salmonella spp. - pathogenic micro-organisms",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895078",
+   "group": "rasff-2026-11457"
   },
   {
    "id": "fr-rc-2026-12-0166",
@@ -467,23 +898,6 @@
    "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24458/interne"
-  },
-  {
-   "id": "fr-rc-2026-12-0228",
-   "country": "FR",
-   "published": "2026-12-22",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Parepous 180g et 200g",
-   "brand": "Delices de Guyane",
-   "reason": "Barème de stérilisation non validé",
-   "details": "Clostridium botulinum (agent responsable du botulisme)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24461/interne",
-   "gtins": [
-    "3760033990064"
-   ]
   },
   {
    "id": "hr-hapih-33280",
@@ -1642,12 +2056,12 @@
    "published": "2026-12-16",
    "category": "food",
    "hazard": "other",
-   "name": "Pollo 5 pimientas",
-   "reason": "Sospecha de semillas de Abrus precatorius, altamente tóxicas,",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Aragón, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la sospecha de semillas de Abrus precatorius, altamente tóxicas en pollo a las 5 Pimientas.",
+   "name": "Pimienta rosa, pimienta multicolor y pimientas exóticas",
+   "reason": "Posible presencia de semillas de Abrus precatorius, altamente tóxicas,",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Murcia, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius, altamente tóxicas, en pimienta rosa, pimienta multicolor y pimientas exóticas de varias marcas. Según la información disponible, la distribución ha sido a casi todo el territorio nacional.",
    "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_91"
+   "url": "https://www.aesan.gob.es/alertas/2026_96"
   },
   {
    "id": "ie-fsai-a-undeclared-milk-in-a-batch-of-mispacked-supervalu",
@@ -1664,6 +2078,30 @@
    "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/undeclared-milk-in-a-batch-of-mispacked-supervalu"
   },
   {
+   "id": "eu-rasff-it-2026-11168",
+   "country": "IT",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "other",
+   "name": "Paté de pato / Fondant de foie",
+   "reason": "Presence of Abrus precatorius seeds in pâtés and pink pepper from Spain, with raw materials from Brazil // Presencia de semillas de Abrus precatorius en patés…",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893230",
+   "group": "rasff-2026-11168"
+  },
+  {
+   "id": "eu-rasff-lt-2026-11168",
+   "country": "LT",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "other",
+   "name": "Paté de pato / Fondant de foie",
+   "reason": "Presence of Abrus precatorius seeds in pâtés and pink pepper from Spain, with raw materials from Brazil // Presencia de semillas de Abrus precatorius en patés…",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893230",
+   "group": "rasff-2026-11168"
+  },
+  {
    "id": "eu-rasff-pt-2026-11168",
    "country": "PT",
    "published": "2026-12-15",
@@ -1673,6 +2111,18 @@
    "reason": "Presence of Abrus precatorius seeds in pâtés from Spain // Presencia de semillas de Abrus precatorius en patés procedentes de España",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893230"
+  },
+  {
+   "id": "eu-rasff-se-2026-11168",
+   "country": "SE",
+   "published": "2026-12-15",
+   "category": "food",
+   "hazard": "other",
+   "name": "Paté de pato / Fondant de foie",
+   "reason": "Presence of Abrus precatorius seeds in pâtés and pink pepper from Spain, with raw materials from Brazil // Presencia de semillas de Abrus precatorius en patés…",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893230",
+   "group": "rasff-2026-11168"
   },
   {
    "id": "hr-hapih-33247",
@@ -5399,8 +5849,7 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24190/interne",
    "gtins": [
     "3505870000343"
-   ],
-   "group": "gtin-3505870000343"
+   ]
   },
   {
    "id": "fr-rc-2026-11-0197",
@@ -6286,187 +6735,6 @@
    "action": "Har du produktet, bør du enten levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du har spørgsmål til symptomer, skal du kontakte egen læge eller vagtlægen.",
    "source": "Fødevarestyrelsen",
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-risiko-for-metal-i-mueslibarer"
-  },
-  {
-   "id": "eu-rasff-bg-2026-10368",
-   "country": "BG",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Vegan protein bar",
-   "reason": "Presence of peanut allergen in a vegan protein bar, from the Netherlands",
-   "details": "peanut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
-   "group": "rasff-2026-10368"
-  },
-  {
-   "id": "eu-rasff-cy-2026-10368",
-   "country": "CY",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Vegan protein bar",
-   "reason": "Presence of peanut allergen in a vegan protein bar, from the Netherlands",
-   "details": "peanut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
-   "group": "rasff-2026-10368"
-  },
-  {
-   "id": "eu-rasff-cy-2026-10406",
-   "country": "CY",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Noodles",
-   "reason": "Undeclared allergen mustard in soba noodles, from Australia via the Netherlands",
-   "details": "mustard - traces - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
-   "group": "rasff-2026-10406"
-  },
-  {
-   "id": "eu-rasff-it-2026-10368",
-   "country": "IT",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Vegan protein bar",
-   "reason": "Presence of peanut allergen in a vegan protein bar, from the Netherlands",
-   "details": "peanut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
-   "group": "rasff-2026-10368"
-  },
-  {
-   "id": "eu-rasff-it-2026-10406",
-   "country": "IT",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Noodles",
-   "reason": "Undeclared allergen mustard in soba noodles, from Australia via the Netherlands",
-   "details": "mustard - traces - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
-   "group": "rasff-2026-10406"
-  },
-  {
-   "id": "eu-rasff-mt-2026-10406",
-   "country": "MT",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Noodles",
-   "reason": "Undeclared allergen mustard in soba noodles, from Australia via the Netherlands",
-   "details": "mustard - traces - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
-   "group": "rasff-2026-10406"
-  },
-  {
-   "id": "eu-rasff-pt-2026-10368",
-   "country": "PT",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Vegan protein bar",
-   "reason": "Undeclared allergen peanut (label includes may contain nuts) in various protein bars, from the Netherlands",
-   "details": "peanut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
-   "group": "rasff-2026-10368"
-  },
-  {
-   "id": "eu-rasff-pt-2026-10406",
-   "country": "PT",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Noodles",
-   "reason": "Undeclared allergen mustard in soba noodles, from Australia via the Netherlands",
-   "details": "mustard - traces - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
-   "group": "rasff-2026-10406"
-  },
-  {
-   "id": "eu-rasff-ro-2026-10368",
-   "country": "RO",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Vegan protein bar",
-   "reason": "Presence of peanut allergen in a vegan protein bar, from the Netherlands",
-   "details": "peanut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
-   "group": "rasff-2026-10368"
-  },
-  {
-   "id": "eu-rasff-ro-2026-10406",
-   "country": "RO",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Noodles",
-   "reason": "Undeclared allergen mustard in soba noodles, from Australia via the Netherlands",
-   "details": "mustard - traces - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
-   "group": "rasff-2026-10406"
-  },
-  {
-   "id": "eu-rasff-se-2026-10368",
-   "country": "SE",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Vegan protein bar",
-   "reason": "Presence of peanut allergen in a vegan protein bar, from the Netherlands",
-   "details": "peanut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600"
-  },
-  {
-   "id": "eu-rasff-se-2026-10406",
-   "country": "SE",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Noodles",
-   "reason": "Undeclared allergen mustard in soba noodles, from Australia via the Netherlands",
-   "details": "mustard - traces - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
-   "group": "rasff-2026-10406"
-  },
-  {
-   "id": "eu-rasff-sk-2026-10368",
-   "country": "SK",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Vegan protein bar",
-   "reason": "Presence of peanut allergen in a vegan protein bar, from the Netherlands",
-   "details": "peanut - presence - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888600",
-   "group": "rasff-2026-10368"
-  },
-  {
-   "id": "eu-rasff-sk-2026-10406",
-   "country": "SK",
-   "published": "2026-11-23",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Noodles",
-   "reason": "Undeclared allergen mustard in soba noodles, from Australia via the Netherlands",
-   "details": "mustard - traces - allergens",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/888857",
-   "group": "rasff-2026-10406"
   },
   {
    "id": "fi-ruokavirasto-kahden-maapahkinavoituotteen-takaisinveto",
@@ -8410,90 +8678,6 @@
    ]
   },
   {
-   "id": "fr-rc-2026-11-0065",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Chair à saucisse de brebis assaisonnée",
-   "brand": "La Ferme des Robins",
-   "reason": "Analyse microbiologique non conforme",
-   "details": "Listeria monocytogenes (agent responsable de la listériose). Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24052/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0066",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Graine de lin brun france 250g",
-   "brand": "Biocoop",
-   "reason": "Teneur en acide cyanhydrique dépassée",
-   "details": "Autres contaminants chimiques",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24053/interne",
-   "gtins": [
-    "3760121215789"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0067",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Graine de lin brun france 10 kg",
-   "brand": "Biocoop",
-   "reason": "Teneur en acide cyanhydrique dépassée",
-   "details": "Autres contaminants chimiques",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24054/interne",
-   "gtins": [
-    "3558630110028"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0068",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Cordon bleu de dinde 1kg - côté croc",
-   "brand": "Côté Croc",
-   "reason": "Présence de l'allergène lait non étiqueté suite à une erreur de contre étiquette",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24055/interne",
-   "gtins": [
-    "3564706735644"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0073",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boudin viande",
-   "brand": "André Cazaux",
-   "reason": "Présence de listéria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24060/interne",
-   "gtins": [
-    "3505870000343",
-    "3505870001722"
-   ],
-   "group": "gtin-3505870000343"
-  },
-  {
    "id": "lu-alva-2026-11-avertissement-allergene-saumon-puree-de-brocolis-de-la-m-1lmy104",
    "country": "LU",
    "published": "2026-11-10",
@@ -8624,89 +8808,6 @@
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261109_10_BE_Wasabi_rice_crackers/261109_10_BE_Wasabi_rice_crackers.html"
   },
   {
-   "id": "fr-rc-2026-11-0026",
-   "country": "FR",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Poire santa maria",
-   "brand": "Santa Maria",
-   "reason": "Pecticide et biocide",
-   "details": "Dépassement des limites autorisées de pesticides",
-   "action": "Ne plus consommer.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24006/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0054",
-   "country": "FR",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Mélange graine salade bio 100g",
-   "brand": "Alnatura",
-   "reason": "Présence de salmonelle détectée dans des pignons de pin.",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24041/interne",
-   "gtins": [
-    "4104420230538"
-   ],
-   "group": "gtin-4104420230538"
-  },
-  {
-   "id": "fr-rc-2026-11-0058",
-   "country": "FR",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pops de poulet pané",
-   "brand": "Délices & Snacks",
-   "reason": "Détection salmonelle - attente sérotypage",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24045/interne",
-   "gtins": [
-    "3760116243735"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0059",
-   "country": "FR",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "label",
-   "name": "Terrine de campagne au piment d'espelette",
-   "brand": "Boucherie Sabot",
-   "reason": "Lot et ddm non présents sur le produit",
-   "details": "Anomalie d'étiquetage",
-   "action": "Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24046/interne",
-   "gtins": [
-    "3760268822024"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0060",
-   "country": "FR",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Champignons morilles sechees",
-   "brand": "Champibon",
-   "reason": "Probable contamination d'un lot de morilles par une toxine susceptible d'être à l'origine d'intoxication alimentaire",
-   "details": "Autre risque",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24047/interne",
-   "gtins": [
-    "3760201600023"
-   ]
-  },
-  {
    "id": "pl-gis-mozliwa-obecnosc-fragmentow-szkla-w-jednej-partii-puddingu-proteinowego",
    "country": "PL",
    "published": "2026-11-09",
@@ -8761,8 +8862,7 @@
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/mesanica-semen-za-solato/",
    "gtins": [
     "4104420230538"
-   ],
-   "group": "gtin-4104420230538"
+   ]
   },
   {
    "id": "si-gov-pinjole-2",
