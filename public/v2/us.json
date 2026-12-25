@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-24T10:11:08Z",
+ "generated": "2026-12-25T10:20:22Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-p-0imgsbl",
+   "country": "US",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Ballerina Farm Chunky Pear and Apple Sauce & Tomato relish",
+   "reason": "Potential for Clostridium botulinum contamination",
+   "details": "Ballerina Farm. Ballerina Farm of Kamas, Utah is voluntarily recalling all jars of Ballerina Farm Tomato Relish and Chunky Pear & Apple Sauce because they have the potential to be contaminated with Clostridium botulinum , a bacterium that can cause life-threatening illness or death. Consumers are warned not to use these products even if the jar and food do not look or smell spoiled.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-pear-apple-sauce-because-possible"
+  },
   {
    "id": "us-fda-cub-foods-issues-allergy-alert-two-count-filled-chocolate-croissants",
    "country": "US",

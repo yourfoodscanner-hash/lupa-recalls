@@ -1,7 +1,37 @@
 {
  "version": 1,
- "generated": "2026-12-24T10:11:08Z",
+ "generated": "2026-12-25T10:20:22Z",
  "recalls": [
+  {
+   "id": "be-favv-terugroeping-van-het-favv-163",
+   "country": "BE",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "other",
+   "name": "Konnyaku Jelly met verschillende smaken",
+   "brand": "OIZUMI",
+   "reason": "Aanwezigheid niet-toegelaten additief E425 - Mogelijk risico op verstikking - vooral bij jonge kinderen",
+   "details": "Naam van het product: Konnyaku Jelly met verschillende smaken (snoep); Merk: OIZUMI; Aard van de verpakking: plastic zak met 6 of 12 stuks",
+   "action": "Het FAVV vraagt om het product niet te consumeren en het terug te brengen naar het verkooppunt.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-163"
+  },
+  {
+   "id": "be-favv-terugroeping-van-kf-de-pauw",
+   "country": "BE",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "other",
+   "name": "PREMIUM BOTANICALS FOR GIN & TONIC",
+   "brand": "REGIONAL",
+   "reason": "Mogelijke aanwezigheid van toxische zaden van de niet toegelaten plant Abrus precatorius",
+   "details": "Naam van het product: PREMIUM BOTANICALS FOR GIN & TONIC (3 TUBES); Merk: REGIONAL; Minimale houdbaarheidsdatum (THT) (\"Ten minste houdbaar tot\"): 07/2028 en 01/2029; Lotnummers: 6100601 – 6060801 – 6221001; Periode van verkoop: vanaf 16/06/2026 tot 18/12/2026; Aard van de verpakking: Kartonnen doosje met 3 glazen tubes; Gewicht: 30 g; Naam van het product: ROZE PEPER; Merk: REGIONAL; Minimale houdbaarheidsdatum (THT) (\"Ten minste houdbaar tot\"): 12/2029; Lotnummer: 6040801; Periode van verkoop: vanaf 06/08/2026 tot 18/12/2026; Aard van de verpakking: Glazen potje; Gewicht: 32 g",
+   "lots": "6100601, 6060801, 6221001, 6040801",
+   "bestBefore": "07/2028, 01/2029, 12/2029",
+   "action": "K&F DE PAUW BV vraagt haar klanten om de producten niet te consumeren en ze terug te brengen naar het verkooppunt.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-kf-de-pauw"
+  },
   {
    "id": "fr-rc-2026-12-0235",
    "country": "FR",
@@ -140,6 +170,52 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24495/interne"
   },
   {
+   "id": "fr-rc-2026-12-0264",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Chips saveur truffe",
+   "brand": "Netto",
+   "reason": "Un contrôle à mis en évidence la présence de glycoalcaloïdes dans le produit.",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24497/interne",
+   "gtins": [
+    "3250393483592"
+   ]
+  },
+  {
+   "id": "si-gov-pinjole-5",
+   "country": "SI",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pinjole",
+   "brand": "RAPUNZEL",
+   "reason": "Prisotnost bakterije Salmonella sp.",
+   "lots": "4000033096, 4000034052",
+   "bestBefore": "15.9.2027, 8.12.2027",
+   "action": "Potrošniki naj živilo ne uporabijo in ga vrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/pinjole-5/"
+  },
+  {
+   "id": "si-gov-prehransko-dopolnilo-cortisol-support",
+   "country": "SI",
+   "published": "2026-12-24",
+   "category": "supplement",
+   "hazard": "chemical",
+   "name": "Prehransko dopolnilo Cortisol Support",
+   "reason": "Prisotnost nedovoljene sestavine N-izopropil-N'-fenil-p-fenilendiamin (IPPD)",
+   "lots": "QC61010",
+   "bestBefore": "22. 9. 2029",
+   "action": "Potrošnike, ki so omenjeno prehransko dopolnilo že kupili, pozivamo, da ga ne uživajo in da ga lahko vrnejo prodajalcu.",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/prehransko-dopolnilo-cortisol-support/"
+  },
+  {
    "id": "si-gov-psenicna-moka-2",
    "country": "SI",
    "published": "2026-12-24",
@@ -155,6 +231,26 @@
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/psenicna-moka-2/",
    "gtins": [
     "3838949116110"
+   ]
+  },
+  {
+   "id": "si-gov-zacimbni-seti",
+   "country": "SI",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Začimbni seti",
+   "brand": "Regional Co",
+   "reason": "Možna prisotnost nedovoljene sestavine - semen rastline Abrus Precatorius (rožni grah), ki vsebujejo strupeno snov abrin",
+   "lots": "6220401, 6140401, 6010701",
+   "bestBefore": "05/2028, 09/2027, 12/2027",
+   "action": "Potrošnikom svetujemo, da v kolikor imajo katerega od navedenih proizvodov doma, da ga ne uporabljajo. V kolikor so izdelek zaužili in imajo zdravstvene težave, naj takoj poiščejo zdravstveno pomoč. Za vračilo izdelka se naj obrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/zacimbni-seti/",
+   "gtins": [
+    "8436549300752",
+    "8436549300080",
+    "8436549300707"
    ]
   },
   {
@@ -231,6 +327,42 @@
    "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
    "url": "https://www.aesan.gob.es/alertas/2026_97"
+  },
+  {
+   "id": "eu-rasff-it-2026-11563",
+   "country": "IT",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "Mixed-flavored gelatin",
+   "reason": "Unauthorized additives (E407- E401 - E952) in mixed-flavor gelatin",
+   "action": "Recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895613"
+  },
+  {
+   "id": "eu-rasff-it-2026-11577",
+   "country": "IT",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pimienta rosa // Pink pepper",
+   "reason": "Possible presence of Abrus precatorius seeds in seasoning mixes containing pink pepper originating in Spain and made from raw materials sourced from Brazil //…",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895513",
+   "group": "rasff-2026-11577"
+  },
+  {
+   "id": "eu-rasff-pt-2026-11577",
+   "country": "PT",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pimienta rosa // Pink pepper",
+   "reason": "Possible presence of Abrus precatorius seeds in seasoning mixes containing pink pepper originating in Spain and made from raw materials sourced from Brazil //…",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895513",
+   "group": "rasff-2026-11577"
   },
   {
    "id": "fr-rc-2026-12-0227",
@@ -6461,30 +6593,6 @@
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261124_24_SL_Kartoffeln_Les_Rouges/261124_24_SL_Kartoffeln_Les_Rouges.html"
   },
   {
-   "id": "eu-rasff-pt-2026-10456",
-   "country": "PT",
-   "published": "2026-11-24",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Chocolate cereal bars",
-   "reason": "Metal foreign bodies in chocolate cereal bars distributed to Finland and Iceland",
-   "details": "fragments metal - foreign bodies / physical danger",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889186"
-  },
-  {
-   "id": "eu-rasff-se-2026-10456",
-   "country": "SE",
-   "published": "2026-11-24",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Chocolate cereal bars",
-   "reason": "Metal foreign bodies in chocolate cereal bars distributed to Finland and Iceland",
-   "details": "fragments metal - foreign bodies / physical danger",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889186"
-  },
-  {
    "id": "fr-rc-2026-11-0153",
    "country": "FR",
    "published": "2026-11-24",
@@ -8644,40 +8752,6 @@
    ]
   },
   {
-   "id": "fr-rc-2026-11-0063",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisson cuit à l'ail",
-   "brand": "Maison Laborie",
-   "reason": "Présence faible de listeria monocytogene¤rappel de précaution car développement possible dans le produits avant la fin de dlc",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24050/interne",
-   "gtins": [
-    "3760190831026"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0064",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boudin aux chataignes",
-   "brand": "Maison Laborie",
-   "reason": "Présence faible de listeria monocytogene¤rappel de précaution car développement possible dans le produits avant la fin de dlc",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24051/interne",
-   "gtins": [
-    "3760190830319"
-   ]
-  },
-  {
    "id": "lu-alva-2026-11-avertissement-allergene-saumon-puree-de-brocolis-de-la-m-1lmy104",
    "country": "LU",
    "published": "2026-11-10",
@@ -8738,74 +8812,6 @@
    "action": "Nie należy spożywać partii produktu określonej w tym komunikacie",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-stwierdzenie-obecnosci-plesni-w-wodzie-mineralnej"
-  },
-  {
-   "id": "cz-pranyr-202311",
-   "country": "CZ",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "MENU GOLD Rýže LOUPANÁ",
-   "reason": "Uvnitř výrobku byl zjištěn výskyt živých škůdců",
-   "details": "Uvnitř výrobku byl zjištěn výskyt živých škůdců. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "bestBefore": "28.04.2028",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202311"
-  },
-  {
-   "id": "cz-pranyr-202341",
-   "country": "CZ",
-   "published": "2026-11-09",
-   "category": "baby",
-   "hazard": "toxin",
-   "name": "Nature´s promise Rýžová kaše s jahodami a malinami",
-   "reason": "V potravině byl překročen maximální limit pro obsah kontaminující látky - aflatoxinu B1",
-   "details": "V potravině byl překročen maximální limit pro obsah kontaminující látky - aflatoxinu B1.",
-   "lots": "LOT 50426",
-   "bestBefore": "31.07.2027",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202341"
-  },
-  {
-   "id": "cz-pranyr-202348",
-   "country": "CZ",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "MASO UZENINY POLIČKA Hovězí carpaccio",
-   "reason": "V potravině byla zjištěna přítomnost Escherichia coli produkující shiga-toxin",
-   "details": "V potravině byla zjištěna přítomnost Escherichia coli produkující shiga-toxin. Přítomnost této bakterie v potravině určené k přímé konzumaci představuje vysoké riziko vzniku onemocnění u spotřebitele.",
-   "bestBefore": "10.08.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202348"
-  },
-  {
-   "id": "de-lmw-261106-05-sh-rindfleischsalamiprodukte",
-   "country": "DE",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Diverse Rindfleischsalamiprodukte",
-   "reason": "Krankheitserreger",
-   "details": "Der Rückruf erfolgt vorsorglich, weil in einer Einzeluntersuchung Shigatoxinbildende Escherichia coli (STEC) nachgewiesen wurden.",
-   "lots": "260904 23.10.2026; 260907 26.10.2026; 260908 27.10.2026; 260909 28.10.2026; 260910 29.10.2026; 260911 30.10.2026; 260914 02.11.2026; 260915 03.11.2026; 260916 04.11.2026; 260917 05.11.2026; 260918 06.11.2026; 260921 09.11.2026; 260922 10.11.2026; 260923 11.11.2026; 260924 12.11.2026; 260925…",
-   "action": "Sollten keine Durcherhitzung erfolgen oder Unsicherheiten hinsichtlich des Erhitzungsprozesses bestehen, bittet die Firma Norderstedter Fleisch- und Wurstwaren Peter Faden GmbH & Co KG darum, das Produkt nicht zu verzehren oder zu verarbeiten. Kunden, die das Produkt gekauft haben, können dieses gegen Erstattung des Kaufpreises auch ohne Vorlage des Kassenbons am Ort des Kaufes zurückgeben.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261106_05_SH_Rindfleischsalamiprodukte/261106_05_SH_Rindfleischsalamiprodukte.html"
-  },
-  {
-   "id": "de-lmw-261109-10-be-wasabi-rice-crackers",
-   "country": "DE",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi rice crackers, 125 Gramm",
-   "reason": "Rückstände und Kontaminanten",
-   "details": "Der Höchstwert für Glycidol ist überschritten.",
-   "bestBefore": "Diverse Mindesthaltbarkeitsdaten: 02.02.2027 / 24.02.2027 / 18.05.2027 / 05.06.2027",
-   "action": "Das Produkt kann in allen „Go Asia“-Filialen zurückgegeben werden. Der Kaufpreis wird erstattet",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261109_10_BE_Wasabi_rice_crackers/261109_10_BE_Wasabi_rice_crackers.html"
   },
   {
    "id": "pl-gis-mozliwa-obecnosc-fragmentow-szkla-w-jednej-partii-puddingu-proteinowego",

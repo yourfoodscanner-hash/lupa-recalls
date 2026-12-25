@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-24T10:11:08Z",
+ "generated": "2026-12-25T10:20:22Z",
  "country": "SE",
  "recalls": [
   {
@@ -53,18 +53,6 @@
    "action": "Informing consignor, recall from consumer",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890657"
-  },
-  {
-   "id": "eu-rasff-se-2026-10456",
-   "country": "SE",
-   "published": "2026-11-24",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Chocolate cereal bars",
-   "reason": "Metal foreign bodies in chocolate cereal bars distributed to Finland and Iceland",
-   "details": "fragments metal - foreign bodies / physical danger",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889186"
   }
  ]
 }

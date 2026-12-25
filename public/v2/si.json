@@ -1,8 +1,37 @@
 {
  "version": 2,
- "generated": "2026-12-24T10:11:08Z",
+ "generated": "2026-12-25T10:20:22Z",
  "country": "SI",
  "recalls": [
+  {
+   "id": "si-gov-pinjole-5",
+   "country": "SI",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pinjole",
+   "brand": "RAPUNZEL",
+   "reason": "Prisotnost bakterije Salmonella sp.",
+   "lots": "4000033096, 4000034052",
+   "bestBefore": "15.9.2027, 8.12.2027",
+   "action": "Potrošniki naj živilo ne uporabijo in ga vrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/pinjole-5/"
+  },
+  {
+   "id": "si-gov-prehransko-dopolnilo-cortisol-support",
+   "country": "SI",
+   "published": "2026-12-24",
+   "category": "supplement",
+   "hazard": "chemical",
+   "name": "Prehransko dopolnilo Cortisol Support",
+   "reason": "Prisotnost nedovoljene sestavine N-izopropil-N'-fenil-p-fenilendiamin (IPPD)",
+   "lots": "QC61010",
+   "bestBefore": "22. 9. 2029",
+   "action": "Potrošnike, ki so omenjeno prehransko dopolnilo že kupili, pozivamo, da ga ne uživajo in da ga lahko vrnejo prodajalcu.",
+   "source": "Zdravstveni inšpektorat",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/prehransko-dopolnilo-cortisol-support/"
+  },
   {
    "id": "si-gov-psenicna-moka-2",
    "country": "SI",
@@ -19,6 +48,26 @@
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/psenicna-moka-2/",
    "gtins": [
     "3838949116110"
+   ]
+  },
+  {
+   "id": "si-gov-zacimbni-seti",
+   "country": "SI",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Začimbni seti",
+   "brand": "Regional Co",
+   "reason": "Možna prisotnost nedovoljene sestavine - semen rastline Abrus Precatorius (rožni grah), ki vsebujejo strupeno snov abrin",
+   "lots": "6220401, 6140401, 6010701",
+   "bestBefore": "05/2028, 09/2027, 12/2027",
+   "action": "Potrošnikom svetujemo, da v kolikor imajo katerega od navedenih proizvodov doma, da ga ne uporabljajo. V kolikor so izdelek zaužili in imajo zdravstvene težave, naj takoj poiščejo zdravstveno pomoč. Za vračilo izdelka se naj obrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/zacimbni-seti/",
+   "gtins": [
+    "8436549300752",
+    "8436549300080",
+    "8436549300707"
    ]
   },
   {
@@ -461,8 +510,7 @@
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/mesanica-semen-za-solato/",
    "gtins": [
     "4104420230538"
-   ],
-   "group": "gtin-4104420230538"
+   ]
   },
   {
    "id": "si-gov-pinjole-2",

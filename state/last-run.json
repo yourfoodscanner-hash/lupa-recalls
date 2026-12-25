@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-24T10:11:08Z",
+ "generated": "2026-12-25T10:20:22Z",
  "total": 709,
  "curated": 0,
  "byCountry": {
-  "FR": 261,
-  "SI": 109,
+  "BE": 25,
+  "FR": 257,
+  "SI": 112,
+  "US": 81,
   "AT": 9,
-  "BE": 23,
   "CH": 36,
-  "DE": 37,
+  "DE": 35,
   "ES": 8,
+  "IT": 18,
+  "PT": 7,
   "HR": 33,
   "HU": 16,
   "IE": 23,
   "LU": 30,
   "NL": 16,
-  "US": 80,
   "DK": 26,
-  "IT": 16,
-  "PT": 7,
   "RO": 7,
   "GB": 21,
   "LV": 3,
   "IS": 12,
-  "CZ": 44,
+  "CZ": 41,
   "BG": 7,
   "LT": 6,
-  "SE": 5,
+  "SE": 4,
   "PL": 8,
   "SK": 6,
   "NO": 15,
@@ -42,11 +42,11 @@
   "rappelconso": {
    "enabled": true,
    "ok": true,
-   "seen": 19551,
-   "published": 261,
+   "seen": 19554,
+   "published": 257,
    "dropped": {
-    "kategorija koju LUPA ne prikazuje": 4998,
-    "starije od prozora": 14292
+    "kategorija koju LUPA ne prikazuje": 5000,
+    "starije od prozora": 14297
    },
    "carried": 0,
    "error": null
@@ -55,9 +55,9 @@
    "enabled": true,
    "ok": true,
    "seen": 239,
-   "published": 37,
+   "published": 35,
    "dropped": {
-    "starije od prozora": 202
+    "starije od prozora": 204
    },
    "carried": 0,
    "error": null
@@ -65,8 +65,8 @@
   "govsi": {
    "enabled": true,
    "ok": true,
-   "seen": 1479,
-   "published": 109,
+   "seen": 1482,
+   "published": 112,
    "dropped": {
     "kategorija koju LUPA ne prikazuje": 684,
     "starije od prozora": 569,
@@ -82,8 +82,9 @@
    "seen": 50,
    "published": 33,
    "dropped": {
+    "bez razloga": 1,
     "hrana za životinje ili posuđe (LUPA ne prikazuje)": 7,
-    "starije od prozora": 9,
+    "starije od prozora": 8,
     "povlačenje ranije obavijesti": 1
    },
    "carried": 0,
@@ -129,10 +130,10 @@
    "enabled": true,
    "ok": true,
    "seen": 100,
-   "published": 44,
+   "published": 41,
    "dropped": {
-    "pronađeno u ugostiteljstvu, ne u prodaji": 16,
-    "starije od prozora": 40
+    "pronađeno u ugostiteljstvu, ne u prodaji": 15,
+    "starije od prozora": 44
    },
    "carried": 0,
    "error": null
@@ -154,9 +155,9 @@
    "enabled": true,
    "ok": true,
    "seen": 30,
-   "published": 23,
+   "published": 25,
    "dropped": {
-    "starije od prozora": 7
+    "starije od prozora": 5
    },
    "carried": 0,
    "error": null
@@ -208,10 +209,10 @@
   "nvwa": {
    "enabled": true,
    "ok": true,
-   "seen": 36,
+   "seen": 35,
    "published": 16,
    "dropped": {
-    "starije od prozora": 6,
+    "starije od prozora": 5,
     "nije hrana (consumentenartikelen)": 13
    },
    "carried": 0,
@@ -221,7 +222,7 @@
    "enabled": true,
    "ok": true,
    "seen": 185,
-   "published": 80,
+   "published": 81,
    "dropped": {
     "nije hrana za ljude (FDA broj nije H-…)": 2,
     "isto saopćenje na španskom": 1,
@@ -330,10 +331,10 @@
   "rasff": {
    "enabled": true,
    "ok": true,
-   "seen": 125,
-   "published": 63,
+   "seen": 128,
+   "published": 64,
    "dropped": {
-    "starije od prozora": 59,
+    "starije od prozora": 61,
     "nije hrana (hrana za životinje, materijali u dodiru s hranom …)": 3
    },
    "carried": 0,
@@ -345,6 +346,6 @@
  },
  "warnings": [
   "Izvor „gis” nije pročitan (fetch failed). Zadržano 8 njegovih obavijesti iz prethodnog fajla.",
-  "Izostavljeno 10 najstarijih obavijesti da fajl ostane u granicama (800 obavijesti, 500000 znakova) — iz zemalja s najviše obavijesti; u v2 (fajl po zemlji) ostaju."
+  "Izostavljeno 7 najstarijih obavijesti da fajl ostane u granicama (800 obavijesti, 500000 znakova) — iz zemalja s najviše obavijesti; u v2 (fajl po zemlji) ostaju."
  ]
 }

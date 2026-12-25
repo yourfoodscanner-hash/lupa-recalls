@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-24T10:11:08Z",
+ "generated": "2026-12-25T10:20:22Z",
  "country": "CZ",
  "recalls": [
   {
@@ -550,46 +550,6 @@
    "bestBefore": "10/05/2028",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202356"
-  },
-  {
-   "id": "cz-pranyr-202311",
-   "country": "CZ",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "MENU GOLD Rýže LOUPANÁ",
-   "reason": "Uvnitř výrobku byl zjištěn výskyt živých škůdců",
-   "details": "Uvnitř výrobku byl zjištěn výskyt živých škůdců. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "bestBefore": "28.04.2028",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202311"
-  },
-  {
-   "id": "cz-pranyr-202341",
-   "country": "CZ",
-   "published": "2026-11-09",
-   "category": "baby",
-   "hazard": "toxin",
-   "name": "Nature´s promise Rýžová kaše s jahodami a malinami",
-   "reason": "V potravině byl překročen maximální limit pro obsah kontaminující látky - aflatoxinu B1",
-   "details": "V potravině byl překročen maximální limit pro obsah kontaminující látky - aflatoxinu B1.",
-   "lots": "LOT 50426",
-   "bestBefore": "31.07.2027",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202341"
-  },
-  {
-   "id": "cz-pranyr-202348",
-   "country": "CZ",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "MASO UZENINY POLIČKA Hovězí carpaccio",
-   "reason": "V potravině byla zjištěna přítomnost Escherichia coli produkující shiga-toxin",
-   "details": "V potravině byla zjištěna přítomnost Escherichia coli produkující shiga-toxin. Přítomnost této bakterie v potravině určené k přímé konzumaci představuje vysoké riziko vzniku onemocnění u spotřebitele.",
-   "bestBefore": "10.08.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202348"
   }
  ]
 }

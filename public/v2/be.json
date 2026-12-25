@@ -1,8 +1,38 @@
 {
  "version": 2,
- "generated": "2026-12-24T10:11:08Z",
+ "generated": "2026-12-25T10:20:22Z",
  "country": "BE",
  "recalls": [
+  {
+   "id": "be-favv-terugroeping-van-het-favv-163",
+   "country": "BE",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "other",
+   "name": "Konnyaku Jelly met verschillende smaken",
+   "brand": "OIZUMI",
+   "reason": "Aanwezigheid niet-toegelaten additief E425 - Mogelijk risico op verstikking - vooral bij jonge kinderen",
+   "details": "Naam van het product: Konnyaku Jelly met verschillende smaken (snoep); Merk: OIZUMI; Aard van de verpakking: plastic zak met 6 of 12 stuks",
+   "action": "Het FAVV vraagt om het product niet te consumeren en het terug te brengen naar het verkooppunt.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-163"
+  },
+  {
+   "id": "be-favv-terugroeping-van-kf-de-pauw",
+   "country": "BE",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "other",
+   "name": "PREMIUM BOTANICALS FOR GIN & TONIC",
+   "brand": "REGIONAL",
+   "reason": "Mogelijke aanwezigheid van toxische zaden van de niet toegelaten plant Abrus precatorius",
+   "details": "Naam van het product: PREMIUM BOTANICALS FOR GIN & TONIC (3 TUBES); Merk: REGIONAL; Minimale houdbaarheidsdatum (THT) (\"Ten minste houdbaar tot\"): 07/2028 en 01/2029; Lotnummers: 6100601 – 6060801 – 6221001; Periode van verkoop: vanaf 16/06/2026 tot 18/12/2026; Aard van de verpakking: Kartonnen doosje met 3 glazen tubes; Gewicht: 30 g; Naam van het product: ROZE PEPER; Merk: REGIONAL; Minimale houdbaarheidsdatum (THT) (\"Ten minste houdbaar tot\"): 12/2029; Lotnummer: 6040801; Periode van verkoop: vanaf 06/08/2026 tot 18/12/2026; Aard van de verpakking: Glazen potje; Gewicht: 32 g",
+   "lots": "6100601, 6060801, 6221001, 6040801",
+   "bestBefore": "07/2028, 01/2029, 12/2029",
+   "action": "K&F DE PAUW BV vraagt haar klanten om de producten niet te consumeren en ze terug te brengen naar het verkooppunt.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-kf-de-pauw"
+  },
   {
    "id": "be-favv-terugroeping-van-maxizoo-belgie",
    "country": "BE",

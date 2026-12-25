@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-24T10:11:08Z",
+ "generated": "2026-12-25T10:20:22Z",
  "country": "PT",
  "recalls": [
+  {
+   "id": "eu-rasff-pt-2026-11577",
+   "country": "PT",
+   "published": "2026-12-23",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pimienta rosa // Pink pepper",
+   "reason": "Possible presence of Abrus precatorius seeds in seasoning mixes containing pink pepper originating in Spain and made from raw materials sourced from Brazil //…",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895513",
+   "group": "rasff-2026-11577"
+  },
   {
    "id": "eu-rasff-pt-2026-11457",
    "country": "PT",
@@ -76,18 +88,6 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893079",
    "group": "rasff-2026-11118"
-  },
-  {
-   "id": "eu-rasff-pt-2026-10456",
-   "country": "PT",
-   "published": "2026-11-24",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Chocolate cereal bars",
-   "reason": "Metal foreign bodies in chocolate cereal bars distributed to Finland and Iceland",
-   "details": "fragments metal - foreign bodies / physical danger",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889186"
   }
  ]
 }

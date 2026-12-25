@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-24T10:11:08Z",
+ "generated": "2026-12-25T10:20:22Z",
  "country": "DE",
  "recalls": [
   {
@@ -549,34 +549,6 @@
    "action": "Kundinnen und Kunden werden gebeten, betroffene Glaeser keinesfalls zu verzehren und in der jeweiligen Verkaufsstelle zurückzugeben. Der Kaufpreis wird bei Rueckgabe erstattet.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261109_09_NI_Corned_Beef/261109_09_NI_Corned_Beef.html"
-  },
-  {
-   "id": "de-lmw-261106-05-sh-rindfleischsalamiprodukte",
-   "country": "DE",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Diverse Rindfleischsalamiprodukte",
-   "reason": "Krankheitserreger",
-   "details": "Der Rückruf erfolgt vorsorglich, weil in einer Einzeluntersuchung Shigatoxinbildende Escherichia coli (STEC) nachgewiesen wurden.",
-   "lots": "260904 23.10.2026; 260907 26.10.2026; 260908 27.10.2026; 260909 28.10.2026; 260910 29.10.2026; 260911 30.10.2026; 260914 02.11.2026; 260915 03.11.2026; 260916 04.11.2026; 260917 05.11.2026; 260918 06.11.2026; 260921 09.11.2026; 260922 10.11.2026; 260923 11.11.2026; 260924 12.11.2026; 260925…",
-   "action": "Sollten keine Durcherhitzung erfolgen oder Unsicherheiten hinsichtlich des Erhitzungsprozesses bestehen, bittet die Firma Norderstedter Fleisch- und Wurstwaren Peter Faden GmbH & Co KG darum, das Produkt nicht zu verzehren oder zu verarbeiten. Kunden, die das Produkt gekauft haben, können dieses gegen Erstattung des Kaufpreises auch ohne Vorlage des Kassenbons am Ort des Kaufes zurückgeben.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261106_05_SH_Rindfleischsalamiprodukte/261106_05_SH_Rindfleischsalamiprodukte.html"
-  },
-  {
-   "id": "de-lmw-261109-10-be-wasabi-rice-crackers",
-   "country": "DE",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Wasabi rice crackers, 125 Gramm",
-   "reason": "Rückstände und Kontaminanten",
-   "details": "Der Höchstwert für Glycidol ist überschritten.",
-   "bestBefore": "Diverse Mindesthaltbarkeitsdaten: 02.02.2027 / 24.02.2027 / 18.05.2027 / 05.06.2027",
-   "action": "Das Produkt kann in allen „Go Asia“-Filialen zurückgegeben werden. Der Kaufpreis wird erstattet",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261109_10_BE_Wasabi_rice_crackers/261109_10_BE_Wasabi_rice_crackers.html"
   }
  ]
 }

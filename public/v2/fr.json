@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-24T10:11:08Z",
+ "generated": "2026-12-25T10:20:22Z",
  "country": "FR",
  "recalls": [
   {
@@ -139,6 +139,23 @@
    "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le point de vente. Détruire le produit.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24495/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0264",
+   "country": "FR",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Chips saveur truffe",
+   "brand": "Netto",
+   "reason": "Un contrôle à mis en évidence la présence de glycoalcaloïdes dans le produit.",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24497/interne",
+   "gtins": [
+    "3250393483592"
+   ]
   },
   {
    "id": "fr-rc-2026-12-0227",
@@ -4017,89 +4034,6 @@
     "3505870001722"
    ],
    "group": "gtin-3505870000343"
-  },
-  {
-   "id": "fr-rc-2026-11-0026",
-   "country": "FR",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Poire santa maria",
-   "brand": "Santa Maria",
-   "reason": "Pecticide et biocide",
-   "details": "Dépassement des limites autorisées de pesticides",
-   "action": "Ne plus consommer.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24006/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0054",
-   "country": "FR",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Mélange graine salade bio 100g",
-   "brand": "Alnatura",
-   "reason": "Présence de salmonelle détectée dans des pignons de pin.",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24041/interne",
-   "gtins": [
-    "4104420230538"
-   ],
-   "group": "gtin-4104420230538"
-  },
-  {
-   "id": "fr-rc-2026-11-0058",
-   "country": "FR",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pops de poulet pané",
-   "brand": "Délices & Snacks",
-   "reason": "Détection salmonelle - attente sérotypage",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24045/interne",
-   "gtins": [
-    "3760116243735"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0059",
-   "country": "FR",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "label",
-   "name": "Terrine de campagne au piment d'espelette",
-   "brand": "Boucherie Sabot",
-   "reason": "Lot et ddm non présents sur le produit",
-   "details": "Anomalie d'étiquetage",
-   "action": "Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24046/interne",
-   "gtins": [
-    "3760268822024"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0060",
-   "country": "FR",
-   "published": "2026-11-09",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Champignons morilles sechees",
-   "brand": "Champibon",
-   "reason": "Probable contamination d'un lot de morilles par une toxine susceptible d'être à l'origine d'intoxication alimentaire",
-   "details": "Autre risque",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24047/interne",
-   "gtins": [
-    "3760201600023"
-   ]
   }
  ]
 }
