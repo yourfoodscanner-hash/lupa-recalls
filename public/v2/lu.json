@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "LU",
  "recalls": [
   {
@@ -464,39 +464,6 @@
    "bestBefore": "23/11/2026",
    "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-yaourt-cremeux-sur-lit-de-framboise-de-la-marque-bonne-maman.html"
-  },
-  {
-   "id": "lu-alva-2026-11-avertissement-allergene-saumon-puree-de-brocolis-de-la-m-1lmy104",
-   "country": "LU",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Saumon purée de brocolis",
-   "brand": "Côté Table",
-   "reason": "Présence des allergènes mollusques, gluten (blé) et traces de céleri non mentionnée sur l'étiquette",
-   "details": "*Avertissement allergène en raison d'une erreur d'étiquetage (« Saumon purée de brocolis» à la place de « Coquille Saint-Jacques, ris et mélange de légumes»). Par conséquent, les allergènes « mollusques », « gluten (blé) » et « traces de céleri » ne sont pas mentionnés sur l'étiquette de ces produits.",
-   "lots": "2822F",
-   "bestBefore": "13/11/2026",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/11/avertissement-allergene-saumon-puree-de-brocolis-de-la-marque-cote-table.html"
-  },
-  {
-   "id": "lu-alva-2026-11-avertissement-kochkaese-mit-kraeutern-40-ekabe",
-   "country": "LU",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "label",
-   "name": "Kochkäse mit Kräutern 40%",
-   "brand": "Ekabe",
-   "reason": "Date de durabilité minimale erronée",
-   "details": "Période de vente : 02/11/2026 - 09/11/2026. Distribution dans des points de vente au Luxembourg.",
-   "lots": "293A",
-   "bestBefore": "DDM erronée : 29/12/2027 ; DDM correcte : 29/12/2026",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/avertissement-kochkaese-mit-kraeutern-40-ekabe.html",
-   "gtins": [
-    "05450001110102"
-   ]
   }
  ]
 }

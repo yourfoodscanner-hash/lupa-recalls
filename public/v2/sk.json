@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "SK",
  "recalls": [
   {
@@ -63,18 +63,6 @@
    "details": "Listeria monocytogenes - pathogenic micro-organisms",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889312"
-  },
-  {
-   "id": "eu-rasff-sk-2026-10469",
-   "country": "SK",
-   "published": "2026-11-25",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Potatoes",
-   "reason": "Glycoalkaloids in potatoes from France",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889185",
-   "group": "rasff-2026-10469"
   }
  ]
 }

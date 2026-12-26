@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "EE",
  "recalls": [
+  {
+   "id": "eu-rasff-ee-2026-11609",
+   "country": "EE",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "other",
+   "name": "Allulose",
+   "reason": "Ingredient not authorized in the EU ALLULOSE",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895753",
+   "group": "rasff-2026-11609"
+  },
   {
    "id": "eu-rasff-ee-2026-11101",
    "country": "EE",

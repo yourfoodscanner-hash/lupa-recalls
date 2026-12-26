@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "FR",
  "recalls": [
   {
@@ -2517,8 +2517,7 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24190/interne",
    "gtins": [
     "3505870000343"
-   ],
-   "group": "gtin-3505870000343"
+   ]
   },
   {
    "id": "fr-rc-2026-11-0197",
@@ -3868,172 +3867,6 @@
    "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24064/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0056",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Tranche delice de poulet 120g",
-   "brand": "Aljadid",
-   "reason": "Mise en évidence de la présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24043/interne",
-   "gtins": [
-    "3760114535115"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0061",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Rillette artisanale",
-   "brand": "E.Leclerc Saint Gregoire",
-   "reason": "Présence de listeria monocytogenes",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24048/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0062",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pâté de campagne",
-   "brand": "Maison Laborie",
-   "reason": "Présence faible de listeria monocytogene¤rappel de précaution car développement possible dans le produits avant la fin de dlc",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24049/interne",
-   "gtins": [
-    "3760190831057"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0063",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Saucisson cuit à l'ail",
-   "brand": "Maison Laborie",
-   "reason": "Présence faible de listeria monocytogene¤rappel de précaution car développement possible dans le produits avant la fin de dlc",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24050/interne",
-   "gtins": [
-    "3760190831026"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0064",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boudin aux chataignes",
-   "brand": "Maison Laborie",
-   "reason": "Présence faible de listeria monocytogene¤rappel de précaution car développement possible dans le produits avant la fin de dlc",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24051/interne",
-   "gtins": [
-    "3760190830319"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0065",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Chair à saucisse de brebis assaisonnée",
-   "brand": "La Ferme des Robins",
-   "reason": "Analyse microbiologique non conforme",
-   "details": "Listeria monocytogenes (agent responsable de la listériose). Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24052/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0066",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Graine de lin brun france 250g",
-   "brand": "Biocoop",
-   "reason": "Teneur en acide cyanhydrique dépassée",
-   "details": "Autres contaminants chimiques",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24053/interne",
-   "gtins": [
-    "3760121215789"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0067",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Graine de lin brun france 10 kg",
-   "brand": "Biocoop",
-   "reason": "Teneur en acide cyanhydrique dépassée",
-   "details": "Autres contaminants chimiques",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24054/interne",
-   "gtins": [
-    "3558630110028"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0068",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Cordon bleu de dinde 1kg - côté croc",
-   "brand": "Côté Croc",
-   "reason": "Présence de l'allergène lait non étiqueté suite à une erreur de contre étiquette",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24055/interne",
-   "gtins": [
-    "3564706735644"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0073",
-   "country": "FR",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Boudin viande",
-   "brand": "André Cazaux",
-   "reason": "Présence de listéria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24060/interne",
-   "gtins": [
-    "3505870000343",
-    "3505870001722"
-   ],
-   "group": "gtin-3505870000343"
   }
  ]
 }

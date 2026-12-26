@@ -1,8 +1,19 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "PT",
  "recalls": [
+  {
+   "id": "eu-rasff-pt-2026-11594",
+   "country": "PT",
+   "published": "2026-12-24",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Chocolate confectionery",
+   "reason": "Undeclared egg in chocolate confectionery multipacks",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895931"
+  },
   {
    "id": "eu-rasff-pt-2026-11577",
    "country": "PT",

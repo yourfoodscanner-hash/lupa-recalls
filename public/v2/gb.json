@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "GB",
  "recalls": [
   {
@@ -282,20 +282,6 @@
    "action": "If you have bought any of the above products and have an allergy or intolerance to milk or milk constituents, do not eat them. Instead, please return them to the store from where they were bought for a full refund. No receipt is required. For further details, please visit the contact page of Tesco’s website: https://www.tesco.com/help/contact",
    "source": "Food Standards Agency (FSA)",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-53-2026"
-  },
-  {
-   "id": "gb-fsa-aa-52-2026",
-   "country": "GB",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Waitrose & Partners Sweet, Fluffy, Golden Ring Doughnuts 5’s, Waitrose & Partners Jammy, Messy, Squidgy Doughnuts 5’s",
-   "reason": "Undeclared soya",
-   "details": "Waitrose & Partners. Waitrose & Partners Sweet, Fluffy, Golden Ring Doughnuts 5’s 5 x Sweet, Fluffy, Golden Ring Doughnuts; Waitrose & Partners Jammy, Messy, Squidgy Doughnuts 5’s 5 x Jammy, Messy, Squidgy Doughnuts. Soya These products contain soya making them a possible health risk for anyone with an allergy to soya",
-   "bestBefore": "10 November 2026; 11 November 2026",
-   "action": "If you have bought the above products and have an allergy to soya do not eat them. Instead return them to the store from where they were bought for a full refund. No receipt required. For more information, please contact: Waitrose Customer Care 0800 188 884, option 4.",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-52-2026"
   }
  ]
 }

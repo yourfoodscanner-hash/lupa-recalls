@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "FI",
  "recalls": [
   {
@@ -91,19 +91,6 @@
     "7340191134195"
    ],
    "group": "gtin-7340191134195"
-  },
-  {
-   "id": "fi-ruokavirasto-proteiinivanukkaissa-mahdollisesti-lasinsiruja",
-   "country": "FI",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Arla Protein Suklaa vanukas 200g laktoositon, Arla Protein Suolainen kinuski vanukas 200g laktoositon, Arla Protein Vanilja vanukas 200g laktoositon",
-   "reason": "Proteiinivanukkaissa mahdollisesti lasinsiruja",
-   "details": "Arla Oy tiedotti perjantaina 23.10.2026 tekevänsä takaisinvedon kolmelle proteiinivanukkaalle. Tuotteet ovat:",
-   "action": "Kuluttajia, jotka ovat ostaneet kyseisiä tuotteita, pyydetään olemaan käyttämättä niitä ja hävittämään ne.",
-   "source": "Ruokavirasto",
-   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/proteiinivanukkaissa-mahdollisesti-lasinsiruja/"
   }
  ]
 }

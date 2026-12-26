@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "DE",
  "recalls": [
   {
@@ -534,21 +534,6 @@
    "action": "Wir bitten Sie das Produkt mit den oben genannten Mindesthaltbarkeitsdatum nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die dm-Märkte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261111_11_BW_Proteinriegel/261111_11_BW_Proteinriegel.html"
-  },
-  {
-   "id": "de-lmw-261109-09-ni-corned-beef",
-   "country": "DE",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Deutsches Corned Beef",
-   "reason": "Fremdkörper",
-   "details": "In einem Glas des betroffenen Produkts wurden Glassplitter festgestellt. Da nicht ausgeschlossen werden kann, dass sich auch in weiteren Gläsern derselben Charge Glassplitter befinden, wird die betroffene Charge vorsorglich zurückgerufen.",
-   "lots": "Chargennummer: 090426",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 01.03.2028, 05.03.2028 und 10.03.2028",
-   "action": "Kundinnen und Kunden werden gebeten, betroffene Glaeser keinesfalls zu verzehren und in der jeweiligen Verkaufsstelle zurückzugeben. Der Kaufpreis wird bei Rueckgabe erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261109_09_NI_Corned_Beef/261109_09_NI_Corned_Beef.html"
   }
  ]
 }

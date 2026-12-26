@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "CZ",
  "recalls": [
   {
@@ -523,33 +523,6 @@
    "lots": "datum jiné: 07.09.26",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202357"
-  },
-  {
-   "id": "cz-pranyr-202350",
-   "country": "CZ",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "other",
-   "name": "KUŘECÍ STEHNA SPODNÍ, zn. ALBERTOVO ČERSTVÉ",
-   "reason": "Maso mělo netypicky nažloutlý, oslizlý povrch a zapáchalo po kažení a rozkladu",
-   "details": "Maso mělo netypicky nažloutlý, oslizlý povrch a zapáchalo po kažení a rozkladu. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "lots": "L 162617000",
-   "bestBefore": "27.06.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202350"
-  },
-  {
-   "id": "cz-pranyr-202356",
-   "country": "CZ",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "VILACONIC Rýže ST25r",
-   "reason": "Uvnitř výrobku pod obalem byl zjištěn výskyt vývojových stádií škůdců a stopy po jejich činnosti",
-   "details": "Uvnitř výrobku pod obalem byl zjištěn výskyt vývojových stádií škůdců a stopy po jejich činnosti. Na obalu potraviny byly zjištěny otvory po činnosti škůdců a zámotky. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "bestBefore": "10/05/2028",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202356"
   }
  ]
 }

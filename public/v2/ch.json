@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "CH",
  "recalls": [
   {
@@ -403,43 +403,6 @@
    "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Migros die Produkte «Minibrie-Knoblauch, Steinpilz und Chili» wegen Listerien zurück.",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1172"
-  },
-  {
-   "id": "ch-recallswiss-1169",
-   "country": "CH",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Forellenfilets Natur der Marke Nautica",
-   "reason": "Listerien in geräucherten Forellenfilets Natur der Marke Nautica",
-   "details": "In geräucherten Forellenfilets Natur der Marke Nautica, verkauft bei Lidl Schweiz, wurden Listerien nachgewiesen. Eine Gesundheitsgefährdung kann nicht ausgeschlossen werden. Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) empfiehlt, das betroffene Produkt nicht zu konsumieren. Lidl Schweiz hat das Produkt umgehend aus dem Verkauf genommen und einen Rückruf gestartet.",
-   "action": "Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV) empfiehlt, das betroffene Produkt nicht zu konsumieren.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1169"
-  },
-  {
-   "id": "ch-recallswiss-1170",
-   "country": "CH",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Minibrie-Marroni",
-   "reason": "Listerien",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde rufen Coop und Eberle Spezialitäten AG das Produkt «Minibrie-Marroni» wegen Listerien zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1170"
-  },
-  {
-   "id": "ch-recallswiss-1171",
-   "country": "CH",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Minibrie-Knoblauch, Steinpilz und Chili",
-   "reason": "Listerien",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde rufen Migros und Eberle Spezialitäten AG die Produkte «Minibrie-Knoblauch, Steinpilz und Chili» wegen Listerien zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1171"
   }
  ]
 }

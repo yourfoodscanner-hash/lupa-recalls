@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "ES",
  "recalls": [
   {
@@ -107,19 +107,6 @@
     "8480010190076",
     "8480010196733"
    ]
-  },
-  {
-   "id": "es-aesan-es2026-678",
-   "country": "ES",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Leche Fresca Entera Priégola 1 Litro, Leche Fresca Semidesnatada Priégola 1 Litro, Leche Fresca Desnatada Priégola 1 Litro, Leche Fresca Semidesnatada…",
-   "reason": "Posible presencia de Listeria monocytogenes",
-   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Madrid, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de Listeria monocytogenes en varios productos lácteos de la marca Priégola, de varios lotes. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Madrid y Comunidad Valenciana, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
-   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
-   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
-   "url": "https://www.aesan.gob.es/alertas/2026_81"
   }
  ]
 }

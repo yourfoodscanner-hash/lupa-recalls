@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "US",
  "recalls": [
   {
@@ -1257,19 +1257,6 @@
    "details": "Crystal Temptations (North Arlington, NJ). FDA Class II. AZ, TX, VA, GA, MA, NC, IN, NV, CA, NJ, CT, OH, WY",
    "source": "U.S. Food and Drug Administration (FDA)",
    "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99783&limit=100"
-  },
-  {
-   "id": "us-fda-family-farmstead-dairy-announces-recall-all-cheddar-cheese-produc-02u7gxr",
-   "country": "US",
-   "published": "2026-11-10",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Family Farmstead Raw Mild Cheddar; Raw Sharp Cheddar",
-   "reason": "Potential to be contaminated with Listeria monocytogenes",
-   "details": "Family Farmstead Dairy. Worcester, New York – Family Farmstead Dairy is recalling all cheddar cheese products because it has the potential to be contaminated with Listeria monocytogenes , an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Although healthy individuals may suffer only short-term symptoms such as high fever, severe headache, stiffness, nausea, abdominal pain and diarrhea, Listeria infection can cause miscarriages and stillbirths among pregnant women.",
-   "action": "Consumer Information Consumers who have purchased affected cheddar products may return them to the place of purchase or contact Family Farmstead Dairy directly for assistance.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/family-farmstead-dairy-announces-recall-all-cheddar-cheese-products-because-possible-health-risk"
   }
  ]
 }

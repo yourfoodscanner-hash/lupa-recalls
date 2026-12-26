@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-25T10:20:22Z",
+ "generated": "2026-12-26T09:48:15Z",
  "country": "DK",
  "recalls": [
   {
@@ -391,20 +391,6 @@
    "action": "Har du allergi eller overfølsomhed over for æg bør du ikke spise produkterne. Produkterne bør kasseres eller returneres til virksomheden. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
    "source": "Fødevarestyrelsen",
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/udeklareret-aeg-i-ispinde"
-  },
-  {
-   "id": "dk-fvst-2026-okt-listeria-i-roeget-oerred",
-   "country": "DK",
-   "published": "2026-10-26",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Nautica røget ørred i varianterne Classic og Black Pepper",
-   "reason": "Bakterien Listeria monocytogenes er påvist i produktet",
-   "details": "Bakterien Listeria monocytogenes er påvist i produktet. Infektion med Listeriabakterier kan give influenzalignende symptomer, feber og hovedpine og i sjældne tilfælde mave-tarmproblemer. Læs mere om Listeria i fødevarer her Listeria monocytogenes i fødevarer - Fødevarestyrelsen Læs mere om infektion med Listeria (listeriose)her Listeriainfektion",
-   "bestBefore": "15.10.2026, 16.10.2026",
-   "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor det er købt eller at kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/listeria-i-roeget-oerred"
   }
  ]
 }
