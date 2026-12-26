@@ -144,6 +144,69 @@ test('PL: warnings about food — kitchenware left out, updates kept, batches an
   await assert.rejects(PL.fetchNotices({ fetchImpl: server(replacing(live('gis'), /ostrzezenia\?/, MAINTENANCE)).fetchImpl, since: '2026-09-28' }), /format se promijenio/);
 });
 
+/** A list with this one warning on top of the recorded ones, and its page. */
+function withWarning(title, details) {
+  const list = 'https://www.gov.pl/web/gis/ostrzezenia?page=1&size=10';
+  const address = '/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wysoki-poziom-cyjanowodoru-w-okreslonych-partiach-gorzkich-pestek-moreli';
+  const row = `<li><span class="date">\n22.12.2026\n</span>\n</div>\n<div class="title">\n<a href="${address}"> ${title} </a></div></li>`;
+  const pages = live('gis');
+  return {
+    ...pages,
+    [list]: pages[list].replace('<ul>', `<ul>${row}`),
+    [`https://www.gov.pl${address}`]: `<article class="article-area__article " id="main-content"><h2>${title}</h2><p class="event-date">22.12.2026</p><div class="editor-content"><div>
+<h3>Zagrożenie:</h3><p>Przekroczenie dopuszczalnego poziomu cyjanowodoru.</p>${details}
+<h3>Działania podjęte przez przedsiębiorc&oacute;w i organy urzędowej kontroli:</h3><p>Firma wycofuje produkt.</p>
+<h3>Zalecenia dla konsument&oacute;w:</h3><p>Nie należy spożywać wskazanych partii.</p></div></div></article>`,
+  };
+}
+const APRICOT = 'Ostrzeżenie publiczne dotyczące żywności: wysoki poziom cyjanowodoru w określonych partiach gorzkich pestek moreli';
+
+test('PL: a warning that names its product under "Produkt:" is published — with its dates and barcodes', async () => {
+  // The warning of 22 Dec 2026 that was read and left out on 23 Dec ("bez naziva proizvoda"). Its own page could not be
+  // recorded — gov.pl answers no one outside since that evening; the lines are those quoted by tvn24.pl and WP abcZdrowie.
+  const { fetchImpl } = server(withWarning(APRICOT, `<h3>Szczeg&oacute;ły dotyczące produktu:&nbsp;</h3>
+<p>Produkt: <strong>Pestki moreli gorzkie Tola</strong></p><p>Kraj pochodzenia: Turcja</p>
+<p>Numer partii i data minimalnej trwałości: <strong>31.12.2027</strong></p><p>opakowania:</p>
+<ul><li>250 g, EAN 5906112473464</li><li>500 g, EAN 5906112473471</li><li>1 kg, EAN 5906112473488</li><li>2 kg, EAN 5906112473495</li><li>5 kg, EAN 5906112473501</li><li>10 kg, EAN 5906112473518</li></ul>
+<p>Numer partii i data minimalnej trwałości: <strong>30.04.2027</strong></p><ul><li>250 g, EAN 5906112473464</li></ul>`));
+  const got = await PL.fetchNotices({ fetchImpl, since: '2026-09-28' });
+  sound(PL, got.notices);
+  assert.equal(got.notices.length, 11);
+  assert.deepEqual(got.skipped, { 'nije hrana (posuđe, druge obavijesti)': 2, 'starije od prozora': 4 });
+  const n = got.notices.find((x) => x.published === '2026-12-22');
+  assert.equal(n.name, 'Pestki moreli gorzkie Tola');
+  assert.equal(n.reason, 'Wysoki poziom cyjanowodoru w określonych partiach gorzkich pestek moreli');
+  assert.equal(n.bestBefore, '31.12.2027, 30.04.2027');
+  assert.equal(n.lots, undefined);
+  assert.deepEqual(n.gtins, ['5906112473464', '5906112473471', '5906112473488', '5906112473495', '5906112473501', '5906112473518']);
+});
+
+test('PL: a warning whose page names the product under no known label is published by the words of its title', async () => {
+  const published = async (details) => {
+    const got = await PL.fetchNotices({ fetchImpl: server(withWarning(APRICOT, details)).fetchImpl, since: '2026-09-28' });
+    sound(PL, got.notices);
+    return got.notices.find((x) => x.published === '2026-12-22');
+  };
+  const title = 'Wysoki poziom cyjanowodoru w określonych partiach gorzkich pestek moreli';
+  for (const details of [
+    '<h3>Szczeg&oacute;ły dotyczące produktu:</h3><p>Pestki moreli gorzkie Tola, 250 g</p><p>EAN: 5906112473464</p>',
+    '<p>Dotyczy pestek moreli gorzkich.</p>',                                                                         // no such section at all
+    `<h3>Szczeg&oacute;ły dotyczące produktu:</h3><p>Nazwa produktu: ${'bardzo długa nazwa '.repeat(12)}</p>`,       // longer than a name may be
+    '<h3>Szczeg&oacute;ły dotyczące produktu:</h3><p>Wycofywany produkt: patrz zdjęcie</p>',                        // the word inside a line is no label
+  ]) assert.equal((await published(details)).name, title, details);
+  // the short labels: also in a list, also "Nazwa:"
+  assert.equal((await published('<h3>Szczeg&oacute;ły dotyczące produktu:</h3><ul><li>Produkt: Pestki moreli</li></ul>')).name, 'Pestki moreli');
+  assert.equal((await published('<h3>Szczeg&oacute;ły dotyczące produktu:</h3><p>- Nazwa: Pestki moreli Tola</p>')).name, 'Pestki moreli Tola');
+  // the update of a warning too; the withdrawal of a warning is not turned into a warning
+  const other = async (title) => PL.fetchNotices({ fetchImpl: server(withWarning(title, '<p>Bez nazwy.</p>')).fetchImpl, since: '2026-09-28' });
+  assert.equal((await other(APRICOT.replace('Ostrzeżenie publiczne dotyczące żywności', 'Aktualizacja ostrzeżenia publicznego z dnia 22.12.2026 dotyczącego żywności'))).notices.length, 11);
+  const withdrawn = await other(APRICOT.replace('Ostrzeżenie publiczne dotyczące żywności', 'Odwołanie ostrzeżenia publicznego dotyczącego żywności z dnia 22.12.2026'));
+  assert.equal(withdrawn.notices.length, 10);
+  assert.equal(withdrawn.skipped['bez naziva proizvoda'], 1);
+  // the full label still comes first when both are there in that order
+  assert.equal((await published('<h3>Szczeg&oacute;ły dotyczące produktu:</h3><p>Nazwa produktu: Pestki A</p><p>Produkt: B</p>')).name, 'Pestki A');
+});
+
 // ── Hungary ──────────────────────────────────────────────────────────────────────────────────────────
 // The office replaced its list on 11 Dec 2026. These are the answers of 13 Dec, recorded in a browser: the
 // list's page cut to the element the adapter reads, the service's answer cut to six of its 36 entries.
