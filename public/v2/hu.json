@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-27T10:08:25Z",
+ "generated": "2026-12-27T22:29:10Z",
  "country": "HU",
  "recalls": [
   {
@@ -15,7 +15,8 @@
    "bestBefore": "2027.11.24",
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
    "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879622902"
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879622902",
+   "group": "rasff-2026-11459"
   },
   {
    "id": "hu-nebih-2879620512",
