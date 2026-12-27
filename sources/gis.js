@@ -13,6 +13,13 @@
  *
  * A page is read only for a warning not read before (`known`). Batches, dates and barcodes: only where
  * the page labels them (lib/text).
+ *
+ * The product's name: under "Nazwa produktu:" — or "Produkt:" / "Nazwa:" at the start of a line. A warning
+ * with none of them is still published, named by the words of its title: the inspectorate's titles say
+ * what they are about. (On 23 Dec 2026 the warning of the day before, about cyanide in "Pestki moreli
+ * gorzkie Tola", was read and left out with "bez naziva proizvoda": no "Nazwa produktu:" was found on its
+ * page. A warning named by its title is better than none.) Only a warning or its update — anything else
+ * on the list, such as the withdrawal of a warning, is not turned into one.
  */
 const { htmlToText, oneLine, dayOfDotted, idOf, cut, labeledGtins, labeledLots, labeledDates, labeledValue, firstSentence, alignedFold } = require('../lib/text');
 const { getText, mapLimit } = require('../lib/http');
@@ -26,6 +33,12 @@ const SITE = 'https://www.gov.pl';
 const LIST = `${SITE}/web/gis/ostrzezenia`;
 const MAX_LIST_PAGES = 6;
 const MAX_PAGES = 40;
+
+/** The labels under which a warning names its product (folded); the short ones only at the start of a line. */
+const NAME_LABEL = 'nazwa (?:produktu|handlowa(?: produktu)?|srodka spozywczego)|(?<=^|\\n)[\\s•*\\-–]*(?:produkt|nazwa)(?=\\s*:)';
+
+/** A warning or the update of one (folded title) — what may be named by its title. */
+const IS_WARNING = /^(?:ostrzezenie publiczne|aktualizacja ostrzezenia publicznego)(?![a-z])/;
 
 /** A warning about food (folded title), not about kitchenware or anything else. */
 const ABOUT_FOOD = /dotycz[a-z]* zywnosci/;
@@ -79,11 +92,11 @@ function toNotice(row, text) {
   const hazard = section(text, /^zagrozenie:?/m);
   const advice = section(text, /^zalecenia dla konsument[a-z]*:?/m);
   const named = products || text;
-  const name = labeledValue(named, 'nazwa (?:produktu|handlowa(?: produktu)?|srodka spozywczego)', 160);
-  if (!name) return { skip: 'bez naziva proizvoda' };
   const why = row.title.includes(':') ? row.title.slice(row.title.indexOf(':') + 1).trim() : '';
   const reason = cut(why.charAt(0).toUpperCase() + why.slice(1), 160);
   if (!reason) return { skip: 'bez razloga' };
+  const name = labeledValue(named, NAME_LABEL, 160) ?? (IS_WARNING.test(alignedFold(row.title)) ? reason : null);
+  if (!name) return { skip: 'bez naziva proizvoda' };
   const lots = labeledLots(named);
   const dates = labeledDates(named);
   return {
