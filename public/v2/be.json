@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-26T09:48:15Z",
+ "generated": "2026-12-27T10:08:25Z",
  "country": "BE",
  "recalls": [
   {
@@ -369,22 +369,6 @@
    "action": "Biofresh Belgium vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het wordt terugbetaald.",
    "source": "FAVV",
    "url": "https://favv-afsca.be/nl/producten/terugroeping-van-biofresh-belgium-7"
-  },
-  {
-   "id": "be-favv-terugroeping-van-coprospect-srl",
-   "country": "BE",
-   "published": "2026-11-26",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Eieren vrije uitloop",
-   "brand": "Othentique",
-   "reason": "Mogelijke aanwezigheid van Salmonella",
-   "details": "Naam van het product: Eieren vrije uitloop; Merk: Othentique; Houdbaarheidsdata (Ten minste houdbaar tot): vanaf 07-12-26 tot 13-12-26; Lotnummers: 07/12 – 08/12 – 09/12 – 10/12 – 11/12 – 12/12 – 13/12; Periode van verkoop: vanaf 10/11 tot 20/11; Aard van de verpakking: dozen van 6 eieren en van 1kg",
-   "lots": "07/12, 08/12, 09/12, 10/12, 11/12, 12/12, 13/12",
-   "bestBefore": "07-12-26 – 13-12-26",
-   "action": "Coprospect SRLvraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het is gekocht, waar ze een terugbetaling zullen ontvangen.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-coprospect-srl"
   }
  ]
 }

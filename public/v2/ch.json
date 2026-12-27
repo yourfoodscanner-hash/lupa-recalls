@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-26T09:48:15Z",
+ "generated": "2026-12-27T10:08:25Z",
  "country": "CH",
  "recalls": [
   {
@@ -391,18 +391,6 @@
    "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Lidl Schweiz AG die Produkte «RAHMWEICHKÄSE Sorten NATURE, CHILI UND GRÜNER PFEFFER» wegen Listerien zurück.",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1178"
-  },
-  {
-   "id": "ch-recallswiss-1172",
-   "country": "CH",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Minibries",
-   "reason": "Listerien",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Migros die Produkte «Minibrie-Knoblauch, Steinpilz und Chili» wegen Listerien zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1172"
   }
  ]
 }

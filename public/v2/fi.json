@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-26T09:48:15Z",
+ "generated": "2026-12-27T10:08:25Z",
  "country": "FI",
  "recalls": [
   {
@@ -73,24 +73,6 @@
    "gtins": [
     "4011800429218"
    ]
-  },
-  {
-   "id": "fi-ruokavirasto-pakastetussa-chilissa-kadmiumylitys",
-   "country": "FI",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Coop Chopped Chili",
-   "reason": "Pakastetussa chilissä kadmiumylitys",
-   "details": "SOK vetää pois markkinoilta erän Coop-tuotemerkin hienonnettua chiliä. Tuote on ollut myynnissä pakasteena nimellä Coop Chopped Chili. Tuotteen EAN-koodi on 7340191134195 ja tuotteen pakkauskoko 50 g. Tuote-erästä on omavalvonnassa löytynyt EU:n raja-arvon ylittävä määrä raskasmetallia (kadmium). Takaisinveto koskee vain tuote-erää parasta ennen -päiväyksellä 31.7.2027.",
-   "bestBefore": "31.7.2027",
-   "action": "SOK pyytää kuluttajia lopettamaan takaisinvedetyn tuotteen käytön ja hävittämään pakkauksen sisällön.",
-   "source": "Ruokavirasto",
-   "url": "https://www.ruokavirasto.fi/elintarvikkeet/ohjeita-kuluttajille/takaisinvedot-2023-/pakastetussa-chilissa-kadmiumylitys/",
-   "gtins": [
-    "7340191134195"
-   ],
-   "group": "gtin-7340191134195"
   }
  ]
 }

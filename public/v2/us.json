@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-26T09:48:15Z",
+ "generated": "2026-12-27T10:08:25Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-abbott-voluntarily-recalls-select-therapeutic-nutrition-products-1up74ce",
+   "country": "US",
+   "published": "2026-12-26",
+   "category": "baby",
+   "hazard": "other",
+   "name": "Abbott Select therapeutic nutrition products in 8-fluid-ounce cartons",
+   "reason": "Due to the potential of spoilage",
+   "details": "Abbott. ABBOTT PARK, Ill., December 23, 2026 — Abbott is initiating a voluntary recall of fifty-two (52) lots of select therapeutic nutrition products in 8-fluid-ounce cartons due to the potential of spoilage. The recalled lots are sold predominantly to institutional customers for medical use – including hospitals, nursing homes and medical centers – and distributors. The recall does not impact mass-market retail product– such as Ensure and Glucerna in plastic bottles – that are available to general consumers. No infant formula products are impacted.",
+   "action": "General consumers who may have purchased these products online for medical use should check the lot number on the top of the carton package or the side of the cardboard case (see images provided in table below).",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/abbott-voluntarily-recalls-select-therapeutic-nutrition-products-sold-predominantly-institutional"
+  },
   {
    "id": "us-fda-ballerina-farm-issues-voluntary-recall-tomato-relish-and-chunky-p-0imgsbl",
    "country": "US",
@@ -1162,101 +1175,6 @@
    "gtins": [
     "191645852717"
    ]
-  },
-  {
-   "id": "us-fda-100127",
-   "country": "US",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Bulk packaged Seitan Cubes",
-   "reason": "Product label missing ingredient statement and allergen ingredient (wheat)",
-   "details": "House Foods America Corporation (Garden Grove, CA). FDA Class I. Product was distributed to 9 different distribution centers across the country.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100127&limit=100"
-  },
-  {
-   "id": "us-fda-100191",
-   "country": "US",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "other",
-   "name": "7-Eleven Horchata FD 4:1 BIB",
-   "reason": "Sunny Sky Products has identified that analytical results for certain lots of 7-Eleven Horchata may not conform to established product requirements.…",
-   "details": "Sunny Sky Products, LLC (Houston, TX). FDA Class II. Nationwide 7-11 stores",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100191&limit=100"
-  },
-  {
-   "id": "us-fda-100223",
-   "country": "US",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "other",
-   "name": "Ethel's Gluten Free Turtle Dandy Dessert Bars 6oz",
-   "reason": "Product mix-up resulting in incorrect product identity, inaccurate ingredient declaration (extra ingredients declared that are not present in the product)…",
-   "details": "Ethel's Bakery, LLC (Shelby Township, MI). FDA Class III. Arizona, Colorado, Illinois, Indiana, Maryland, Michigan, New Hampshire, New York, Oregon, and Pennsylvania.",
-   "lots": "26-254",
-   "bestBefore": "9/11/2027",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100223&limit=100",
-   "gtins": [
-    "850054166012"
-   ]
-  },
-  {
-   "id": "us-fda-100230",
-   "country": "US",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "other",
-   "name": "Slate Cookies & Cream High Protein Nutrition Shake, 12-pack case of 15 fl oz (443 mL) cans",
-   "reason": "Inaccurate Nutrition Facts label declaration on the outer shrink wrap of the case.",
-   "details": "Slate Craft Goods, Inc. (Westwood, MA). FDA Class II. MA, NJ, FL with further downstream distribution to other states",
-   "lots": "11182721KG",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100230&limit=100"
-  },
-  {
-   "id": "us-fda-98489",
-   "country": "US",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Boner Bears Chocolate Syrup, Serving size 15g, Dosage: Consume 1 Piece At Least 1 Hour Prior To Activity",
-   "reason": "FDA analysis revealed the presence of undeclared sildenafil.",
-   "details": "Lockout Industries, LLC (McKinney, TX). FDA Class I. The product was sold to consumers through the firm's website.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:98489&limit=100"
-  },
-  {
-   "id": "us-fda-98760",
-   "country": "US",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "DTF SEXUAL CHOCOLATES",
-   "reason": "Product contains undeclared sildenafil and tadalafil.",
-   "details": "NALPAC LTD. (Ferndale, MI). FDA Class I. Nalpac sold to approximately 16 customers, some of whom have multiple stores.",
-   "lots": "20241022",
-   "bestBefore": "12/31/2027",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:98760&limit=100",
-   "gtins": [
-    "757817783069"
-   ]
-  },
-  {
-   "id": "us-fda-99783",
-   "country": "US",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "other",
-   "name": "Little Temptations, Chocolatey Eyeballs (Hazelnut Praline Chocolatey Eyeballs ) Spooks and Spells, The product comes in the following sizes: Card Header Bag…",
-   "reason": "Product packaging mix-up. Product containing whey (milk), were distributed in packaging that did not reveal the presence of milk.",
-   "details": "Crystal Temptations (North Arlington, NJ). FDA Class II. AZ, TX, VA, GA, MA, NC, IN, NV, CA, NJ, CT, OH, WY",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99783&limit=100"
   }
  ]
 }

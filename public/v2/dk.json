@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-26T09:48:15Z",
+ "generated": "2026-12-27T10:08:25Z",
  "country": "DK",
  "recalls": [
   {
@@ -336,8 +336,7 @@
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-for-hoejt-indhold-af-cadmium-i-hakket-chili",
    "gtins": [
     "7340191134195"
-   ],
-   "group": "gtin-7340191134195"
+   ]
   },
   {
    "id": "dk-fvst-2026-okt-tilbagekald-glasfragmenter-i-protein-budding",

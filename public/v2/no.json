@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-26T09:48:15Z",
+ "generated": "2026-12-27T10:08:25Z",
  "country": "NO",
  "recalls": [
   {
@@ -183,48 +183,6 @@
    "action": "Virksomheten ber forbrukere som har kjøpt produktet, om kaste dette eller levere det tilbake til butikk.",
    "source": "Mattilsynet",
    "url": "https://www.mattilsynet.no/tilbakekallinger/hewad-mohmand-kaller-tilbake-rosiner-etter-funn-av-plantevernmidler-i-produktet"
-  },
-  {
-   "id": "no-mattilsynet-arla-protein-pudding-chocolate-og-salted-caramel-tilbakek-0l2m10j",
-   "country": "NO",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Arla Protein Pudding Chocolate, Protein Pudding Salted Caramel",
-   "reason": "Fare for glassbiter i produktene",
-   "details": "Arla Foods. Arla Foods tilbakekaller Arla Protein Pudding Chocolate (best før 11.01.2027) og Arla Protein Pudding Salted Caramel (best før 02.02.2027), i plastbeger á 200 g. Årsaken er at produktene kan inneholde små glassbiter.",
-   "bestBefore": "11.01.2027, 02.02.2027",
-   "action": "Kunder som har kjøpt produktene bes om å kaste de, eller levere de tilbake til butikken.",
-   "source": "Mattilsynet",
-   "url": "https://www.mattilsynet.no/tilbakekallinger/arla-protein-pudding-chocolate-og-salted-caramel-tilbakekalles-pa-grunn-av-fare-for-glassbiter-i-produktene"
-  },
-  {
-   "id": "no-mattilsynet-brodr-ringsdad-kaller-tilbake-blodklubb-pa-grunn-av-utils-0o803eh",
-   "country": "NO",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Blodklubb ca 500g",
-   "reason": "Utilstrekkelig varmebehandling",
-   "details": "Brødr Ringstad AS. Brødr Ringstad AS kaller tilbake blodklubb på ca. 500 gram med siste forbruksdato 05.11.2026 og Lot-nummer 153726. Blodklubben kan være utilstrekkelig varmebehandlet (delvis rå), og derfor inneholde sykdomsfremkallende bakterier.",
-   "lots": "153726",
-   "bestBefore": "05.11.2026",
-   "action": "Forbrukere bes om å ikke spise produktet med gitt holdbarhetsdato og lot-nummer.",
-   "source": "Mattilsynet",
-   "url": "https://www.mattilsynet.no/tilbakekallinger/brodr-ringsdad-kaller-tilbake-blodklubb-pa-grunn-av-utilstrekkelig-varmebehandling"
-  },
-  {
-   "id": "no-mattilsynet-goman-tilbakekaller-7-kornbrod-med-feil-emballasje-solgt-11fv1ni",
-   "country": "NO",
-   "published": "2026-10-27",
-   "category": "food",
-   "hazard": "other",
-   "name": "7-kornbrød",
-   "reason": "Goman tilbakekaller 7-kornbrød med feil emballasje, solgt i Coop sine butikker",
-   "details": "Coop. Goman tilbakekaller 7-kornbrød som ved en feil er pakket i emballasje for Odelsbrød. I 7-kornbrød er det sesam, noe som ikke er merket på Odelsbrødemballasjen.",
-   "action": "Kunder som er allergiske mot sesam bes om å ikke spise brødet.",
-   "source": "Mattilsynet",
-   "url": "https://www.mattilsynet.no/tilbakekallinger/goman-tilbakekaller-7-kornbrod-med-feil-emballasje-solgt-i-coop-sine-butikker"
   }
  ]
 }

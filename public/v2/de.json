@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-26T09:48:15Z",
+ "generated": "2026-12-27T10:08:25Z",
  "country": "DE",
  "recalls": [
   {
@@ -519,21 +519,6 @@
    "action": "1. Nicht verzehren: Die betroffene Charge nicht essen. MHD und Charge stehen auf der Rückseite der Packung. 2. Vernichten: Das Produkt entsorgen. 3. Erstattung: Der Kaufpreis wird erstattet. Rückgabe und Erstattung erfolgen über den ahead Kundenservice.",
    "source": "lebensmittelwarnung.de",
    "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261112_15_HH_Marshmallows/261112_15_HH_Marshmallows.html"
-  },
-  {
-   "id": "de-lmw-261111-11-bw-proteinriegel",
-   "country": "DE",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Sportness Proteinriegel 45 Gramm",
-   "reason": "Fremdkörper",
-   "details": "Es kann nicht ausgeschlossen werden, dass weiße Kunststoffteile eines in der Produktion eingesetzten Behältnisses in das Produkt mit den oben angegebenen Mindesthaltbarkeitsdatum gelangt sein könnten.",
-   "lots": "Mindesthaltbarkeitsdatum 11.08.2027 mit den Chargen L6223-R3 und L6223-R4 sowie Mindesthaltbarkeitsdatum 12.08.2027 mit den Chargen L6224-R1 und L6224-R4",
-   "bestBefore": "Mindesthaltbarkeitsdaten: 11.08.2027 und 12.08.2027",
-   "action": "Wir bitten Sie das Produkt mit den oben genannten Mindesthaltbarkeitsdatum nicht zu konsumieren und ungeöffnet oder bereits angebrochen in die dm-Märkte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261111_11_BW_Proteinriegel/261111_11_BW_Proteinriegel.html"
   }
  ]
 }

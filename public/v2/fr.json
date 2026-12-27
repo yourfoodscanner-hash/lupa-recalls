@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-26T09:48:15Z",
+ "generated": "2026-12-27T10:08:25Z",
  "country": "FR",
  "recalls": [
   {
@@ -3854,19 +3854,6 @@
    "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24079/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0077",
-   "country": "FR",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Reblochon fermier",
-   "reason": "Présence de escherichia coli stec",
-   "details": "Escherichia coli shiga toxinogène (stec)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24064/interne"
   }
  ]
 }

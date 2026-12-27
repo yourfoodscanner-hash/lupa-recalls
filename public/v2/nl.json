@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-26T09:48:15Z",
+ "generated": "2026-12-27T10:08:25Z",
  "country": "NL",
  "recalls": [
   {
@@ -267,23 +267,6 @@
    "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/12/veiligheidswaarschuwing-rode-wijn-saus-gourmet-van-aldi-allergenen",
    "gtins": [
     "4068428042824"
-   ]
-  },
-  {
-   "id": "nl-nvwa-jumbo-wraphapje-kip-pesto-allergenen",
-   "country": "NL",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Jumbo wraphapje kip pesto 110 gram",
-   "reason": "Op de verpakking zit het verkeerde etiket. Hierdoor staat niet vermeld dat er pinda en noten in het product zitten",
-   "details": "Product: Jumbo wraphapje kip pesto 110 gram, Streepjescode: 8726900041821, Ten minste houdbaar tot (THT): 16-11-2026",
-   "bestBefore": "16-11-2026",
-   "action": "Eet het wraphapje kip pesto niet als u allergisch bent voor pinda's en/of noten.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/11/veiligheidswaarschuwing-jumbo-wraphapje-kip-pesto-allergenen",
-   "gtins": [
-    "8726900041821"
    ]
   }
  ]

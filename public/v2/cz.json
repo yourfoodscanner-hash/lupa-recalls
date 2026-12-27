@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-26T09:48:15Z",
+ "generated": "2026-12-27T10:08:25Z",
  "country": "CZ",
  "recalls": [
   {
@@ -484,45 +484,6 @@
    "bestBefore": "21.11.2026",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202374"
-  },
-  {
-   "id": "cz-pranyr-202326",
-   "country": "CZ",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "SALÁT RUMCAJS",
-   "reason": "V potravině byla zjištěna přítomnost patogenní bakterie Listeria monocytogenes , která způsobuje onemocnění listeriózu",
-   "details": "V potravině byla zjištěna přítomnost patogenní bakterie Listeria monocytogenes , která způsobuje onemocnění listeriózu.",
-   "bestBefore": "6.9.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202326"
-  },
-  {
-   "id": "cz-pranyr-202328",
-   "country": "CZ",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Zelí hlávkové červené",
-   "reason": "V potravině byl překročen maximální limit rezidua pesticidu fluazifop-P dvacetipětinásobně",
-   "details": "V potravině byl překročen maximální limit rezidua pesticidu fluazifop-P dvacetipětinásobně.",
-   "lots": "interní číslo šarže: 8397123",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202328"
-  },
-  {
-   "id": "cz-pranyr-202357",
-   "country": "CZ",
-   "published": "2026-11-11",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Ehrmann HIGH PROTEIN Vanilla & Topping mit Protein",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní bílé až nažloutlé barvy viditelné pouhým okem",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní bílé až nažloutlé barvy viditelné pouhým okem. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "lots": "datum jiné: 07.09.26",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202357"
   }
  ]
 }
