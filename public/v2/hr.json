@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-27T22:29:10Z",
+ "generated": "2026-12-28T11:15:24Z",
  "country": "HR",
  "recalls": [
+  {
+   "id": "hr-hapih-33319",
+   "country": "HR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Biljni čaj Fitne Herbal Infusion Green tea Flavored",
+   "reason": "neodobrene nove hrane u sadržaju i neodobrenih zdravstvenih tvrdnji označenih na ambalaži",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da subjekt u poslovanju s hranom GORKHAS & ASSOCIATES d.o.o. iz predostrožnosti opoziva proizvod biljni čaj, Herbal Infusion Green tea Flavored, LOT 241109, najbolje upotrijebiti do 13.11.2027., zbog neodobrene nove hrane u sadržaju i neodobrenih zdravstvenih tvrdnji označenih na ambalaži.",
+   "lots": "241109",
+   "bestBefore": "13.11.2027",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-biljni-caj-fitne-herbal-infusion-green-tea-flavored/"
+  },
   {
    "id": "hr-hapih-33305",
    "country": "HR",

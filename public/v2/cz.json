@@ -1,8 +1,110 @@
 {
  "version": 2,
- "generated": "2026-12-27T22:29:10Z",
+ "generated": "2026-12-28T11:15:24Z",
  "country": "CZ",
  "recalls": [
+  {
+   "id": "cz-pranyr-202407",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Jarní cibulka",
+   "reason": "V potravině byl překročen maximální limit rezidua pesticidu isoprothiolan trojnásobně",
+   "details": "V potravině byl překročen maximální limit rezidua pesticidu isoprothiolan trojnásobně.",
+   "lots": "prodej 26.10.2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202407"
+  },
+  {
+   "id": "cz-pranyr-202437",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "EN : Logan",
+   "reason": "V potravině byl překročen maximální limit rezidua pesticidu acetamiprid více než dvojnásobně",
+   "details": "V potravině byl překročen maximální limit rezidua pesticidu acetamiprid více než dvojnásobně.",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202437"
+  },
+  {
+   "id": "cz-pranyr-202438",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "EN : Water drop-wort",
+   "reason": "V potravině byl překročen maximální limit reziduí pesticidů buprofezin více než pětinásobně, chlorothalonil více než čtyřicetisedminásobně, profenofos…",
+   "details": "V potravině byl překročen maximální limit reziduí pesticidů buprofezin více než pětinásobně, chlorothalonil více než čtyřicetisedminásobně, profenofos stodevadesátinásobně.",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202438"
+  },
+  {
+   "id": "cz-pranyr-202442",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "TAN CUONG Lotosový zelenový čaj",
+   "reason": "V potravině byl překročen maximální limit reziduí pesticidů azoxystrobin téměř trojnásobně, dinotefuran dvacetičtyřnásobně, imidacloprid více než trojnásobně…",
+   "details": "V potravině byl překročen maximální limit reziduí pesticidů azoxystrobin téměř trojnásobně, dinotefuran dvacetičtyřnásobně, imidacloprid více než trojnásobně, thiametoxam téměř pětinásobně a tolfenpyrad třicetidvojnásobně.",
+   "lots": "HSD: 09/12/2027",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202442"
+  },
+  {
+   "id": "cz-pranyr-202451",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Trà Tân Cuợu´ng Thái Nguyên, zelený čaj",
+   "reason": "V potravině byl překročen maximální limit reziduí pesticidů imidacloprid třináctinásobně a tolfenpyrad stočtyřicetinásobně",
+   "details": "V potravině byl překročen maximální limit reziduí pesticidů imidacloprid třináctinásobně a tolfenpyrad stočtyřicetinásobně.",
+   "bestBefore": "20 11.2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202451"
+  },
+  {
+   "id": "cz-pranyr-202462",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Pomelo",
+   "reason": "V potravině byl překročen maximální limit rezidua pesticidu profenofos více než pětinásobně",
+   "details": "V potravině byl překročen maximální limit rezidua pesticidu profenofos více než pětinásobně.",
+   "lots": "8932920805163",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202462"
+  },
+  {
+   "id": "cz-pranyr-202485",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Jedlá soda potravinářská, bio nebio, 250 g",
+   "reason": "U potraviny byla zjištěna netypická, cizí vůně po pracím prášku, chuť byla výrazně slaná",
+   "details": "U potraviny byla zjištěna netypická, cizí vůně po pracím prášku, chuť byla výrazně slaná. Potravina se nepovažuje za bezpečnou, pokud je kontaminována cizorodými nebo jinými látkami.",
+   "lots": "25. 10. 2028",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202485"
+  },
+  {
+   "id": "cz-pranyr-202493",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "LIMETKY",
+   "reason": "V potravině byl překročen maximální limit reziduí pesticidů chlorfenapyr více než trojnásobně a profenofos téměř čtyřnásobně",
+   "details": "V potravině byl překročen maximální limit reziduí pesticidů chlorfenapyr více než trojnásobně a profenofos téměř čtyřnásobně.",
+   "lots": "L30-06",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202493"
+  },
   {
    "id": "cz-pranyr-202476",
    "country": "CZ",
@@ -458,32 +560,6 @@
    "bestBefore": "08.08.2026",
    "source": "Státní zemědělská a potravinářská inspekce",
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202405"
-  },
-  {
-   "id": "cz-pranyr-202372",
-   "country": "CZ",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "DOBROTA ZÁVIN s tvarohovou náplní, 400g",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní viditelných pouhým okem přes obal potraviny",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "bestBefore": "02 10 2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202372"
-  },
-  {
-   "id": "cz-pranyr-202374",
-   "country": "CZ",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Šumavský eidam 45%",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní zelené barvy viditelných pouhým okem přes obal potraviny",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní zelené barvy viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "bestBefore": "21.11.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202374"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-27T22:29:10Z",
+ "generated": "2026-12-28T11:15:24Z",
  "country": "SI",
  "recalls": [
   {
@@ -1607,36 +1607,6 @@
    "action": "Živilu je potekel rok uporabe. Če ima potrošnik živilo zamrznjeno, ga lahko vrne na mesto nakupa.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/rumenoplavuti-tun-filon/"
-  },
-  {
-   "id": "si-gov-barva-za-lase-profix-organics-henna-black-permanent-powder-hair-color",
-   "country": "SI",
-   "published": "2026-06-30",
-   "category": "cosmetic",
-   "hazard": "chemical",
-   "name": "Barva za lase Profix Organics Henna Black, Permanent Powder Hair Colour",
-   "reason": "vsebnosti PPD (p-fenilendiamina) v kombinaciji z odsotnostjo sklopitvenih komponent (angl. coupler)",
-   "details": "Izdelek lahko škoduje zdravju zaradi vsebnosti PPD (p-fenilendiamina) v kombinaciji z odsotnostjo sklopitvenih komponent (angl. coupler), dolgotrajnim časom delovanja izdelka na laseh v stiku z lasiščem, možno prisotnostjo reakcijskih produktov z genotoksičnimi in senzibilizirajočimi lastnostmi ter prisotnostjo prepovedane snovi briljantno zeleno (Brilliant Green).",
-   "lots": "098292",
-   "action": "Izdelka ne uporabljajte, vrnite ga na mesto nakupa.",
-   "source": "Zdravstveni inšpektorat",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/barva-za-lase-profix-organics-henna-black-permanent-powder-hair-color/",
-   "gtins": [
-    "4053743392488"
-   ]
-  },
-  {
-   "id": "si-gov-rizevi-svaljki-topoki-z-omako-carbonara",
-   "country": "SI",
-   "published": "2026-06-30",
-   "category": "food",
-   "hazard": "other",
-   "name": "Riževi svaljki (Yopokki) z omako Carbonara",
-   "reason": "Kvarjenje riževih svaljkov",
-   "bestBefore": "18.12.2026",
-   "action": "Potrošnikom svetujemo, da živila ne zaužijejo, temveč vrnejo na mesto nakupa ali zavržejo.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/rizevi-svaljki-topoki-z-omako-carbonara/"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-27T22:29:10Z",
+ "generated": "2026-12-28T11:15:24Z",
  "country": "BE",
  "recalls": [
   {
@@ -355,20 +355,6 @@
    "action": "Tom & Co vraagt haar klanten om dit product niet te gebruiken en het terug te brengen naar het verkooppunt, waar ze een terugbetaling zullen ontvangen.",
    "source": "FAVV",
    "url": "https://favv-afsca.be/nl/producten/terugroeping-van-tom-co"
-  },
-  {
-   "id": "be-favv-terugroeping-van-biofresh-belgium-7",
-   "country": "BE",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Verschillende salades",
-   "brand": "Marqt",
-   "reason": "Mogelijke aanwezigheid van stukjes plastic",
-   "details": "Naam van de producten: salade Buddha bowl (500g), salade powerfull pumpkin (270g) & Side salade turmeric tango (245g); Merk: Marqt; Salade Buddha bowl: 56203 - 28/11//2026 & 29/11/2026; Salade powerfull pumpkin: 56206 - 27/11/2026, 28/11/2026 & 29/11/2026; Side salade turmeric tango: 56207 - 27/11/2026, 28/11/2026 & 29/11/2026; Periode van verkoop: vanaf 23/11/2026 tot en met 25/11/2026; Aard van de verpakking: plastic verpakking",
-   "action": "Biofresh Belgium vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het wordt terugbetaald.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-biofresh-belgium-7"
   }
  ]
 }

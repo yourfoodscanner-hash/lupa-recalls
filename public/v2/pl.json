@@ -1,8 +1,30 @@
 {
  "version": 2,
- "generated": "2026-12-27T22:29:10Z",
+ "generated": "2026-12-28T11:15:24Z",
  "country": "PL",
  "recalls": [
+  {
+   "id": "pl-gis-wysoki-poziom-cyjanowodoru-w-okreslonych-partiach-gorzkich-pestek-moreli",
+   "country": "PL",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pestki moreli gorzkie Tola",
+   "reason": "Wysoki poziom cyjanowodoru w określonych partiach gorzkich pestek moreli",
+   "details": "Państwowa Inspekcja Sanitarna została poinformowana o prowadzonym przez firmę BIOSHI S.A. wycofywaniu z obrotu niżej wymienionego produktu w związku ze stwierdzonym w wyniku badań przekroczeniem dopuszczalnego poziomu cyjanowodoru ( https://bioshi.pl/pl/wycofanie-produktu )",
+   "bestBefore": "31.12.2027, 30.04.2027",
+   "action": "Nie należy spożywać ww. partii produktu określonych w tym komunikacie",
+   "source": "Główny Inspektorat Sanitarny",
+   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wysoki-poziom-cyjanowodoru-w-okreslonych-partiach-gorzkich-pestek-moreli",
+   "gtins": [
+    "5906112473464",
+    "5906112473471",
+    "5906112473488",
+    "5906112473495",
+    "5906112473501",
+    "5906112473518"
+   ]
+  },
   {
    "id": "pl-gis-aktualizacja-ostrzezenia-publicznego-z-dnia-26112026-dotyczacego-0knu5zq",
    "country": "PL",
@@ -102,21 +124,6 @@
    "action": "Nie należy spożywać wskazanej w komunikacie partii produktów",
    "source": "Główny Inspektorat Sanitarny",
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-mozliwa-obecnosc-fragmentow-szkla-w-jednej-partii-puddingu-proteinowego"
-  },
-  {
-   "id": "pl-gis-stwierdzenie-substancji-psychoaktywnej-w-suplemencie-diety",
-   "country": "PL",
-   "published": "2026-10-28",
-   "category": "supplement",
-   "hazard": "other",
-   "name": "BRAIN WASH",
-   "reason": "Stwierdzenie substancji psychoaktywnej w suplemencie diety",
-   "details": "W wyniku kontroli urzędowej Państwowej Inspekcji Sanitarnej wykryto substancję psychoaktywną tetrahydrokannabinol (THC) we wskazanym poniżej produkcie. Zgodnie z oceną ryzyka opracowaną przez ekspertów Narodowego Instytutu Zdrowia Publicznego PZH – Państwowego Instytutu Badawczego spożycie tego produktu, biorąc pod uwagę stwierdzoną zawartość THC, może stwarzać zagrożenie dla zdrowia konsumentów.",
-   "lots": "0708BW06O",
-   "bestBefore": "07.08.2027",
-   "action": "Nie należy spożywać partii produktu określonej w tym komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-stwierdzenie-substancji-psychoaktywnej-w-suplemencie-diety"
   }
  ]
 }

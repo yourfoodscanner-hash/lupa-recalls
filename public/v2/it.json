@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-27T22:29:10Z",
+ "generated": "2026-12-28T11:15:24Z",
  "country": "IT",
  "recalls": [
   {
@@ -212,31 +212,6 @@
    "action": "Informing authorities, recall from consumer, withdrawal from recipient(s)",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890243"
-  },
-  {
-   "id": "eu-rasff-it-2026-10590",
-   "country": "IT",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Pesto di pistacchio / pistachio pesto",
-   "reason": "Presenza aflatossine in pesto di pistacchio///presence of aflatoxins in pistachio pesto",
-   "details": "aflatoxins - mycotoxins",
-   "action": "Withdrawal from recipient(s), recall from consumer",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889879"
-  },
-  {
-   "id": "eu-rasff-it-2026-10609",
-   "country": "IT",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "other",
-   "name": "Caramelle / candies",
-   "reason": "Colorante E171 non autorizzato nella lista degli ingredienti in etichetta in caramelle, coloranti E102 e E129 privi delle avvertenze obbligatorie/ E171…",
-   "action": "Seizure, recall from consumer",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887146"
   }
  ]
 }

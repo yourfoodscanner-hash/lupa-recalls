@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-27T22:29:10Z",
+ "generated": "2026-12-28T11:15:24Z",
  "country": "CH",
  "recalls": [
   {
@@ -331,66 +331,6 @@
    "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Wander AG das Produkt «Ovo Crunchy Ice Mini» wegen Fremdkörper aus Holz zurück.",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1181"
-  },
-  {
-   "id": "ch-recallswiss-1174",
-   "country": "CH",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "other",
-   "name": "Frosty Pocket Slush Eis",
-   "reason": "Zu viel Glycerin",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft LOLIPOP das Produkt «Frosty Pocket Slush Eis» wegen zu viel Glycerin zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1174"
-  },
-  {
-   "id": "ch-recallswiss-1175",
-   "country": "CH",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Brie Mini sowie Brie Torten 1/2",
-   "reason": "Listerien",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Volg Konsumwaren AG die Produkte «Brie Mini sowie Brie Torten 1/2» wegen Listerien zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1175"
-  },
-  {
-   "id": "ch-recallswiss-1176",
-   "country": "CH",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Bonaparte Rahmkäse 200g",
-   "reason": "Listerien",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Volg Konsumwaren AG das Produkt «Bonaparte Rahmkäse 200g» wegen Listerien zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1176"
-  },
-  {
-   "id": "ch-recallswiss-1177",
-   "country": "CH",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "diverse Sandwich-Artikel",
-   "reason": "Listerien",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Bertschi Bäckerei AG vorsorglich diverse Sandwich-Artikel aus ihrem Sortiment zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1177"
-  },
-  {
-   "id": "ch-recallswiss-1178",
-   "country": "CH",
-   "published": "2026-10-28",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "RAHMWEICHKÄSE Sorten NATURE, CHILI UND GRÜNER PFEFFER",
-   "reason": "Listerien",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Lidl Schweiz AG die Produkte «RAHMWEICHKÄSE Sorten NATURE, CHILI UND GRÜNER PFEFFER» wegen Listerien zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1178"
   }
  ]
 }

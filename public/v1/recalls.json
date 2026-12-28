@@ -1,7 +1,154 @@
 {
  "version": 1,
- "generated": "2026-12-27T22:29:10Z",
+ "generated": "2026-12-28T11:15:24Z",
  "recalls": [
+  {
+   "id": "cz-pranyr-202407",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Jarní cibulka",
+   "reason": "V potravině byl překročen maximální limit rezidua pesticidu isoprothiolan trojnásobně",
+   "details": "V potravině byl překročen maximální limit rezidua pesticidu isoprothiolan trojnásobně.",
+   "lots": "prodej 26.10.2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202407"
+  },
+  {
+   "id": "cz-pranyr-202437",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "EN : Logan",
+   "reason": "V potravině byl překročen maximální limit rezidua pesticidu acetamiprid více než dvojnásobně",
+   "details": "V potravině byl překročen maximální limit rezidua pesticidu acetamiprid více než dvojnásobně.",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202437"
+  },
+  {
+   "id": "cz-pranyr-202438",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "EN : Water drop-wort",
+   "reason": "V potravině byl překročen maximální limit reziduí pesticidů buprofezin více než pětinásobně, chlorothalonil více než čtyřicetisedminásobně, profenofos…",
+   "details": "V potravině byl překročen maximální limit reziduí pesticidů buprofezin více než pětinásobně, chlorothalonil více než čtyřicetisedminásobně, profenofos stodevadesátinásobně.",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202438"
+  },
+  {
+   "id": "cz-pranyr-202442",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "TAN CUONG Lotosový zelenový čaj",
+   "reason": "V potravině byl překročen maximální limit reziduí pesticidů azoxystrobin téměř trojnásobně, dinotefuran dvacetičtyřnásobně, imidacloprid více než trojnásobně…",
+   "details": "V potravině byl překročen maximální limit reziduí pesticidů azoxystrobin téměř trojnásobně, dinotefuran dvacetičtyřnásobně, imidacloprid více než trojnásobně, thiametoxam téměř pětinásobně a tolfenpyrad třicetidvojnásobně.",
+   "lots": "HSD: 09/12/2027",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202442"
+  },
+  {
+   "id": "cz-pranyr-202451",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Trà Tân Cuợu´ng Thái Nguyên, zelený čaj",
+   "reason": "V potravině byl překročen maximální limit reziduí pesticidů imidacloprid třináctinásobně a tolfenpyrad stočtyřicetinásobně",
+   "details": "V potravině byl překročen maximální limit reziduí pesticidů imidacloprid třináctinásobně a tolfenpyrad stočtyřicetinásobně.",
+   "bestBefore": "20 11.2026",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202451"
+  },
+  {
+   "id": "cz-pranyr-202462",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Pomelo",
+   "reason": "V potravině byl překročen maximální limit rezidua pesticidu profenofos více než pětinásobně",
+   "details": "V potravině byl překročen maximální limit rezidua pesticidu profenofos více než pětinásobně.",
+   "lots": "8932920805163",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202462"
+  },
+  {
+   "id": "cz-pranyr-202485",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Jedlá soda potravinářská, bio nebio, 250 g",
+   "reason": "U potraviny byla zjištěna netypická, cizí vůně po pracím prášku, chuť byla výrazně slaná",
+   "details": "U potraviny byla zjištěna netypická, cizí vůně po pracím prášku, chuť byla výrazně slaná. Potravina se nepovažuje za bezpečnou, pokud je kontaminována cizorodými nebo jinými látkami.",
+   "lots": "25. 10. 2028",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202485"
+  },
+  {
+   "id": "cz-pranyr-202493",
+   "country": "CZ",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "LIMETKY",
+   "reason": "V potravině byl překročen maximální limit reziduí pesticidů chlorfenapyr více než trojnásobně a profenofos téměř čtyřnásobně",
+   "details": "V potravině byl překročen maximální limit reziduí pesticidů chlorfenapyr více než trojnásobně a profenofos téměř čtyřnásobně.",
+   "lots": "L30-06",
+   "source": "Státní zemědělská a potravinářská inspekce",
+   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202493"
+  },
+  {
+   "id": "de-lmw-261228-17-hb-ja-backfisch-stabchen",
+   "country": "DE",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "foreign",
+   "name": "ja! Backfisch Stäbchen 405 GRAMM",
+   "reason": "Fremdkörper",
+   "lots": "L62821",
+   "bestBefore": "Mindesthaltbarkeitsdatum: 31.03.2028",
+   "action": "Kunden können das Produkt im Markt zurückgeben und bekommen den Kaufpreis erstattet",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261228_17_HB_ja!_Backfisch_St%C3%A4bchen/261228_17_HB_ja!_Backfisch_St%C3%A4bchen.html",
+   "gtins": [
+    "4337256270984"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0263",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Terrines",
+   "brand": "Les Gourmets du Perche",
+   "reason": "Stérilisation en l'absence d'un enregistrement de précision de température",
+   "details": "Autre risque",
+   "action": "Rapporter le produit au point de vente. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24496/interne"
+  },
+  {
+   "id": "hr-hapih-33319",
+   "country": "HR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Biljni čaj Fitne Herbal Infusion Green tea Flavored",
+   "reason": "neodobrene nove hrane u sadržaju i neodobrenih zdravstvenih tvrdnji označenih na ambalaži",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da subjekt u poslovanju s hranom GORKHAS & ASSOCIATES d.o.o. iz predostrožnosti opoziva proizvod biljni čaj, Herbal Infusion Green tea Flavored, LOT 241109, najbolje upotrijebiti do 13.11.2027., zbog neodobrene nove hrane u sadržaju i neodobrenih zdravstvenih tvrdnji označenih na ambalaži.",
+   "lots": "241109",
+   "bestBefore": "13.11.2027",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-biljni-caj-fitne-herbal-infusion-green-tea-flavored/"
+  },
   {
    "id": "hu-nebih-2879622902",
    "country": "HU",
@@ -1199,6 +1346,28 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-poivre-rose-de-la-marque-regional.html",
    "gtins": [
     "8436549300462"
+   ]
+  },
+  {
+   "id": "pl-gis-wysoki-poziom-cyjanowodoru-w-okreslonych-partiach-gorzkich-pestek-moreli",
+   "country": "PL",
+   "published": "2026-12-22",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pestki moreli gorzkie Tola",
+   "reason": "Wysoki poziom cyjanowodoru w określonych partiach gorzkich pestek moreli",
+   "details": "Państwowa Inspekcja Sanitarna została poinformowana o prowadzonym przez firmę BIOSHI S.A. wycofywaniu z obrotu niżej wymienionego produktu w związku ze stwierdzonym w wyniku badań przekroczeniem dopuszczalnego poziomu cyjanowodoru ( https://bioshi.pl/pl/wycofanie-produktu )",
+   "bestBefore": "31.12.2027, 30.04.2027",
+   "action": "Nie należy spożywać ww. partii produktu określonych w tym komunikacie",
+   "source": "Główny Inspektorat Sanitarny",
+   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-wysoki-poziom-cyjanowodoru-w-okreslonych-partiach-gorzkich-pestek-moreli",
+   "gtins": [
+    "5906112473464",
+    "5906112473471",
+    "5906112473488",
+    "5906112473495",
+    "5906112473501",
+    "5906112473518"
    ]
   },
   {
@@ -5600,20 +5769,6 @@
    ]
   },
   {
-   "id": "be-favv-terugroeping-van-biofresh-belgium-7",
-   "country": "BE",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Verschillende salades",
-   "brand": "Marqt",
-   "reason": "Mogelijke aanwezigheid van stukjes plastic",
-   "details": "Naam van de producten: salade Buddha bowl (500g), salade powerfull pumpkin (270g) & Side salade turmeric tango (245g); Merk: Marqt; Salade Buddha bowl: 56203 - 28/11//2026 & 29/11/2026; Salade powerfull pumpkin: 56206 - 27/11/2026, 28/11/2026 & 29/11/2026; Side salade turmeric tango: 56207 - 27/11/2026, 28/11/2026 & 29/11/2026; Periode van verkoop: vanaf 23/11/2026 tot en met 25/11/2026; Aard van de verpakking: plastic verpakking",
-   "action": "Biofresh Belgium vraagt haar klanten om dit product niet te consumeren en het terug te brengen naar het verkooppunt waar het wordt terugbetaald.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-biofresh-belgium-7"
-  },
-  {
    "id": "cz-pranyr-202381",
    "country": "CZ",
    "published": "2026-11-27",
@@ -5702,56 +5857,6 @@
    "action": "Como medida de precaución, se recomienda a aquellas PERSONAS CON ALERGIA A LA MOSTAZA que pudieran tener el producto anteriormente mencionado en sus hogares se abstengan de consumirlo.",
    "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
    "url": "https://www.aesan.gob.es/alertas/2026_89"
-  },
-  {
-   "id": "eu-rasff-bg-2026-10593",
-   "country": "BG",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pasta tartinabila din fructe 220g/// Fruit Spread 220 g",
-   "reason": "Possible development of noble mold in fruits paste, or. BG /// Posibila dezvoltare de mucegai nobil in pasta din fructe, or. Bulgaria",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889907",
-   "group": "rasff-2026-10593"
-  },
-  {
-   "id": "eu-rasff-it-2026-10590",
-   "country": "IT",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "toxin",
-   "name": "Pesto di pistacchio / pistachio pesto",
-   "reason": "Presenza aflatossine in pesto di pistacchio///presence of aflatoxins in pistachio pesto",
-   "details": "aflatoxins - mycotoxins",
-   "action": "Withdrawal from recipient(s), recall from consumer",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889879"
-  },
-  {
-   "id": "eu-rasff-it-2026-10609",
-   "country": "IT",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "other",
-   "name": "Caramelle / candies",
-   "reason": "Colorante E171 non autorizzato nella lista degli ingredienti in etichetta in caramelle, coloranti E102 e E129 privi delle avvertenze obbligatorie/ E171…",
-   "action": "Seizure, recall from consumer",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/887146"
-  },
-  {
-   "id": "eu-rasff-ro-2026-10593",
-   "country": "RO",
-   "published": "2026-11-27",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pasta tartinabila din fructe 220g/// Fruit Spread 220 g",
-   "reason": "Possible development of noble mold in fruits paste, or. BG /// Posibila dezvoltare de mucegai nobil in pasta din fructe, or. Bulgaria",
-   "action": "Withdrawal from the market, recall from consumer",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/889907",
-   "group": "rasff-2026-10593"
   },
   {
    "id": "fr-rc-2026-11-0198",
@@ -8230,47 +8335,6 @@
    "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/finis-feinstes-bio-weizenkeime-150g"
   },
   {
-   "id": "cz-pranyr-202372",
-   "country": "CZ",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "DOBROTA ZÁVIN s tvarohovou náplní, 400g",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní viditelných pouhým okem přes obal potraviny",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "bestBefore": "02 10 2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202372"
-  },
-  {
-   "id": "cz-pranyr-202374",
-   "country": "CZ",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Šumavský eidam 45%",
-   "reason": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní zelené barvy viditelných pouhým okem přes obal potraviny",
-   "details": "Na povrchu potraviny byl zjištěn výskyt kolonií plísní zelené barvy viditelných pouhým okem přes obal potraviny. Potravina se nepovažuje za bezpečnou, pokud jeví známky kažení.",
-   "bestBefore": "21.11.2026",
-   "source": "Státní zemědělská a potravinářská inspekce",
-   "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202374"
-  },
-  {
-   "id": "de-lmw-261112-15-hh-marshmallows",
-   "country": "DE",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "ahead Marshmallows Rainbow Swirls, 75 Gramm",
-   "reason": "Krankheitserreger",
-   "details": "In einem Produkt der betroffenen Charge wurden Salmonellen nachgewiesen. Vorsorglich wurden bereits potenziell betroffene Bestände gesperrt und Kunden sowie Kundinnen über eine Rücknahme informiert.",
-   "lots": "F005879",
-   "bestBefore": "Mindesthaltbarkeitsdatum: 31.08.2027",
-   "action": "1. Nicht verzehren: Die betroffene Charge nicht essen. MHD und Charge stehen auf der Rückseite der Packung. 2. Vernichten: Das Produkt entsorgen. 3. Erstattung: Der Kaufpreis wird erstattet. Rückgabe und Erstattung erfolgen über den ahead Kundenservice.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261112_15_HH_Marshmallows/261112_15_HH_Marshmallows.html"
-  },
-  {
    "id": "dk-fvst-2026-nov-tilbagekald-spind-fra-moel-i-knaekkede-byggryn",
    "country": "DK",
    "published": "2026-11-12",
@@ -8288,220 +8352,6 @@
    ]
   },
   {
-   "id": "fr-rc-2026-11-0071",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Plats préparés traiteur",
-   "brand": "E.Leclerc Lumbres",
-   "reason": "Les produits ne possèdent pas de compostions, il manque les allergènes présents dans les produits.",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24058/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0072",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Plats préparés traiteur",
-   "brand": "E.Leclerc Lumbres",
-   "reason": "Les produits n'ont pas de compositions, il manque les allergènes présents dans les produits.",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24059/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0075",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Graines de courge et mélanges contenant des graines de courge",
-   "brand": "B&s et Sans Marque",
-   "reason": "Détection salmonelle",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24062/interne",
-   "gtins": [
-    "3580281232224",
-    "3580281232231",
-    "3580281282205"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0078",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Yaourt cremeux sur lit de framboise",
-   "brand": "Bonne Maman",
-   "reason": "Risque potentiel de bris de verre de petite taille dans le yaourt",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24065/interne",
-   "gtins": [
-    "3608580183297"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0082",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Plat préparé traiteur",
-   "brand": "E.Leclerc Lumbres",
-   "reason": "Le produit a un problème d'étiquetage, il manque la composition dont les allergènes.",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24069/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0083",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Charcuterie",
-   "brand": "E.Leclerc Lumbres",
-   "reason": "Le produit a un problème d'étiquetage, il manque la composition dont les allergènes.",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24070/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0084",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Panier de yoplait (fruits jaunes fruits rouges panachés abricot / nectarine fraise / framboise)",
-   "brand": "Yoplait",
-   "reason": "Défaut organoleptique (goût piquant) et une déformation de l'emballage (opercule gonflée ou mal scellée) dus à une flore d'altération (levures) ne présentant p…",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24071/interne",
-   "gtins": [
-    "3329770086098",
-    "3329770086104",
-    "3329770086159",
-    "3329770086166",
-    "3329770086180",
-    "3329770086197",
-    "3329770086234",
-    "3329770086241"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0085",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Panier de yoplait 0% fruits jaunes offre découverte (x8)",
-   "brand": "Yoplait",
-   "reason": "Défaut organoleptique (goût piquant) et une déformation de l'emballage (opercule gonflée ou mal scellée) dus à une flore d'altération (levures) ne présentant p…",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24072/interne",
-   "gtins": [
-    "3329770086357"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0086",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cuisse de poulet x12 rhônes alpes",
-   "brand": "L'atelier de Gustave",
-   "reason": "Contamination en salmonella",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24073/interne",
-   "gtins": [
-    "3661632012860"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0087",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cuisse de poulet x2 rhônes alpes s/at",
-   "brand": "L'atelier de Gustave",
-   "reason": "Présence de salmonella",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24074/interne",
-   "gtins": [
-    "3661632021800"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0088",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cuisse de poulet 3 kgs rhônes alpes",
-   "brand": "L'atelier de Gustave",
-   "reason": "Présence de salmonella",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24075/interne",
-   "gtins": [
-    "3661632025686"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0089",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "other",
-   "name": "Yaourt aux fruits avec morceaux 0%",
-   "brand": "Envia",
-   "reason": "Défaut organoleptique (goût piquant) et une déformation de l'emballage",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24076/interne",
-   "gtins": [
-    "4056489369356"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0092",
-   "country": "FR",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "label",
-   "name": "Pavé d'espadon sashimi",
-   "reason": "Erreur de dlc (indiqué 19/11/2026 à la place de 16/11/2026)",
-   "details": "Anomalie d'étiquetage",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24079/interne"
-  },
-  {
    "id": "hr-hapih-32867",
    "country": "HR",
    "published": "2026-11-12",
@@ -8514,38 +8364,6 @@
    "bestBefore": "15.01.2027",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-okusi-zavicaja-dalmatinska-panceta-narezak-100g/"
-  },
-  {
-   "id": "nl-nvwa-brandwijk-alkmaarse-gort-van-poiesz-supermarkten",
-   "country": "NL",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Brandwijk Alkmaarse Gort (Parelgort)",
-   "brand": "Poiesz Supermarkten",
-   "reason": "In het product kunnen levende larven of motvliegen zitten",
-   "details": "Product: Brandwijk Alkmaarse Gort (Parelgort), Ten minste houdbaar tot (THT): 09-2028",
-   "bestBefore": "09-2028",
-   "action": "Eet de gort niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/12/veiligheidswaarschuwing-brandwijk-alkmaarse-gort-van-poiesz-supermarkten"
-  },
-  {
-   "id": "nl-nvwa-rode-wijn-saus-gourmet-van-aldi-allergenen",
-   "country": "NL",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Rode wijn saus gourmet",
-   "reason": "De saus bevat sulfiet. Dit staat niet op de verpakking",
-   "details": "Product: Rode wijn saus gourmet, Streepjescode: 4068428042824, Ten minste houdbaar tot (THT): 02-2027, 06-2027 en 02-2028",
-   "bestBefore": "02-2027, 06-2027, 02-2028",
-   "action": "Eet de saus niet als u allergisch bent voor sulfiet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/12/veiligheidswaarschuwing-rode-wijn-saus-gourmet-van-aldi-allergenen",
-   "gtins": [
-    "4068428042824"
-   ]
   },
   {
    "id": "si-gov-koruzna-moka-3",
@@ -8987,21 +8805,6 @@
    "action": "Potrošnikom svetujemo, da živila ne uporabijo in zaužijejo, temveč ga vrnejo na mesto nakupa ali zavržejo.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/mesanica-hrustljavih-arasidov/"
-  },
-  {
-   "id": "pl-gis-stwierdzenie-substancji-psychoaktywnej-w-suplemencie-diety",
-   "country": "PL",
-   "published": "2026-10-28",
-   "category": "supplement",
-   "hazard": "other",
-   "name": "BRAIN WASH",
-   "reason": "Stwierdzenie substancji psychoaktywnej w suplemencie diety",
-   "details": "W wyniku kontroli urzędowej Państwowej Inspekcji Sanitarnej wykryto substancję psychoaktywną tetrahydrokannabinol (THC) we wskazanym poniżej produkcie. Zgodnie z oceną ryzyka opracowaną przez ekspertów Narodowego Instytutu Zdrowia Publicznego PZH – Państwowego Instytutu Badawczego spożycie tego produktu, biorąc pod uwagę stwierdzoną zawartość THC, może stwarzać zagrożenie dla zdrowia konsumentów.",
-   "lots": "0708BW06O",
-   "bestBefore": "07.08.2027",
-   "action": "Nie należy spożywać partii produktu określonej w tym komunikacie",
-   "source": "Główny Inspektorat Sanitarny",
-   "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-stwierdzenie-substancji-psychoaktywnej-w-suplemencie-diety"
   },
   {
    "id": "si-gov-toast-8",
@@ -10314,36 +10117,6 @@
    "action": "Živilu je potekel rok uporabe. Če ima potrošnik živilo zamrznjeno, ga lahko vrne na mesto nakupa.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/rumenoplavuti-tun-filon/"
-  },
-  {
-   "id": "si-gov-barva-za-lase-profix-organics-henna-black-permanent-powder-hair-color",
-   "country": "SI",
-   "published": "2026-06-30",
-   "category": "cosmetic",
-   "hazard": "chemical",
-   "name": "Barva za lase Profix Organics Henna Black, Permanent Powder Hair Colour",
-   "reason": "vsebnosti PPD (p-fenilendiamina) v kombinaciji z odsotnostjo sklopitvenih komponent (angl. coupler)",
-   "details": "Izdelek lahko škoduje zdravju zaradi vsebnosti PPD (p-fenilendiamina) v kombinaciji z odsotnostjo sklopitvenih komponent (angl. coupler), dolgotrajnim časom delovanja izdelka na laseh v stiku z lasiščem, možno prisotnostjo reakcijskih produktov z genotoksičnimi in senzibilizirajočimi lastnostmi ter prisotnostjo prepovedane snovi briljantno zeleno (Brilliant Green).",
-   "lots": "098292",
-   "action": "Izdelka ne uporabljajte, vrnite ga na mesto nakupa.",
-   "source": "Zdravstveni inšpektorat",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/barva-za-lase-profix-organics-henna-black-permanent-powder-hair-color/",
-   "gtins": [
-    "4053743392488"
-   ]
-  },
-  {
-   "id": "si-gov-rizevi-svaljki-topoki-z-omako-carbonara",
-   "country": "SI",
-   "published": "2026-06-30",
-   "category": "food",
-   "hazard": "other",
-   "name": "Riževi svaljki (Yopokki) z omako Carbonara",
-   "reason": "Kvarjenje riževih svaljkov",
-   "bestBefore": "18.12.2026",
-   "action": "Potrošnikom svetujemo, da živila ne zaužijejo, temveč vrnejo na mesto nakupa ali zavržejo.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/rizevi-svaljki-topoki-z-omako-carbonara/"
   }
  ]
 }

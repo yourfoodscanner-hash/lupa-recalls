@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-27T22:29:10Z",
+ "generated": "2026-12-28T11:15:24Z",
  "country": "US",
  "recalls": [
   {
@@ -1141,39 +1141,6 @@
     "857294007341",
     "857294007259",
     "857294007242"
-   ]
-  },
-  {
-   "id": "us-fda-eros-apothecary-issues-recall-candy-power-man-organic-honey-due-u-0l7je45",
-   "country": "US",
-   "published": "2026-11-12",
-   "category": "supplement",
-   "hazard": "chemical",
-   "name": "Candy Power For Man Honey Dietary Supplement",
-   "reason": "Contain Undeclared Tadalafil",
-   "details": "Eros Apothecary. Eros Apothecary of Indio, California is recalling Candy Power For Man Organic Honey because the product was found to contain undeclared tadalafil.",
-   "lots": "241020",
-   "action": "Consumers should stop using Candy Power For Man immediately and dispose of any remaining product.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/eros-apothecary-issues-recall-candy-power-man-organic-honey-due-undeclared-tadalafil",
-   "gtins": [
-    "5285002251390"
-   ]
-  },
-  {
-   "id": "us-fda-game-changer-products-llc-issues-voluntary-nationwide-recall-10-d-16871wr",
-   "country": "US",
-   "published": "2026-11-12",
-   "category": "supplement",
-   "hazard": "chemical",
-   "name": "10 Day Forecast Capsules 3200mg",
-   "reason": "Tainted with Sildenafil and Acetaminophen",
-   "details": "Game Changer Products, LLC. FOR IMMEDIATE RELEASE – November 12, 2026 - Tampa, Florida . Game Changer Products LLC is voluntarily recalling all lots of 10 Day Forecast capsules to the consumer level. FDA analysis has found the product to be tainted with sildenafil and acetaminophen. Sildenafil is an active ingredient in an FDA-approved prescription drug product, used to treat erectile dysfunction. Acetaminophen is a prescription and over-the-counter drug product used to temporarily relieve pain and reduce fever. Products containing sildenafil and acetaminophen cannot be marketed as dietary supplements. 10 Day Forecast capsules are unapproved new drugs for which safety and efficacy have not been established and, therefore, subject to recall.",
-   "action": "Consumers who have 10 Day Forecast should stop using it and throw away any unused product in a safe manner.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/game-changer-products-llc-issues-voluntary-nationwide-recall-10-day-forecast-capsules-due-presence",
-   "gtins": [
-    "191645852717"
    ]
   }
  ]

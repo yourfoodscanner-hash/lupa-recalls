@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-27T22:29:10Z",
+ "generated": "2026-12-28T11:15:24Z",
  "country": "NL",
  "recalls": [
   {
@@ -235,38 +235,6 @@
    "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/13/veiligheidswaarschuwing-milbona-uht-volle-melk-van-lidl",
    "gtins": [
     "4335619043268"
-   ]
-  },
-  {
-   "id": "nl-nvwa-brandwijk-alkmaarse-gort-van-poiesz-supermarkten",
-   "country": "NL",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Brandwijk Alkmaarse Gort (Parelgort)",
-   "brand": "Poiesz Supermarkten",
-   "reason": "In het product kunnen levende larven of motvliegen zitten",
-   "details": "Product: Brandwijk Alkmaarse Gort (Parelgort), Ten minste houdbaar tot (THT): 09-2028",
-   "bestBefore": "09-2028",
-   "action": "Eet de gort niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/12/veiligheidswaarschuwing-brandwijk-alkmaarse-gort-van-poiesz-supermarkten"
-  },
-  {
-   "id": "nl-nvwa-rode-wijn-saus-gourmet-van-aldi-allergenen",
-   "country": "NL",
-   "published": "2026-11-12",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Rode wijn saus gourmet",
-   "reason": "De saus bevat sulfiet. Dit staat niet op de verpakking",
-   "details": "Product: Rode wijn saus gourmet, Streepjescode: 4068428042824, Ten minste houdbaar tot (THT): 02-2027, 06-2027 en 02-2028",
-   "bestBefore": "02-2027, 06-2027, 02-2028",
-   "action": "Eet de saus niet als u allergisch bent voor sulfiet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/12/veiligheidswaarschuwing-rode-wijn-saus-gourmet-van-aldi-allergenen",
-   "gtins": [
-    "4068428042824"
    ]
   }
  ]
