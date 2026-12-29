@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-28T11:15:24Z",
- "total": 680,
+ "generated": "2026-12-29T10:49:32Z",
+ "total": 685,
  "curated": 0,
  "byCountry": {
+  "FR": 245,
+  "LU": 27,
   "CZ": 42,
-  "DE": 33,
-  "FR": 234,
-  "HR": 34,
+  "DE": 31,
+  "ES": 8,
+  "IT": 18,
+  "HR": 33,
+  "NL": 13,
+  "US": 73,
   "HU": 17,
-  "US": 72,
   "BE": 23,
   "EE": 3,
-  "IT": 17,
   "PT": 9,
   "RO": 7,
-  "SI": 109,
-  "AT": 9,
-  "CH": 27,
-  "ES": 7,
+  "SI": 106,
+  "AT": 8,
+  "CH": 26,
   "IE": 23,
-  "LU": 28,
-  "NL": 13,
   "DK": 25,
   "SE": 5,
-  "GB": 20,
+  "GB": 19,
   "PL": 8,
   "LV": 3,
-  "IS": 12,
+  "IS": 11,
   "BG": 5,
   "LT": 6,
   "SK": 5,
@@ -42,11 +42,11 @@
   "rappelconso": {
    "enabled": true,
    "ok": true,
-   "seen": 19573,
-   "published": 234,
+   "seen": 19592,
+   "published": 245,
    "dropped": {
     "kategorija koju LUPA ne prikazuje": 5018,
-    "starije od prozora": 14321
+    "starije od prozora": 14329
    },
    "carried": 0,
    "error": null
@@ -55,9 +55,9 @@
    "enabled": true,
    "ok": true,
    "seen": 239,
-   "published": 33,
+   "published": 31,
    "dropped": {
-    "starije od prozora": 206
+    "starije od prozora": 208
    },
    "carried": 0,
    "error": null
@@ -66,10 +66,10 @@
    "enabled": true,
    "ok": true,
    "seen": 1482,
-   "published": 109,
+   "published": 106,
    "dropped": {
     "kategorija koju LUPA ne prikazuje": 684,
-    "starije od prozora": 571,
+    "starije od prozora": 574,
     "nije stiglo do potrošača u Sloveniji": 116,
     "bez razloga": 2
    },
@@ -80,11 +80,11 @@
    "enabled": true,
    "ok": true,
    "seen": 50,
-   "published": 34,
+   "published": 33,
    "dropped": {
     "bez razloga": 1,
     "hrana za životinje ili posuđe (LUPA ne prikazuje)": 7,
-    "starije od prozora": 7,
+    "starije od prozora": 8,
     "povlačenje ranije obavijesti": 1
    },
    "carried": 0,
@@ -107,9 +107,9 @@
    "enabled": true,
    "ok": true,
    "seen": 17,
-   "published": 9,
+   "published": 8,
    "dropped": {
-    "starije od prozora": 8
+    "starije od prozora": 9
    },
    "carried": 0,
    "error": null
@@ -212,10 +212,10 @@
   "nvwa": {
    "enabled": true,
    "ok": true,
-   "seen": 35,
+   "seen": 36,
    "published": 13,
    "dropped": {
-    "starije od prozora": 10,
+    "starije od prozora": 11,
     "nije hrana (consumentenartikelen)": 11
    },
    "carried": 0,
@@ -224,8 +224,8 @@
   "fda": {
    "enabled": true,
    "ok": true,
-   "seen": 170,
-   "published": 72,
+   "seen": 171,
+   "published": 73,
    "dropped": {
     "nije hrana za ljude (FDA broj nije H-…)": 2,
     "isto saopćenje na španskom": 1,
@@ -237,8 +237,8 @@
   "fsa": {
    "enabled": true,
    "ok": true,
-   "seen": 20,
-   "published": 20,
+   "seen": 19,
+   "published": 19,
    "dropped": {},
    "carried": 0,
    "error": null
@@ -246,11 +246,11 @@
   "recallswiss": {
    "enabled": true,
    "ok": true,
-   "seen": 50,
-   "published": 27,
+   "seen": 40,
+   "published": 26,
    "dropped": {
     "bez razloga": 3,
-    "starije od prozora": 18,
+    "starije od prozora": 9,
     "upozorenje BLV-a za isti proizvod kao objavljeni opoziv": 2
    },
    "carried": 0,
@@ -271,9 +271,9 @@
    "enabled": true,
    "ok": true,
    "seen": 220,
-   "published": 12,
+   "published": 11,
    "dropped": {
-    "starije od prozora": 207,
+    "starije od prozora": 208,
     "bez naziva proizvoda": 1
    },
    "carried": 0,
@@ -293,11 +293,11 @@
   "aesan": {
    "enabled": true,
    "ok": true,
-   "seen": 35,
-   "published": 7,
+   "seen": 34,
+   "published": 8,
    "dropped": {
     "upozorenje povučeno (retirada)": 1,
-    "starije od prozora": 23
+    "starije od prozora": 22
    },
    "carried": 0,
    "error": null
@@ -306,11 +306,11 @@
    "enabled": true,
    "ok": true,
    "seen": 47,
-   "published": 28,
+   "published": 27,
    "dropped": {
     "hrana za životinje": 3,
-    "starije od prozora": 17,
-    "materijal u dodiru s hranom (posuđe)": 2
+    "starije od prozora": 19,
+    "materijal u dodiru s hranom (posuđe)": 1
    },
    "carried": 0,
    "error": null
@@ -332,8 +332,8 @@
   "rasff": {
    "enabled": true,
    "ok": true,
-   "seen": 116,
-   "published": 64,
+   "seen": 117,
+   "published": 65,
    "dropped": {
     "starije od prozora": 49,
     "nije hrana (hrana za životinje, materijali u dodiru s hranom …)": 3

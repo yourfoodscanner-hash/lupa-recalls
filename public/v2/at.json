@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "country": "AT",
  "recalls": [
   {
@@ -113,19 +113,6 @@
    "bestBefore": "03.06.2027",
    "source": "AGES",
    "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/dennree-pinienkerne-60-g"
-  },
-  {
-   "id": "at-ages-tafeltrauben-kernlos-hell-500g-von-villafrut-srl",
-   "country": "AT",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "TAFELTRAUBEN KERNLOS HELL 500G (von VILLAFRUT SRL)",
-   "reason": "Acetamiprid",
-   "details": "In Verkehr gebracht von: REWE International AG. Hersteller: Villafrut SRL",
-   "lots": "Pro L 2652541 / GGN 4059883043006",
-   "source": "AGES",
-   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/tafeltrauben-kernlos-hell-500g-von-villafrut-srl"
   }
  ]
 }

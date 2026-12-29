@@ -1,8 +1,130 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0277",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Filets de thon germon à l'huile d'olive vierge extra bio 115g",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Teneur en pfos (acide perfluorooctanesulfonique) appartenant à la famille des pfas ( polluants éternels ) légèrement supérieure à la limite réglementaire appli…",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24510/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0278",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Miette de thon germon à la sauce tomate 135g",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Teneur en pfos (acide perfluorooctanesulfonique) appartenant à la famille des pfas ( polluants éternels ) légèrement supérieure à la limite réglementaire appli…",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24511/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0279",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Miette de thon germon à l'huile d'olive vierge extra bio 135g",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Teneur en pfos (acide perfluorooctanesulfonique) appartenant à la famille des pfas ( polluants éternels ) légèrement supérieure à la limite réglementaire appli…",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24512/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0280",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Thon germon au naturel à teneur en sodium réduite 135g",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Teneur en pfos (acide perfluorooctanesulfonique) appartenant à la famille des pfas ( polluants éternels ) légèrement supérieure à la limite réglementaire appli…",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24513/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0281",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Thon germon au naturel 135g",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Teneur en pfos (acide perfluorooctanesulfonique) appartenant à la famille des pfas ( polluants éternels ) légèrement supérieure à la limite réglementaire appli…",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24514/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0289",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "label",
+   "name": "Fromage pour raclette nature chevre fumee tranche barquette 500g ls verdannet",
+   "brand": "Fromagerie Verdannet",
+   "reason": "Erreur d'étiquetage",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24522/interne",
+   "gtins": [
+    "3352430005290"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0161",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Ballottine de faisan au cognac",
+   "brand": "Tallec",
+   "reason": "Détection de listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24393/interne",
+   "gtins": [
+    "3268680019348",
+    "3268680019393"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0216",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Saucisson sec p'tit baptiste à la fourme d'ambert aop",
+   "brand": "Les Salaisons Bernard",
+   "reason": "Présence de listeria",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24449/interne",
+   "gtins": [
+    "3760101144221"
+   ]
+  },
   {
    "id": "fr-rc-2026-12-0263",
    "country": "FR",
@@ -16,6 +138,166 @@
    "action": "Rapporter le produit au point de vente. Contacter le point de vente.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24496/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0265",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Blanquette de veau, joue de porc à la basquaise, gardianne de taureau, daube de boeuf à la provençale, poulpe à la provençale, pieds paquets",
+   "brand": "L'autrefois",
+   "reason": "Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de clostridium botul…",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24498/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0268",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Mini cookies 200 mg - 20 mg thc par cookies - marque cookies",
+   "brand": "Cookies",
+   "reason": "Non conformité des produits dù à un taux de thc trop élevé conduisant à un dépassement de la dose de référence aiguë en delta 9 thc.",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24501/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0269",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chocolate cones triple scoop - 30 mg thc par cone - marque cookies",
+   "brand": "Cookies",
+   "reason": "Non conformité des produits dù à un taux de thc trop élevé conduisant à un dépassement de la dose de référence aiguë en delta 9 thc.¤",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24502/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0270",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Milk chocolate 100g - 200mg thc - marque cookies",
+   "brand": "Cookies",
+   "reason": "Non conformité des produits dù à un taux de thc trop élevé conduisant à un dépassement de la dose de référence aiguë en delta 9 thc.¤",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24503/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0271",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Jus de pommes petillant",
+   "brand": "Cidrerie de Tromelin - Kan Ar Mor",
+   "reason": "En raison d'un defaut de pasteurisation, le jus de pomme peut partir en fermentation. en consequence, la bouteille peut se briser sous l'effet de la pression.…",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Modifications organoleptiques. Blessures",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24504/interne",
+   "gtins": [
+    "3030400013406"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0272",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "label",
+   "name": "Fromage pour raclette nature chevre fumee tranche barquette 500g ls verdannet",
+   "brand": "Fromagerie Verdannet",
+   "reason": "Erreur d'étiquetage",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24505/interne",
+   "gtins": [
+    "13352430005297"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0273",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Saint nectaire fermier",
+   "brand": "E.Leclerc Decize",
+   "reason": "Présence de listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24506/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0282",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Friton de canard",
+   "brand": "Maison Ginisty",
+   "reason": "Vs insuffisante",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24515/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0283",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pate de foie campagnard",
+   "brand": "Maison Ginisty",
+   "reason": "Vs insuffisante",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24516/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0284",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Friton de porc",
+   "brand": "Maison Ginisty",
+   "reason": "Vs insuffisante",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24517/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0285",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pate de tete",
+   "brand": "Maison Ginisty",
+   "reason": "Vs insuffisante",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24518/interne"
   },
   {
    "id": "fr-rc-2026-12-0235",
@@ -3529,131 +3811,6 @@
     "3258561419718",
     "3258561419725"
    ]
-  },
-  {
-   "id": "fr-rc-2026-11-0090",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Reblochon de savoie au lait cru",
-   "reason": "Retrait par mesure de précaution dans un contexte suspicion salmonelle",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24077/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0091",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Yaourts aux fruits 0% 8x125g",
-   "brand": "Milsani®",
-   "reason": "Défaut organoleptique (goût piquant) et déformation de l'emballage (opercule gonflée ou mal scellée) dus à une flore d'altération (levures) ne présentant pas d…",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24078/interne",
-   "gtins": [
-    "4068262050023"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0093",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "cosmetic",
-   "hazard": "chemical",
-   "name": "Hawaiian tropic lotion solaire visage air soft silk hydration - spf 30 - 50ml",
-   "brand": "Hawaiian Tropic",
-   "reason": "Ce produit ne respecte pas les dispositions du règlement (ce) n°1223/2009 :¤- la teneur en homosalate est supérieure au seuil maximum autorisé (7,34 %) (annexe…",
-   "details": "Risque chimique",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24080/interne",
-   "gtins": [
-    "5099821001919"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0095",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Crépinette",
-   "brand": "Leclerc Vermelles",
-   "reason": "Présence de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24082/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0096",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Yaourt allégé aux fruits 0% (16x125g)",
-   "brand": "Auchan",
-   "reason": "Défaut organoleptique (goût piquant) et une déformation de l'emballage (opercule gonflée ou mal scellée) dus à une flore d'altération (levures) ne présentant p…",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24083/interne",
-   "gtins": [
-    "3596710540532"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0098",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pâté de sardinelle pinton en 180 g",
-   "brand": "Pinton",
-   "reason": "Gonflement de certaines boites lié à un problème au sertissage. présence de flore anaérobie élevée.",
-   "details": "Clostridium botulinum (agent responsable du botulisme). Clostridium perfringens. Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24086/interne",
-   "gtins": [
-    "6044000064000"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0099",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Gourmand à la grecque citron yuzu 2x140g",
-   "brand": "Mamie Nova",
-   "reason": "Risque potentiel de bris de verre de petite taille dans le yaourt",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24087/interne",
-   "gtins": [
-    "03456772024237"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0100",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Coquilles st jacques",
-   "reason": "Présence de listeria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24088/interne"
   }
  ]
 }

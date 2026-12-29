@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "country": "IS",
  "recalls": [
   {
@@ -187,25 +187,6 @@
    "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/adskotahlutur-plast-i-jogurt",
    "gtins": [
     "5694230157044"
-   ]
-  },
-  {
-   "id": "is-mast-adskotahlutur-i-kanilkokublondu",
-   "country": "IS",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Kornax Kanilsnúðakaka",
-   "brand": "Kornax",
-   "reason": "Aðskotahlutur í kanilkökublöndu",
-   "details": "Valsemøllen A/S, Esbjerg, Danmörku fyrir Lífland ehf. Matvælastofnun varar við tveimur framleiðslulotum af Kanilsnúðaköku frá Kornax vegna plastbita sem er aðskotahlutur í vörunni. Fyrirtækið hefur í samráði við heilbrigðiseftirlit Reykjavíkur innkallað vöruna. Plastbitinn var í kanilsykurpoka sem fylgdi með kökublöndunni.",
-   "lots": "15012534403, 15012546102",
-   "bestBefore": "18.08.2026, 10.11.2026",
-   "action": "Kaupendur skulu ekki neyta hennar heldur farga eða skila til verslunar Líflands í Korputorgi í Reykjavík.",
-   "source": "Matvælastofnun (MAST)",
-   "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/adskotahlutur-i-kanilkokublondu",
-   "gtins": [
-    "5690453977919"
    ]
   }
  ]

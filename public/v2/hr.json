@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "country": "HR",
  "recalls": [
   {
@@ -472,18 +472,6 @@
    "bestBefore": "12.03.2028",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-shan-wai-shan-matcha-tea/"
-  },
-  {
-   "id": "hr-hapih-31114",
-   "country": "HR",
-   "published": "2026-07-01",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "BAPAO beef Tjendrawasih 120 g (Bapao govedina 120 g)",
-   "reason": "upitnog mikrobiološkog statusa sirovine korištene u proizvodnji",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda BAPAO beef Tjendrawasih 120 g (4212 Bapao govedina 120 g) svih rokova trajanja, zbog upitnog mikrobiološkog statusa sirovine korištene u proizvodnji.",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-bapao-beef-tjendrawasih-120-g-bapao-govedina-120-g/"
   }
  ]
 }

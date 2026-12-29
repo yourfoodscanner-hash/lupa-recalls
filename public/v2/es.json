@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "country": "ES",
  "recalls": [
+  {
+   "id": "es-aesan-es2026-769",
+   "country": "ES",
+   "published": "2026-12-28",
+   "category": "supplement",
+   "hazard": "chemical",
+   "name": "Complemento alimenticio",
+   "reason": "Presencia de sildenafilo y tadalafilo",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) informa de la retirada del producto VILTALFER comercializado como complemento alimenticio por presencia de sildenafilo y tadalafilo no declarados en el etiquetado, y que puede producir reacciones adversas de diversa gravedad.",
+   "action": "Se recomienda a las personas que tengan en su domicilio el producto incluido en esta alerta se abstengan de consumirlo.",
+   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+   "url": "https://www.aesan.gob.es/alertas/2026_100"
+  },
   {
    "id": "es-aesan-es2026-753",
    "country": "ES",

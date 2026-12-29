@@ -1,8 +1,34 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
+   "country": "US",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "South Asian Food Dry Silver Pomfret",
+   "reason": "Found to be uneviscerated",
+   "details": "South Asian Food, Inc.. South Asian Food Inc. of Maspeth, NY, is recalling its 200gm packages of “Dry Silver Pomfret” because the product was found to be uneviscerated.",
+   "action": "Consumers who have purchased 200gm packages of “Dry Silver Pomfret” are urged to return them to the place of purchase for a full refund.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret"
+  },
+  {
+   "id": "us-fda-superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-1s525a9",
+   "country": "US",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Hy-Vee Ranch Dip in plastic 11 oz containers",
+   "reason": "Undeclared egg",
+   "details": "Superior Foods Company. KENTWOOD, Mich. — Superior Foods Company is voluntarily recalling a specific production lot of Hy-Vee brand 11 oz. Ranch Dip because certain packages contain undeclared egg. People who have an allergy or severe sensitivity to egg run the risk of a serious or life-threatening allergic reaction if they consume the affected product.",
+   "action": "Consumers should check the lot code and sell-by date regardless of which UPC appears on the container.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/superior-foods-company-issues-allergy-alert-undeclared-egg-hy-vee-brand-ranch-dip"
+  },
   {
    "id": "us-fda-abbott-voluntarily-recalls-select-therapeutic-nutrition-products-1up74ce",
    "country": "US",
@@ -1120,27 +1146,6 @@
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-nuts",
    "gtins": [
     "853900003288"
-   ]
-  },
-  {
-   "id": "us-fda-bioquad-life-sciences-issues-allergy-alert-undeclared-milk-osteod-0ttv8jf",
-   "country": "US",
-   "published": "2026-11-13",
-   "category": "supplement",
-   "hazard": "allergen",
-   "name": "OsteoDenx capsules",
-   "reason": "Contain undeclared milk",
-   "details": "bioQuad Life Sciences. “This is an update to the company’s press release, previously issued on 11/13/2026. This update adds two additional UPC codes for cartons sold on a third-party retailer’s website.”",
-   "lots": "0524100, 0625041",
-   "bestBefore": "05/2027, 08/2028, 05/2027 or 08/2028",
-   "action": "Consumers who are allergic or sensitive to milk should not take the product and may discard it.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/bioquad-life-sciences-issues-allergy-alert-undeclared-milk-osteodenxr-dietary-supplement",
-   "gtins": [
-    "857294007228",
-    "857294007341",
-    "857294007259",
-    "857294007242"
    ]
   }
  ]

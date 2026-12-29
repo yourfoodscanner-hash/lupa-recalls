@@ -1,8 +1,23 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-avertissement-gelee-de-shimonita-konjac-de-la-marque-oizumi",
+   "country": "LU",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "other",
+   "name": "Gelée de Shimonita Konjac, saveur pêche, Gelée de Shimonita Konjac, saveur mangue",
+   "brand": "OIZUMI",
+   "reason": "Risque possible de suffocation dû à la présence d'un additif (E425)",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "JP2634/2641/2649, JP2634/2641/2649/2656",
+   "bestBefore": "02/02/2027 ; 23/02/2027 ; 22/03/2027, 02/02/2027 ; 23/02/2027 ; 21/03/2027 ; 03/04/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/avertissement-gelee-de-shimonita-konjac-de-la-marque-oizumi.html"
+  },
   {
    "id": "lu-alva-2026-12-rappel-bio-pinienkerne-de-la-marque-rapunzel",
    "country": "LU",
@@ -434,36 +449,6 @@
    "gtins": [
     "5400117642479"
    ]
-  },
-  {
-   "id": "lu-alva-2026-11-rappel-protein-chocolate-flavour-pudding-arla",
-   "country": "LU",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Protein Chocolate flavour Pudding",
-   "brand": "Arla",
-   "reason": "Présence possible de corps étranger de type verre",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "ES26251001",
-   "bestBefore": "11/01/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-protein-chocolate-flavour-pudding-arla.html"
-  },
-  {
-   "id": "lu-alva-2026-11-rappel-yaourt-cremeux-sur-lit-de-framboise-de-la-marque-070tjwu",
-   "country": "LU",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Yaourt-crémeux sur lit de framboises",
-   "brand": "Bonne Maman",
-   "reason": "Présence possible de corps étranger de type verre",
-   "details": "Distribution dans des points de vente au Luxembourg",
-   "lots": "F705468",
-   "bestBefore": "23/11/2026",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-yaourt-cremeux-sur-lit-de-framboise-de-la-marque-bonne-maman.html"
   }
  ]
 }

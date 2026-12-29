@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "country": "NL",
  "recalls": [
+  {
+   "id": "nl-nvwa-dekavers-kip-supreme-paddenstoelen-truffel-700-gram",
+   "country": "NL",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Dekavers Kip supreme paddenstoelen truffel 700 gram",
+   "reason": "De bereidingsinstructie op de verpakking is onjuist. Hierdoor bestaat bij het opvolgen hiervan een verhoogd voedselveiligheidsrisico op blootstelling aan…",
+   "details": "Product: Dekavers Kip supreme paddenstoelen truffel 700 gram, Streepjescode: 871888217771, Ten minste houdbaar tot (THT): Alle THT-/TGT-data, Verkooppunten: DekaMarkt",
+   "action": "Eet het product niet.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/28/veiligheidswaarschuwing-dekavers-kip-supreme-paddenstoelen-truffel-700-gram"
+  },
   {
    "id": "nl-nvwa-calve-pindakaas-650-gram-met-stukjes-pinda",
    "country": "NL",
@@ -218,24 +231,6 @@
    "action": "Eet de spinazie niet.",
    "source": "NVWA",
    "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/19/veiligheidswaarschuwing-ah-spinazie-a-la-creme-750-gram"
-  },
-  {
-   "id": "nl-nvwa-milbona-uht-volle-melk-van-lidl",
-   "country": "NL",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Milbona – UHT volle melk",
-   "brand": "Lidl",
-   "reason": "Het product bevat mogelijk ziekmakende bacteriën. Deze bacteriën kunnen ernstige gezondheidsrisico’s veroorzaken",
-   "details": "Product: Milbona – UHT volle melk, Streepjescode: 4335619043268, Ten minste houdbaar tot (THT): 05-07-2027",
-   "bestBefore": "05-07-2027",
-   "action": "Drink de melk niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/13/veiligheidswaarschuwing-milbona-uht-volle-melk-van-lidl",
-   "gtins": [
-    "4335619043268"
-   ]
   }
  ]
 }

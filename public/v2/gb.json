@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "country": "GB",
  "recalls": [
   {
@@ -268,20 +268,6 @@
    "action": "If you have bought any of the above product do not eat it. Instead, return it to the store from where it was bought for a full refund. For further enquiries, please contact customerservice@cardfactory.co.uk.",
    "source": "Food Standards Agency (FSA)",
    "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-53-2026"
-  },
-  {
-   "id": "gb-fsa-aa-53-2026",
-   "country": "GB",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Tesco Steak and Guinness Pie, Tesco 6 Steak and Guinness Mini Pies",
-   "reason": "Undeclared milk",
-   "details": "Tesco. Tesco Steak and Guinness Pie 200g; Tesco 6 Steak and Guinness Mini Pies 198g. Milk These products contain milk making them a possible health risk for anyone with an allergy to milk or intolerance to milk or milk constituents",
-   "bestBefore": "All ‘use by’ dates up to and including 23 November 2026; All 'use by’ dates up to and including 23 November 2026",
-   "action": "If you have bought any of the above products and have an allergy or intolerance to milk or milk constituents, do not eat them. Instead, please return them to the store from where they were bought for a full refund. No receipt is required. For further details, please visit the contact page of Tesco’s website: https://www.tesco.com/help/contact",
-   "source": "Food Standards Agency (FSA)",
-   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-53-2026"
   }
  ]
 }

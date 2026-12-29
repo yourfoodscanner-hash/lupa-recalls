@@ -1,7 +1,109 @@
 {
  "version": 1,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0277",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Filets de thon germon à l'huile d'olive vierge extra bio 115g",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Teneur en pfos (acide perfluorooctanesulfonique) appartenant à la famille des pfas ( polluants éternels ) légèrement supérieure à la limite réglementaire appli…",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24510/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0278",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Miette de thon germon à la sauce tomate 135g",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Teneur en pfos (acide perfluorooctanesulfonique) appartenant à la famille des pfas ( polluants éternels ) légèrement supérieure à la limite réglementaire appli…",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24511/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0279",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Miette de thon germon à l'huile d'olive vierge extra bio 135g",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Teneur en pfos (acide perfluorooctanesulfonique) appartenant à la famille des pfas ( polluants éternels ) légèrement supérieure à la limite réglementaire appli…",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24512/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0280",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Thon germon au naturel à teneur en sodium réduite 135g",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Teneur en pfos (acide perfluorooctanesulfonique) appartenant à la famille des pfas ( polluants éternels ) légèrement supérieure à la limite réglementaire appli…",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24513/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0281",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Thon germon au naturel 135g",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Teneur en pfos (acide perfluorooctanesulfonique) appartenant à la famille des pfas ( polluants éternels ) légèrement supérieure à la limite réglementaire appli…",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24514/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0289",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "label",
+   "name": "Fromage pour raclette nature chevre fumee tranche barquette 500g ls verdannet",
+   "brand": "Fromagerie Verdannet",
+   "reason": "Erreur d'étiquetage",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24522/interne",
+   "gtins": [
+    "3352430005290"
+   ]
+  },
+  {
+   "id": "lu-alva-2026-12-avertissement-gelee-de-shimonita-konjac-de-la-marque-oizumi",
+   "country": "LU",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "other",
+   "name": "Gelée de Shimonita Konjac, saveur pêche, Gelée de Shimonita Konjac, saveur mangue",
+   "brand": "OIZUMI",
+   "reason": "Risque possible de suffocation dû à la présence d'un additif (E425)",
+   "details": "Distribution dans des points de vente au Luxembourg.",
+   "lots": "JP2634/2641/2649, JP2634/2641/2649/2656",
+   "bestBefore": "02/02/2027 ; 23/02/2027 ; 22/03/2027, 02/02/2027 ; 23/02/2027 ; 21/03/2027 ; 03/04/2027",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/avertissement-gelee-de-shimonita-konjac-de-la-marque-oizumi.html"
+  },
   {
    "id": "cz-pranyr-202407",
    "country": "CZ",
@@ -105,20 +207,81 @@
    "url": "https://www.potravinynapranyri.cz/Detail.aspx?id=202493"
   },
   {
-   "id": "de-lmw-261228-17-hb-ja-backfisch-stabchen",
+   "id": "de-lmw-261228-17-hb-ja-backfisch-staebchen",
    "country": "DE",
    "published": "2026-12-28",
    "category": "food",
    "hazard": "foreign",
-   "name": "ja! Backfisch Stäbchen 405 GRAMM",
+   "name": "ja! Backfisch Stäbchen 405 Gramm",
    "reason": "Fremdkörper",
    "lots": "L62821",
    "bestBefore": "Mindesthaltbarkeitsdatum: 31.03.2028",
    "action": "Kunden können das Produkt im Markt zurückgeben und bekommen den Kaufpreis erstattet",
    "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261228_17_HB_ja!_Backfisch_St%C3%A4bchen/261228_17_HB_ja!_Backfisch_St%C3%A4bchen.html",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261228_17_HB_ja_Backfisch_Staebchen/261228_17_HB_ja_Backfisch_Staebchen.html",
    "gtins": [
     "4337256270984"
+   ]
+  },
+  {
+   "id": "es-aesan-es2026-769",
+   "country": "ES",
+   "published": "2026-12-28",
+   "category": "supplement",
+   "hazard": "chemical",
+   "name": "Complemento alimenticio",
+   "reason": "Presencia de sildenafilo y tadalafilo",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) informa de la retirada del producto VILTALFER comercializado como complemento alimenticio por presencia de sildenafilo y tadalafilo no declarados en el etiquetado, y que puede producir reacciones adversas de diversa gravedad.",
+   "action": "Se recomienda a las personas que tengan en su domicilio el producto incluido en esta alerta se abstengan de consumirlo.",
+   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+   "url": "https://www.aesan.gob.es/alertas/2026_100"
+  },
+  {
+   "id": "eu-rasff-it-2026-11617",
+   "country": "IT",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Aperitivo analcolico/soft drink",
+   "reason": "Fermentation probably caused by bacteria in a soft drink from Italy",
+   "details": "altered organoleptic characteristics - organoleptic non-compliance",
+   "action": "Withdrawal from the market, recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892580"
+  },
+  {
+   "id": "fr-rc-2026-12-0161",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Ballottine de faisan au cognac",
+   "brand": "Tallec",
+   "reason": "Détection de listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24393/interne",
+   "gtins": [
+    "3268680019348",
+    "3268680019393"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0216",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Saucisson sec p'tit baptiste à la fourme d'ambert aop",
+   "brand": "Les Salaisons Bernard",
+   "reason": "Présence de listeria",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24449/interne",
+   "gtins": [
+    "3760101144221"
    ]
   },
   {
@@ -136,6 +299,166 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24496/interne"
   },
   {
+   "id": "fr-rc-2026-12-0265",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Blanquette de veau, joue de porc à la basquaise, gardianne de taureau, daube de boeuf à la provençale, poulpe à la provençale, pieds paquets",
+   "brand": "L'autrefois",
+   "reason": "Validation insuffisante du traitement thermique (stérilisation) au regard de la durée de conservation indiquée. le risque de développement de clostridium botul…",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24498/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0268",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Mini cookies 200 mg - 20 mg thc par cookies - marque cookies",
+   "brand": "Cookies",
+   "reason": "Non conformité des produits dù à un taux de thc trop élevé conduisant à un dépassement de la dose de référence aiguë en delta 9 thc.",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24501/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0269",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Chocolate cones triple scoop - 30 mg thc par cone - marque cookies",
+   "brand": "Cookies",
+   "reason": "Non conformité des produits dù à un taux de thc trop élevé conduisant à un dépassement de la dose de référence aiguë en delta 9 thc.¤",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24502/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0270",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Milk chocolate 100g - 200mg thc - marque cookies",
+   "brand": "Cookies",
+   "reason": "Non conformité des produits dù à un taux de thc trop élevé conduisant à un dépassement de la dose de référence aiguë en delta 9 thc.¤",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24503/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0271",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Jus de pommes petillant",
+   "brand": "Cidrerie de Tromelin - Kan Ar Mor",
+   "reason": "En raison d'un defaut de pasteurisation, le jus de pomme peut partir en fermentation. en consequence, la bouteille peut se briser sous l'effet de la pression.…",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement. Modifications organoleptiques. Blessures",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24504/interne",
+   "gtins": [
+    "3030400013406"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0272",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "label",
+   "name": "Fromage pour raclette nature chevre fumee tranche barquette 500g ls verdannet",
+   "brand": "Fromagerie Verdannet",
+   "reason": "Erreur d'étiquetage",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24505/interne",
+   "gtins": [
+    "13352430005297"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0273",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Saint nectaire fermier",
+   "brand": "E.Leclerc Decize",
+   "reason": "Présence de listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24506/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0282",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Friton de canard",
+   "brand": "Maison Ginisty",
+   "reason": "Vs insuffisante",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24515/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0283",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pate de foie campagnard",
+   "brand": "Maison Ginisty",
+   "reason": "Vs insuffisante",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24516/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0284",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Friton de porc",
+   "brand": "Maison Ginisty",
+   "reason": "Vs insuffisante",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24517/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0285",
+   "country": "FR",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "other",
+   "name": "Pate de tete",
+   "brand": "Maison Ginisty",
+   "reason": "Vs insuffisante",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24518/interne"
+  },
+  {
    "id": "hr-hapih-33319",
    "country": "HR",
    "published": "2026-12-28",
@@ -148,6 +471,19 @@
    "bestBefore": "13.11.2027",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-biljni-caj-fitne-herbal-infusion-green-tea-flavored/"
+  },
+  {
+   "id": "nl-nvwa-dekavers-kip-supreme-paddenstoelen-truffel-700-gram",
+   "country": "NL",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Dekavers Kip supreme paddenstoelen truffel 700 gram",
+   "reason": "De bereidingsinstructie op de verpakking is onjuist. Hierdoor bestaat bij het opvolgen hiervan een verhoogd voedselveiligheidsrisico op blootstelling aan…",
+   "details": "Product: Dekavers Kip supreme paddenstoelen truffel 700 gram, Streepjescode: 871888217771, Ten minste houdbaar tot (THT): Alle THT-/TGT-data, Verkooppunten: DekaMarkt",
+   "action": "Eet het product niet.",
+   "source": "NVWA",
+   "url": "https://www.nvwa.nl/actueel/nieuws/2026/12/28/veiligheidswaarschuwing-dekavers-kip-supreme-paddenstoelen-truffel-700-gram"
   },
   {
    "id": "hu-nebih-2879622902",
@@ -8046,34 +8382,6 @@
    ]
   },
   {
-   "id": "de-lmw-261111-12-sh-iso-getraenk",
-   "country": "DE",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "IsoSport Vital Zitrone-Kirsche, 0,5 Liter",
-   "reason": "Sonstige Gründe",
-   "details": "Das Produkt weist möglicherweise eine mikrobiologische Beeinträchtigung auf, die sich in einem auffällig abweichenden Geruch oder einer Schimmelpilzbildung zeigt.",
-   "bestBefore": "17.09.2027",
-   "action": "Sie werden gebeten, dieses Produkt nicht zu verzehren und in die Verkaufsstätte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261111_12_SH_ISO_Getraenk/261111_12_SH_ISO_Getraenk.html"
-  },
-  {
-   "id": "de-lmw-261113-18-bw-thunfisch-salat",
-   "country": "DE",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Thunfisch Salat",
-   "reason": "Sonstige Gründe, Allergene",
-   "details": "Aufgrund eines Kennzeichnungsfehlers wurde das Produkt fälschlicherweise als ‚glutenfrei‘ deklariert, obwohl es die Zutat Hartweizengrieß enthält.",
-   "bestBefore": "Mindesthaltbarkeitsdatum 31.12.2030",
-   "action": "Das betroffene Produkt kann in allen Lidl-Filialen zurückgegeben werden. Der Kaufpreis wird selbstverständlich erstattet, auch ohne Vorlage des Kassenbons.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261113_18_BW_Thunfisch_Salat/261113_18_BW_Thunfisch_Salat.html"
-  },
-  {
    "id": "dk-fvst-2026-nov-tilbagekald-chlorpyrifos-i-peanut-butter",
    "country": "DK",
    "published": "2026-11-13",
@@ -8107,131 +8415,6 @@
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-salmonella-i-chicken-gyros"
   },
   {
-   "id": "fr-rc-2026-11-0090",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Reblochon de savoie au lait cru",
-   "reason": "Retrait par mesure de précaution dans un contexte suspicion salmonelle",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24077/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0091",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Yaourts aux fruits 0% 8x125g",
-   "brand": "Milsani®",
-   "reason": "Défaut organoleptique (goût piquant) et déformation de l'emballage (opercule gonflée ou mal scellée) dus à une flore d'altération (levures) ne présentant pas d…",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24078/interne",
-   "gtins": [
-    "4068262050023"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0093",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "cosmetic",
-   "hazard": "chemical",
-   "name": "Hawaiian tropic lotion solaire visage air soft silk hydration - spf 30 - 50ml",
-   "brand": "Hawaiian Tropic",
-   "reason": "Ce produit ne respecte pas les dispositions du règlement (ce) n°1223/2009 :¤- la teneur en homosalate est supérieure au seuil maximum autorisé (7,34 %) (annexe…",
-   "details": "Risque chimique",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24080/interne",
-   "gtins": [
-    "5099821001919"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0095",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Crépinette",
-   "brand": "Leclerc Vermelles",
-   "reason": "Présence de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24082/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0096",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Yaourt allégé aux fruits 0% (16x125g)",
-   "brand": "Auchan",
-   "reason": "Défaut organoleptique (goût piquant) et une déformation de l'emballage (opercule gonflée ou mal scellée) dus à une flore d'altération (levures) ne présentant p…",
-   "details": "Modifications organoleptiques",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24083/interne",
-   "gtins": [
-    "3596710540532"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0098",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Pâté de sardinelle pinton en 180 g",
-   "brand": "Pinton",
-   "reason": "Gonflement de certaines boites lié à un problème au sertissage. présence de flore anaérobie élevée.",
-   "details": "Clostridium botulinum (agent responsable du botulisme). Clostridium perfringens. Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24086/interne",
-   "gtins": [
-    "6044000064000"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0099",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Gourmand à la grecque citron yuzu 2x140g",
-   "brand": "Mamie Nova",
-   "reason": "Risque potentiel de bris de verre de petite taille dans le yaourt",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24087/interne",
-   "gtins": [
-    "03456772024237"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0100",
-   "country": "FR",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Coquilles st jacques",
-   "reason": "Présence de listeria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24088/interne"
-  },
-  {
    "id": "hr-hapih-32898",
    "country": "HR",
    "published": "2026-11-13",
@@ -8242,54 +8425,6 @@
    "details": "Državni inspektorat Republike Hrvatske obavještava potrošače da subjekt u poslovanju s hranom Lidl Hrvatska d.o.o. k.d., Velika Gorica, Hrvatska iz predostrožnosti opoziva sve LOT brojeve/rokove trajanja proizvoda „Okusi zavičaja“, Dalmatinska panceta, narezak, 100 g, zbog utvrđene bakterije Listeria monocytogenes .",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-dodatna-obavijest-okusi-zavicaja-dalmatinska-panceta-narezak-100g/"
-  },
-  {
-   "id": "lu-alva-2026-11-rappel-protein-chocolate-flavour-pudding-arla",
-   "country": "LU",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Protein Chocolate flavour Pudding",
-   "brand": "Arla",
-   "reason": "Présence possible de corps étranger de type verre",
-   "details": "Distribution dans des points de vente au Luxembourg.",
-   "lots": "ES26251001",
-   "bestBefore": "11/01/2027",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-protein-chocolate-flavour-pudding-arla.html"
-  },
-  {
-   "id": "lu-alva-2026-11-rappel-yaourt-cremeux-sur-lit-de-framboise-de-la-marque-070tjwu",
-   "country": "LU",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Yaourt-crémeux sur lit de framboises",
-   "brand": "Bonne Maman",
-   "reason": "Présence possible de corps étranger de type verre",
-   "details": "Distribution dans des points de vente au Luxembourg",
-   "lots": "F705468",
-   "bestBefore": "23/11/2026",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-yaourt-cremeux-sur-lit-de-framboise-de-la-marque-bonne-maman.html"
-  },
-  {
-   "id": "nl-nvwa-milbona-uht-volle-melk-van-lidl",
-   "country": "NL",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Milbona – UHT volle melk",
-   "brand": "Lidl",
-   "reason": "Het product bevat mogelijk ziekmakende bacteriën. Deze bacteriën kunnen ernstige gezondheidsrisico’s veroorzaken",
-   "details": "Product: Milbona – UHT volle melk, Streepjescode: 4335619043268, Ten minste houdbaar tot (THT): 05-07-2027",
-   "bestBefore": "05-07-2027",
-   "action": "Drink de melk niet.",
-   "source": "NVWA",
-   "url": "https://www.nvwa.nl/actueel/nieuws/2026/11/13/veiligheidswaarschuwing-milbona-uht-volle-melk-van-lidl",
-   "gtins": [
-    "4335619043268"
-   ]
   },
   {
    "id": "si-gov-apis-natural-cosmetics-regenerating-cream-with-ceramides-and-omeg-1szvo3w",
@@ -8730,19 +8865,6 @@
    "gtins": [
     "6224008286721"
    ]
-  },
-  {
-   "id": "at-ages-tafeltrauben-kernlos-hell-500g-von-villafrut-srl",
-   "country": "AT",
-   "published": "2026-10-29",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "TAFELTRAUBEN KERNLOS HELL 500G (von VILLAFRUT SRL)",
-   "reason": "Acetamiprid",
-   "details": "In Verkehr gebracht von: REWE International AG. Hersteller: Villafrut SRL",
-   "lots": "Pro L 2652541 / GGN 4059883043006",
-   "source": "AGES",
-   "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/tafeltrauben-kernlos-hell-500g-von-villafrut-srl"
   },
   {
    "id": "gr-efet-5425",
@@ -10067,56 +10189,6 @@
    "action": "Češnje so bile distribuirana v poslovalnice 09.06.2026 in niso več v prodaji. V primeru, da imajo potrošniki češnje še doma, naj jih ne zaužijejo, temveč zavržejo",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/cesnje/"
-  },
-  {
-   "id": "hr-hapih-31114",
-   "country": "HR",
-   "published": "2026-07-01",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "BAPAO beef Tjendrawasih 120 g (Bapao govedina 120 g)",
-   "reason": "upitnog mikrobiološkog statusa sirovine korištene u proizvodnji",
-   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda BAPAO beef Tjendrawasih 120 g (4212 Bapao govedina 120 g) svih rokova trajanja, zbog upitnog mikrobiološkog statusa sirovine korištene u proizvodnji.",
-   "source": "Državni inspektorat RH (HAPIH)",
-   "url": "https://www.hapih.hr/opoziv-proizvoda-bapao-beef-tjendrawasih-120-g-bapao-govedina-120-g/"
-  },
-  {
-   "id": "si-gov-blitva",
-   "country": "SI",
-   "published": "2026-07-01",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Blitva",
-   "reason": "Presežena vrednost za acetamiprid",
-   "action": "Iz ocene tveganja izhaja, da je živilo varno in ne predstavlja tveganje za zdravje potrošnikov, ne glede na to lahko potrošniki živilo vrnejo na mesto nakupa.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/blitva/"
-  },
-  {
-   "id": "si-gov-korenje-4",
-   "country": "SI",
-   "published": "2026-07-01",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Korenje",
-   "reason": "Presežena vrednost za linuron",
-   "action": "Iz ocene tveganja izhaja, da je živilo varno in ne predstavlja tveganje za zdravje potrošnikov, ne glede na to lahko potrošniki živilo vrnejo na mesto nakupa.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/korenje-4/"
-  },
-  {
-   "id": "si-gov-rumenoplavuti-tun-filon",
-   "country": "SI",
-   "published": "2026-07-01",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Rumenoplavuti tun filon",
-   "reason": "Presežena mejna vrednost askorbinske kisline",
-   "lots": "429544",
-   "bestBefore": "22.06.2026",
-   "action": "Živilu je potekel rok uporabe. Če ima potrošnik živilo zamrznjeno, ga lahko vrne na mesto nakupa.",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/rumenoplavuti-tun-filon/"
   }
  ]
 }

@@ -1,21 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "country": "DE",
  "recalls": [
   {
-   "id": "de-lmw-261228-17-hb-ja-backfisch-stabchen",
+   "id": "de-lmw-261228-17-hb-ja-backfisch-staebchen",
    "country": "DE",
    "published": "2026-12-28",
    "category": "food",
    "hazard": "foreign",
-   "name": "ja! Backfisch Stäbchen 405 GRAMM",
+   "name": "ja! Backfisch Stäbchen 405 Gramm",
    "reason": "Fremdkörper",
    "lots": "L62821",
    "bestBefore": "Mindesthaltbarkeitsdatum: 31.03.2028",
    "action": "Kunden können das Produkt im Markt zurückgeben und bekommen den Kaufpreis erstattet",
    "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261228_17_HB_ja!_Backfisch_St%C3%A4bchen/261228_17_HB_ja!_Backfisch_St%C3%A4bchen.html",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261228_17_HB_ja_Backfisch_Staebchen/261228_17_HB_ja_Backfisch_Staebchen.html",
    "gtins": [
     "4337256270984"
    ]
@@ -493,34 +493,6 @@
    "gtins": [
     "4031829233511"
    ]
-  },
-  {
-   "id": "de-lmw-261111-12-sh-iso-getraenk",
-   "country": "DE",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "IsoSport Vital Zitrone-Kirsche, 0,5 Liter",
-   "reason": "Sonstige Gründe",
-   "details": "Das Produkt weist möglicherweise eine mikrobiologische Beeinträchtigung auf, die sich in einem auffällig abweichenden Geruch oder einer Schimmelpilzbildung zeigt.",
-   "bestBefore": "17.09.2027",
-   "action": "Sie werden gebeten, dieses Produkt nicht zu verzehren und in die Verkaufsstätte zurückzubringen. Der Kaufpreis wird Ihnen selbstverständlich erstattet.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261111_12_SH_ISO_Getraenk/261111_12_SH_ISO_Getraenk.html"
-  },
-  {
-   "id": "de-lmw-261113-18-bw-thunfisch-salat",
-   "country": "DE",
-   "published": "2026-11-13",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Thunfisch Salat",
-   "reason": "Sonstige Gründe, Allergene",
-   "details": "Aufgrund eines Kennzeichnungsfehlers wurde das Produkt fälschlicherweise als ‚glutenfrei‘ deklariert, obwohl es die Zutat Hartweizengrieß enthält.",
-   "bestBefore": "Mindesthaltbarkeitsdatum 31.12.2030",
-   "action": "Das betroffene Produkt kann in allen Lidl-Filialen zurückgegeben werden. Der Kaufpreis wird selbstverständlich erstattet, auch ohne Vorlage des Kassenbons.",
-   "source": "lebensmittelwarnung.de",
-   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/11_November/261113_18_BW_Thunfisch_Salat/261113_18_BW_Thunfisch_Salat.html"
   }
  ]
 }

@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-28T11:15:24Z",
+ "generated": "2026-12-29T10:49:32Z",
  "country": "IT",
  "recalls": [
+  {
+   "id": "eu-rasff-it-2026-11617",
+   "country": "IT",
+   "published": "2026-12-28",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Aperitivo analcolico/soft drink",
+   "reason": "Fermentation probably caused by bacteria in a soft drink from Italy",
+   "details": "altered organoleptic characteristics - organoleptic non-compliance",
+   "action": "Withdrawal from the market, recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/892580"
+  },
   {
    "id": "eu-rasff-it-2026-11610",
    "country": "IT",
