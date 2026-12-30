@@ -1,8 +1,27 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "DK",
  "recalls": [
+  {
+   "id": "dk-fvst-2026-dec-tilbagekald-udeklareret-soja-i-oekologiske-haricots-verts",
+   "country": "DK",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Udeklareret soja i Økologiske Haricots Verts",
+   "reason": "Produktet indeholder allergenet soja, som ikke fremgår af produktets mærkning",
+   "details": "REMA1000 ØKOLOGISKE HARICOTS VERTS; Nettovægt 450g; EAN nr. 5705830610416; L13.09.26; Bedst før 13.09.2028; REMA1000 ØKOLOGISKE HARICOTS VERTS; Nettovægt 450g; EAN nr. 5705830610416; L14.09.26; Bedst før 14.09.2028; ØGO DYBFROSNE ØKOLOGISKE HARICOTS VERTS; Nettovægt 450G; EAN nr. 5712874266349; L2608092026; Bedst før 08.03.2029; ØGO DYBFROSNE ØKOLOGISKE HARICOTS VERTS; Nettovægt 450G; EAN nr. 5712874266349; L2609092026; Bedst før 09.03.2029; FRIGODAN ØKOLOGISKE HARICOTS VERTS; Nettovægt 500G; EAN nr. 5701232474526; L26 09.09.2026; Bedst før 09.03.2029",
+   "bestBefore": "13.09.2028, 14.09.2028, 08.03.2029, 09.03.2029",
+   "action": "Har du allergi over for soja, frarådes du at spise produktet. Du bør derfor enten levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-udeklareret-soja-i-oekologiske-haricots-verts",
+   "gtins": [
+    "5705830610416",
+    "5712874266349",
+    "5701232474526"
+   ]
+  },
   {
    "id": "dk-fvst-2026-dec-tilbagekald-risiko-for-kontaminering-fra-mus",
    "country": "DK",
@@ -321,75 +340,6 @@
    "gtins": [
     "7340191175181"
    ]
-  },
-  {
-   "id": "dk-fvst-2026-okt-tilbagekald-for-hoejt-indhold-af-cadmium-i-hakket-chili",
-   "country": "DK",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Coop Hakket Chili (frossen)",
-   "reason": "Der er fundet et for højt indhold af cadmium i produktet",
-   "details": "Der er fundet et for højt indhold af cadmium i produktet. En sundhedsmæssig risiko kan derfor ikke udelukkes. Det afgørende er, at forbrugerne ikke har et højt indtag af cadmium igennem længere tid. Det er nemlig ikke det enkelte måltid, der er afgørende, men derimod indtag over længere tid. Forbrugerne vil derfor ikke opleve akutte symptomer. Cadmium ophobes i nyrerne og kan give nyreskader. Læs mere om tungmetaller i fødevarer: https://foedevarestyrelsen.dk/kost-og-foedevarer/foedevaresikkerhed/kemiske-stoffer-og-toksiner/miljoeforureninger-i-foedevarer/metaller-i-foedevarer Hvad skal du gøre som forbruger Har du produktet bør du kassere det eller levere det tilbage til butikken, hvor det er købt.",
-   "bestBefore": "31.05.2027, 30.09.2026",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-for-hoejt-indhold-af-cadmium-i-hakket-chili",
-   "gtins": [
-    "7340191134195"
-   ]
-  },
-  {
-   "id": "dk-fvst-2026-okt-tilbagekald-glasfragmenter-i-protein-budding",
-   "country": "DK",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "other",
-   "name": "Glasfragmenter i Protein budding",
-   "reason": "På grund af en fejl på tappeanlæg er der risiko for små fragmenter af glas i produktet",
-   "details": "Arla Protein Pudding Chokolade 6 x 200 g Varenummer: 608332 Bedst før-datoer: 11.01.2027; 18.01.2027; 20.01.2027; 06.02.2027; Arla Protein Pudding Karamel 6 x 200 g Varenummer: 608339 Bedst før-datoer: 23.01.2027; 02.02.2027",
-   "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor det er købt eller at kassere det. Hvis du har spørgsmål til symptomer, skal du kontakte egen læge eller vagtlægen.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-glasfragmenter-i-protein-budding"
-  },
-  {
-   "id": "dk-fvst-2026-okt-tilbagekald-ikke-deklareret-aspartam-i-energidrik",
-   "country": "DK",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "label",
-   "name": "Faxe Kondi Booster Energi 50 cl dåse",
-   "reason": "Produktet indeholder aspartam som følge af en fejl under produktionen",
-   "details": "Produktet indeholder aspartam som følge af en fejl under produktionen. Aspartam er lovligt at anvende i fødevarer, når det fremgår af ingredienslisten og mærkningen på produktet. Da aspartam ikke er deklareret på det berørte produkt, tilbagekaldes produktet af særligt hensyn til personer med Føllings sygdom, for hvem indtagelse af aspartam kan udgøre en sundhedsrisiko.",
-   "action": "Er du overfølsom over for sødestoffet aspartam, frarådes du at indtage produktet. . Du kan levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-ikke-deklareret-aspartam-i-energidrik"
-  },
-  {
-   "id": "dk-fvst-2026-okt-tilbagekald-risiko-for-skadedyrskontaminering-af-broedprodukter",
-   "country": "DK",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Samtlige produkter fra Frejas Fællesbageri produceret inden for de seneste 3 måneder",
-   "reason": "Der er manglende skadedyrssikring af produktions- og lagerlokaler og konstateret mange gnaverekskrementer i lokalerne",
-   "details": "Der er manglende skadedyrssikring af produktions- og lagerlokaler og konstateret mange gnaverekskrementer i lokalerne. Skadedyrskontamineringen betyder, at produkterne vurderes at være farlige. Virksomheden er ikke registreret hos Fødevarestyrelsen og som følge af virksomhedens manglende sporbarhed kan der ikke redegøres for oprindelsen for virksomhedens råvarer.",
-   "action": "Fødevarestyrelsen råder forbrugerne til at levere produkterne tilbage til butikken, hvor det er købt, eller at kassere det.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-risiko-for-skadedyrskontaminering-af-broedprodukter"
-  },
-  {
-   "id": "dk-fvst-2026-okt-udeklareret-aeg-i-ispinde",
-   "country": "DK",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Kramers Wonderful White & Sweet Strawberry",
-   "reason": "Der er gennem en analyse foretaget hos FB Foods leverandør, påvist ikke-deklareret æg i produktet (>70 mg/kg)",
-   "details": "Der er gennem en analyse foretaget hos FB Foods leverandør, påvist ikke-deklareret æg i produktet (>70 mg/kg). Da produktet indeholder den allergene ingrediens æg, uden at dette fremgår af mærkningen, er der risiko for at forbrugere med allergi eller overfølsomhed over for æg kan risikere en allergisk reaktion ved indtagelse af produktet.",
-   "lots": "20280422/20280422",
-   "action": "Har du allergi eller overfølsomhed over for æg bør du ikke spise produkterne. Produkterne bør kasseres eller returneres til virksomheden. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/udeklareret-aeg-i-ispinde"
   }
  ]
 }

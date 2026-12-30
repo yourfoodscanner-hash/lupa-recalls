@@ -1,7 +1,204 @@
 {
  "version": 1,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0156",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Auchan la cocina en espana tortilla chorizo 500g",
+   "brand": "Auchan",
+   "reason": "Suspicion de présence de clostridium botulinum",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24527/interne",
+   "gtins": [
+    "3596710529575"
+   ],
+   "group": "gtin-3596710529575"
+  },
+  {
+   "id": "fr-rc-2026-12-0286",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Godiveaux de porc",
+   "brand": "Gaec du Serre de Courpatas",
+   "reason": "Présence de salmonelle",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24519/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0291",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Salade de harengs",
+   "brand": "Saint Nicolas Gourmet",
+   "reason": "Listeria",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24524/interne",
+   "gtins": [
+    "3700502001013"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0296",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "other",
+   "name": "Terrines",
+   "brand": "Les Gourmets du Perche",
+   "reason": "Stérilisation en l'absence d'un enregistrement de précision de température",
+   "details": "Autre risque",
+   "action": "Rapporter le produit au point de vente. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24530/interne"
+  },
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-bio-haricots-verts-tres-fins-de-1ai071g",
+   "country": "LU",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "BIO Haricots verts très fins",
+   "brand": "BONI BIO",
+   "reason": "Présence possible de l'allergène soja",
+   "details": "Période de vente : 07/10/2026 - 29/12/2026. Vente confirmée au Luxembourg par: Colruyt. Une vente par d'autres exploitants ne peut être exclue.",
+   "lots": "266251",
+   "bestBefore": "08/09/2028",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/12/avertissement-allergene-bio-haricots-verts-tres-fins-de-la-marque-boni-bio.html"
+  },
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-haricots-verts-de-la-marque-delhaize",
+   "country": "LU",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Haricots verts extra fins, BIO Haricots entiers",
+   "reason": "Présence possible de l'allergène soja",
+   "details": "Période de vente : 26/10/2026 - 29/12/2026 ; 18/09/2026 - 29/12/2026. Vente confirmée au Luxembourg par: Delhaize",
+   "bestBefore": "12/10/2028 ; 13/10/2028 ; 14/10/2028, 09/09/2028 ; 10/09/2028",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/12/avertissement-allergene-haricots-verts-de-la-marque-delhaize.html",
+   "gtins": [
+    "5400111270814",
+    "5400111270791"
+   ]
+  },
+  {
+   "id": "de-lmw-261229-18-bw-seko-heringsfilets",
+   "country": "DE",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Seko Heringsfilets nach Matjesart, 250 Gramm",
+   "reason": "Krankheitserreger",
+   "details": "Grund des Rückrufs ist eine Kontamination mit Listerien.",
+   "bestBefore": "Mindesthaltbarkeitsdatum: 21.02.2027",
+   "action": "Hinweis des Unternehmens: Sollte die genannte Charge dennoch verzehrt worden sein, empfehlen wir Ihnen einen Arzt zu kontaktieren. Sie können die betroffene Ware im jeweiligen Markt zurückgeben und bekommen den Kaufpreis erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261229_18_BW_Seko_Heringsfilets/261229_18_BW_Seko_Heringsfilets.html"
+  },
+  {
+   "id": "dk-fvst-2026-dec-tilbagekald-udeklareret-soja-i-oekologiske-haricots-verts",
+   "country": "DK",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Udeklareret soja i Økologiske Haricots Verts",
+   "reason": "Produktet indeholder allergenet soja, som ikke fremgår af produktets mærkning",
+   "details": "REMA1000 ØKOLOGISKE HARICOTS VERTS; Nettovægt 450g; EAN nr. 5705830610416; L13.09.26; Bedst før 13.09.2028; REMA1000 ØKOLOGISKE HARICOTS VERTS; Nettovægt 450g; EAN nr. 5705830610416; L14.09.26; Bedst før 14.09.2028; ØGO DYBFROSNE ØKOLOGISKE HARICOTS VERTS; Nettovægt 450G; EAN nr. 5712874266349; L2608092026; Bedst før 08.03.2029; ØGO DYBFROSNE ØKOLOGISKE HARICOTS VERTS; Nettovægt 450G; EAN nr. 5712874266349; L2609092026; Bedst før 09.03.2029; FRIGODAN ØKOLOGISKE HARICOTS VERTS; Nettovægt 500G; EAN nr. 5701232474526; L26 09.09.2026; Bedst før 09.03.2029",
+   "bestBefore": "13.09.2028, 14.09.2028, 08.03.2029, 09.03.2029",
+   "action": "Har du allergi over for soja, frarådes du at spise produktet. Du bør derfor enten levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
+   "source": "Fødevarestyrelsen",
+   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-udeklareret-soja-i-oekologiske-haricots-verts",
+   "gtins": [
+    "5705830610416",
+    "5712874266349",
+    "5701232474526"
+   ]
+  },
+  {
+   "id": "es-aesan-es2026-763",
+   "country": "ES",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Sazonadores que contienen pimienta rosa",
+   "reason": "Posible presencia de semillas de Abrus precatorius",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Valencia, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius en sazonadores que contienen pimienta rosa de varias marcas y fechas de consumo preferente. Según la información disponible, la distribución inicial ha sido a casi todo el territorio nacional.",
+   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+   "url": "https://www.aesan.gob.es/alertas/2026_101"
+  },
+  {
+   "id": "eu-rasff-se-2026-11643",
+   "country": "SE",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Frozen beans",
+   "reason": "Soy allergen in frozen beans from Belgium",
+   "details": "allergen information - insufficient - faulty labelling or claims",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896336"
+  },
+  {
+   "id": "fr-rc-2026-12-0266",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Gummies 10 mg thc, parfums coca et ananas",
+   "brand": "Sans Marque, Vrac",
+   "reason": "Présence de thc (delta-9-tétrahydrocannabinol) : denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente.",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0267",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Gummies 30 mg thc, parfums fraise, myrtille et pomme",
+   "reason": "Non conformité des produits dù à un taux de thc trop élevé conduisant à un dépassement de la dose de référence aiguë en delta 9 thc.",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24500/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0276",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Saumon atlantique fume label rouge",
+   "brand": "Capitaine Cook",
+   "reason": "Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de listeria monocytogenes.",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24509/interne",
+   "gtins": [
+    "3250392269906"
+   ]
+  },
   {
    "id": "fr-rc-2026-12-0277",
    "country": "FR",
@@ -73,6 +270,23 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24514/interne"
   },
   {
+   "id": "fr-rc-2026-12-0288",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Chips croustillantes au sel de mer",
+   "brand": "Les Creations",
+   "reason": "Un contrôle à mis en évidence la présence de glycoalcaloïdes dans le produit.",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24521/interne",
+   "gtins": [
+    "3250393483561"
+   ]
+  },
+  {
    "id": "fr-rc-2026-12-0289",
    "country": "FR",
    "published": "2026-12-29",
@@ -88,6 +302,51 @@
    "gtins": [
     "3352430005290"
    ]
+  },
+  {
+   "id": "fr-rc-2026-12-0295",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Les haricots verts très fins bio surgelés 600g franprix",
+   "brand": "Franprix",
+   "reason": "Ce produit est susceptible de présenter un risque allergène (soja).",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24529/interne",
+   "gtins": [
+    "3263858400515"
+   ]
+  },
+  {
+   "id": "hr-hapih-33351",
+   "country": "HR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "JEENY’S – Manioka očišćena 454 g, Manioka smrznuta i očišćena 1 kg i Manioka ribana 454 g",
+   "reason": "povećane količine olova u sadržaju",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda Manioka očišćena 454 g (Cassava peeled JEENY’S 454 g), najbolje upotrijebiti do 24. 11. 2027. , Manioka smrznuta i očišćena 1 kg (Cassava peeled JEENY’S 1 kg), najbolje upotrijebiti do 24. 11. 2027. i Manioka ribana 454 g (Cassava grated JEENY’S 454 g), najbolje upotrijebiti do 24. 11. 2027., zbog povećane količine olova u sadržaju.",
+   "bestBefore": "24. 11. 2027",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-jeenys-manioka-ociscena-1kgmanioka-smrznuta-i-ociscena-1-kg-i-manioka-ribana-454g/"
+  },
+  {
+   "id": "hu-nebih-2879629443",
+   "country": "HU",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "other",
+   "name": "Shimonita márkájú zselés édesség, több ízben (őszibarack, szőlő, muskotályszőlő)",
+   "brand": "jú zselés édesség",
+   "reason": "A termékben nem engedélyezett adalékanyag jelenléte (fulladásveszély kockázata)",
+   "lots": "JP2641, JP2649",
+   "bestBefore": "23.02.2027, 22.03.2027",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező termékeket ne fogyasszák el! A termék fogyasztása fulladást okozhat gyermekeknél.",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879629443"
   },
   {
    "id": "lu-alva-2026-12-avertissement-gelee-de-shimonita-konjac-de-la-marque-oizumi",
@@ -369,23 +628,6 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24504/interne",
    "gtins": [
     "3030400013406"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-12-0272",
-   "country": "FR",
-   "published": "2026-12-28",
-   "category": "food",
-   "hazard": "label",
-   "name": "Fromage pour raclette nature chevre fumee tranche barquette 500g ls verdannet",
-   "brand": "Fromagerie Verdannet",
-   "reason": "Erreur d'étiquetage",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Ne plus consommer.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24505/interne",
-   "gtins": [
-    "13352430005297"
    ]
   },
   {
@@ -1797,6 +2039,46 @@
    "url": "https://www.aesan.gob.es/alertas/2026_95"
   },
   {
+   "id": "eu-rasff-bg-2026-11408",
+   "country": "BG",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Pomelo (pink)",
+   "reason": "Unapproved substance chlorpyrifos in Pomelo from China via the Netherlands",
+   "details": "chlorpyrifos - unauthorised substance - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893945",
+   "group": "rasff-2026-11408"
+  },
+  {
+   "id": "eu-rasff-it-2026-11370",
+   "country": "IT",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Aringhe sott'olio",
+   "reason": "Listeria monocytogenes in aringhe dalla Polonia // Listeria monocytogenes in herrings from Poland",
+   "details": "Listeria monocytogenes - pathogenic micro-organisms",
+   "action": "Official detention",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894515",
+   "group": "rasff-2026-11370"
+  },
+  {
+   "id": "eu-rasff-lt-2026-11408",
+   "country": "LT",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Pomelo (pink)",
+   "reason": "Unapproved substance chlorpyrifos in Pomelo from China via the Netherlands",
+   "details": "chlorpyrifos - unauthorised substance - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893945",
+   "group": "rasff-2026-11408"
+  },
+  {
    "id": "eu-rasff-lv-2026-11404",
    "country": "LV",
    "published": "2026-12-21",
@@ -1819,6 +2101,19 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894577",
    "group": "rasff-2026-11404"
+  },
+  {
+   "id": "eu-rasff-sk-2026-11370",
+   "country": "SK",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Aringhe sott'olio",
+   "reason": "Listeria monocytogenes in aringhe dalla Polonia // Listeria monocytogenes in herrings from Poland",
+   "details": "Listeria monocytogenes - pathogenic micro-organisms",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894515",
+   "group": "rasff-2026-11370"
   },
   {
    "id": "fr-rc-2026-12-0170",
@@ -3834,24 +4129,6 @@
    "action": "Ne plus consommer. Rapporter le produit au point de vente.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24383/interne"
-  },
-  {
-   "id": "fr-rc-2026-12-0156",
-   "country": "FR",
-   "published": "2026-12-11",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Auchan la cocina en espana tortilla chorizo 500g",
-   "brand": "Auchan",
-   "reason": "Suspicion de présence de clostridium botulinum",
-   "details": "Clostridium botulinum (agent responsable du botulisme)",
-   "action": "Ne plus consommer.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
-   "gtins": [
-    "3596710529575"
-   ],
-   "group": "gtin-3596710529575"
   },
   {
    "id": "hr-hapih-33229",
@@ -8779,75 +9056,6 @@
    "gtins": [
     "7340191175181"
    ]
-  },
-  {
-   "id": "dk-fvst-2026-okt-tilbagekald-for-hoejt-indhold-af-cadmium-i-hakket-chili",
-   "country": "DK",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Coop Hakket Chili (frossen)",
-   "reason": "Der er fundet et for højt indhold af cadmium i produktet",
-   "details": "Der er fundet et for højt indhold af cadmium i produktet. En sundhedsmæssig risiko kan derfor ikke udelukkes. Det afgørende er, at forbrugerne ikke har et højt indtag af cadmium igennem længere tid. Det er nemlig ikke det enkelte måltid, der er afgørende, men derimod indtag over længere tid. Forbrugerne vil derfor ikke opleve akutte symptomer. Cadmium ophobes i nyrerne og kan give nyreskader. Læs mere om tungmetaller i fødevarer: https://foedevarestyrelsen.dk/kost-og-foedevarer/foedevaresikkerhed/kemiske-stoffer-og-toksiner/miljoeforureninger-i-foedevarer/metaller-i-foedevarer Hvad skal du gøre som forbruger Har du produktet bør du kassere det eller levere det tilbage til butikken, hvor det er købt.",
-   "bestBefore": "31.05.2027, 30.09.2026",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-for-hoejt-indhold-af-cadmium-i-hakket-chili",
-   "gtins": [
-    "7340191134195"
-   ]
-  },
-  {
-   "id": "dk-fvst-2026-okt-tilbagekald-glasfragmenter-i-protein-budding",
-   "country": "DK",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "other",
-   "name": "Glasfragmenter i Protein budding",
-   "reason": "På grund af en fejl på tappeanlæg er der risiko for små fragmenter af glas i produktet",
-   "details": "Arla Protein Pudding Chokolade 6 x 200 g Varenummer: 608332 Bedst før-datoer: 11.01.2027; 18.01.2027; 20.01.2027; 06.02.2027; Arla Protein Pudding Karamel 6 x 200 g Varenummer: 608339 Bedst før-datoer: 23.01.2027; 02.02.2027",
-   "action": "Fødevarestyrelsen råder forbrugerne til at levere produktet tilbage til butikken, hvor det er købt eller at kassere det. Hvis du har spørgsmål til symptomer, skal du kontakte egen læge eller vagtlægen.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-glasfragmenter-i-protein-budding"
-  },
-  {
-   "id": "dk-fvst-2026-okt-tilbagekald-ikke-deklareret-aspartam-i-energidrik",
-   "country": "DK",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "label",
-   "name": "Faxe Kondi Booster Energi 50 cl dåse",
-   "reason": "Produktet indeholder aspartam som følge af en fejl under produktionen",
-   "details": "Produktet indeholder aspartam som følge af en fejl under produktionen. Aspartam er lovligt at anvende i fødevarer, når det fremgår af ingredienslisten og mærkningen på produktet. Da aspartam ikke er deklareret på det berørte produkt, tilbagekaldes produktet af særligt hensyn til personer med Føllings sygdom, for hvem indtagelse af aspartam kan udgøre en sundhedsrisiko.",
-   "action": "Er du overfølsom over for sødestoffet aspartam, frarådes du at indtage produktet. . Du kan levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-ikke-deklareret-aspartam-i-energidrik"
-  },
-  {
-   "id": "dk-fvst-2026-okt-tilbagekald-risiko-for-skadedyrskontaminering-af-broedprodukter",
-   "country": "DK",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Samtlige produkter fra Frejas Fællesbageri produceret inden for de seneste 3 måneder",
-   "reason": "Der er manglende skadedyrssikring af produktions- og lagerlokaler og konstateret mange gnaverekskrementer i lokalerne",
-   "details": "Der er manglende skadedyrssikring af produktions- og lagerlokaler og konstateret mange gnaverekskrementer i lokalerne. Skadedyrskontamineringen betyder, at produkterne vurderes at være farlige. Virksomheden er ikke registreret hos Fødevarestyrelsen og som følge af virksomhedens manglende sporbarhed kan der ikke redegøres for oprindelsen for virksomhedens råvarer.",
-   "action": "Fødevarestyrelsen råder forbrugerne til at levere produkterne tilbage til butikken, hvor det er købt, eller at kassere det.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/tilbagekald-risiko-for-skadedyrskontaminering-af-broedprodukter"
-  },
-  {
-   "id": "dk-fvst-2026-okt-udeklareret-aeg-i-ispinde",
-   "country": "DK",
-   "published": "2026-10-30",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Kramers Wonderful White & Sweet Strawberry",
-   "reason": "Der er gennem en analyse foretaget hos FB Foods leverandør, påvist ikke-deklareret æg i produktet (>70 mg/kg)",
-   "details": "Der er gennem en analyse foretaget hos FB Foods leverandør, påvist ikke-deklareret æg i produktet (>70 mg/kg). Da produktet indeholder den allergene ingrediens æg, uden at dette fremgår af mærkningen, er der risiko for at forbrugere med allergi eller overfølsomhed over for æg kan risikere en allergisk reaktion ved indtagelse af produktet.",
-   "lots": "20280422/20280422",
-   "action": "Har du allergi eller overfølsomhed over for æg bør du ikke spise produkterne. Produkterne bør kasseres eller returneres til virksomheden. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/okt/udeklareret-aeg-i-ispinde"
   },
   {
    "id": "hr-hapih-32717",

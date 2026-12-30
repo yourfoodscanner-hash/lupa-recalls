@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "ES",
  "recalls": [
+  {
+   "id": "es-aesan-es2026-763",
+   "country": "ES",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Sazonadores que contienen pimienta rosa",
+   "reason": "Posible presencia de semillas de Abrus precatorius",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Valencia, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius en sazonadores que contienen pimienta rosa de varias marcas y fechas de consumo preferente. Según la información disponible, la distribución inicial ha sido a casi todo el territorio nacional.",
+   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+   "url": "https://www.aesan.gob.es/alertas/2026_101"
+  },
   {
    "id": "es-aesan-es2026-769",
    "country": "ES",

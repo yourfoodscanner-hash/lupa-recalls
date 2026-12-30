@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-0bnnlqn",
+   "country": "US",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Suspiros Cakes Variety of cake products",
+   "reason": "Potential to be contaminated with Listeria monocytogenes",
+   "details": "Novacab S.A.P.I. de C.V.. Novacab S.A.P.I. de C.V. of Nogales, Sonora, Mexico is expanding its previously announced recall (originally issued on December 3, 2026) of multiple cake products to include two additional lot codes: L12086 and L12096, because the products have the potential to be contaminated with Listeria monocytogenes , an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Although healthy individuals may suffer only short-term symptoms such as high fever, severe headache, stiffness, nausea, abdominal pain, and diarrhea, Listeria infection can cause miscarriages and stillbirths among pregnant women.",
+   "lots": "L12086, L12096, L11186, L11196, L11206, L11216, L11236, and L11246",
+   "action": "Consumers who have purchased any of the affected cakes bearing Lot Codes L12086 and L12096 (as well as the previously recalled Lot Codes L11186, L11196, L11206, L11216, L11236, and L11246) should not consume them.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-possible-health-risk"
+  },
   {
    "id": "us-fda-south-asian-food-inc-issues-alert-uneviscerated-dry-silver-pomfret",
    "country": "US",
@@ -930,6 +944,20 @@
    "details": "Shanghai Sanniu Food Co., Ltd (Shanghai). FDA Class I. Product was distributed to 14 US importers located in California, Illinois, Massachusetts, and New York.",
    "source": "U.S. Food and Drug Administration (FDA)",
    "url": "https://api.fda.gov/food/enforcement.json?search=event_id:100345&limit=100"
+  },
+  {
+   "id": "us-fda-99938",
+   "country": "US",
+   "published": "2026-11-25",
+   "category": "supplement",
+   "hazard": "other",
+   "name": "a.) niwali Tejocote Capsules 90 Count, Herbal Supplement",
+   "reason": "Products appear to contain toxic yellow oleander",
+   "details": "GLOBAL MIX INC. (Maspeth, NY). FDA Class I. Unknown at this time.",
+   "lots": "RM500925, RM400925",
+   "bestBefore": "03/03/2028",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://api.fda.gov/food/enforcement.json?search=event_id:99938&limit=100"
   },
   {
    "id": "us-fda-prime-food-processing-llc-issues-safety-warning-regarding-two-une-0c8xsj9",

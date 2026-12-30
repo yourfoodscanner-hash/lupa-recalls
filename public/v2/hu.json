@@ -1,8 +1,23 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "HU",
  "recalls": [
+  {
+   "id": "hu-nebih-2879629443",
+   "country": "HU",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "other",
+   "name": "Shimonita márkájú zselés édesség, több ízben (őszibarack, szőlő, muskotályszőlő)",
+   "brand": "jú zselés édesség",
+   "reason": "A termékben nem engedélyezett adalékanyag jelenléte (fulladásveszély kockázata)",
+   "lots": "JP2641, JP2649",
+   "bestBefore": "23.02.2027, 22.03.2027",
+   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező termékeket ne fogyasszák el! A termék fogyasztása fulladást okozhat gyermekeknél.",
+   "source": "Nébih",
+   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879629443"
+  },
   {
    "id": "hu-nebih-2879622902",
    "country": "HU",

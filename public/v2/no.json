@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "NO",
  "recalls": [
+  {
+   "id": "no-mattilsynet-hel-rosepepper-og-blanding-med-hel-rosepepper-tilbakekall-1t4imyl",
+   "country": "NO",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "other",
+   "name": "Hel rosépepper og Pepperblanding med hel rosépepper",
+   "reason": "Mulig forurensning med giftige frø",
+   "details": "Foodtrade AS og Carl Heftye ANS. Importør Foodtrade AS og butikken Carl Heftye tilbakekaller et parti hel rosépepper med opprinnelse Brasil. Årsaken er fare for at produktet kan være forurenset med svært giftige abrusfrø ( Abrus precatorius ).",
+   "action": "Forbrukere som har kjøpt denne rosépepperen, må ikke bruke den.",
+   "source": "Mattilsynet",
+   "url": "https://www.mattilsynet.no/tilbakekallinger/hel-rosepepper-og-blanding-med-hel-rosepepper-tilbakekalles-pa-grunn-av-mulig-forurensning-med-giftige-fro"
+  },
   {
    "id": "no-mattilsynet-orkla-kaller-tilbake-nidar-smorbukk-sjokoladeplate-grunne-0e8ip5h",
    "country": "NO",

@@ -1,8 +1,115 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0156",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Auchan la cocina en espana tortilla chorizo 500g",
+   "brand": "Auchan",
+   "reason": "Suspicion de présence de clostridium botulinum",
+   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24527/interne",
+   "gtins": [
+    "3596710529575"
+   ],
+   "group": "gtin-3596710529575"
+  },
+  {
+   "id": "fr-rc-2026-12-0286",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Godiveaux de porc",
+   "brand": "Gaec du Serre de Courpatas",
+   "reason": "Présence de salmonelle",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24519/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0291",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Salade de harengs",
+   "brand": "Saint Nicolas Gourmet",
+   "reason": "Listeria",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24524/interne",
+   "gtins": [
+    "3700502001013"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0296",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "other",
+   "name": "Terrines",
+   "brand": "Les Gourmets du Perche",
+   "reason": "Stérilisation en l'absence d'un enregistrement de précision de température",
+   "details": "Autre risque",
+   "action": "Rapporter le produit au point de vente. Contacter le point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24530/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0266",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Gummies 10 mg thc, parfums coca et ananas",
+   "brand": "Sans Marque, Vrac",
+   "reason": "Présence de thc (delta-9-tétrahydrocannabinol) : denrée alimentaire contenant des cannabinoïdes, non autorisée à la vente.",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24499/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0267",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Gummies 30 mg thc, parfums fraise, myrtille et pomme",
+   "reason": "Non conformité des produits dù à un taux de thc trop élevé conduisant à un dépassement de la dose de référence aiguë en delta 9 thc.",
+   "details": "Présence de substance interdite",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24500/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0276",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Saumon atlantique fume label rouge",
+   "brand": "Capitaine Cook",
+   "reason": "Un contrôle microbiologique a mis en évidence, dans ce produit, la présence de listeria monocytogenes.",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24509/interne",
+   "gtins": [
+    "3250392269906"
+   ]
+  },
   {
    "id": "fr-rc-2026-12-0277",
    "country": "FR",
@@ -74,6 +181,23 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24514/interne"
   },
   {
+   "id": "fr-rc-2026-12-0288",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Chips croustillantes au sel de mer",
+   "brand": "Les Creations",
+   "reason": "Un contrôle à mis en évidence la présence de glycoalcaloïdes dans le produit.",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24521/interne",
+   "gtins": [
+    "3250393483561"
+   ]
+  },
+  {
    "id": "fr-rc-2026-12-0289",
    "country": "FR",
    "published": "2026-12-29",
@@ -88,6 +212,23 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24522/interne",
    "gtins": [
     "3352430005290"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0295",
+   "country": "FR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Les haricots verts très fins bio surgelés 600g franprix",
+   "brand": "Franprix",
+   "reason": "Ce produit est susceptible de présenter un risque allergène (soja).",
+   "details": "Substances allergisantes non déclarées",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24529/interne",
+   "gtins": [
+    "3263858400515"
    ]
   },
   {
@@ -210,23 +351,6 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24504/interne",
    "gtins": [
     "3030400013406"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-12-0272",
-   "country": "FR",
-   "published": "2026-12-28",
-   "category": "food",
-   "hazard": "label",
-   "name": "Fromage pour raclette nature chevre fumee tranche barquette 500g ls verdannet",
-   "brand": "Fromagerie Verdannet",
-   "reason": "Erreur d'étiquetage",
-   "details": "Substances allergisantes non déclarées",
-   "action": "Ne plus consommer.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24505/interne",
-   "gtins": [
-    "13352430005297"
    ]
   },
   {
@@ -1362,24 +1486,6 @@
    "action": "Ne plus consommer. Rapporter le produit au point de vente.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24383/interne"
-  },
-  {
-   "id": "fr-rc-2026-12-0156",
-   "country": "FR",
-   "published": "2026-12-11",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Auchan la cocina en espana tortilla chorizo 500g",
-   "brand": "Auchan",
-   "reason": "Suspicion de présence de clostridium botulinum",
-   "details": "Clostridium botulinum (agent responsable du botulisme)",
-   "action": "Ne plus consommer.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24388/interne",
-   "gtins": [
-    "3596710529575"
-   ],
-   "group": "gtin-3596710529575"
   },
   {
    "id": "fr-rc-2026-12-0115",

@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "HR",
  "recalls": [
+  {
+   "id": "hr-hapih-33351",
+   "country": "HR",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "JEENY’S – Manioka očišćena 454 g, Manioka smrznuta i očišćena 1 kg i Manioka ribana 454 g",
+   "reason": "povećane količine olova u sadržaju",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda Manioka očišćena 454 g (Cassava peeled JEENY’S 454 g), najbolje upotrijebiti do 24. 11. 2027. , Manioka smrznuta i očišćena 1 kg (Cassava peeled JEENY’S 1 kg), najbolje upotrijebiti do 24. 11. 2027. i Manioka ribana 454 g (Cassava grated JEENY’S 454 g), najbolje upotrijebiti do 24. 11. 2027., zbog povećane količine olova u sadržaju.",
+   "bestBefore": "24. 11. 2027",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-jeenys-manioka-ociscena-1kgmanioka-smrznuta-i-ociscena-1-kg-i-manioka-ribana-454g/"
+  },
   {
    "id": "hr-hapih-33319",
    "country": "HR",

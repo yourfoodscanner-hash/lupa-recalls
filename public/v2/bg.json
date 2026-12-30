@@ -1,8 +1,21 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "BG",
  "recalls": [
+  {
+   "id": "eu-rasff-bg-2026-11408",
+   "country": "BG",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Pomelo (pink)",
+   "reason": "Unapproved substance chlorpyrifos in Pomelo from China via the Netherlands",
+   "details": "chlorpyrifos - unauthorised substance - pesticide residues",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/893945",
+   "group": "rasff-2026-11408"
+  },
   {
    "id": "eu-rasff-bg-2026-11290",
    "country": "BG",

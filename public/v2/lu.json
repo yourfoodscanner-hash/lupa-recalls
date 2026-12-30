@@ -1,8 +1,40 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "LU",
  "recalls": [
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-bio-haricots-verts-tres-fins-de-1ai071g",
+   "country": "LU",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "BIO Haricots verts très fins",
+   "brand": "BONI BIO",
+   "reason": "Présence possible de l'allergène soja",
+   "details": "Période de vente : 07/10/2026 - 29/12/2026. Vente confirmée au Luxembourg par: Colruyt. Une vente par d'autres exploitants ne peut être exclue.",
+   "lots": "266251",
+   "bestBefore": "08/09/2028",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/12/avertissement-allergene-bio-haricots-verts-tres-fins-de-la-marque-boni-bio.html"
+  },
+  {
+   "id": "lu-alva-2026-12-avertissement-allergene-haricots-verts-de-la-marque-delhaize",
+   "country": "LU",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Haricots verts extra fins, BIO Haricots entiers",
+   "reason": "Présence possible de l'allergène soja",
+   "details": "Période de vente : 26/10/2026 - 29/12/2026 ; 18/09/2026 - 29/12/2026. Vente confirmée au Luxembourg par: Delhaize",
+   "bestBefore": "12/10/2028 ; 13/10/2028 ; 14/10/2028, 09/09/2028 ; 10/09/2028",
+   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
+   "url": "https://securite-alimentaire.public.lu/fr/actualites/Avertissementsallergenes/2026/12/avertissement-allergene-haricots-verts-de-la-marque-delhaize.html",
+   "gtins": [
+    "5400111270814",
+    "5400111270791"
+   ]
+  },
   {
    "id": "lu-alva-2026-12-avertissement-gelee-de-shimonita-konjac-de-la-marque-oizumi",
    "country": "LU",

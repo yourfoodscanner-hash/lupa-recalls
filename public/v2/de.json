@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "DE",
  "recalls": [
+  {
+   "id": "de-lmw-261229-18-bw-seko-heringsfilets",
+   "country": "DE",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Seko Heringsfilets nach Matjesart, 250 Gramm",
+   "reason": "Krankheitserreger",
+   "details": "Grund des Rückrufs ist eine Kontamination mit Listerien.",
+   "bestBefore": "Mindesthaltbarkeitsdatum: 21.02.2027",
+   "action": "Hinweis des Unternehmens: Sollte die genannte Charge dennoch verzehrt worden sein, empfehlen wir Ihnen einen Arzt zu kontaktieren. Sie können die betroffene Ware im jeweiligen Markt zurückgeben und bekommen den Kaufpreis erstattet.",
+   "source": "lebensmittelwarnung.de",
+   "url": "https://www.lebensmittelwarnung.de/___lebensmittelwarnung.de/Meldungen/2026/12_Dezember/261229_18_BW_Seko_Heringsfilets/261229_18_BW_Seko_Heringsfilets.html"
+  },
   {
    "id": "de-lmw-261228-17-hb-ja-backfisch-staebchen",
    "country": "DE",

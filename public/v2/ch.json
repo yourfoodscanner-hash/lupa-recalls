@@ -1,8 +1,20 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "CH",
  "recalls": [
+  {
+   "id": "ch-recallswiss-1229",
+   "country": "CH",
+   "published": "2026-12-29",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Pouletspiessli Oriental",
+   "reason": "Nachweis von Salmonellen",
+   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Migros das Produkt «Pouletspiessli Oriental» wegen Nachweis von Salmonellen zurück.",
+   "source": "RecallSwiss / BLV",
+   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1229"
+  },
   {
    "id": "ch-recallswiss-1226",
    "country": "CH",

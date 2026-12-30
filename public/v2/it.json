@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-29T10:49:32Z",
+ "generated": "2026-12-30T10:37:29Z",
  "country": "IT",
  "recalls": [
   {
@@ -77,6 +77,20 @@
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894973",
    "group": "rasff-2026-11459"
+  },
+  {
+   "id": "eu-rasff-it-2026-11370",
+   "country": "IT",
+   "published": "2026-12-21",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Aringhe sott'olio",
+   "reason": "Listeria monocytogenes in aringhe dalla Polonia // Listeria monocytogenes in herrings from Poland",
+   "details": "Listeria monocytogenes - pathogenic micro-organisms",
+   "action": "Official detention",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/894515",
+   "group": "rasff-2026-11370"
   },
   {
    "id": "eu-rasff-it-2026-11272",
