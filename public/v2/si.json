@@ -1,8 +1,37 @@
 {
  "version": 2,
- "generated": "2026-12-30T10:37:29Z",
+ "generated": "2026-12-31T10:41:14Z",
  "country": "SI",
  "recalls": [
+  {
+   "id": "si-gov-fileji-slanika-v-repicnem-olju",
+   "country": "SI",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Fileji slanika v repičnem olju",
+   "brand": "/ trgovsko ime: Seko S.A",
+   "reason": "Prisotnost bakterije Listera monocytogenes",
+   "bestBefore": "21.2.2027",
+   "action": "Potrošnikom svetujemo, da živilo ne uživajo in ga vrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/fileji-slanika-v-repicnem-olju/",
+   "gtins": [
+    "5902353020931"
+   ]
+  },
+  {
+   "id": "si-gov-gumijasti-bonboni-v-skatlici-disney-princesk",
+   "country": "SI",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Gumijasti bonboni v škatlici Disney princesk",
+   "reason": "Navedba nedovoljenega aditiva (E 171) na deklaraciji",
+   "action": "Potrošnikom svetujemo, da izdelka ne zaužijejo, temveč ga vrnejo na mesto nakupa. Živilo se je tržilo v maloprodajni enoti Thai Asia Shop.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/gumijasti-bonboni-v-skatlici-disney-princesk/"
+  },
   {
    "id": "si-gov-pinjole-5",
    "country": "SI",
@@ -1556,19 +1585,6 @@
    "action": "Živilo ne predstavlja tveganja.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/zelena-gomolj/"
-  },
-  {
-   "id": "si-gov-cesnje",
-   "country": "SI",
-   "published": "2026-07-03",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Češnje",
-   "reason": "Presežena mejna vrednost pesticida dimetoata",
-   "lots": "L 23-06",
-   "action": "Češnje so bile distribuirana v poslovalnice 09.06.2026 in niso več v prodaji. V primeru, da imajo potrošniki češnje še doma, naj jih ne zaužijejo, temveč zavržejo",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/cesnje/"
   }
  ]
 }

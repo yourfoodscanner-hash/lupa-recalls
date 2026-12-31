@@ -1,8 +1,42 @@
 {
  "version": 2,
- "generated": "2026-12-30T10:37:29Z",
+ "generated": "2026-12-31T10:41:14Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0294",
+   "country": "FR",
+   "published": "2026-12-31",
+   "category": "cosmetic",
+   "hazard": "microbe",
+   "name": "Lingettes bébé u tout petits bio x72",
+   "brand": "U Tout Petits Bio",
+   "reason": "Non conformite microbiologique",
+   "details": "Risque microbiologique",
+   "action": "Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24538/interne",
+   "gtins": [
+    "3256227109355"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0302",
+   "country": "FR",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Samoussa poulet",
+   "brand": "Hoa Nam",
+   "reason": "Détection salmonella",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24537/interne",
+   "gtins": [
+    "3474930707167"
+   ]
+  },
   {
    "id": "fr-rc-2026-12-0156",
    "country": "FR",
@@ -11,11 +45,11 @@
    "hazard": "microbe",
    "name": "Auchan la cocina en espana tortilla chorizo 500g",
    "brand": "Auchan",
-   "reason": "Suspicion de présence de clostridium botulinum",
+   "reason": "Présence de clostridium botulinum",
    "details": "Clostridium botulinum (agent responsable du botulisme)",
    "action": "Ne plus consommer.",
    "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24527/interne",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24535/interne",
    "gtins": [
     "3596710529575"
    ],
@@ -65,6 +99,37 @@
    "action": "Rapporter le produit au point de vente. Contacter le point de vente.",
    "source": "RappelConso",
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24530/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0299",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Soupes de poisson artisanale 890g",
+   "brand": "La Fabrique Chez Vincent",
+   "reason": "Défaut de traitement thermique (risque de développement de micro-organismes)",
+   "details": "Bacillus cereus. Clostridium botulinum (agent responsable du botulisme). Escherichia coli. Listeria monocytogenes (agent responsable de la listériose). Salmonella spp (agent responsable de la salmonellose). Staphylococcus aureus (agent responsable d'intoxination staphylococcique)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24533/interne",
+   "gtins": [
+    "3770004029129"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0300",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "other",
+   "name": "Civet de biche",
+   "brand": "Maison Ginisty",
+   "reason": "Vs insuffisante",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24534/interne"
   },
   {
    "id": "fr-rc-2026-12-0266",

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-30T10:37:29Z",
+ "generated": "2026-12-31T10:41:14Z",
  "country": "IT",
  "recalls": [
   {
@@ -226,19 +226,6 @@
    "reason": "Foreign objects (glass fragments) in olive oil from Italy",
    "source": "RASFF – European Commission",
    "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/891130"
-  },
-  {
-   "id": "eu-rasff-it-2026-10633",
-   "country": "IT",
-   "published": "2026-11-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Stick di salame//salami sticks",
-   "reason": "Presenza Listeria monocytogenes in Stick di salame/// Presence of Listeria monocytogenes in salami sticks",
-   "details": "Listeria monocytogenes - pathogenic micro-organisms",
-   "action": "Informing authorities, recall from consumer, withdrawal from recipient(s)",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890243"
   }
  ]
 }

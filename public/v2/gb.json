@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-30T10:37:29Z",
+ "generated": "2026-12-31T10:41:14Z",
  "country": "GB",
  "recalls": [
+  {
+   "id": "gb-fsa-aa-64-2026",
+   "country": "GB",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Caramel Bonbons",
+   "reason": "Undeclared nuts and peanuts",
+   "details": "La Chocolatrice. Caramel Bonbons Box of 12 chocolates. Almonds (nuts), Hazelnuts (nuts), Pistachios (nuts) and Peanuts This product contains almonds (nuts), hazelnuts (nuts), pistachios (nuts) and peanuts making it a possible health risk for anyone with an allergy to almonds (nuts), hazelnuts (nuts), pistachios (nuts) and peanuts",
+   "bestBefore": "01 April 2027",
+   "action": "If you have bought the above product and have an allergy to almonds, hazelnuts, peanuts and pistachios, do not eat it. Instead, please contact La Chocolatrice at info@lachoc.co.uk for a full refund.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-aa-64-2026"
+  },
   {
    "id": "gb-fsa-aa-63-2026",
    "country": "GB",

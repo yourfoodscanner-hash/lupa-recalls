@@ -1,7 +1,67 @@
 {
  "version": 1,
- "generated": "2026-12-30T10:37:29Z",
+ "generated": "2026-12-31T10:41:14Z",
  "recalls": [
+  {
+   "id": "fr-rc-2026-12-0294",
+   "country": "FR",
+   "published": "2026-12-31",
+   "category": "cosmetic",
+   "hazard": "microbe",
+   "name": "Lingettes bébé u tout petits bio x72",
+   "brand": "U Tout Petits Bio",
+   "reason": "Non conformite microbiologique",
+   "details": "Risque microbiologique",
+   "action": "Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24538/interne",
+   "gtins": [
+    "3256227109355"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0302",
+   "country": "FR",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Samoussa poulet",
+   "brand": "Hoa Nam",
+   "reason": "Détection salmonella",
+   "details": "Salmonella spp (agent responsable de la salmonellose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24537/interne",
+   "gtins": [
+    "3474930707167"
+   ]
+  },
+  {
+   "id": "es-aesan-es2026-774",
+   "country": "ES",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Sazonadores que contienen pimienta rosa",
+   "reason": "Posible presencia de semillas de Abrus precatorius",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Valencia, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius en sazonadores que contienen pimienta rosa de la marca The Saffron Company JJ. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Canarias, Cataluña, Comunidat Valenciana y Región de Murcia, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
+   "action": "Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+   "url": "https://www.aesan.gob.es/alertas/2026_102"
+  },
+  {
+   "id": "es-aesan-es2026-777",
+   "country": "ES",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Sazonadores que contienen pimienta rosa",
+   "reason": "Posible presencia de semillas de Abrus precatorius",
+   "details": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Valencia, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius en sazonadores que contienen pimienta rosa de la marca Salsafran Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos. Según la información disponible, la distribución inicial ha sido a las comunidades autónomas de Andalucía, Valencia, Castilla-La Mancha, Extremadura, Aragón, La Rioja, Murcia, Cataluña, Madrid, y Galicia, si bien no es descartable que puedan existir redistribuciones a otras comunidades autónomas.",
+   "action": "La Agencia Española de Seguridad Alimentaria y Nutrición (AESAN) ha sido informada por la Comunidad Autónoma de Valencia, a través del Sistema Coordinado de Intercambio Rápido de Información (SCIRI), de la posible presencia de semillas de Abrus precatorius en sazonadores que contienen pimienta rosa de la marca Salsafran Se recomienda a las personas que tengan en su domicilio los productos incluidos en esta alerta se abstengan de consumirlos.",
+   "source": "Agencia Española de Seguridad Alimentaria y Nutrición (AESAN)",
+   "url": "https://www.aesan.gob.es/alertas/2026_103"
+  },
   {
    "id": "fr-rc-2026-12-0156",
    "country": "FR",
@@ -10,11 +70,11 @@
    "hazard": "microbe",
    "name": "Auchan la cocina en espana tortilla chorizo 500g",
    "brand": "Auchan",
-   "reason": "Suspicion de présence de clostridium botulinum",
+   "reason": "Présence de clostridium botulinum",
    "details": "Clostridium botulinum (agent responsable du botulisme)",
    "action": "Ne plus consommer.",
    "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24527/interne",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24535/interne",
    "gtins": [
     "3596710529575"
    ],
@@ -66,6 +126,37 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24530/interne"
   },
   {
+   "id": "fr-rc-2026-12-0299",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "toxin",
+   "name": "Soupes de poisson artisanale 890g",
+   "brand": "La Fabrique Chez Vincent",
+   "reason": "Défaut de traitement thermique (risque de développement de micro-organismes)",
+   "details": "Bacillus cereus. Clostridium botulinum (agent responsable du botulisme). Escherichia coli. Listeria monocytogenes (agent responsable de la listériose). Salmonella spp (agent responsable de la salmonellose). Staphylococcus aureus (agent responsable d'intoxination staphylococcique)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Contacter le point de vente. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24533/interne",
+   "gtins": [
+    "3770004029129"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0300",
+   "country": "FR",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "other",
+   "name": "Civet de biche",
+   "brand": "Maison Ginisty",
+   "reason": "Vs insuffisante",
+   "details": "Défaut de fabrication, défaut d'étanchéité (ex: micro fuites, thermoscellage défectueux) ou anomalies de conditionnement",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24534/interne"
+  },
+  {
    "id": "lu-alva-2026-12-avertissement-allergene-bio-haricots-verts-tres-fins-de-1ai071g",
    "country": "LU",
    "published": "2026-12-30",
@@ -96,6 +187,35 @@
     "5400111270814",
     "5400111270791"
    ]
+  },
+  {
+   "id": "si-gov-fileji-slanika-v-repicnem-olju",
+   "country": "SI",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Fileji slanika v repičnem olju",
+   "brand": "/ trgovsko ime: Seko S.A",
+   "reason": "Prisotnost bakterije Listera monocytogenes",
+   "bestBefore": "21.2.2027",
+   "action": "Potrošnikom svetujemo, da živilo ne uživajo in ga vrnejo na mesto nakupa.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/fileji-slanika-v-repicnem-olju/",
+   "gtins": [
+    "5902353020931"
+   ]
+  },
+  {
+   "id": "si-gov-gumijasti-bonboni-v-skatlici-disney-princesk",
+   "country": "SI",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Gumijasti bonboni v škatlici Disney princesk",
+   "reason": "Navedba nedovoljenega aditiva (E 171) na deklaraciji",
+   "action": "Potrošnikom svetujemo, da izdelka ne zaužijejo, temveč ga vrnejo na mesto nakupa. Živilo se je tržilo v maloprodajni enoti Thai Asia Shop.",
+   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
+   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/gumijasti-bonboni-v-skatlici-disney-princesk/"
   },
   {
    "id": "de-lmw-261229-18-bw-seko-heringsfilets",
@@ -6130,32 +6250,6 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-filet-poulet-de-la-marque-emo-cobolux.html"
   },
   {
-   "id": "eu-rasff-it-2026-10633",
-   "country": "IT",
-   "published": "2026-11-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Stick di salame//salami sticks",
-   "reason": "Presenza Listeria monocytogenes in Stick di salame/// Presence of Listeria monocytogenes in salami sticks",
-   "details": "Listeria monocytogenes - pathogenic micro-organisms",
-   "action": "Informing authorities, recall from consumer, withdrawal from recipient(s)",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890243"
-  },
-  {
-   "id": "eu-rasff-mt-2026-10633",
-   "country": "MT",
-   "published": "2026-11-30",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Stick di salame//salami sticks",
-   "reason": "Presenza Listeria monocytogenes in Stick di salame/// Presence of Listeria monocytogenes in salami sticks",
-   "details": "Listeria monocytogenes - pathogenic micro-organisms",
-   "action": "Public warning - press release",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890243"
-  },
-  {
    "id": "fr-rc-2026-11-0131",
    "country": "FR",
    "published": "2026-11-30",
@@ -10384,19 +10478,6 @@
    "action": "Živilo ne predstavlja tveganja.",
    "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
    "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/zelena-gomolj/"
-  },
-  {
-   "id": "si-gov-cesnje",
-   "country": "SI",
-   "published": "2026-07-03",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Češnje",
-   "reason": "Presežena mejna vrednost pesticida dimetoata",
-   "lots": "L 23-06",
-   "action": "Češnje so bile distribuirana v poslovalnice 09.06.2026 in niso več v prodaji. V primeru, da imajo potrošniki češnje še doma, naj jih ne zaužijejo, temveč zavržejo",
-   "source": "Uprava za varno hrano, veterinarstvo in varstvo rastlin",
-   "url": "https://www.gov.si/podrocja/podjetnistvo-in-gospodarstvo/varstvo-potrosnikov-in-konkurence/nevarni-in-neskladni-izdelki/cesnje/"
   }
  ]
 }

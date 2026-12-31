@@ -1,8 +1,40 @@
 {
  "version": 2,
- "generated": "2026-12-30T10:37:29Z",
+ "generated": "2026-12-31T10:41:14Z",
  "country": "US",
  "recalls": [
+  {
+   "id": "us-fda-original-sandwich-king-issues-voluntary-recall-due-undeclared-ses-0drugyi",
+   "country": "US",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "The Original Sandwich King Sandwiches",
+   "reason": "Due to undeclared sesame and egg allergens",
+   "details": "The Jorgy Group LLC. Chagrin Falls, Ohio (December 28, 2026) – The Original Sandwich King is voluntarily recalling its wholesale subs and sandwiches, sold individually, due to undeclared sesame and egg allergens. This recall has been initiated because the ingredient labels did not state the sesame in the sub rolls or the egg in the brioche buns.",
+   "action": "Customers with a sesame or egg allergy who purchased these products should dispose of them or return them to the place of purchase.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/original-sandwich-king-issues-voluntary-recall-due-undeclared-sesame-and-egg-allergens"
+  },
+  {
+   "id": "us-fda-robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-compa-1n4wxph",
+   "country": "US",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Point Reyes Farmstead Cheese Co. Soft-Ripened Cheese",
+   "reason": "Potential to be contaminated with Listeria monocytogenes",
+   "details": "Robert Giacomini Dairy, Inc.. Robert Giacomini Dairy, Inc. dba Point Reyes Farmstead Cheese Company , of Petaluma, California , is recalling all soft-ripened cheese products still within shelf-life , because the products have the potential to be contaminated with Listeria monocytogenes , an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Although healthy individuals may suffer only short-term symptoms such as high fever, severe headache, stiffness, nausea, abdominal pain and diarrhea, Listeria infection can cause miscarriages and stillbirths among pregnant women.",
+   "bestBefore": "12/31/26, 12/30/26, 12/12/26",
+   "action": "Consumers who have the recalled products should immediately return them to the point of purchase for a refund or discard and should not consume or serve the products.",
+   "source": "U.S. Food and Drug Administration (FDA)",
+   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/robert-giacomini-dairy-inc-dba-point-reyes-farmstead-cheese-company-voluntarily-recalls-soft-ripened",
+   "gtins": [
+    "827615001303",
+    "827615001518",
+    "827615000962"
+   ]
+  },
   {
    "id": "us-fda-novacab-sapi-de-cv-expands-recalls-multiple-cake-products-because-0bnnlqn",
    "country": "US",
