@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-31T10:41:14Z",
+ "generated": "2027-01-01T10:56:20Z",
  "country": "FR",
  "recalls": [
   {
@@ -38,22 +38,48 @@
    ]
   },
   {
-   "id": "fr-rc-2026-12-0156",
+   "id": "fr-rc-2026-12-0304",
    "country": "FR",
-   "published": "2026-12-30",
+   "published": "2026-12-31",
    "category": "food",
    "hazard": "microbe",
-   "name": "Auchan la cocina en espana tortilla chorizo 500g",
-   "brand": "Auchan",
-   "reason": "Présence de clostridium botulinum",
-   "details": "Clostridium botulinum (agent responsable du botulisme)",
+   "name": "Filety sledziowe",
+   "brand": "Seko",
+   "reason": "Présence de listeria",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0308",
+   "country": "FR",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "label",
+   "name": "Huître de normandie igp n°4 (1,5kg)",
+   "reason": "Date limite de consommation (dlc) erronée. la date sur l'emballage est trop longue.¤",
+   "details": "Anomalie d'étiquetage",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24544/interne",
+   "gtins": [
+    "3700096607462"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0311",
+   "country": "FR",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Saint-nectaire laitier",
+   "brand": "Nos Regions Ont du Talent",
+   "reason": "Listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
    "action": "Ne plus consommer.",
    "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24535/interne",
-   "gtins": [
-    "3596710529575"
-   ],
-   "group": "gtin-3596710529575"
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24547/interne"
   },
   {
    "id": "fr-rc-2026-12-0286",
@@ -3868,119 +3894,6 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24102/interne",
    "gtins": [
     "4056489728153"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-09-0105",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "cosmetic",
-   "hazard": "other",
-   "name": "Dépile argile",
-   "brand": "Dépile Argile",
-   "reason": "Non conformité reglementaire",
-   "details": "Brûlures",
-   "action": "Ne plus utiliser le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23479/interne",
-   "gtins": [
-    "3700873745011"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0097",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Reblochon de savoie",
-   "brand": "Schmidhauser",
-   "reason": "Présence possible de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24090/interne",
-   "gtins": [
-    "3365670000826",
-    "3365672012810"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0101",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Bûche / bûchette roulée pralinée vanille et bûchette rocher chocolat praliné",
-   "reason": "Risque physique : présence possible de petit corps étrangers de type cailloux dans des éclats de noisette 2/4mm",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24089/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0103",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Volaille en gelée",
-   "brand": "Volaille en Gelée",
-   "reason": "Présence de listeria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24092/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0105",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Chipolata superieure traditionnelle",
-   "brand": "Les Ateliers",
-   "reason": "Détection de salmonelle spp",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24094/interne",
-   "gtins": [
-    "3700502799958"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0106",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Marshmallows rainbow / guimauve arc -en-ciel",
-   "brand": "Ahead",
-   "reason": "Détection de salmonelle",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24095/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0107",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Fromage blanc",
-   "brand": "Belle France",
-   "reason": "Possible contamination par des produits de nettoyage à des doses ne présentant pas de risque pour la santé du consommateur",
-   "details": "Autres contaminants chimiques",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24097/interne",
-   "gtins": [
-    "3258561419695",
-    "3258561419701",
-    "3258561419718",
-    "3258561419725"
    ]
   }
  ]

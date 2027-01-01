@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-31T10:41:14Z",
+ "generated": "2027-01-01T10:56:20Z",
  "country": "BE",
  "recalls": [
+  {
+   "id": "be-favv-terugroeping-van-het-favv-164",
+   "country": "BE",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Thon germon au naturel en Miettes de thon Germon à l'huile d'olive vierge extra Bio” tonijn in blik",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Overschrijding van de toegelaten gehalten aan PFOS en het totaal aan PFAS",
+   "details": "Naam van de producten : Thon germon au naturel en Miettes de thon Germon à l'huile d'olive vierge extra Bio; Merk: La Compagnie Bretonne; Thon germon au naturel: 19/01/2029 en 21/01/2029; Miettes de thon Germon à l'huile d'olive vierge extra Bio: 20/01/2030; Type verpakking: Conservenblik",
+   "action": "Het FAVV vraagt om deze producten niet te consumeren en ze terug te brengen naar het verkooppunt waar ze werden aangekocht.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-164"
+  },
   {
    "id": "be-favv-terugroeping-van-het-favv-163",
    "country": "BE",

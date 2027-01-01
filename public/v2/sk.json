@@ -1,8 +1,19 @@
 {
  "version": 2,
- "generated": "2026-12-31T10:41:14Z",
+ "generated": "2027-01-01T10:56:20Z",
  "country": "SK",
  "recalls": [
+  {
+   "id": "eu-rasff-sk-2026-11702",
+   "country": "SK",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "other",
+   "name": "Gummy candies in a Disney Princess box",
+   "reason": "Unauthorised food additive titanium dioxide (E171) on gummy candy from China",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896832"
+  },
   {
    "id": "eu-rasff-sk-2026-11370",
    "country": "SK",

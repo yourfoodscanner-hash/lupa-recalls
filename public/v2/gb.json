@@ -1,8 +1,23 @@
 {
  "version": 2,
- "generated": "2026-12-31T10:41:14Z",
+ "generated": "2027-01-01T10:56:20Z",
  "country": "GB",
  "recalls": [
+  {
+   "id": "gb-fsa-prin-58-2026",
+   "country": "GB",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "other",
+   "name": "Chiquilin XL Mixed Peppercorns Grinder",
+   "reason": "Possible contamination with Abrus precatorius seeds",
+   "details": "Luis Penalva. Chiquilin XL Mixed Peppercorns Grinder 150 g. Physical contamination with Abrus precatorius seeds which makes it unsafe to eat",
+   "lots": "609122, 613106, 618107, 625111, 630132",
+   "bestBefore": "February 2029; April 2029; June 2029; July 2029",
+   "action": "If you have bought the above product, do not eat it. Instead, return it to the store where you bought it from for a full refund.",
+   "source": "Food Standards Agency (FSA)",
+   "url": "https://alerts.food.gov.uk/news-alerts/alert/fsa-prin-58-2026"
+  },
   {
    "id": "gb-fsa-aa-64-2026",
    "country": "GB",

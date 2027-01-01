@@ -1,8 +1,24 @@
 {
  "version": 2,
- "generated": "2026-12-31T10:41:14Z",
+ "generated": "2027-01-01T10:56:20Z",
  "country": "HR",
  "recalls": [
+  {
+   "id": "hr-hapih-33384",
+   "country": "HR",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Royal Orient BAMBOO SHOOT (STRIPS) 567g",
+   "reason": "migracije bisfenola A",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda Royal Orient, BAMBOO SHOOT (STRIPS), 567g, najbolje upotrijebiti do 25.09.2028 i 29.09.2028; oznaka barkoda: 8719497398218 i 8719497398218, zbog migracije bisfenola A.",
+   "bestBefore": "25.09.2028, 29.09.2028",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-royal-orient-bamboo-shoot-strips-567g/",
+   "gtins": [
+    "8719497398218"
+   ]
+  },
   {
    "id": "hr-hapih-33351",
    "country": "HR",

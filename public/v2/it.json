@@ -1,8 +1,22 @@
 {
  "version": 2,
- "generated": "2026-12-31T10:41:14Z",
+ "generated": "2027-01-01T10:56:20Z",
  "country": "IT",
  "recalls": [
+  {
+   "id": "eu-rasff-it-2026-11683",
+   "country": "IT",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Panettone bianco",
+   "reason": "Allergeni non indicati correttamente in etichetta di panettone/Allergens uncorrectly declared in bakery product \"panettone\" from Italy",
+   "details": "allergen information - insufficient - faulty labelling or claims",
+   "action": "Recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895423",
+   "group": "rasff-2026-11683"
+  },
   {
    "id": "eu-rasff-it-2026-11617",
    "country": "IT",

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-31T10:41:14Z",
+ "generated": "2027-01-01T10:56:20Z",
  "country": "LU",
  "recalls": [
   {
@@ -218,8 +218,7 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-tortilla-de-patatas-con-chorizo-auchan.html",
    "gtins": [
     "3596710529575"
-   ],
-   "group": "gtin-3596710529575"
+   ]
   },
   {
    "id": "lu-alva-2026-12-avertissement-allergene-crunchy-protein-bar-pistachio-ic-05veg13",
@@ -462,24 +461,6 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/rappel-gourmand-la-grecque-citron-yuzu-mamie-nova.html",
    "gtins": [
     "3456772024237"
-   ]
-  },
-  {
-   "id": "lu-alva-2026-11-avertissement-apero-croques-delhaize",
-   "country": "LU",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "label",
-   "name": "Apéro Croques",
-   "brand": "Delhaize",
-   "reason": "Date limite de consommation erronée",
-   "details": "Période de vente : 04/11/2026 - 12/11/2026. Vente confirmée au Luxembourg par: Delhaize",
-   "lots": "26444B511",
-   "bestBefore": "DLC erronée : 31/12/2026 ; DLC correcte : 20/11/2026",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/avertissement-apero-croques-delhaize.html",
-   "gtins": [
-    "5400117642479"
    ]
   }
  ]

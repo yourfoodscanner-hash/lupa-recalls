@@ -1,25 +1,27 @@
 {
- "generated": "2026-12-31T10:41:14Z",
- "total": 704,
+ "generated": "2027-01-01T10:56:20Z",
+ "total": 702,
  "curated": 0,
  "byCountry": {
-  "FR": 256,
+  "BE": 24,
+  "SK": 7,
+  "FR": 251,
+  "GB": 21,
+  "HR": 35,
   "ES": 11,
-  "GB": 20,
-  "LU": 29,
+  "IT": 19,
+  "MT": 2,
+  "LU": 28,
   "SI": 107,
   "US": 77,
   "CH": 27,
   "DE": 32,
   "DK": 21,
-  "SE": 6,
-  "HR": 34,
+  "SE": 5,
   "HU": 18,
   "NO": 13,
   "CZ": 42,
-  "IT": 18,
   "NL": 13,
-  "BE": 23,
   "EE": 3,
   "PT": 9,
   "RO": 7,
@@ -29,10 +31,8 @@
   "BG": 6,
   "LT": 7,
   "LV": 3,
-  "SK": 6,
   "IS": 11,
   "CY": 2,
-  "MT": 1,
   "FI": 5,
   "GR": 6,
   "XK": 9,
@@ -42,11 +42,11 @@
   "rappelconso": {
    "enabled": true,
    "ok": true,
-   "seen": 19606,
-   "published": 256,
+   "seen": 19609,
+   "published": 251,
    "dropped": {
-    "kategorija koju LUPA ne prikazuje": 5021,
-    "starije od prozora": 14329
+    "kategorija koju LUPA ne prikazuje": 5022,
+    "starije od prozora": 14336
    },
    "carried": 0,
    "error": null
@@ -54,10 +54,10 @@
   "lebensmittelwarnung": {
    "enabled": true,
    "ok": true,
-   "seen": 234,
+   "seen": 232,
    "published": 32,
    "dropped": {
-    "starije od prozora": 202
+    "starije od prozora": 200
    },
    "carried": 0,
    "error": null
@@ -65,12 +65,12 @@
   "govsi": {
    "enabled": true,
    "ok": true,
-   "seen": 1484,
+   "seen": 1485,
    "published": 107,
    "dropped": {
     "kategorija koju LUPA ne prikazuje": 684,
     "starije od prozora": 575,
-    "nije stiglo do potrošača u Sloveniji": 116,
+    "nije stiglo do potrošača u Sloveniji": 117,
     "bez razloga": 2
    },
    "carried": 0,
@@ -80,11 +80,11 @@
    "enabled": true,
    "ok": true,
    "seen": 50,
-   "published": 34,
+   "published": 35,
    "dropped": {
     "bez razloga": 1,
     "hrana za životinje ili posuđe (LUPA ne prikazuje)": 7,
-    "starije od prozora": 7,
+    "starije od prozora": 6,
     "povlačenje ranije obavijesti": 1
    },
    "carried": 0,
@@ -140,24 +140,20 @@
   },
   "efet": {
    "enabled": true,
-   "ok": true,
-   "seen": 20,
+   "ok": false,
+   "seen": 0,
    "published": 6,
-   "dropped": {
-    "bez razloga": 1,
-    "nije hrana (posuđe i sl.)": 1,
-    "starije od prozora": 1
-   },
-   "carried": 0,
-   "error": null
+   "dropped": {},
+   "carried": 6,
+   "error": "nema odgovora 60 s (efet.gr/index.php/el/enimerosi/deltia-typou/anakleiseis-cat)"
   },
   "favv": {
    "enabled": true,
    "ok": true,
    "seen": 30,
-   "published": 23,
+   "published": 24,
    "dropped": {
-    "starije od prozora": 7
+    "starije od prozora": 6
    },
    "carried": 0,
    "error": null
@@ -175,15 +171,12 @@
   },
   "gis": {
    "enabled": true,
-   "ok": true,
-   "seen": 20,
+   "ok": false,
+   "seen": 0,
    "published": 8,
-   "dropped": {
-    "nije hrana (posuđe, druge obavijesti)": 2,
-    "starije od prozora": 10
-   },
-   "carried": 0,
-   "error": null
+   "dropped": {},
+   "carried": 8,
+   "error": "fetch failed"
   },
   "nebih": {
    "enabled": true,
@@ -215,8 +208,8 @@
    "seen": 35,
    "published": 13,
    "dropped": {
-    "starije od prozora": 8,
-    "nije hrana (consumentenartikelen)": 13
+    "starije od prozora": 9,
+    "nije hrana (consumentenartikelen)": 12
    },
    "carried": 0,
    "error": null
@@ -237,8 +230,8 @@
   "fsa": {
    "enabled": true,
    "ok": true,
-   "seen": 20,
-   "published": 20,
+   "seen": 21,
+   "published": 21,
    "dropped": {},
    "carried": 0,
    "error": null
@@ -306,10 +299,10 @@
    "enabled": true,
    "ok": true,
    "seen": 48,
-   "published": 29,
+   "published": 28,
    "dropped": {
     "hrana za životinje": 2,
-    "starije od prozora": 18,
+    "starije od prozora": 19,
     "materijal u dodiru s hranom (posuđe)": 1
    },
    "carried": 0,
@@ -328,9 +321,9 @@
    "enabled": true,
    "ok": true,
    "seen": 119,
-   "published": 68,
+   "published": 70,
    "dropped": {
-    "starije od prozora": 48,
+    "starije od prozora": 46,
     "nije hrana (hrana za životinje, materijali u dodiru s hranom …)": 3
    },
    "carried": 0,
@@ -338,9 +331,13 @@
   }
  },
  "failing": {
+  "efet": "2027-01-01",
+  "gis": "2027-01-01",
   "auv": "2026-12-31"
  },
  "warnings": [
+  "Izvor „efet” nije pročitan (nema odgovora 60 s (efet.gr/index.php/el/enimerosi/deltia-typou/anakleiseis-cat)). Zadržano 6 njegovih obavijesti iz prethodnog fajla.",
+  "Izvor „gis” nije pročitan (fetch failed). Zadržano 8 njegovih obavijesti iz prethodnog fajla.",
   "Izvor „auv” nije pročitan (fetch failed). Zadržano 9 njegovih obavijesti iz prethodnog fajla."
  ]
 }

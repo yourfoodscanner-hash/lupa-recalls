@@ -1,7 +1,32 @@
 {
  "version": 1,
- "generated": "2026-12-31T10:41:14Z",
+ "generated": "2027-01-01T10:56:20Z",
  "recalls": [
+  {
+   "id": "be-favv-terugroeping-van-het-favv-164",
+   "country": "BE",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Thon germon au naturel en Miettes de thon Germon à l'huile d'olive vierge extra Bio” tonijn in blik",
+   "brand": "La Compagnie Bretonne",
+   "reason": "Overschrijding van de toegelaten gehalten aan PFOS en het totaal aan PFAS",
+   "details": "Naam van de producten : Thon germon au naturel en Miettes de thon Germon à l'huile d'olive vierge extra Bio; Merk: La Compagnie Bretonne; Thon germon au naturel: 19/01/2029 en 21/01/2029; Miettes de thon Germon à l'huile d'olive vierge extra Bio: 20/01/2030; Type verpakking: Conservenblik",
+   "action": "Het FAVV vraagt om deze producten niet te consumeren en ze terug te brengen naar het verkooppunt waar ze werden aangekocht.",
+   "source": "FAVV",
+   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-het-favv-164"
+  },
+  {
+   "id": "eu-rasff-sk-2026-11702",
+   "country": "SK",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "other",
+   "name": "Gummy candies in a Disney Princess box",
+   "reason": "Unauthorised food additive titanium dioxide (E171) on gummy candy from China",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/896832"
+  },
   {
    "id": "fr-rc-2026-12-0294",
    "country": "FR",
@@ -37,6 +62,66 @@
    ]
   },
   {
+   "id": "fr-rc-2026-12-0304",
+   "country": "FR",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Filety sledziowe",
+   "brand": "Seko",
+   "reason": "Présence de listeria",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer. Ne plus utiliser le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne"
+  },
+  {
+   "id": "fr-rc-2026-12-0308",
+   "country": "FR",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "label",
+   "name": "Huître de normandie igp n°4 (1,5kg)",
+   "reason": "Date limite de consommation (dlc) erronée. la date sur l'emballage est trop longue.¤",
+   "details": "Anomalie d'étiquetage",
+   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24544/interne",
+   "gtins": [
+    "3700096607462"
+   ]
+  },
+  {
+   "id": "fr-rc-2026-12-0311",
+   "country": "FR",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "microbe",
+   "name": "Saint-nectaire laitier",
+   "brand": "Nos Regions Ont du Talent",
+   "reason": "Listeria monocytogenes",
+   "details": "Listeria monocytogenes (agent responsable de la listériose)",
+   "action": "Ne plus consommer.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24547/interne"
+  },
+  {
+   "id": "hr-hapih-33384",
+   "country": "HR",
+   "published": "2026-12-31",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Royal Orient BAMBOO SHOOT (STRIPS) 567g",
+   "reason": "migracije bisfenola A",
+   "details": "Državni inspektorat Republike Hrvatske obavještava potrošače o opozivu proizvoda Royal Orient, BAMBOO SHOOT (STRIPS), 567g, najbolje upotrijebiti do 25.09.2028 i 29.09.2028; oznaka barkoda: 8719497398218 i 8719497398218, zbog migracije bisfenola A.",
+   "bestBefore": "25.09.2028, 29.09.2028",
+   "source": "Državni inspektorat RH (HAPIH)",
+   "url": "https://www.hapih.hr/opoziv-proizvoda-royal-orient-bamboo-shoot-strips-567g/",
+   "gtins": [
+    "8719497398218"
+   ]
+  },
+  {
    "id": "es-aesan-es2026-774",
    "country": "ES",
    "published": "2026-12-30",
@@ -63,22 +148,32 @@
    "url": "https://www.aesan.gob.es/alertas/2026_103"
   },
   {
-   "id": "fr-rc-2026-12-0156",
-   "country": "FR",
+   "id": "eu-rasff-it-2026-11683",
+   "country": "IT",
    "published": "2026-12-30",
    "category": "food",
-   "hazard": "microbe",
-   "name": "Auchan la cocina en espana tortilla chorizo 500g",
-   "brand": "Auchan",
-   "reason": "Présence de clostridium botulinum",
-   "details": "Clostridium botulinum (agent responsable du botulisme)",
-   "action": "Ne plus consommer.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24535/interne",
-   "gtins": [
-    "3596710529575"
-   ],
-   "group": "gtin-3596710529575"
+   "hazard": "allergen",
+   "name": "Panettone bianco",
+   "reason": "Allergeni non indicati correttamente in etichetta di panettone/Allergens uncorrectly declared in bakery product \"panettone\" from Italy",
+   "details": "allergen information - insufficient - faulty labelling or claims",
+   "action": "Recall from consumer",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895423",
+   "group": "rasff-2026-11683"
+  },
+  {
+   "id": "eu-rasff-mt-2026-11683",
+   "country": "MT",
+   "published": "2026-12-30",
+   "category": "food",
+   "hazard": "allergen",
+   "name": "Panettone bianco",
+   "reason": "Allergeni non indicati correttamente in etichetta di panettone/Allergens uncorrectly declared in bakery product \"panettone\" from Italy",
+   "details": "allergen information - insufficient - faulty labelling or claims",
+   "action": "Public warning - press release, informing authorities",
+   "source": "RASFF – European Commission",
+   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/895423",
+   "group": "rasff-2026-11683"
   },
   {
    "id": "fr-rc-2026-12-0286",
@@ -3302,8 +3397,7 @@
    "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/12/rappel-tortilla-de-patatas-con-chorizo-auchan.html",
    "gtins": [
     "3596710529575"
-   ],
-   "group": "gtin-3596710529575"
+   ]
   },
   {
    "id": "nl-nvwa-clean-nutrition-proteinereep-salty-peanut",
@@ -6104,19 +6198,6 @@
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/dec/tilbagekald-risiko-for-mykotoksiner-i-frikadellemix"
   },
   {
-   "id": "eu-rasff-se-2026-10686",
-   "country": "SE",
-   "published": "2026-12-01",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Chilled beef used to produce minced beef",
-   "reason": "Salmonella detected in beef",
-   "details": "Salmonella - pathogenic micro-organisms",
-   "action": "Informing consignor, recall from consumer",
-   "source": "RASFF – European Commission",
-   "url": "https://webgate.ec.europa.eu/rasff-window/screen/notification/890657"
-  },
-  {
    "id": "fr-rc-2026-01-0145",
    "country": "FR",
    "published": "2026-12-01",
@@ -8620,137 +8701,6 @@
    "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező termékeket ne fogyasszák el!",
    "source": "Nébih",
    "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541759"
-  },
-  {
-   "id": "fr-rc-2026-09-0105",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "cosmetic",
-   "hazard": "other",
-   "name": "Dépile argile",
-   "brand": "Dépile Argile",
-   "reason": "Non conformité reglementaire",
-   "details": "Brûlures",
-   "action": "Ne plus utiliser le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/23479/interne",
-   "gtins": [
-    "3700873745011"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0097",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Reblochon de savoie",
-   "brand": "Schmidhauser",
-   "reason": "Présence possible de salmonelles",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24090/interne",
-   "gtins": [
-    "3365670000826",
-    "3365672012810"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0101",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Bûche / bûchette roulée pralinée vanille et bûchette rocher chocolat praliné",
-   "reason": "Risque physique : présence possible de petit corps étrangers de type cailloux dans des éclats de noisette 2/4mm",
-   "details": "Inertes (verre, métal, plastique, papier, textile…)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le point de vente.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24089/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0103",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Volaille en gelée",
-   "brand": "Volaille en Gelée",
-   "reason": "Présence de listeria",
-   "details": "Listeria monocytogenes (agent responsable de la listériose)",
-   "action": "Ne plus consommer. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24092/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0105",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Chipolata superieure traditionnelle",
-   "brand": "Les Ateliers",
-   "reason": "Détection de salmonelle spp",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24094/interne",
-   "gtins": [
-    "3700502799958"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0106",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Marshmallows rainbow / guimauve arc -en-ciel",
-   "brand": "Ahead",
-   "reason": "Détection de salmonelle",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24095/interne"
-  },
-  {
-   "id": "fr-rc-2026-11-0107",
-   "country": "FR",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "chemical",
-   "name": "Fromage blanc",
-   "brand": "Belle France",
-   "reason": "Possible contamination par des produits de nettoyage à des doses ne présentant pas de risque pour la santé du consommateur",
-   "details": "Autres contaminants chimiques",
-   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24097/interne",
-   "gtins": [
-    "3258561419695",
-    "3258561419701",
-    "3258561419718",
-    "3258561419725"
-   ]
-  },
-  {
-   "id": "lu-alva-2026-11-avertissement-apero-croques-delhaize",
-   "country": "LU",
-   "published": "2026-11-16",
-   "category": "food",
-   "hazard": "label",
-   "name": "Apéro Croques",
-   "brand": "Delhaize",
-   "reason": "Date limite de consommation erronée",
-   "details": "Période de vente : 04/11/2026 - 12/11/2026. Vente confirmée au Luxembourg par: Delhaize",
-   "lots": "26444B511",
-   "bestBefore": "DLC erronée : 31/12/2026 ; DLC correcte : 20/11/2026",
-   "source": "Administration luxembourgeoise vétérinaire et alimentaire (ALVA)",
-   "url": "https://securite-alimentaire.public.lu/fr/actualites/alertes/2026/11/avertissement-apero-croques-delhaize.html",
-   "gtins": [
-    "5400117642479"
-   ]
   },
   {
    "id": "dk-fvst-2026-nov-tilbagekald-chlorpyrifos-i-peanut-butter",

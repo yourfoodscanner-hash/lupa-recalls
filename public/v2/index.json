@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2026-12-31T10:41:14Z",
+ "generated": "2027-01-01T10:56:20Z",
  "countries": [
   {
    "country": "AT",
@@ -12,9 +12,9 @@
   {
    "country": "BE",
    "file": "be.json",
-   "recalls": 23,
-   "chars": 18854,
-   "newest": "2026-12-24"
+   "recalls": 24,
+   "chars": 19797,
+   "newest": "2026-12-31"
   },
   {
    "country": "BG",
@@ -82,16 +82,16 @@
   {
    "country": "FR",
    "file": "fr.json",
-   "recalls": 256,
-   "chars": 148980,
+   "recalls": 251,
+   "chars": 146080,
    "newest": "2026-12-31"
   },
   {
    "country": "GB",
    "file": "gb.json",
-   "recalls": 20,
-   "chars": 19869,
-   "newest": "2026-12-30"
+   "recalls": 21,
+   "chars": 20668,
+   "newest": "2026-12-31"
   },
   {
    "country": "GR",
@@ -103,9 +103,9 @@
   {
    "country": "HR",
    "file": "hr.json",
-   "recalls": 34,
-   "chars": 25093,
-   "newest": "2026-12-29"
+   "recalls": 35,
+   "chars": 25804,
+   "newest": "2026-12-31"
   },
   {
    "country": "HU",
@@ -131,9 +131,9 @@
   {
    "country": "IT",
    "file": "it.json",
-   "recalls": 18,
-   "chars": 8732,
-   "newest": "2026-12-28"
+   "recalls": 19,
+   "chars": 9334,
+   "newest": "2026-12-30"
   },
   {
    "country": "LT",
@@ -145,8 +145,8 @@
   {
    "country": "LU",
    "file": "lu.json",
-   "recalls": 29,
-   "chars": 21959,
+   "recalls": 28,
+   "chars": 21206,
    "newest": "2026-12-30"
   },
   {
@@ -166,9 +166,9 @@
   {
    "country": "MT",
    "file": "mt.json",
-   "recalls": 1,
-   "chars": 508,
-   "newest": "2026-12-14"
+   "recalls": 2,
+   "chars": 1143,
+   "newest": "2026-12-30"
   },
   {
    "country": "NL",
@@ -208,8 +208,8 @@
   {
    "country": "SE",
    "file": "se.json",
-   "recalls": 6,
-   "chars": 2972,
+   "recalls": 5,
+   "chars": 2492,
    "newest": "2026-12-29"
   },
   {
@@ -222,9 +222,9 @@
   {
    "country": "SK",
    "file": "sk.json",
-   "recalls": 6,
-   "chars": 3210,
-   "newest": "2026-12-21"
+   "recalls": 7,
+   "chars": 3620,
+   "newest": "2026-12-31"
   },
   {
    "country": "US",
