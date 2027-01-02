@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2027-01-01T10:56:20Z",
+ "generated": "2027-01-02T10:13:40Z",
  "country": "IS",
  "recalls": [
   {
@@ -169,24 +169,6 @@
    "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/adskotahlutur-i-skinku",
    "gtins": [
     "5694230203031"
-   ]
-  },
-  {
-   "id": "is-mast-adskotahlutur-plast-i-jogurt",
-   "country": "IS",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "Arna Örnujógúrt með jarðarberjum og AB-gerlum",
-   "brand": "Arna",
-   "reason": "Aðskotahlutur (plast) í jógúrt",
-   "details": "Arna ehf, Hafnargata 80, 415 Bolungarvík. Matvælastofnun varar við einni framleiðslulotu af Örnu jógúrt með jarðarberjum og AB-gerlum frá Örnu ehf. vegna aðskotahlutar (plastbiti) sem fannst í vörunni. Fyrirtækið hefur innkallað vöruna.",
-   "bestBefore": "13.11.26",
-   "action": "Neytendur sem hafa keypt umrædda vöru eru beðnir um að neyta hennar ekki og farga en einnig má skila henni í verslun gegn nýrri vöru eða fullri endurgreiðslu.",
-   "source": "Matvælastofnun (MAST)",
-   "url": "https://www.mast.is/is/um-mast/frettir/innkallanir/adskotahlutur-plast-i-jogurt",
-   "gtins": [
-    "5694230157044"
    ]
   }
  ]

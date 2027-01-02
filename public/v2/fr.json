@@ -1,8 +1,26 @@
 {
  "version": 2,
- "generated": "2027-01-01T10:56:20Z",
+ "generated": "2027-01-02T10:13:40Z",
  "country": "FR",
  "recalls": [
+  {
+   "id": "fr-rc-2027-01-0001",
+   "country": "FR",
+   "published": "2027-01-01",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Graine de lin 650g metro chef",
+   "brand": "Metro Chef",
+   "reason": "Acide cyanhydrique supérieur à la teneur maximale",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24549/interne",
+   "gtins": [
+    "4337182082293"
+   ],
+   "group": "gtin-4337182082293"
+  },
   {
    "id": "fr-rc-2026-12-0294",
    "country": "FR",
@@ -3813,7 +3831,8 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24119/interne",
    "gtins": [
     "4337182082293"
-   ]
+   ],
+   "group": "gtin-4337182082293"
   },
   {
    "id": "fr-rc-2026-11-0130",
@@ -3877,23 +3896,6 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24099/interne",
    "gtins": [
     "3700502708950"
-   ]
-  },
-  {
-   "id": "fr-rc-2026-11-0112",
-   "country": "FR",
-   "published": "2026-11-17",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cocktail de fruits de mer 500g",
-   "brand": "Ocean Sea",
-   "reason": "Une analyse a mis en évidence la présence de salmonelles.",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24102/interne",
-   "gtins": [
-    "4056489728153"
    ]
   }
  ]

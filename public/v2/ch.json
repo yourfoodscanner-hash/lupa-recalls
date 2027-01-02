@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2027-01-01T10:56:20Z",
+ "generated": "2027-01-02T10:13:40Z",
  "country": "CH",
  "recalls": [
   {
@@ -319,18 +319,6 @@
    "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Migros das Produkt «Alnatura Bio Salatkerne Mix» wegen Nachweis von Salmonellen zurück.",
    "source": "RecallSwiss / BLV",
    "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1185"
-  },
-  {
-   "id": "ch-recallswiss-1182",
-   "country": "CH",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Minibrie gefüllt und Brie Torten ½ gefüllt",
-   "reason": "Listerien",
-   "details": "In Zusammenarbeit mit der zuständigen kantonalen Vollzugsbehörde ruft Eberle Spezialitäten AG weitere Chargen der Produkte «Minibrie gefüllt und Brie Torten ½ gefüllt» wegen Listerien zurück.",
-   "source": "RecallSwiss / BLV",
-   "url": "https://www.recallswiss.admin.ch/customer-access/#Recalls/1182"
   }
  ]
 }

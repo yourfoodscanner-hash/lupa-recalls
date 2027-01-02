@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2027-01-01T10:56:20Z",
+ "generated": "2027-01-02T10:13:40Z",
  "country": "DK",
  "recalls": [
   {
@@ -323,23 +323,6 @@
    "action": "Har du allergi over for æg, frarådes du at spise produktet. Du bør derfor enten levere det tilbage til butikken, hvor det er købt, eller kassere det. Hvis du oplever symptomer i forbindelse med indtag af produktet, bør du kontakte din egen læge.",
    "source": "Fødevarestyrelsen",
    "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-af-ispinde"
-  },
-  {
-   "id": "dk-fvst-2026-nov-tilbagekald-kikaerter",
-   "country": "DK",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "ØKO Änglamark Kikærte",
-   "reason": "Der er risiko for insekter/biller i produktet",
-   "details": "Der er risiko for insekter/biller i produktet. Insekter/biller gør produktet uegnet som fødevare.",
-   "bestBefore": "10.04.2027",
-   "action": "Har du produktet, bør du enten levere det tilbage til butikken, hvor det er købt, eller kassere det.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-kikaerter",
-   "gtins": [
-    "7340191175181"
-   ]
   }
  ]
 }

@@ -1,7 +1,25 @@
 {
  "version": 1,
- "generated": "2027-01-01T10:56:20Z",
+ "generated": "2027-01-02T10:13:40Z",
  "recalls": [
+  {
+   "id": "fr-rc-2027-01-0001",
+   "country": "FR",
+   "published": "2027-01-01",
+   "category": "food",
+   "hazard": "chemical",
+   "name": "Graine de lin 650g metro chef",
+   "brand": "Metro Chef",
+   "reason": "Acide cyanhydrique supérieur à la teneur maximale",
+   "details": "Autres contaminants chimiques",
+   "action": "Ne plus consommer. Ne plus utiliser le produit. Rapporter le produit au point de vente.",
+   "source": "RappelConso",
+   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24549/interne",
+   "gtins": [
+    "4337182082293"
+   ],
+   "group": "gtin-4337182082293"
+  },
   {
    "id": "be-favv-terugroeping-van-het-favv-164",
    "country": "BE",
@@ -5900,22 +5918,6 @@
    "url": "https://www.fsai.ie/news-and-alerts/allergen-alerts/update-2-presence-of-peanut-in-all-batches-of-heal"
   },
   {
-   "id": "be-favv-terugroeping-van-tom-co",
-   "country": "BE",
-   "published": "2026-12-02",
-   "category": "food",
-   "hazard": "other",
-   "name": "ALL SEASONS SEEDS MIX",
-   "brand": "GOOD",
-   "reason": "Aanwezigheid van ambrosiazaden",
-   "details": "Naam van het product: ALL SEASONS SEEDS MIX; Merk: GOOD; Minimale houdbaarheidsdata (THT) (\"Ten minste houdbaar tot\"): 31/01/2028 en 03/02/2028; Lotnummer: 260730; Periode van verkoop: vanaf 24/08/2026 tot 25/11/2026; Aard van de verpakking: plastic zak; Gewicht: 3,5 kg",
-   "lots": "260730",
-   "bestBefore": "31/01/2028, 03/02/2028",
-   "action": "Tom & Co vraagt haar klanten om dit product niet te gebruiken en het terug te brengen naar het verkooppunt, waar ze een terugbetaling zullen ontvangen.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-tom-co"
-  },
-  {
    "id": "cz-pranyr-202434",
    "country": "CZ",
    "published": "2026-12-02",
@@ -8422,7 +8424,8 @@
    "url": "https://rappel.conso.gouv.fr/fiche-rappel/24119/interne",
    "gtins": [
     "4337182082293"
-   ]
+   ],
+   "group": "gtin-4337182082293"
   },
   {
    "id": "fr-rc-2026-11-0130",
@@ -8629,23 +8632,6 @@
    "url": "https://www.gov.pl/web/gis/ostrzezenie-publiczne-dotyczace-zywnosci-stwierdzenie-przekroczenia-najwyzszego-dopuszczalnego-poziomu-ochratoksyny-a-w-mielonej-kawie"
   },
   {
-   "id": "fr-rc-2026-11-0112",
-   "country": "FR",
-   "published": "2026-11-17",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Cocktail de fruits de mer 500g",
-   "brand": "Ocean Sea",
-   "reason": "Une analyse a mis en évidence la présence de salmonelles.",
-   "details": "Salmonella spp (agent responsable de la salmonellose)",
-   "action": "Ne plus consommer. Rapporter le produit au point de vente. Contacter le service consommateur. Détruire le produit.",
-   "source": "RappelConso",
-   "url": "https://rappel.conso.gouv.fr/fiche-rappel/24102/interne",
-   "gtins": [
-    "4056489728153"
-   ]
-  },
-  {
    "id": "gr-efet-5428",
    "country": "GR",
    "published": "2026-11-17",
@@ -8673,34 +8659,6 @@
    "bestBefore": "04.04.2028",
    "source": "Državni inspektorat RH (HAPIH)",
    "url": "https://www.hapih.hr/opoziv-proizvoda-j-d-gross-tamna-cokolada-70-125g/"
-  },
-  {
-   "id": "hu-nebih-2789099582",
-   "country": "HU",
-   "published": "2026-11-17",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Paprikás vastagkolbász füstölt, érlelés-szabályozóval készült, szeletelt",
-   "brand": "Privát Hús",
-   "reason": "Mikrobiológiai eltérés",
-   "lots": "26272",
-   "bestBefore": "2026.12.27",
-   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező terméket ne fogyasszák el!",
-   "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541755"
-  },
-  {
-   "id": "hu-nebih-2789106677",
-   "country": "HU",
-   "published": "2026-11-17",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Fenyőmagok/ Salátamagok-Mix",
-   "brand": "Alnatura",
-   "reason": "Salmonella jelenléte",
-   "action": "A Nébih kéri a vásárlókat, hogy az alábbi azonosító adatokkal megegyező termékeket ne fogyasszák el!",
-   "source": "Nébih",
-   "url": "https://portal.nebih.gov.hu/e/termekvisszahivasok/2879539437/2879541759"
   },
   {
    "id": "dk-fvst-2026-nov-tilbagekald-chlorpyrifos-i-peanut-butter",
@@ -9083,23 +9041,6 @@
    "bestBefore": "03.06.2027",
    "source": "AGES",
    "url": "https://www.ages.at/mensch/produktwarnungen-produktrueckrufe/produkt/dennree-pinienkerne-60-g"
-  },
-  {
-   "id": "dk-fvst-2026-nov-tilbagekald-kikaerter",
-   "country": "DK",
-   "published": "2026-11-02",
-   "category": "food",
-   "hazard": "foreign",
-   "name": "ØKO Änglamark Kikærte",
-   "reason": "Der er risiko for insekter/biller i produktet",
-   "details": "Der er risiko for insekter/biller i produktet. Insekter/biller gør produktet uegnet som fødevare.",
-   "bestBefore": "10.04.2027",
-   "action": "Har du produktet, bør du enten levere det tilbage til butikken, hvor det er købt, eller kassere det.",
-   "source": "Fødevarestyrelsen",
-   "url": "https://www.foedevarestyrelsen.dk/nyheder/tilbagekaldte-produkter/2026/nov/tilbagekald-kikaerter",
-   "gtins": [
-    "7340191175181"
-   ]
   },
   {
    "id": "hr-hapih-32717",

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2027-01-01T10:56:20Z",
+ "generated": "2027-01-02T10:13:40Z",
  "country": "BE",
  "recalls": [
   {
@@ -353,22 +353,6 @@
    "action": "VANDER ZIJPEN NV vraagt haar klanten om de producten niet te consumeren en ze terug te brengen naar het verkooppunt waar ze een terugbetaling zullen ontvangen.",
    "source": "FAVV",
    "url": "https://favv-afsca.be/nl/producten/terugroeping-van-vander-zijpen-nv"
-  },
-  {
-   "id": "be-favv-terugroeping-van-tom-co",
-   "country": "BE",
-   "published": "2026-12-02",
-   "category": "food",
-   "hazard": "other",
-   "name": "ALL SEASONS SEEDS MIX",
-   "brand": "GOOD",
-   "reason": "Aanwezigheid van ambrosiazaden",
-   "details": "Naam van het product: ALL SEASONS SEEDS MIX; Merk: GOOD; Minimale houdbaarheidsdata (THT) (\"Ten minste houdbaar tot\"): 31/01/2028 en 03/02/2028; Lotnummer: 260730; Periode van verkoop: vanaf 24/08/2026 tot 25/11/2026; Aard van de verpakking: plastic zak; Gewicht: 3,5 kg",
-   "lots": "260730",
-   "bestBefore": "31/01/2028, 03/02/2028",
-   "action": "Tom & Co vraagt haar klanten om dit product niet te gebruiken en het terug te brengen naar het verkooppunt, waar ze een terugbetaling zullen ontvangen.",
-   "source": "FAVV",
-   "url": "https://favv-afsca.be/nl/producten/terugroeping-van-tom-co"
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "version": 2,
- "generated": "2027-01-01T10:56:20Z",
+ "generated": "2027-01-02T10:13:40Z",
  "country": "US",
  "recalls": [
   {
@@ -1158,55 +1158,6 @@
    "action": "Consumers who purchased the affected products should stop using them and dispose of the product especially those people with a milk allergy or severe sensitivity.",
    "source": "U.S. Food and Drug Administration (FDA)",
    "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/rocky-mountain-nutrition-issues-allergy-alert-undeclared-milk-certain-pre-workout-powders"
-  },
-  {
-   "id": "us-fda-aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-prote-1ltzws3",
-   "country": "US",
-   "published": "2026-11-17",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Priano Protein Carbonara Tortelloni and Protein Herb & Cheese Tortelloni",
-   "reason": "Potential to be contaminated with Clostridium botulinum",
-   "details": "ALDI. ALDI of Batavia, IL, is recalling Priano Protein Carbonara Tortelloni and Priano Protein Herb & Cheese Tortelloni sold at select stores because the products may not have been stored, distributed or sold at appropriate temperatures, which may allow growth of pathogens including Clostridium botulinum (\" C. botulinum \"), a bacterium which can cause life-threatening illness or death. Consumers are warned not to prepare or consume the affected products from the impacted states, even if they do not look or smell spoiled.",
-   "lots": "T9101926",
-   "bestBefore": "12/18/2026",
-   "action": "Consumers experiencing these problems should seek immediate medical attention.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/aldi-recalls-priano-protein-carbonara-tortelloni-and-priano-protein-herb-cheese-tortelloni-because",
-   "gtins": [
-    "4069366427872",
-    "4069366428190"
-   ]
-  },
-  {
-   "id": "us-fda-larbi-inc-recalls-yellow-dock-root-because-possible-health-risk",
-   "country": "US",
-   "published": "2026-11-17",
-   "category": "food",
-   "hazard": "microbe",
-   "name": "Herb to Body Yellow Dock Root C/S",
-   "reason": "Potential to be contaminated with Salmonella",
-   "details": "Larbi Inc.. Larbi Inc. of Valley Cottage, NY, is recalling three lots of Herb To Body Yellow Dock Root C/S 4oz, because it has the potential to be contaminated with Salmonella , an organism which can cause serious and sometimes fatal infections in young children, frail or elderly people, and others with weakened immune systems. Healthy persons infected with Salmonella often experience fever, diarrhea (which may be bloody), nausea, vomiting and abdominal pain. In rare circumstances, infection with Salmonella can result in the organism getting into the bloodstream and producing more severe illnesses such as arterial infections (i.e., infected aneurysms), endocarditis and arthritis.",
-   "action": "Consumers who have this product should not consume it and should discard it for a full refund or with questions, contact Herb To Body Customer Care at 914-713-5226, Monday through Friday, 9 AM to 5 PM Eastern Time, or care@herbtobody.com .",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/larbi-inc-recalls-yellow-dock-root-because-possible-health-risk"
-  },
-  {
-   "id": "us-fda-naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-0rptg8r",
-   "country": "US",
-   "published": "2026-11-17",
-   "category": "food",
-   "hazard": "allergen",
-   "name": "Naia Chocolate Banana Bar Sorbetto",
-   "reason": "Undeclared Allergen – milk, eggs, tree nut (pistachio)",
-   "details": "Naia, Inc.. Naia, Inc. of Hercules, CA is recalling Chocolate Banana Bar Sorbetto with code dates of 10/5/2027, 10/6/2027, 10/7/2027, and 10/8/2026, because it may contain undeclared tree nuts (pistachio), milk, and egg allergens. People who have an allergy or severe sensitivity to tree nuts (pistachio), milk or eggs run the risk of serious or life-threatening allergic reaction if they consume these products.",
-   "bestBefore": "Oct/05/2027, Oct/06/2027, Oct/07/2027, Oct/08/2027",
-   "action": "Consumers should check the date codes of any sorbetto bars labeled Chocolate Banana in their freezer.",
-   "source": "U.S. Food and Drug Administration (FDA)",
-   "url": "https://www.fda.gov/safety/recalls-market-withdrawals-safety-alerts/naia-inc-recalls-chocolate-banana-bar-sorbetto-because-undeclared-milk-eggs-and-nuts",
-   "gtins": [
-    "853900003288"
-   ]
   }
  ]
 }

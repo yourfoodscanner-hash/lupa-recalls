@@ -1,11 +1,11 @@
 {
- "generated": "2027-01-01T10:56:20Z",
- "total": 702,
+ "generated": "2027-01-02T10:13:40Z",
+ "total": 698,
  "curated": 0,
  "byCountry": {
-  "BE": 24,
-  "SK": 7,
   "FR": 251,
+  "BE": 23,
+  "SK": 7,
   "GB": 21,
   "HR": 35,
   "ES": 11,
@@ -13,12 +13,12 @@
   "MT": 2,
   "LU": 28,
   "SI": 107,
-  "US": 77,
-  "CH": 27,
+  "US": 74,
+  "CH": 26,
   "DE": 32,
-  "DK": 21,
+  "DK": 20,
   "SE": 5,
-  "HU": 18,
+  "HU": 16,
   "NO": 13,
   "CZ": 42,
   "NL": 13,
@@ -31,7 +31,7 @@
   "BG": 6,
   "LT": 7,
   "LV": 3,
-  "IS": 11,
+  "IS": 10,
   "CY": 2,
   "FI": 5,
   "GR": 6,
@@ -42,11 +42,11 @@
   "rappelconso": {
    "enabled": true,
    "ok": true,
-   "seen": 19609,
+   "seen": 19610,
    "published": 251,
    "dropped": {
     "kategorija koju LUPA ne prikazuje": 5022,
-    "starije od prozora": 14336
+    "starije od prozora": 14337
    },
    "carried": 0,
    "error": null
@@ -118,10 +118,10 @@
    "enabled": true,
    "ok": true,
    "seen": 514,
-   "published": 21,
+   "published": 20,
    "dropped": {
     "stavka nije obavijest o povlačenju": 2,
-    "starije od prozora": 491
+    "starije od prozora": 492
    },
    "carried": 0,
    "error": null
@@ -140,23 +140,25 @@
   },
   "efet": {
    "enabled": true,
-   "ok": false,
-   "seen": 0,
-   "published": 6,
-   "dropped": {},
-   "carried": 6,
-   "error": "nema odgovora 60 s (efet.gr/index.php/el/enimerosi/deltia-typou/anakleiseis-cat)"
-  },
-  "favv": {
-   "enabled": true,
    "ok": true,
-   "seen": 30,
-   "published": 24,
+   "seen": 20,
+   "published": 6,
    "dropped": {
-    "starije od prozora": 6
+    "bez razloga": 1,
+    "nije hrana (posuđe i sl.)": 1,
+    "starije od prozora": 1
    },
    "carried": 0,
    "error": null
+  },
+  "favv": {
+   "enabled": true,
+   "ok": false,
+   "seen": 0,
+   "published": 23,
+   "dropped": {},
+   "carried": 24,
+   "error": "fetch failed"
   },
   "fsai": {
    "enabled": true,
@@ -182,10 +184,10 @@
    "enabled": true,
    "ok": true,
    "seen": 40,
-   "published": 18,
+   "published": 16,
    "dropped": {
-    "nije hrana (hrana za životinje, posuđe)": 6,
-    "starije od prozora": 16
+    "starije od prozora": 18,
+    "nije hrana (hrana za životinje, posuđe)": 6
    },
    "carried": 0,
    "error": null
@@ -218,7 +220,7 @@
    "enabled": true,
    "ok": true,
    "seen": 170,
-   "published": 77,
+   "published": 74,
    "dropped": {
     "nije hrana za ljude (FDA broj nije H-…)": 2,
     "isto saopćenje na španskom": 1,
@@ -239,11 +241,11 @@
   "recallswiss": {
    "enabled": true,
    "ok": true,
-   "seen": 50,
-   "published": 27,
+   "seen": 40,
+   "published": 26,
    "dropped": {
     "bez razloga": 3,
-    "starije od prozora": 18,
+    "starije od prozora": 9,
     "upozorenje BLV-a za isti proizvod kao objavljeni opoziv": 2
    },
    "carried": 0,
@@ -264,9 +266,9 @@
    "enabled": true,
    "ok": true,
    "seen": 220,
-   "published": 11,
+   "published": 10,
    "dropped": {
-    "starije od prozora": 208,
+    "starije od prozora": 209,
     "bez naziva proizvoda": 1
    },
    "carried": 0,
@@ -320,10 +322,10 @@
   "rasff": {
    "enabled": true,
    "ok": true,
-   "seen": 119,
+   "seen": 118,
    "published": 70,
    "dropped": {
-    "starije od prozora": 46,
+    "starije od prozora": 45,
     "nije hrana (hrana za životinje, materijali u dodiru s hranom …)": 3
    },
    "carried": 0,
@@ -331,12 +333,12 @@
   }
  },
  "failing": {
-  "efet": "2027-01-01",
+  "favv": "2027-01-02",
   "gis": "2027-01-01",
   "auv": "2026-12-31"
  },
  "warnings": [
-  "Izvor „efet” nije pročitan (nema odgovora 60 s (efet.gr/index.php/el/enimerosi/deltia-typou/anakleiseis-cat)). Zadržano 6 njegovih obavijesti iz prethodnog fajla.",
+  "Izvor „favv” nije pročitan (fetch failed). Zadržano 24 njegovih obavijesti iz prethodnog fajla.",
   "Izvor „gis” nije pročitan (fetch failed). Zadržano 8 njegovih obavijesti iz prethodnog fajla.",
   "Izvor „auv” nije pročitan (fetch failed). Zadržano 9 njegovih obavijesti iz prethodnog fajla."
  ]
